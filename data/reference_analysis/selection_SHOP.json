@@ -1,0 +1,389 @@
+{
+ "method": "score=0.5*pct_rank(views)+0.5*pct_rank(outlier_ratio) within SHOP<=60s (n=46); greedy by score with per-channel cap=6 so no channel >30% of selected (20)",
+ "selected": [
+  {
+   "video_id": "yf_OrRKPkLI",
+   "title": "평생 쓸 수 있는 귀마개",
+   "outlier_ratio": 9.76,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.9444,
+   "duration_sec": 30.0,
+   "reason": "score rank; channel cap",
+   "views": 8749501
+  },
+  {
+   "video_id": "eovc_8qt8VE",
+   "title": "해킹당해버린 비요뜨 ㄷㄷ",
+   "outlier_ratio": 8.29,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.9111,
+   "duration_sec": 26.0,
+   "reason": "score rank; channel cap",
+   "views": 7427317
+  },
+  {
+   "video_id": "YxAfcBsUDXk",
+   "title": "이효리 가방에서 ‘이것’까지 나온다고?!  #이효리 #왓츠인마이백 #셀럽템 #이효리가방",
+   "outlier_ratio": 44.0,
+   "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+   "score": 0.8889,
+   "duration_sec": 33.0,
+   "reason": "score rank; channel cap",
+   "views": 2398985
+  },
+  {
+   "video_id": "smsRGsz7sq8",
+   "title": "한국디저트가 유독 살아남기 힘든 이유",
+   "outlier_ratio": 7.73,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.8778,
+   "duration_sec": 22.0,
+   "reason": "score rank; channel cap",
+   "views": 6927696
+  },
+  {
+   "video_id": "7mvkxy428Ak",
+   "title": "사나의 독특한 칭찬에 박정민 반응 ㄷㄷ #사나 #박정민 #사나의냉터뷰 #트와이스 #TWICE #박정민배우",
+   "outlier_ratio": 41.44,
+   "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+   "score": 0.8556,
+   "duration_sec": 30.0,
+   "reason": "score rank; channel cap",
+   "views": 2259709
+  },
+  {
+   "video_id": "HluEhh1YCZ4",
+   "title": "밤 12시에 먹고 자도 살 안찌는 레시피?! #김완선레시피",
+   "outlier_ratio": 13.64,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.7778,
+   "duration_sec": 37.0,
+   "reason": "score rank; channel cap",
+   "views": 1528730
+  },
+  {
+   "video_id": "W0qBPDuwnKI",
+   "title": "안정환도 반한 이유가 있네! 이혜원의 3초 앞머리 볼륨 비법  #이혜원 #안정환 #이혜원머리 #앞머리볼륨 #뿌리볼륨 #헤어브러쉬 #볼륨고데기 #쿠팡추천템",
+   "outlier_ratio": 23.64,
+   "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+   "score": 0.7667,
+   "duration_sec": 22.0,
+   "reason": "score rank; channel cap",
+   "views": 1288840
+  },
+  {
+   "video_id": "fIsAjJ1hUoo",
+   "title": "갤탭유저 눈물나게하는  케이스",
+   "outlier_ratio": 4.23,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.7333,
+   "duration_sec": 23.0,
+   "reason": "score rank; channel cap",
+   "views": 3789332
+  },
+  {
+   "video_id": "otI4dGlA3iI",
+   "title": "까망베르 vs 브리 치즈 차이점 아는 사람?! #입터짐방지 #다이어트간식 #강주은레시피 #강주은 #까망베르 #브리치즈",
+   "outlier_ratio": 11.17,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.7333,
+   "duration_sec": 28.0,
+   "reason": "score rank; channel cap",
+   "views": 1252203
+  },
+  {
+   "video_id": "SwZAL9OJzsI",
+   "title": "결국 영업비밀 유출된 이삭",
+   "outlier_ratio": 4.16,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.7111,
+   "duration_sec": 26.0,
+   "reason": "score rank; channel cap",
+   "views": 3726518
+  },
+  {
+   "video_id": "imXE66id-uo",
+   "title": "평생 지우개가 필요없는 노트",
+   "outlier_ratio": 4.04,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "score": 0.6889,
+   "duration_sec": 22.0,
+   "reason": "score rank; channel cap",
+   "views": 3619866
+  },
+  {
+   "video_id": "o3ggfYk73wc",
+   "title": "14시간이 아닌 '20시간' 금식해야하는 이유? #20시간금식 #다이어트레시피 #다이어트식단 #금식 #간헐적단식 #이민정",
+   "outlier_ratio": 9.58,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.6889,
+   "duration_sec": 24.0,
+   "reason": "score rank; channel cap",
+   "views": 1074121
+  },
+  {
+   "video_id": "XnuT2KynSIE",
+   "title": "리즈 찍은 강소라 다이어트 코스트코 꾸준템4?! #코스트코추천템 #코스트코 #코스트코꾸준템 #코스트코추천 #강소라",
+   "outlier_ratio": 8.15,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.6333,
+   "duration_sec": 35.0,
+   "reason": "score rank; channel cap",
+   "views": 913498
+  },
+  {
+   "video_id": "MlzZCYXTfbw",
+   "title": "살이 쭉쭉 빠지는 급찐급빠 레시피가 있다고?! #김완선레시피",
+   "outlier_ratio": 7.44,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.6,
+   "duration_sec": 38.0,
+   "reason": "score rank; channel cap",
+   "views": 833391
+  },
+  {
+   "video_id": "UEpXDgMRjr8",
+   "title": "이영애가 매일 먹는 3가지 vs 먹고픈 1가지 #이영애식단",
+   "outlier_ratio": 7.27,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "score": 0.5778,
+   "duration_sec": 28.0,
+   "reason": "score rank; channel cap",
+   "views": 814496
+  },
+  {
+   "video_id": "ClEzbmmZOAc",
+   "title": "방안에 반도체 공장 차려버린 K고딩. 될놈이다 ㅋㅋㅋㅋ",
+   "outlier_ratio": 2.04,
+   "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+   "score": 0.4889,
+   "duration_sec": 34.0,
+   "reason": "score rank; channel cap",
+   "views": 1927140
+  },
+  {
+   "video_id": "cI82elZGUUc",
+   "title": "이효리를 만날 수 있는 의외의 장소?#이효리 #이상순 #사주 #관상 #교보문고 #목격담 #취미생활",
+   "outlier_ratio": 6.25,
+   "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+   "score": 0.4,
+   "duration_sec": 30.0,
+   "reason": "score rank; channel cap",
+   "views": 340651
+  },
+  {
+   "video_id": "YoEqpGlGnjo",
+   "title": "’양도사기‘ 당한 것 같은 유튜버 ㅜㅜ 힘내야한다...",
+   "outlier_ratio": 1.08,
+   "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+   "score": 0.3,
+   "duration_sec": 34.0,
+   "reason": "score rank; channel cap",
+   "views": 1025154
+  },
+  {
+   "video_id": "I9gpBhiQbmw",
+   "title": "아이돌 보다 부모님한테 걸림",
+   "outlier_ratio": 0.73,
+   "channel_id": "UCs2yuJwlg2TsOtUeDSZF3_g",
+   "score": 0.1333,
+   "duration_sec": 50.0,
+   "reason": "score rank; channel cap",
+   "views": 533123
+  },
+  {
+   "video_id": "ckDo_SQZwKA",
+   "title": "아이폰 듀오 설계결함을 찾아버린 유튜버",
+   "outlier_ratio": 0.6,
+   "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+   "score": 0.1333,
+   "duration_sec": 42.0,
+   "reason": "score rank; channel cap",
+   "views": 565369
+  }
+ ],
+ "excluded": [
+  {
+   "video_id": "9uWBqcl2Zec",
+   "title": "한국은 못 만드는 초콜릿",
+   "views": 3475997,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "m-nLVw-F_TQ",
+   "title": "국가인식을 바꿔준 감자칩",
+   "views": 3269466,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "K16U2iEXlI0",
+   "title": "일부러 맛없게 만든 초콜릿",
+   "views": 2888317,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "YYb4KbViPdg",
+   "title": "맥심직원들만 몰래먹는다는 존맛 레시피 ㄷㄷ",
+   "views": 2456008,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "0F_sEhCE6Qw",
+   "title": "모르고샀다가 큰코다친다는 지우개",
+   "views": 2274886,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "Ak5LbGKAZ1I",
+   "title": "강소라 몸매 비결 저녁식단이 있다고?! #강소라식단 #강소라레시피 #다이어트식단 #강소라",
+   "views": 696687,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "oAMkSqmFKco",
+   "title": "6시 이후 금식하기 힘들 때 보는 필수 영상?! #6시이후금식 #다이어트레시피 #다이어트식단",
+   "views": 672107,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "UcQwxcqZilE",
+   "title": "한고은 몸매 비결! 복부 지방 분해를 위해 매일 마시는 이 것? #한고은레시피 #다이어트식단 #한고은",
+   "views": 665923,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "v8EcbJcmqvU",
+   "title": "이케아가 더이상 가구회사가 아닌 이유",
+   "views": 1775485,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "cgiz1bpRX5M",
+   "title": "-20kg 들고 다니는 가방 간식 5가지? #입터짐방지 #다이어트간식 #강소라레시피 #강소라 #견과류 #99초콜릿",
+   "views": 644240,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "JoBO6dRuHrg",
+   "title": "부모들 지갑  열어버리는 식기",
+   "views": 1618017,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "Xi7ojfedMOY",
+   "title": "만나면 도망쳐야되는 보드게임 ㄷㄷ",
+   "views": 1540519,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "y7YJkLnQKhc",
+   "title": "운동 없이 4kg 감량한 윤은혜가 매끼 먹은 이것은?! #윤은혜레시피",
+   "views": 532725,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "8ofbeYrFZI4",
+   "title": "한국인이 걸린 저주",
+   "views": 1448692,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "rLsT-E-tD8Y",
+   "title": "5가지 재료로 극락 가는 저속노화 샌드위치?! #이시영레시피",
+   "views": 519321,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "pA322KNX6ls",
+   "title": "24시간 금식하기 힘들 때 보는 필수 영상?! #24시간금식 #다이어트레시피 #다이어트식단 #금식 #간헐적단식",
+   "views": 504640,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "6L54wsmpBE8",
+   "title": "미국을 뒤집어버린 소스",
+   "views": 1210711,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "oCv4BXEbDbM",
+   "title": "이민정 매일 아침 먹는 '이것' 3가지?! 다이어트 꾸준템3 #다이어트레시피 #다이어트식단 #금식 #간헐적단식 #이민정",
+   "views": 496557,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "UzM0gsHG6hg",
+   "title": "파스타를 너무 좋아했던 남자의 최후",
+   "views": 1019833,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "Da8pssjpnF4",
+   "title": "강소라 몸매 비결 점심식단이 있다고?! #강소라식단 #강소라레시피 #다이어트식단 #강소라",
+   "views": 358564,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "IG2kULLRdjQ",
+   "title": "천재가 만든 3800억 짜리 물",
+   "views": 740119,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "6byShyNFP7M",
+   "title": "밀가루 없는 과자? '3박스' 30개씩 사는 '이것'? #다이어트레시피 #다이어트식단 #밀가루없는과자 #다이어트과자 #전지현 #전지현버섯과자 #김숙버섯과자",
+   "views": 289578,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "LkKETTWytzA",
+   "title": "뱃살 쑥쑥 빠지고 속이 편안한 아침식사?! #문숙레시피 #채소찜 #야채찜",
+   "views": 278973,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "XSJw17cdUyI",
+   "title": "가수 비가 매일 먹는 3가지 vs 안먹는 1가지 #가수비식단",
+   "views": 232780,
+   "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "BrgSpIVkrzo",
+   "title": "세상에서 가장 신나는 선글라스",
+   "views": 556814,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  },
+  {
+   "video_id": "t7mxl-eRFfs",
+   "title": "기능이없는 100만원짜리 패드",
+   "views": 553212,
+   "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+   "reason": "channel cap 6 (30% rule)"
+  }
+ ]
+}

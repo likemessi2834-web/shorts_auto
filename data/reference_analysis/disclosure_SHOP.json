@@ -1,0 +1,39 @@
+{
+ "task": "T-040",
+ "date": "2026-11-12",
+ "method": "각 영상 첫/끝 2초는 4프레임씩(0.1,0.7,1.4,2.0초 / 끝-2.0,-1.4,-0.8,-0.15초) 직접 확인. 중간은 0.8fps 시트. 해상도는 모두 360x640이라 작은 글씨는 판독 한계 있음. 제목·설명란·고정댓글(또는 상위 댓글)은 YouTube Data API/DB 원문.",
+ "onscreen_legend": "none_seen = 확인한 프레임에서 수수료/광고/제휴 문구 없음. first_last_only = 첫/끝만 확인(중간 미확인).",
+ "videos": [
+  {"id":"yf_OrRKPkLI","title":"평생 쓸 수 있는 귀마개","channel":"선물가게","onscreen":"none_seen","checked":"first_last","title_mark":false,"description":"비어 있음","pinned":"제품링크 구매 안내만, 수수료 문구 없음"},
+  {"id":"eovc_8qt8VE","title":"해킹당해버린 비요뜨 ㄷㄷ","channel":"선물가게","onscreen":"unknown","checked":"none","title_mark":false,"description":"비어 있음","pinned":"'제휴사 버튼 클릭하면 확인가능' 수수료 문구 없음"},
+  {"id":"HluEhh1YCZ4","title":"밤 12시에 먹고 자도 살 안찌는 레시피?!","channel":"다이어트레시피택배","onscreen":"none_seen(출처 | 김완선 TV, 채널 핸들만)","checked":"first_last+mid","title_mark":false,"description":"해시태그만","pinned":"[수수료제공받음]📌영상 속 제품은 화면 위(스티커)나 채널 홈(링크)에서 구매 가능해요"},
+  {"id":"o3ggfYk73wc","title":"14시간이 아닌 '20시간' 금식해야하는 이유?","channel":"다이어트레시피택배","onscreen":"unknown","checked":"none","title_mark":false,"description":"해시태그만","pinned":"[수수료제공받음]📌영상 속 제품 정보 및 구매: 화면 위(스티커)"},
+  {"id":"XnuT2KynSIE","title":"리즈 찍은 강소라 다이어트 코스트코 꾸준템4?!","channel":"다이어트레시피택배","onscreen":"unknown","checked":"none","title_mark":false,"description":"해시태그만","pinned":"[수수료제공받음]📌 ... 구매 : 화면 위(스티커)"},
+  {"id":"MlzZCYXTfbw","title":"살이 쭉쭉 빠지는 급찐급빠 레시피가 있다고?!","channel":"다이어트레시피택배","onscreen":"unknown","checked":"none","title_mark":false,"description":"해시태그만","pinned":"[수수료제공받음]📌 ... 구매 가능해요"},
+  {"id":"UEpXDgMRjr8","title":"이영애가 매일 먹는 3가지 vs 먹고픈 1가지","channel":"다이어트레시피택배","onscreen":"unknown","checked":"none","title_mark":false,"description":"해시태그만","pinned":"[수수료제공받음]📌 ... 구매 : 화면 위(스티커)"},
+  {"id":"otI4dGlA3iI","title":"까망베르 vs 브리 치즈 차이점 아는 사람?!","channel":"다이어트레시피택배","onscreen":"unknown","checked":"none","title_mark":false,"description":"해시태그만","pinned":"'구매 가능합니다' 안내, 수수료 문구 없음"},
+  {"id":"okZ9kbKfBhg","title":"안 쓰면 고생하는 쿠팡 꿀템 TOP3","channel":"살림박스","onscreen":"none_seen","checked":"first_last+mid","title_mark":false,"description":"'이 영상은 쿠팡 파트너스의 일환으로 해당 링크를 통해 구입 시 일정 수수료를 제공 받습니다.'(설명란 중간쯤)","pinned":"없음(상위 댓글은 일반 시청자 댓글)"},
+  {"id":"_AZaHlSOVlg","title":"다이소 직원도 감탄한 활용도 미쳐버린 꿀템 3가지","channel":"오!득템","onscreen":"none_seen","checked":"first_last","title_mark":false,"description":"'제휴사v 를 눌러보세요' 구매 안내, 수수료 문구 없음","pinned":"설명란과 동일"},
+  {"id":"NdXRqBCOv8M","title":"욕실에 이걸 붙였더니","channel":"홈캐치","onscreen":"none_seen","checked":"first_last+mid","title_mark":false,"description":"끝에 '(유료광고 포함)'","pinned":"프로필 구매링크 안내만"},
+  {"id":"r-JfC5MHEPU","title":"매출 1등! 쿠팡 추천템 TOP3","channel":"살림남 The Life","onscreen":"none_seen","checked":"first_last+mid","title_mark":false,"description":"맨 앞 '본 영상은 가온, 멀티탁 광고 콘텐츠입니다. 업체로부터 경제적 대가를 받고 제작'(광고주 직접 협찬, 제휴수수료와 다른 경우)","pinned":"설명과 동일 문구 + 구매 방법"},
+  {"id":"xvq0N3AUDn8","title":"쿠팡 매출 상위 1% 총 집합! TOP10","channel":"살림남 The Life","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'과거 광고 콘텐츠 재편집, 현재는 자발적 후기' 문구","pinned":"설명과 동일 + 구매 방법"},
+  {"id":"6T41OdHnMds","title":"쿠팡보다 10배 싼 다이소 신상 3가지","channel":"살림남 The Life","onscreen":"none_seen","checked":"first_last","title_mark":false,"description":"품번 안내, 수수료 문구 없음","pinned":"품번 안내"},
+  {"id":"pT-XpUU3E0M","title":"다이소에 없다! 이것도 집에서?","channel":"리뷰몽키","onscreen":"none_seen","checked":"first_last","title_mark":false,"description":"'제품 구매 방법' 안내만","pinned":"좌측 하단 배너 안내만"},
+  {"id":"PX01lQsVVQU","title":"피부과 원장도 쟁인다는 다이소 5천원 크림 정체","channel":"핫한걸","onscreen":"none_seen","checked":"first_last","title_mark":false,"description":"제품보기 안내만","pinned":"안내만"},
+  {"id":"fQ_0cq5wSs8","title":"명품인 줄 알고 가격 봤다... 한혜진의 가방","channel":"꿀템노트zip","onscreen":"none_seen(하단 '출처 : 한혜진 Han Hye Jin'만)","checked":"first_last","title_mark":false,"description":"'링크를 클릭해보세요', 수수료 문구 없음","pinned":"제품스티커 안내 + 출처"},
+  {"id":"w0rNwdBHgjU","title":"'다이소'에서도 못 찾은, 주방 '삶의 질' 수직 상승템 2가지","channel":"정앤수","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'제품 정보는 고정 댓글' 안내만","pinned":"'상단 링크를 통해 제품 구매시, 쿠팡으로부터 소정의 수수료를 받습니다!'"},
+  {"id":"Z5h6824DzFk","title":"[유료 광고 포함]8초만에 텅장되는 곳","channel":"나는조이서","onscreen":"none_seen","checked":"mid(전체)","title_mark":"[유료 광고 포함] 제목 맨 앞","description":"링크 목록만","pinned":"unknown"},
+  {"id":"3VXQp2vmN48","title":"이건 진짜 매일 씀! 자취 꿀템 3가지","channel":"살림써봄","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"해시태그만","pinned":"'내돈내산' 제품 확인 방법 안내, 수수료 문구 없음"},
+  {"id":"F_QBt2_5p-Y","title":"신기해서 사본 SNS 아이디어템","channel":"소개팁","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'광고표기 없는 모든 영상 내돈내산'","pinned":"'제휴사 스티커 클릭' 안내, 수수료 문구 없음"}
+ ],
+ "excluded_from_count": "classification_flag 6개(I9gpBhiQbmw, ClEzbmmZOAc, YoEqpGlGnjo, ckDo_SQZwKA, 7mvkxy428Ak, cI82elZGUUc), YxAfcBsUDXk, W0qBPDuwnKI, smsRGsz7sq8, fIsAjJ1hUoo, SwZAL9OJzsI, imXE66id-uo는 이번 조사에서 화면 확인 안 함",
+ "summary": {
+  "onscreen_fee_text_found": 0,
+  "videos_with_onscreen_inspected": 17,
+  "title_mark": ["Z5h6824DzFk([유료 광고 포함], 단 쿠팡/제휴 아님 의류 협찬)"],
+  "description_or_pinned_fee_text": ["HluEhh1YCZ4 외 다이어트레시피택배 3~4개(고정댓글 '[수수료제공받음]' 맨 앞)", "okZ9kbKfBhg(설명란)", "w0rNwdBHgjU(고정댓글 끝)", "NdXRqBCOv8M(설명란 끝 '유료광고 포함')", "r-JfC5MHEPU(설명란·고정댓글 광고 문구)"],
+  "minimal_method": "화면·제목 표시 없이 고정댓글 맨 앞 줄에 '[수수료제공받음]' 한 줄 (근거 HluEhh1YCZ4, o3ggfYk73wc, XnuT2KynSIE, MlzZCYXTfbw, UEpXDgMRjr8). 화면 안 표시 최소 방식은 관찰되지 않음.",
+  "meets_ftc_guideline": false,
+  "reason": "공정위 기준은 제목 또는 영상 첫·끝 부분 표시와 중간 반복이다. 최소 방식은 고정댓글뿐이라 미달. 화면 안에 표시한 레퍼런스는 확인한 범위에서 0개."
+ }
+}

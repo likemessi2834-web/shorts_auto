@@ -1,0 +1,199 @@
+{
+ "video_id": "cI82elZGUUc",
+ "category": "SHOP",
+ "title": "이효리를 만날 수 있는 의외의 장소?#이효리 #이상순 #사주 #관상 #교보문고 #목격담 #취미생활",
+ "views": 340651,
+ "outlier_ratio": 6.25,
+ "duration_sec": 29.51,
+ "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+ "resolution_analyzed": "360x640 (낮은 해상도; 폰트 크기·획 두께 정밀도 제한)",
+ "classification_flag": "SHOP 분류 의심 - SHOP 분류 의심: 제품 정보 없음(관상/사주 대화)",
+ "title_analysis": {
+  "text": "이효리를 만날 수 있는 의외의 장소?#이효리 #이상순 #사주 #관상 #교보문고 #목격담 #취미생활",
+  "char_len": 54,
+  "formula": "호기심/의외성",
+  "product_name_exposed": "unknown",
+  "endings": [
+   "?"
+  ],
+  "src": "measured(문자열)+observed(공식 분류)"
+ },
+ "layout_type": "celeb",
+ "spacing_px_1080": {
+  "badge_band": null,
+  "banner": [
+   135,
+   327
+  ],
+  "divider_y": null,
+  "caption": "소스 번인 자막(영상 하단부 안)",
+  "video": [
+   0,
+   357,
+   1080,
+   1566
+  ],
+  "bottom_empty": [
+   1566,
+   1920
+  ],
+  "gaps": {
+   "banner_to_video": 30
+  },
+  "src": "measured(banner/video y는 360p 행 변동 기준 +-10px, 배너 텍스트 y는 눈으로 확인)"
+ },
+ "badge_profile": {
+  "badge_text_present": false,
+  "profile_image": "none",
+  "position": "배지 없음(상단 배너 제목만)",
+  "src": "observed(프로필/마스코트 없음, 360p 한계)"
+ },
+ "typography": [
+  {
+   "element": "banner_line1",
+   "font_weight": "heavy",
+   "font_style_guess": "굵은 고딕(검정 외곽선)",
+   "size_px": "unknown(text box h~78)",
+   "color": "흰",
+   "stroke_px": "unknown(검정 외곽선 있음)",
+   "bg_box": "없음(검정 배경)",
+   "highlight_method": "줄/단어 색 구분",
+   "src": "observed"
+  },
+  {
+   "element": "banner_line2",
+   "font_weight": "heavy",
+   "font_style_guess": "굵은 고딕",
+   "size_px": "unknown(text box h~78)",
+   "color": "시안",
+   "stroke_px": "unknown",
+   "bg_box": "없음",
+   "highlight_method": "색 구분",
+   "src": "observed"
+  },
+  {
+   "element": "caption(소스 번인)",
+   "font_weight": "bold",
+   "font_style_guess": "고딕 소형, 흰 글씨+검정 외곽",
+   "size_px": "unknown",
+   "color": "흰 기본, 노랑/분홍/빨강 강조",
+   "stroke_px": "unknown(외곽선 있음)",
+   "bg_box": "없음",
+   "highlight_method": "단어 색 변경(노랑·분홍·빨강)",
+   "src": "observed"
+  },
+  {
+   "element": "credit",
+   "font_weight": "regular",
+   "font_style_guess": "소형 회색 텍스트('출처 = 원채널')",
+   "size_px": "unknown(h~42)",
+   "color": "회색",
+   "stroke_px": 0,
+   "bg_box": "없음",
+   "highlight_method": "없음",
+   "src": "observed"
+  }
+ ],
+ "opening": {
+  "first_frame_text": "이효리가 자주 들르는 / 의외의 장소 깔딱 공개",
+  "hook_sentence": "이효리가 자주 들르는 의외의 장소",
+  "hook_type": "호기심/의외성",
+  "first_3s_visual": "검은 배경 2줄 배너(흰/시안), 예능 인터뷰 클립",
+  "dim_to_bright": {
+   "present": false,
+   "start": null,
+   "end": null,
+   "depth": null
+  },
+  "opening_sfx": "unknown(청취 불가; onset 15.59회/10초는 말소리 포함)",
+  "src": "observed+measured"
+ },
+ "script": {
+  "sentence_count": 8,
+  "avg_chars_per_sentence": 22.5,
+  "speech_style": "unknown(자동자막 기반; 구어체 요약형 '~다고' 다수)",
+  "beats": [
+   {
+    "role": "hook",
+    "start": 0,
+    "end": 4.83
+   },
+   {
+    "role": "body",
+    "start": 4.83,
+    "end": 26.51
+   },
+   {
+    "role": "ending",
+    "start": 26.51,
+    "end": 29.51
+   }
+  ],
+  "cta": {
+   "present": false,
+   "text": "없음",
+   "position": "영상 내부 CTA 관찰 안 됨; 고정댓글/설명(DB)에 있음"
+  },
+  "ending_type": "질문",
+  "src": "measured(자막)+observed"
+ },
+ "voice": {
+  "tts_or_human": "unknown(청취 불가)",
+  "syllables_per_sec": 5.79,
+  "pause_pattern": "무음 비율 0.052 (<-45dB, 20ms 프레임)",
+  "src": "measured(자동자막 한글 음절/자막 구간; 자막 지연으로 오차 있음)"
+ },
+ "captions": {
+  "position": "영상 박스 하단부(소스 번인), 출처 크레딧은 y~1587-1629",
+  "lines_max": 1,
+  "chars_per_line_avg": "약 8~14자(관찰)",
+  "change_interval_sec": "약 0.8~1.5s(관찰)",
+  "appear_motion": "unknown",
+  "sync": "음성과 동기(관찰)",
+  "src": "observed"
+ },
+ "visual": {
+  "cut_count": 9,
+  "avg_cut_sec": 3.28,
+  "min_cut_sec": 1.21,
+  "max_cut_sec": 5.87,
+  "cut_starts_sec": [
+   5.27,
+   9.24,
+   11.14,
+   12.35,
+   15.75,
+   21.62,
+   24.66,
+   26.69
+  ],
+  "zoom_push_in": "unknown",
+  "transitions": "하드컷 위주(관찰)",
+  "brightness_effects": [],
+  "stills_ratio": "unknown",
+  "motion_graphics": "없음(번인 자막 노랑/시안 강조)",
+  "comment_or_screenshot_captures": "없음",
+  "split_screen": "없음(관찰)",
+  "memes_or_stickers": "예능 원본의 효과",
+  "src": "cuts measured(PySceneDetect Content th=20, min 6f); others observed"
+ },
+ "audio": {
+  "bgm_present": "unknown",
+  "bgm_mood": "unknown",
+  "sfx_per_10s": 15.59,
+  "sfx_types_observed": "unknown(청취 불가; onset은 말소리 자음 타격 포함)",
+  "loudness": {
+   "lufs_integrated": -14.5,
+   "mean_db": -24.7,
+   "silence_ratio": 0.052
+  },
+  "onset_count": 46,
+  "src": "measured; 말소리와 효과음 분리 불가"
+ },
+ "discovered_factors": [
+  "프레임0(0.0s) 한 프레임짜리 썸네일식 커버컷(인물+빨간 화살표+이름표+키워드 스티커)",
+  "영상 박스 아래 '출처 = 원채널' 크레딧 상시 표기",
+  "팝인 대형 텍스트(빨강/노랑/흰)로 하이라이트 순간 강조"
+ ],
+ "confidence_notes": "360p 다운로드 기준. 컷은 PySceneDetect(ContentDetector th=20)로 정적 카드 레이아웃·톤 변화에 민감/둔감 가능. 자막은 유튜브 자동자막(오인식 있음), 화면 내 글자 판독은 저해상도라 일부 불확실. 오디오 내용(BGM/효과음 종류/TTS 여부)은 듣지 못해 unknown. SHOP 분류 의심: 제품 정보 없음(관상/사주 대화)"
+}

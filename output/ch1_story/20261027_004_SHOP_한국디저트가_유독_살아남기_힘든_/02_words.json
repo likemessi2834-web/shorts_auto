@@ -1,0 +1,393 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 46.01,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "화려하고 비싼 신상 해외",
+      "highlight_word": "화려하고",
+      "start_sec": 0.0,
+      "end_sec": 1.27,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "디저트들이 한국에 들어올",
+      "highlight_word": "디저트들이",
+      "start_sec": 1.27,
+      "end_sec": 2.67,
+      "duration_sec": 1.4
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "때마다 몇 달 못 버티고",
+      "highlight_word": "때마다",
+      "start_sec": 2.67,
+      "end_sec": 3.81,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "줄줄이 망하는 이유가",
+      "highlight_word": "줄줄이",
+      "start_sec": 3.81,
+      "end_sec": 4.95,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "궁금했을 텐데",
+      "highlight_word": "궁금했을",
+      "start_sec": 4.95,
+      "end_sec": 5.72,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "한 입만 먹어봐도 혀가",
+      "highlight_word": "먹어봐도",
+      "start_sec": 5.72,
+      "end_sec": 6.91,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "귀신같이 비교해 버리는",
+      "highlight_word": "귀신같이",
+      "start_sec": 6.91,
+      "end_sec": 8.23,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "한국인들의 지독한 입맛 기준",
+      "highlight_word": "한국인들의",
+      "start_sec": 8.23,
+      "end_sec": 9.82,
+      "duration_sec": 1.59
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "때문에 사장님들은 개킹받는데",
+      "highlight_word": "때문에",
+      "start_sec": 9.82,
+      "end_sec": 11.54,
+      "duration_sec": 1.72
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "하지만 알고 보니 수십 년간",
+      "highlight_word": "하지만",
+      "start_sec": 11.54,
+      "end_sec": 12.97,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "쩝쩝박사들이 개량해 온",
+      "highlight_word": "쩝쩝박사들이",
+      "start_sec": 12.97,
+      "end_sec": 14.27,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "바밤바와 K-과자들이 모든",
+      "highlight_word": "바밤바와",
+      "start_sec": 14.27,
+      "end_sec": 15.83,
+      "duration_sec": 1.56
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "신상 디저트의 맛 기준점을",
+      "highlight_word": "디저트의",
+      "start_sec": 15.83,
+      "end_sec": 17.26,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "단번에 종결시켜 버렸다고 함",
+      "highlight_word": "단번에",
+      "start_sec": 17.26,
+      "end_sec": 18.8,
+      "duration_sec": 1.54
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "아무리 비싼 밤 케이크를",
+      "highlight_word": "아무리",
+      "start_sec": 18.8,
+      "end_sec": 20.13,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "먹어도 결국 바밤바 맛이라는",
+      "highlight_word": "먹어도",
+      "start_sec": 20.13,
+      "end_sec": 21.73,
+      "duration_sec": 1.6
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "한 줄 평에 완전히",
+      "highlight_word": "완전히",
+      "start_sec": 21.73,
+      "end_sec": 22.66,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "제압당한다는 거 ㄷㄷ",
+      "highlight_word": "제압당한다는",
+      "start_sec": 22.66,
+      "end_sec": 23.59,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "이게 진짜 미친 포인트인 게",
+      "highlight_word": "포인트인",
+      "start_sec": 23.59,
+      "end_sec": 25.05,
+      "duration_sec": 1.46
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "단짠 밸런스와 원물 함량",
+      "highlight_word": "밸런스와",
+      "start_sec": 25.05,
+      "end_sec": 26.38,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "구조를 극한으로 탑재해서",
+      "highlight_word": "구조를",
+      "start_sec": 26.38,
+      "end_sec": 27.84,
+      "duration_sec": 1.46
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "편의점에서 딱 3초 만에",
+      "highlight_word": "편의점에서",
+      "start_sec": 27.84,
+      "end_sec": 29.17,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "고급 디저트 맛을 구현함",
+      "highlight_word": "디저트",
+      "start_sec": 29.17,
+      "end_sec": 30.51,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "실제로 수만 명의 외국인",
+      "highlight_word": "실제로",
+      "start_sec": 30.51,
+      "end_sec": 31.89,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "관광객들까지 한국 편의점",
+      "highlight_word": "관광객들까지",
+      "start_sec": 31.89,
+      "end_sec": 33.41,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "디저트 가성비에 충격받았다며",
+      "highlight_word": "디저트",
+      "start_sec": 33.41,
+      "end_sec": 35.2,
+      "duration_sec": 1.79
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "후기 칭찬이 자자함",
+      "highlight_word": "칭찬이",
+      "start_sec": 35.2,
+      "end_sec": 36.3,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "무엇보다 호텔 디저트 부럽지",
+      "highlight_word": "무엇보다",
+      "start_sec": 36.3,
+      "end_sec": 37.85,
+      "duration_sec": 1.55
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "않은 맛을 단돈 몇천 원대로",
+      "highlight_word": "원대로",
+      "start_sec": 37.85,
+      "end_sec": 39.27,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "집 앞이나 냉동실에서",
+      "highlight_word": "앞이나",
+      "start_sec": 39.27,
+      "end_sec": 40.43,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "즐길 수 있어서 너무 속",
+      "highlight_word": "있어서",
+      "start_sec": 40.43,
+      "end_sec": 41.59,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "시원하다고",
+      "highlight_word": "시원하다고",
+      "start_sec": 41.59,
+      "end_sec": 42.25,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "당장 우리 집 냉동실에",
+      "highlight_word": "냉동실에",
+      "start_sec": 42.25,
+      "end_sec": 43.42,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 33,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "바밤바랑 간식부터 남아있는지",
+      "highlight_word": "바밤바랑",
+      "start_sec": 43.42,
+      "end_sec": 45.11,
+      "duration_sec": 1.69
+    },
+    {
+      "index": 34,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "확인해 봐야겠네 ㅋㅋ",
+      "highlight_word": "확인해",
+      "start_sec": 45.11,
+      "end_sec": 46.01,
+      "duration_sec": 0.9
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.27,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 9.92,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('때문에 사장님들은 ') 타격 팝"
+    },
+    {
+      "time_sec": 11.5,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('하지만 알고 보니 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 22.76,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('제압당한다는 거 ㄷ') 타격 팝"
+    },
+    {
+      "time_sec": 27.84,
+      "sfx_type": "proof_ding",
+      "context_reason": "3단계 핵심 팩트/수치 증거 ('편의점에서 딱 3초') 강조 띵(Ding)"
+    },
+    {
+      "time_sec": 45.21,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('확인해 봐야겠네 ㅋ') 타격 팝"
+    }
+  ]
+}

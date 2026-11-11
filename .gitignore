@@ -1,0 +1,20 @@
+# 비밀값·로그인 정보
+.env
+browser_profiles/
+.claude/settings.local.json
+
+# 실행 파일·임시·캐시
+bin/
+temp/
+__pycache__/
+node_modules/
+
+# DB(바이너리, 별도 백업)
+*.sqlite
+*.sqlite-journal
+
+# 영상·음성 등 대용량 산출물 (체크포인트 JSON·srt는 추적)
+output/**/*.mp4
+output/**/*.wav
+output/**/*.jpg
+output/**/*.png

@@ -1,0 +1,373 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 43.37,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "편의점에서 비요뜨 사 먹을",
+      "highlight_word": "편의점에서",
+      "start_sec": 0.0,
+      "end_sec": 1.42,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "때마다 초코링 토핑이 너무",
+      "highlight_word": "때마다",
+      "start_sec": 1.42,
+      "end_sec": 2.84,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "감질나게 들어있어서 아쉬웠던",
+      "highlight_word": "감질나게",
+      "start_sec": 2.84,
+      "end_sec": 4.52,
+      "duration_sec": 1.68
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "적 다들 있을 텐데",
+      "highlight_word": "다들",
+      "start_sec": 4.52,
+      "end_sec": 5.43,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "토핑만 배불리 먹고 싶어도",
+      "highlight_word": "토핑만",
+      "start_sec": 5.43,
+      "end_sec": 6.91,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "요거트 값까지 한 통에",
+      "highlight_word": "요거트",
+      "start_sec": 6.91,
+      "end_sec": 8.12,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "몇천 원씩 내야 해서 볼",
+      "highlight_word": "몇천",
+      "start_sec": 8.12,
+      "end_sec": 9.33,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "때마다 개킹받는데",
+      "highlight_word": "때마다",
+      "start_sec": 9.33,
+      "end_sec": 10.42,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "하지만 알고 보니 비요뜨에",
+      "highlight_word": "하지만",
+      "start_sec": 10.42,
+      "end_sec": 11.84,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "실제 납품되는 것과 똑같은",
+      "highlight_word": "납품되는",
+      "start_sec": 11.84,
+      "end_sec": 13.26,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "초코링 원물만 대용량으로",
+      "highlight_word": "초코링",
+      "start_sec": 13.26,
+      "end_sec": 14.68,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "털어 넣을 수 있는 방법이",
+      "highlight_word": "방법이",
+      "start_sec": 14.68,
+      "end_sec": 15.97,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "유출됐다고 함",
+      "highlight_word": "유출됐다고",
+      "start_sec": 15.97,
+      "end_sec": 16.74,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "아예 대용량 팩으로 구비해",
+      "highlight_word": "대용량",
+      "start_sec": 16.74,
+      "end_sec": 18.14,
+      "duration_sec": 1.4
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "두고 그릭요거트에 부어",
+      "highlight_word": "그릭요거트에",
+      "start_sec": 18.14,
+      "end_sec": 19.41,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "먹으면 토핑 부족 스트레스가",
+      "highlight_word": "먹으면",
+      "start_sec": 19.41,
+      "end_sec": 20.94,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "단번에 종결된다는 거 ㄷㄷ",
+      "highlight_word": "단번에",
+      "start_sec": 20.94,
+      "end_sec": 22.09,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "이게 진짜 미친 포인트인 게",
+      "highlight_word": "포인트인",
+      "start_sec": 22.09,
+      "end_sec": 23.55,
+      "duration_sec": 1.46
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "우유나 요거트에 오래",
+      "highlight_word": "우유나",
+      "start_sec": 23.55,
+      "end_sec": 24.75,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "담가놔도 눅눅해지지 않는",
+      "highlight_word": "담가놔도",
+      "start_sec": 24.75,
+      "end_sec": 26.21,
+      "duration_sec": 1.46
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "코팅 원리를 탑재해서 마지막",
+      "highlight_word": "원리를",
+      "start_sec": 26.21,
+      "end_sec": 27.81,
+      "duration_sec": 1.6
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "한 입까지 바삭함",
+      "highlight_word": "입까지",
+      "start_sec": 27.81,
+      "end_sec": 28.74,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "실제로 먼저 먹어본",
+      "highlight_word": "실제로",
+      "start_sec": 28.74,
+      "end_sec": 29.78,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "수만 명의 덕후들이 비요뜨",
+      "highlight_word": "덕후들이",
+      "start_sec": 29.78,
+      "end_sec": 31.21,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "50개 분량을 만 원대로",
+      "highlight_word": "50개",
+      "start_sec": 31.21,
+      "end_sec": 32.51,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "해킹했다며 후기 칭찬이 자자함",
+      "highlight_word": "해킹했다며",
+      "start_sec": 32.51,
+      "end_sec": 34.21,
+      "duration_sec": 1.7
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "무엇보다 내 맘대로 초코링을",
+      "highlight_word": "무엇보다",
+      "start_sec": 34.21,
+      "end_sec": 35.79,
+      "duration_sec": 1.58
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "산처럼 쌓아 먹을 수 있는데",
+      "highlight_word": "산처럼",
+      "start_sec": 35.79,
+      "end_sec": 37.24,
+      "duration_sec": 1.45
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "가격까지 몇천 원에서",
+      "highlight_word": "가격까지",
+      "start_sec": 37.24,
+      "end_sec": 38.43,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "만 원대로 부담 없어서 속",
+      "highlight_word": "원대로",
+      "start_sec": 38.43,
+      "end_sec": 39.75,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "시원하다고",
+      "highlight_word": "시원하다고",
+      "start_sec": 39.75,
+      "end_sec": 40.4,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "당장 우리 집 냉장고에 있는",
+      "highlight_word": "냉장고에",
+      "start_sec": 40.4,
+      "end_sec": 41.82,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "요거트부터 확인해 봐야겠네 ㅋㅋ",
+      "highlight_word": "요거트부터",
+      "start_sec": 41.82,
+      "end_sec": 43.37,
+      "duration_sec": 1.55
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.42,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 9.43,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('때마다 개킹받는데') 타격 팝"
+    },
+    {
+      "time_sec": 10.38,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('하지만 알고 보니 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 21.04,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('단번에 종결된다는 ') 타격 팝"
+    },
+    {
+      "time_sec": 26.21,
+      "sfx_type": "proof_ding",
+      "context_reason": "3단계 핵심 팩트/수치 증거 ('코팅 원리를 탑재해') 강조 띵(Ding)"
+    },
+    {
+      "time_sec": 41.92,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('요거트부터 확인해 ') 타격 팝"
+    }
+  ]
+}

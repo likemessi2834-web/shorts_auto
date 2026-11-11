@@ -1,0 +1,80 @@
+{
+  "seed_channels": [
+    {
+      "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+      "url": "https://youtube.com/channel/UCuZYSb8Dk_sRMh2EAd3ZWrw",
+      "is_seed": true
+    },
+    {
+      "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+      "url": "https://youtube.com/channel/UCCvsIHwTtWogctVfgcvia8w",
+      "is_seed": true
+    },
+    {
+      "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+      "url": "https://youtube.com/channel/UCfC-n8MTdpoD1a193sxCYOQ",
+      "is_seed": true
+    },
+    {
+      "channel_id": "UCVzy_TWqXdzyU0OOThjcY2A",
+      "url": "https://youtube.com/channel/UCVzy_TWqXdzyU0OOThjcY2A",
+      "is_seed": true
+    },
+    {
+      "channel_id": "UCs2yuJwlg2TsOtUeDSZF3_g",
+      "url": "https://youtube.com/channel/UCs2yuJwlg2TsOtUeDSZF3_g",
+      "is_seed": true
+    },
+    {
+      "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+      "url": "https://youtube.com/channel/UCvCyR2EyzQacuAODrG_HcSA",
+      "is_seed": true
+    }
+  ],
+  "accounts": [
+    {
+      "account_code": "ch1_story",
+      "name": "호기심·발명 썰형 채널",
+      "concept": "너한테 팔게가 아닌 '이 신기한 걸 보여줄게' 컨셉 (발명 비하인드, 반전 역사, 신기한 탄생 배경)",
+      "shop_to_general_ratio": [3, 1],
+      "daily_upload_target": 1,
+      "max_daily_upload": 2,
+      "min_interval_hours": 6,
+      "threshold_videos_count": 20,
+      "rules_file": "config/rules_ch1_story.md"
+    },
+    {
+      "account_code": "ch2_pro",
+      "name": "살림·공간 해방형 (프로의 비밀템)",
+      "concept": "특정 분야 프로(인테리어 업자, 카페 사장, 요리사, 호텔 청소부, 주부 9단, 학원 강사, 프로 자취러, 약사, 의사 등) 및 연예인 애장템/꿀템",
+      "shop_to_general_ratio": [2, 1],
+      "daily_upload_target": 1,
+      "max_daily_upload": 2,
+      "min_interval_hours": 6,
+      "threshold_videos_count": 20,
+      "rules_file": "config/rules_ch2_pro.md"
+    },
+    {
+      "account_code": "ch3_fomo",
+      "name": "품절 대란·이슈형 (FOMO)",
+      "concept": "최근 이슈 아이템, 품절 대란템, FOMO템, 브랜드 후광템(이솝, 코스트코 등), 백화점 꿀템",
+      "shop_to_general_ratio": [2, 1],
+      "daily_upload_target": 1,
+      "max_daily_upload": 2,
+      "min_interval_hours": 6,
+      "threshold_videos_count": 20,
+      "rules_file": "config/rules_ch3_fomo.md"
+    }
+  ],
+  "affiliate_partners_priority": [
+    {"name": "GS샵", "max_commission_pct": 25, "platform": "youtube_shopping"},
+    {"name": "롬앤", "max_commission_pct": 15, "platform": "youtube_shopping"},
+    {"name": "불스원", "max_commission_pct": 10, "platform": "youtube_shopping"},
+    {"name": "롯데홈쇼핑", "max_commission_pct": 10, "platform": "youtube_shopping"},
+    {"name": "올리브영", "max_commission_pct": 10, "platform": "youtube_shopping"},
+    {"name": "지그재그", "max_commission_pct": 10, "platform": "youtube_shopping"},
+    {"name": "오늘의집", "max_commission_pct": 10, "platform": "youtube_shopping"},
+    {"name": "쿠팡 (유튜브 쇼핑 제휴)", "max_commission_pct": 9, "platform": "youtube_shopping"},
+    {"name": "쿠팡 파트너스 (개인 링크)", "max_commission_pct": 3, "platform": "coupang_partners"}
+  ]
+}

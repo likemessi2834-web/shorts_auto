@@ -1,0 +1,283 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 32.14,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "집이나 일상에서 늘",
+      "highlight_word": "집이나",
+      "start_sec": 0.0,
+      "end_sec": 1.08,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "어정쩡하게 자리만 차지하고",
+      "highlight_word": "어정쩡하게",
+      "start_sec": 1.08,
+      "end_sec": 2.7,
+      "duration_sec": 1.62
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "신경 쓰이던 문제들",
+      "highlight_word": "쓰이던",
+      "start_sec": 2.7,
+      "end_sec": 3.78,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "볼 때마다 먼지 쌓이고",
+      "highlight_word": "때마다",
+      "start_sec": 3.78,
+      "end_sec": 5.02,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "불편해서 개킹받는데",
+      "highlight_word": "불편해서",
+      "start_sec": 5.02,
+      "end_sec": 6.25,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "하지만 알고 보니 발상의",
+      "highlight_word": "하지만",
+      "start_sec": 6.25,
+      "end_sec": 7.57,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "전환 하나로 이 모든",
+      "highlight_word": "하나로",
+      "start_sec": 7.57,
+      "end_sec": 8.62,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "스트레스를 단번에 종결시킨",
+      "highlight_word": "스트레스를",
+      "start_sec": 8.62,
+      "end_sec": 10.2,
+      "duration_sec": 1.58
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "괴물 아이템이 등장했다고 함",
+      "highlight_word": "아이템이",
+      "start_sec": 10.2,
+      "end_sec": 11.78,
+      "duration_sec": 1.58
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "기존 방식과 완전히 반대로",
+      "highlight_word": "방식과",
+      "start_sec": 11.78,
+      "end_sec": 13.39,
+      "duration_sec": 1.61
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "설계해서 빈틈없이",
+      "highlight_word": "설계해서",
+      "start_sec": 13.39,
+      "end_sec": 14.56,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "딱 밀착된다는 거 ㄷㄷ",
+      "highlight_word": "밀착된다는",
+      "start_sec": 14.56,
+      "end_sec": 15.58,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "이게 진짜 미친 포인트인 게",
+      "highlight_word": "포인트인",
+      "start_sec": 15.58,
+      "end_sec": 17.1,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "독창적인 구조와 원리를",
+      "highlight_word": "독창적인",
+      "start_sec": 17.1,
+      "end_sec": 18.48,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "탑재해서 누구나",
+      "highlight_word": "탑재해서",
+      "start_sec": 18.48,
+      "end_sec": 19.45,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "딱 3초 만에 설치가 끝남",
+      "highlight_word": "3초",
+      "start_sec": 19.45,
+      "end_sec": 20.82,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "실제로 먼저 써본 수만 명의",
+      "highlight_word": "실제로",
+      "start_sec": 20.82,
+      "end_sec": 22.34,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "사람들이 삶의 질이 수직",
+      "highlight_word": "사람들이",
+      "start_sec": 22.34,
+      "end_sec": 23.72,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "상승했다며 후기 칭찬이 자자함",
+      "highlight_word": "상승했다며",
+      "start_sec": 23.72,
+      "end_sec": 25.51,
+      "duration_sec": 1.79
+    },
+    {
+      "index": 19,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "무엇보다 가격까지",
+      "highlight_word": "무엇보다",
+      "start_sec": 25.51,
+      "end_sec": 26.62,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "몇천 원에서 만 원대로 부담",
+      "highlight_word": "원에서",
+      "start_sec": 26.62,
+      "end_sec": 28.15,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "없어서 속 시원하다고",
+      "highlight_word": "없어서",
+      "start_sec": 28.15,
+      "end_sec": 29.41,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "당장 우리 집 침대랑 소파",
+      "highlight_word": "침대랑",
+      "start_sec": 29.41,
+      "end_sec": 30.77,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "뒤부터 확인해 봐야겠네 ㅋㅋ",
+      "highlight_word": "뒤부터",
+      "start_sec": 30.77,
+      "end_sec": 32.14,
+      "duration_sec": 1.37
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.08,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 5.12,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('불편해서 개킹받는데') 타격 팝"
+    },
+    {
+      "time_sec": 6.21,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('하지만 알고 보니 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 14.66,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('딱 밀착된다는 거 ') 타격 팝"
+    },
+    {
+      "time_sec": 17.1,
+      "sfx_type": "proof_ding",
+      "context_reason": "3단계 핵심 팩트/수치 증거 ('독창적인 구조와 원') 강조 띵(Ding)"
+    },
+    {
+      "time_sec": 30.87,
+      "sfx_type": "emotion_pop",
+      "context_reason": "감정/구어체 리액션 ('뒤부터 확인해 봐야') 타격 팝"
+    }
+  ]
+}

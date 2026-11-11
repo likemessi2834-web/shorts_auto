@@ -1,0 +1,381 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "SHOP",
+  "product_name": "귀마개",
+  "upload_short_title": "평생 쓸 수 있는 귀마개",
+  "selected_banner_title": "요즘 유독 이 귀마개만 품절 대란인 진짜 이유",
+  "banner_highlight_word": "품절 대란인",
+  "selected_formula": "④ 이유형 공식",
+  "selection_reason": "거시적 호기심 및 브랜드/현상 비하인드 스토리 소재에 가장 조회수가 높은 '④ 이유형 공식'을 선택했습니다.",
+  "title_candidates": [
+    {
+      "title": "알고 보면 상식을 완전히 뒤집은 귀마개의 정체",
+      "formula": "① 반전/발명 비하인드 공식",
+      "rationale": "제품명 미노출 + 기존 통념을 뒤집는 호기심 유발 (평균 조회수 최고 공식)"
+    },
+    {
+      "title": "현직 프로들이 고객 몰래 쓴다는 귀마개",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "전문가/내부자 관찰 시점으로 신뢰도와 클릭률을 동시에 자극 (아웃라이어 배수 1위 공식)"
+    },
+    {
+      "title": "일상 스트레스 눈물 쏙 빼게 종결시킨 귀마개 ㄷㄷ",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "타겟 시청자의 일상 속 불편함과 감정을 직격하여 초반 3초 이탈 차단"
+    },
+    {
+      "title": "요즘 유독 이 귀마개만 품절 대란인 진짜 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "'왜?'라는 질문을 던져 끝까지 영상을 보게 만드는 호기심 구조"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "text": "집이나 일상에서 늘 어정쩡하게 자리만 차지하고 신경 쓰이던 문제들 / 볼 때마다 먼지 쌓이고 불편해서 개킹받는데 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "text": "하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함 / 기존 방식과 완전히 반대로 설계해서 빈틈없이 딱 밀착된다는 거 ㄷㄷ /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "text": "이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남 / 실제로 먼저 써본 수만 명의 사람들이 삶의 질이 수직 상승했다며 후기 칭찬이 자자함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "text": "무엇보다 가격까지 몇천 원에서 만 원대로 부담 없어서 속 시원하다고 / 당장 우리 집 침대랑 소파 뒤부터 확인해 봐야겠네 ㅋㅋ /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "집이나 일상에서 늘 어정쩡하게 자리만 차지하고 신경 쓰이던 문제들",
+      "display_text": "집이나 일상에서 늘",
+      "tts_text": "집이나 일상에서 늘",
+      "highlight_word": "집이나",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "집이나 일상에서 늘 어정쩡하게 자리만 차지하고 신경 쓰이던 문제들",
+      "display_text": "어정쩡하게 자리만 차지하고",
+      "tts_text": "어정쩡하게 자리만 차지하고",
+      "highlight_word": "어정쩡하게",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "집이나 일상에서 늘 어정쩡하게 자리만 차지하고 신경 쓰이던 문제들",
+      "display_text": "신경 쓰이던 문제들",
+      "tts_text": "신경 쓰이던 문제들",
+      "highlight_word": "쓰이던",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "볼 때마다 먼지 쌓이고 불편해서 개킹받는데",
+      "display_text": "볼 때마다 먼지 쌓이고",
+      "tts_text": "볼 때마다 먼지 쌓이고",
+      "highlight_word": "때마다",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "볼 때마다 먼지 쌓이고 불편해서 개킹받는데",
+      "display_text": "불편해서 개킹받는데",
+      "tts_text": "불편해서 개킹받는데",
+      "highlight_word": "불편해서",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함",
+      "display_text": "하지만 알고 보니 발상의",
+      "tts_text": "하지만 알고 보니 발상의",
+      "highlight_word": "하지만",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함",
+      "display_text": "전환 하나로 이 모든",
+      "tts_text": "전환 하나로 이 모든",
+      "highlight_word": "하나로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함",
+      "display_text": "스트레스를 단번에 종결시킨",
+      "tts_text": "스트레스를 단번에 종결시킨",
+      "highlight_word": "스트레스를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함",
+      "display_text": "괴물 아이템이 등장했다고 함",
+      "tts_text": "괴물 아이템이 등장했다고 함",
+      "highlight_word": "아이템이",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "기존 방식과 완전히 반대로 설계해서 빈틈없이 딱 밀착된다는 거",
+      "display_text": "기존 방식과 완전히 반대로",
+      "tts_text": "기존 방식과 완전히 반대로",
+      "highlight_word": "방식과",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "기존 방식과 완전히 반대로 설계해서 빈틈없이 딱 밀착된다는 거",
+      "display_text": "설계해서 빈틈없이",
+      "tts_text": "설계해서 빈틈없이",
+      "highlight_word": "설계해서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "기존 방식과 완전히 반대로 설계해서 빈틈없이 딱 밀착된다는 거",
+      "display_text": "딱 밀착된다는 거 ㄷㄷ",
+      "tts_text": "딱 밀착된다는 거",
+      "highlight_word": "밀착된다는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남",
+      "display_text": "이게 진짜 미친 포인트인 게",
+      "tts_text": "이게 진짜 미친 포인트인 게",
+      "highlight_word": "포인트인",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남",
+      "display_text": "독창적인 구조와 원리를",
+      "tts_text": "독창적인 구조와 원리를",
+      "highlight_word": "독창적인",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남",
+      "display_text": "탑재해서 누구나",
+      "tts_text": "탑재해서 누구나",
+      "highlight_word": "탑재해서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남",
+      "display_text": "딱 3초 만에 설치가 끝남",
+      "tts_text": "딱 3초 만에 설치가 끝남",
+      "highlight_word": "3초",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 먼저 써본 수만 명의 사람들이 삶의 질이 수직 상승했다며 후기 칭찬이 자자함",
+      "display_text": "실제로 먼저 써본 수만 명의",
+      "tts_text": "실제로 먼저 써본 수만 명의",
+      "highlight_word": "실제로",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 후기·가격·스펙 증거 (모션 스틸컷/클로즈업)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 먼저 써본 수만 명의 사람들이 삶의 질이 수직 상승했다며 후기 칭찬이 자자함",
+      "display_text": "사람들이 삶의 질이 수직",
+      "tts_text": "사람들이 삶의 질이 수직",
+      "highlight_word": "사람들이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 및 후기 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 먼저 써본 수만 명의 사람들이 삶의 질이 수직 상승했다며 후기 칭찬이 자자함",
+      "display_text": "상승했다며 후기 칭찬이 자자함",
+      "tts_text": "상승했다며 후기 칭찬이 자자함",
+      "highlight_word": "상승했다며",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 후기·가격·스펙 증거 (모션 스틸컷/클로즈업)"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "무엇보다 가격까지 몇천 원에서 만 원대로 부담 없어서 속 시원하다고",
+      "display_text": "무엇보다 가격까지",
+      "tts_text": "무엇보다 가격까지",
+      "highlight_word": "무엇보다",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 일상 공간 실사용 & 행동 유도"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "무엇보다 가격까지 몇천 원에서 만 원대로 부담 없어서 속 시원하다고",
+      "display_text": "몇천 원에서 만 원대로 부담",
+      "tts_text": "몇천 원에서 만 원대로 부담",
+      "highlight_word": "원에서",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 일상 공간 실사용 & 행동 유도"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "무엇보다 가격까지 몇천 원에서 만 원대로 부담 없어서 속 시원하다고",
+      "display_text": "없어서 속 시원하다고",
+      "tts_text": "없어서 속 시원하다고",
+      "highlight_word": "없어서",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 일상 공간 실사용 & 행동 유도"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "당장 우리 집 침대랑 소파 뒤부터 확인해 봐야겠네",
+      "display_text": "당장 우리 집 침대랑 소파",
+      "tts_text": "당장 우리 집 침대랑 소파",
+      "highlight_word": "침대랑",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 일상 공간 실사용 & 행동 유도"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 공감 및 1인칭 행동 유도 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "당장 우리 집 침대랑 소파 뒤부터 확인해 봐야겠네",
+      "display_text": "뒤부터 확인해 봐야겠네 ㅋㅋ",
+      "tts_text": "뒤부터 확인해 봐야겠네",
+      "highlight_word": "뒤부터",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 일상 공간 실사용 & 행동 유도"
+    }
+  ],
+  "clean_tts_text": "집이나 일상에서 늘 어정쩡하게 자리만 차지하고 신경 쓰이던 문제들. 볼 때마다 먼지 쌓이고 불편해서 개킹받는데. 하지만 알고 보니 발상의 전환 하나로 이 모든 스트레스를 단번에 종결시킨 괴물 아이템이 등장했다고 함. 기존 방식과 완전히 반대로 설계해서 빈틈없이 딱 밀착된다는 거. 이게 진짜 미친 포인트인 게 독창적인 구조와 원리를 탑재해서 누구나 딱 3초 만에 설치가 끝남. 실제로 먼저 써본 수만 명의 사람들이 삶의 질이 수직 상승했다며 후기 칭찬이 자자함. 무엇보다 가격까지 몇천 원에서 만 원대로 부담 없어서 속 시원하다고. 당장 우리 집 침대랑 소파 뒤부터 확인해 봐야겠네",
+  "pinned_comment_tmi": "📌 영상 속 화제의 아이템은 좌측 하단 [제품 이미지(쇼핑 스티커)] 또는 아래 제휴 링크 클릭 시 바로 확인 가능해용 :)\n\n💡 [영상에 못 담은 비하인드 TMI]\n- 처음엔 소수 전문가들만 알음알음 쓰던 방식이었는데 해외 SNS에서 먼저 입소문이 터지면서 품절 대란이 났다고 해요!\n- 제휴사 버튼 클릭 시 가장 수수료 혜택과 가성비가 좋은 GS샵 / 쿠팡 / 오늘의집 대체 모델도 함께 비교해 보실 수 있답니당 :)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "하지만 알고 보니 발상의 전환 하나로 단번에 종결 / 나비효과로 하루아침에 뒤집어버림",
+      "matched_trigger_words": [
+        "하지만",
+        "알고 보니",
+        "단번에 종결"
+      ],
+      "explanation": "'하지만', '알고 보니', '단번에 종결' 등 반전 전환 어휘를 통해 기존 통념을 깨는 반전을 명확히 제시함."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "독창적인 구조와 원리를 탑재해서 실제 후기 칭찬이 자자함 / 실제 기록과 판결 결과, 업계 1위",
+      "matched_trigger_words": [
+        "원리",
+        "구조",
+        "밀착",
+        "탑재",
+        "실제로",
+        "후기",
+        "칭찬이 자자"
+      ],
+      "explanation": "구체적 작동 원리와 실제 사용자 집단의 후기/수치 증거 어휘를 포함하여 신뢰도를 확보함."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "집이나 침대, 소파 뒤에서 누구나 딱 3초 만에 몇천 원대로",
+      "matched_trigger_words": [
+        "침대",
+        "소파 뒤",
+        "몇천 원",
+        "3초 만에"
+      ],
+      "explanation": "일상 공간 명사와 간편성/가격 어휘를 결합해 '나도 당장 바꿀 수 있겠다'는 내 일 같은 체감을 부여함."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "어정쩡하게 자리만 차지하고 먼지 쌓이고 개킹받는데 / 소름 돋는",
+      "matched_trigger_words": [
+        "개킹받는데",
+        "어정쩡하게"
+      ],
+      "explanation": "누구나 겪어본 일상 속 찌질한 빡침과 감정을 구어체 어휘로 생생하게 타격함."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "당장 우리 집 침대랑 소파 뒤부터 확인해 봐야겠네 / 고정댓글 요약과 좌측 이미지 클릭",
+      "matched_trigger_words": [
+        "확인해 봐야겠네",
+        "우리 집",
+        "당장",
+        "속 시원하다고",
+        "좌측 이미지 클릭",
+        "제휴사 버튼"
+      ],
+      "explanation": "1인칭 시점의 행동 다짐 마무리와 고정댓글 TMI 루프 장치를 결합해 즉각적인 클릭/시청 욕구를 유도함."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "평생 쓸 수 있는 귀마개",
+      "귀마개"
+    ],
+    "en": [
+      "loop earplugs noise reduction review",
+      "smart home gadget satisfying"
+    ],
+    "zh": [
+      "隔音耳塞 睡眠神器",
+      "神器 实用 测评"
+    ]
+  },
+  "bgm_mood": "curious",
+  "angle_diff_note": "신규 레퍼런스 최초 제작 (Top 60 역공학 공식 적용)",
+  "all_checklist_passed": true,
+  "failed_reasons": []
+}

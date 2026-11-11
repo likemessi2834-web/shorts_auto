@@ -1,0 +1,205 @@
+{
+ "video_id": "ckDo_SQZwKA",
+ "category": "SHOP",
+ "title": "아이폰 듀오 설계결함을 찾아버린 유튜버",
+ "views": 565369,
+ "outlier_ratio": 0.6,
+ "duration_sec": 41.35,
+ "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+ "resolution_analyzed": "360x640 (낮은 해상도; 폰트 크기·획 두께 정밀도 제한)",
+ "classification_flag": "SHOP 분류 의심 - SHOP 분류 의심: 제휴 링크 없음. 0-1.4s 흰 카드(밝기 142)->1.5s 이후 94",
+ "title_analysis": {
+  "text": "아이폰 듀오 설계결함을 찾아버린 유튜버",
+  "char_len": 21,
+  "formula": "호기심/반전",
+  "product_name_exposed": "unknown",
+  "endings": [],
+  "src": "measured(문자열)+observed(공식 분류)"
+ },
+ "layout_type": "dark",
+ "spacing_px_1080": {
+  "badge_band": null,
+  "banner": [
+   204,
+   456
+  ],
+  "divider_y": null,
+  "caption": "소스 번인 자막(영상 하단부 안)",
+  "video": [
+   0,
+   507,
+   1080,
+   1503
+  ],
+  "bottom_empty": [
+   1503,
+   1920
+  ],
+  "gaps": {
+   "banner_to_video": 51
+  },
+  "src": "measured(banner/video y는 360p 행 변동 기준 +-10px, 배너 텍스트 y는 눈으로 확인)"
+ },
+ "badge_profile": {
+  "badge_text_present": false,
+  "profile_image": "none",
+  "position": "배지 없음(상단 배너 제목만)",
+  "src": "observed(프로필/마스코트 없음, 360p 한계)"
+ },
+ "typography": [
+  {
+   "element": "banner_line1",
+   "font_weight": "heavy",
+   "font_style_guess": "굵은 고딕(검정 외곽선)",
+   "size_px": "unknown(text box h~78)",
+   "color": "노랑 #FFD400계",
+   "stroke_px": "unknown(검정 외곽선 있음)",
+   "bg_box": "없음(검정 배경)",
+   "highlight_method": "줄/단어 색 구분",
+   "src": "observed"
+  },
+  {
+   "element": "banner_line2",
+   "font_weight": "heavy",
+   "font_style_guess": "굵은 고딕",
+   "size_px": "unknown(text box h~78)",
+   "color": "노랑/흰 혼합",
+   "stroke_px": "unknown",
+   "bg_box": "없음",
+   "highlight_method": "색 구분",
+   "src": "observed"
+  },
+  {
+   "element": "caption(소스 번인)",
+   "font_weight": "bold",
+   "font_style_guess": "고딕 소형, 흰 글씨+검정 외곽",
+   "size_px": "unknown",
+   "color": "흰 기본, 노랑/분홍/빨강 강조",
+   "stroke_px": "unknown(외곽선 있음)",
+   "bg_box": "없음",
+   "highlight_method": "단어 색 변경(노랑·분홍·빨강)",
+   "src": "observed"
+  },
+  {
+   "element": "credit",
+   "font_weight": "regular",
+   "font_style_guess": "소형 회색 텍스트('출처 = 원채널')",
+   "size_px": "unknown(h~42)",
+   "color": "회색",
+   "stroke_px": 0,
+   "bg_box": "없음",
+   "highlight_method": "없음",
+   "src": "observed"
+  }
+ ],
+ "opening": {
+  "first_frame_text": "아이폰 듀오 설계결함 / 찾아버린 유튜버",
+  "hook_sentence": "아이폰 듀오 설계결함을 찾아버린 유튜버",
+  "hook_type": "호기심/반전",
+  "first_3s_visual": "검은 배경 노랑+흰 2줄 배너, 흰 종이 카드 속 검은 큰 제목 0-2.6s → 클립",
+  "dim_to_bright": {
+   "present": false,
+   "start": null,
+   "end": null,
+   "depth": null
+  },
+  "opening_sfx": "unknown(청취 불가; onset 23.21회/10초는 말소리 포함)",
+  "src": "observed+measured"
+ },
+ "script": {
+  "sentence_count": 12,
+  "avg_chars_per_sentence": 21.9,
+  "speech_style": "unknown(자동자막 기반; 구어체 요약형 '~다고' 다수)",
+  "beats": [
+   {
+    "role": "hook",
+    "start": 0,
+    "end": 4.47
+   },
+   {
+    "role": "body",
+    "start": 4.47,
+    "end": 38.35
+   },
+   {
+    "role": "ending",
+    "start": 38.35,
+    "end": 41.35
+   }
+  ],
+  "cta": {
+   "present": false,
+   "text": "없음(설명에 채널 링크)",
+   "position": "영상 내부 CTA 관찰 안 됨; 고정댓글/설명(DB)에 있음"
+  },
+  "ending_type": "질문(왜 삼성인지를 안 썼을까?)",
+  "src": "measured(자막)+observed"
+ },
+ "voice": {
+  "tts_or_human": "unknown(청취 불가)",
+  "syllables_per_sec": 6.14,
+  "pause_pattern": "무음 비율 0.002 (<-45dB, 20ms 프레임)",
+  "src": "measured(자동자막 한글 음절/자막 구간; 자막 지연으로 오차 있음)"
+ },
+ "captions": {
+  "position": "영상 박스 하단부(소스 번인), 출처 크레딧은 y~1587-1629",
+  "lines_max": 1,
+  "chars_per_line_avg": "약 8~14자(관찰)",
+  "change_interval_sec": "약 0.8~1.5s(관찰)",
+  "appear_motion": "unknown",
+  "sync": "음성과 동기(관찰)",
+  "src": "observed"
+ },
+ "visual": {
+  "cut_count": 18,
+  "avg_cut_sec": 2.29,
+  "min_cut_sec": 0.83,
+  "max_cut_sec": 4.87,
+  "cut_starts_sec": [
+   2.67,
+   4.3,
+   6.5,
+   7.33,
+   10.43,
+   12.3,
+   14.97,
+   16.23,
+   17.77,
+   18.87,
+   22.93,
+   24.37,
+   25.5,
+   26.9,
+   31.57,
+   32.7,
+   36.33
+  ],
+  "zoom_push_in": "unknown",
+  "transitions": "하드컷 위주(관찰)",
+  "brightness_effects": [],
+  "stills_ratio": "unknown",
+  "motion_graphics": "3D 분해도, 캡처 이미지 다수",
+  "comment_or_screenshot_captures": "6.5-9.5s 문서 캡처, 13s SNS 프로필 캡처",
+  "split_screen": "없음(관찰)",
+  "memes_or_stickers": "없음",
+  "src": "cuts measured(PySceneDetect Content th=20, min 6f); others observed"
+ },
+ "audio": {
+  "bgm_present": "unknown",
+  "bgm_mood": "unknown",
+  "sfx_per_10s": 23.21,
+  "sfx_types_observed": "unknown(청취 불가; onset은 말소리 자음 타격 포함)",
+  "loudness": {
+   "lufs_integrated": -14.0,
+   "mean_db": -18.5,
+   "silence_ratio": 0.002
+  },
+  "onset_count": 96,
+  "src": "measured; 말소리와 효과음 분리 불가"
+ },
+ "discovered_factors": [
+  "오프닝 약 1.5~2.4s 톤다운 영상+흰 문구 띠, 이후 본 클립(오프닝 딤 카드)",
+  "캡처/일러스트/밈 이미지 삽입 빈도 높음"
+ ],
+ "confidence_notes": "360p 다운로드 기준. 컷은 PySceneDetect(ContentDetector th=20)로 정적 카드 레이아웃·톤 변화에 민감/둔감 가능. 자막은 유튜브 자동자막(오인식 있음), 화면 내 글자 판독은 저해상도라 일부 불확실. 오디오 내용(BGM/효과음 종류/TTS 여부)은 듣지 못해 unknown. SHOP 분류 의심: 제휴 링크 없음. 0-1.4s 흰 카드(밝기 142)->1.5s 이후 94"
+}

@@ -1,0 +1,171 @@
+{
+  "prod_id": "20261027_001_SHOP_갤탭유저_눈물나게하는_케이스",
+  "account_code": "ch2_pro",
+  "ref_video_id": "fIsAjJ1hUoo",
+  "category_type": "SHOP",
+  "status": "ready_for_review",
+  "created_at": "2026-10-27T17:36:56.891072",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "갤탭유저 눈물나게하는  케이스",
+      "description": "현직 프로들이 고객 몰래 쓴다는 케이스\n#쇼츠 #꿀템 #신박한아이템",
+      "pinned_comment": "📌 영상 속 화제의 아이템은 좌측 하단 [제품 이미지(쇼핑 스티커)] 또는 아래 제휴 링크 클릭 시 바로 확인 가능해용 :)\n\n💡 [영상에 못 담은 비하인드 TMI]\n- 처음엔 소수 전문가들만 알음알음 쓰던 방식이었는데 해외 SNS에서 먼저 입소문이 터지면서 품절 대란이 났다고 해요!\n- 제휴사 버튼 클릭 시 가장 수수료 혜택과 가성비가 좋은 GS샵 / 쿠팡 / 오늘의집 대체 모델도 함께 비교해 보실 수 있답니당 :)"
+    },
+    "instagram_reels": "현직 프로들이 고객 몰래 쓴다는 케이스 ✨\n프로필 링크에서 확인하세요!\n#릴스 #꿀템추천 #살림템",
+    "tiktok": "현직 프로들이 고객 몰래 쓴다는 케이스 #틱톡꿀템 #신기한물건",
+    "threads": "요즘 난리 난 케이스 정체 ㄷㄷ\n현직 프로들이 고객 몰래 쓴다는 케이스",
+    "naver_clip": "현직 프로들이 고객 몰래 쓴다는 케이스 #네이버클립 #생활꿀팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 1,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 2,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 3,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    },
+    {
+      "slot": 4,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 5,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 6,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 7,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    },
+    {
+      "slot": 8,
+      "source_url": "https://www.youtube.com/watch?v=XZtjySPtzRc",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 9,
+      "source_url": "https://www.youtube.com/watch?v=XZtjySPtzRc",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 10,
+      "source_url": "https://www.youtube.com/watch?v=XZtjySPtzRc",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 11,
+      "source_url": "https://www.youtube.com/watch?v=XZtjySPtzRc",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    },
+    {
+      "slot": 12,
+      "source_url": "https://www.youtube.com/watch?v=2Xh0Orw923s",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 13,
+      "source_url": "https://www.youtube.com/watch?v=2Xh0Orw923s",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 14,
+      "source_url": "https://www.youtube.com/watch?v=2Xh0Orw923s",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 15,
+      "source_url": "https://www.youtube.com/watch?v=2Xh0Orw923s",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    },
+    {
+      "slot": 16,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 17,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 18,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 19,
+      "source_url": "https://www.youtube.com/watch?v=JdQ_yqpR-4g",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    },
+    {
+      "slot": 20,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 2.5,
+      "end_sec": 5.5
+    },
+    {
+      "slot": 21,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "slot": 22,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 10.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 23,
+      "source_url": "https://www.youtube.com/watch?v=o7hC4TTjBjs",
+      "start_sec": 14.0,
+      "end_sec": 17.0
+    }
+  ]
+}

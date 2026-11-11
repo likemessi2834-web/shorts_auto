@@ -1,0 +1,181 @@
+"""
+QA check for a rendered output folder (read-only: never touches the output folder).
+    python src/qa_check.py --out output/ch1_story/<folder> [--sheet-dir temp/qa]
+
+Checks `final.mp4` against `config/layouts.json` (via renderer) and `02_words.json`:
+1. YouTube deadzones (CLAUDE.md 9): top 0..130, right icons X880..1080/Y850..1650, bottom Y1400..1920.
+   Every pixel there that is not inside the video box must be one flat color. Reports frames with hits.
+2. Caption ink (stack2 layouts): dark text between divider and video must stay at X < 880.
+3. Opening (layouts with `opening_spotlight`): the brightness jump where the dim card is released must be on the
+   same frame as the caption change at the end of the first sentence group (and inside min_sec..max_sec).
+4. Frame sheet (jpg, written to --sheet-dir, default temp/qa/<folder>/): opening strip + evenly spaced frames.
+Exit code 0 = all checks passed, 1 = something failed.
+"""
+
+import argparse
+import io
+import json
+import subprocess
+import sys
+from pathlib import Path
+from typing import Any, Dict, List, Tuple
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+from renderer import BIN_DIR, ROOT_DIR, get_channel_layout, get_layout_spec
+
+FFMPEG = str(BIN_DIR / "ffmpeg.exe")
+W, H, FPS = 1080, 1920, 30
+EDGE = 4
+FLAT_TOL = 45  # summed |RGB| difference from the region's own corner pixel
+DEADZONES = {"top": (0, 0, 1080, 130), "right_icons": (880, 850, 1080, 1650), "bottom": (0, 1400, 1080, 1920)}
+
+
+def _subtract(zone: Tuple[int, int, int, int], v: Tuple[int, int, int, int]) -> List[Tuple[int, int, int, int]]:
+    """zone minus the video rectangle v -> up to 4 rectangles (x0, y0, x1, y1)."""
+    zx0, zy0, zx1, zy1 = zone
+    vx0, vy0, vx1, vy1 = v
+    ix0, iy0, ix1, iy1 = max(zx0, vx0), max(zy0, vy0), min(zx1, vx1), min(zy1, vy1)
+    if ix0 >= ix1 or iy0 >= iy1:
+        return [zone]
+    out = [(zx0, zy0, zx1, iy0), (zx0, iy1, zx1, zy1), (zx0, iy0, ix0, iy1), (ix1, iy0, zx1, iy1)]
+    return [r for r in out if r[0] < r[2] and r[1] < r[3]]
+
+
+def _flat(region: np.ndarray) -> bool:
+    return not (np.abs(region - region[0, 0]).sum(axis=2) > FLAT_TOL).any()
+
+
+def _first_group_end(captions: List[Dict[str, Any]]) -> float:
+    """Same rule as renderer.render_final_short: end of the first sentence group (cumulative rounded durations)."""
+    if not captions:
+        return 0.0
+    g0 = captions[0].get("sentence_group_id", "g_0")
+    acc = 0.0
+    for i, c in enumerate(captions):
+        if i > 0 and c.get("sentence_group_id", f"g_{i}") != g0:
+            return acc
+        acc += max(round(c["end_sec"] - c["start_sec"], 2), 0.5)
+    return -1.0  # single group
+
+
+def scan_video(video: Path, spec: Dict[str, Any], open_secs: float) -> Dict[str, Any]:
+    vx, vy, vw, vh = spec["video"]
+    # video box widened by EDGE px: yuv420 chroma subsampling bleeds the video edge 1-2px outward
+    rects = {k: _subtract(z, (vx - EDGE, vy - EDGE, vx + vw + EDGE, vy + vh + EDGE)) for k, z in DEADZONES.items()}
+    cap_rows = None
+    if spec["caption"]["mode"] == "stack2" and spec.get("divider"):
+        cap_rows = (spec["divider"]["y"] + 4, vy)
+    open_n = int(open_secs * FPS) + 1
+    win = spec.get("opening_spotlight", {}).get("window") if spec.get("opening_spotlight") else None
+    hits = {k: [] for k in rects}
+    cap_right: List[int] = []
+    luma: List[float] = []
+    capdiff: List[float] = []
+    prev_cap = None
+    p = subprocess.Popen([FFMPEG, "-v", "error", "-i", str(video), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         stdout=subprocess.PIPE)
+    n = 0
+    while True:
+        buf = p.stdout.read(W * H * 3)
+        if len(buf) < W * H * 3:
+            break
+        f = np.frombuffer(buf, np.uint8).reshape(H, W, 3).astype(int)
+        for k, rs in rects.items():
+            if not all(_flat(f[y0:y1, x0:x1]) for x0, y0, x1, y1 in rs):
+                hits[k].append(n)
+        if cap_rows:
+            ink = f[cap_rows[0]:cap_rows[1]].sum(axis=2) < 200
+            if ink.any() and np.nonzero(ink)[1].max() >= 880:
+                cap_right.append(n)
+        if n < open_n:
+            luma.append(float(f[::8, ::8].mean()))
+            if win:
+                g = f[win[0]:win[1], :, :].mean(axis=2)
+                capdiff.append(float(np.abs(g - prev_cap).sum()) if prev_cap is not None else 0.0)
+                prev_cap = g
+        n += 1
+    p.wait()
+    return {"frames": n, "deadzone_hits": hits, "caption_ink_right": cap_right, "luma": luma, "capdiff": capdiff}
+
+
+def make_sheet(video: Path, times: List[float], out: Path) -> None:
+    cw = 180
+    ch = cw * H // W
+    cols = 8
+    rows = (len(times) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * cw, rows * (ch + 20)), (50, 50, 50))
+    d = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype("C:/Windows/Fonts/malgun.ttf", 14)
+    for i, t in enumerate(times):
+        r = subprocess.run([FFMPEG, "-v", "error", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1",
+                            "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
+        if not r.stdout:
+            continue
+        im = Image.open(io.BytesIO(r.stdout)).convert("RGB").resize((cw, ch), Image.LANCZOS)
+        x, y = (i % cols) * cw, (i // cols) * (ch + 20)
+        sheet.paste(im, (x, y + 20))
+        d.text((x + 3, y + 2), f"{t:.2f}s", fill=(255, 255, 0), font=font)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out, quality=85)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="렌더 결과 검수 (읽기 전용)")
+    ap.add_argument("--out", required=True, help="output 폴더 (final.mp4, 02_words.json, 03_timeline.json 필요)")
+    ap.add_argument("--sheet-dir", help="프레임 시트 저장 폴더 (기본: temp/qa/<폴더명>)")
+    args = ap.parse_args()
+    out_dir = Path(args.out)
+    video = out_dir / "final.mp4"
+    for need in (video, out_dir / "02_words.json", out_dir / "03_timeline.json"):
+        if not need.is_file():
+            sys.exit(f"오류: 파일이 없습니다: {need}")
+    words = json.loads((out_dir / "02_words.json").read_text(encoding="utf-8"))
+    timeline = json.loads((out_dir / "03_timeline.json").read_text(encoding="utf-8"))
+    layout_id = timeline.get("layout_id") or get_channel_layout(timeline.get("account_code", ""))["layout_id"]
+    spec = get_layout_spec(layout_id)
+    sp = spec.get("opening_spotlight")
+    captions = words.get("aligned_captions", [])
+    open_secs = (sp["max_sec"] + 0.5) if sp else 0.0
+
+    res = scan_video(video, spec, open_secs)
+    ok = True
+    print(f"[검수] {out_dir.name}  layout={layout_id}  frames={res['frames']}")
+    for k, fr in res["deadzone_hits"].items():
+        print(f"  데드존 {k}: 침범 프레임 {len(fr)}개" + (f" (첫 {fr[0]}, 끝 {fr[-1]})" if fr else ""))
+        ok &= not fr
+    if spec["caption"]["mode"] == "stack2":
+        fr = res["caption_ink_right"]
+        print(f"  자막 글자가 X>=880에 닿은 프레임: {len(fr)}개")
+        ok &= not fr
+    if sp:
+        luma, cd = res["luma"], res["capdiff"]
+        jumps = np.abs(np.diff(luma))
+        j = int(np.argmax(jumps))
+        release_f = j + 1
+        exp = _first_group_end(captions)
+        exp_c = exp if exp >= 0 else sp["sec"]
+        exp_c = min(max(exp_c, sp.get("min_sec", 0)), sp.get("max_sec", 99))
+        lo, hi = max(1, int((exp_c - 0.4) * FPS)), min(len(cd) - 1, int((exp_c + 0.4) * FPS))
+        cap_f = lo + int(np.argmax(cd[lo:hi + 1])) if hi > lo else -1
+        exp_f = int(round(exp_c * FPS))
+        print(f"  오프닝: 딤 해제 프레임 {release_f} ({release_f / FPS:.3f}s, 밝기 {luma[j]:.0f}->{luma[j + 1]:.0f}), "
+              f"자막 전환 프레임 {cap_f} ({cap_f / FPS:.3f}s), 대본상 기대 {exp_f} ({exp_c:.3f}s)")
+        same = release_f == cap_f
+        near = abs(release_f - exp_f) <= 1
+        print(f"  오프닝 싱크: 해제=자막전환 {'일치' if same else '불일치'}, 기대 시각 오차 {release_f - exp_f:+d}프레임")
+        ok &= same and near
+
+    n = res["frames"]
+    times = [round(t, 2) for t in (0.2, 0.6, 1.0, 1.4, 1.8, 2.2, 2.4, 2.8)]
+    times += [round(i * (n / FPS) / 16, 2) for i in range(1, 16)]
+    sheet = Path(args.sheet_dir) if args.sheet_dir else ROOT_DIR / "temp" / "qa" / out_dir.name
+    make_sheet(video, [t for t in times if t < n / FPS], sheet / "qa_sheet.jpg")
+    print(f"  프레임 시트: {sheet / 'qa_sheet.jpg'}")
+    print("결과:", "통과" if ok else "실패")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
