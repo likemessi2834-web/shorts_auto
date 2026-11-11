@@ -24,7 +24,15 @@
   {"id":"w0rNwdBHgjU","title":"'다이소'에서도 못 찾은, 주방 '삶의 질' 수직 상승템 2가지","channel":"정앤수","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'제품 정보는 고정 댓글' 안내만","pinned":"'상단 링크를 통해 제품 구매시, 쿠팡으로부터 소정의 수수료를 받습니다!'"},
   {"id":"Z5h6824DzFk","title":"[유료 광고 포함]8초만에 텅장되는 곳","channel":"나는조이서","onscreen":"none_seen","checked":"mid(전체)","title_mark":"[유료 광고 포함] 제목 맨 앞","description":"링크 목록만","pinned":"unknown"},
   {"id":"3VXQp2vmN48","title":"이건 진짜 매일 씀! 자취 꿀템 3가지","channel":"살림써봄","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"해시태그만","pinned":"'내돈내산' 제품 확인 방법 안내, 수수료 문구 없음"},
-  {"id":"F_QBt2_5p-Y","title":"신기해서 사본 SNS 아이디어템","channel":"소개팁","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'광고표기 없는 모든 영상 내돈내산'","pinned":"'제휴사 스티커 클릭' 안내, 수수료 문구 없음"}
+  {"id":"F_QBt2_5p-Y","title":"신기해서 사본 SNS 아이디어템","channel":"소개팁","onscreen":"none_seen","checked":"mid(전체)","title_mark":false,"description":"'광고표기 없는 모든 영상 내돈내산'","pinned":"'제휴사 스티커 클릭' 안내, 수수료 문구 없음"},
+  {"id": "rSvDWJJ218s", "title": "귀 아픈 사람들 지갑 털어버린 제품", "channel": "방구석 친구들", "published": "2026-10-26", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "쿠팡 링크 + '✅ 영상속 추천 제품은 위에 링크를 참고해주세요~' + '📌 \"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\"'", "pinned": "채널 본인 최상단 댓글(고정 여부는 API로 확인불가, 관련도순 1위이며 좋아요 1)이 설명란과 동일: 쿠팡링크+수수료 문구 전문", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "oc-SS7PPB5k", "title": "정신나간 인공눈물 후기", "channel": "방구석 친구들", "published": "2025-10-31", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글: '아이드롭은 약국에서 구매가능해용 촉촉한 렌즈를 위한 습윤액은 좌측쿠팡에서 확인가능해용:)' 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "Ptu0lJ29g3Y", "title": "개발자:이것들이?", "channel": "방구석 친구들", "published": "2025-10-30", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글: '준비물 필수인 로봇형 홈캠은 좌측이미지 클릭시 확인가능해용:)' 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "9h8vm7FEvZ8", "title": "한국패치가 너무 잘 된 텀블러", "channel": "방구석 친구들", "published": "2025-10-29", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글: '아소부 텀블러는 좌측이미지 클릭시 쿠팡확인가능해용:)' + 제품 TMI, 구버전은 '제휴사 글씨 클릭시'. 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "cvpI2lM6Nwo", "title": "떡락하던 중소가 성공시킨 일본1등 초코바", "channel": "방구석 친구들", "published": "2025-10-28", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글: '일본초코바 블랙썬더는 좌측이미지 클릭시 쿠팡확인가능해용:)' + TMI. 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "WgKSYShjOHA", "title": "제조사가 아니라는데도 안 믿는 젤리의 능력", "channel": "방구석 친구들", "published": "2025-10-27", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글(좋아요 288): '본탄아메는 좌측이미지 클릭시 쿠팡확인 가능해용:)' + TMI. 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "omQdAxK_Y6c", "title": "생초보가 만든 세계 1등 파스타면", "channel": "방구석 친구들", "published": "2025-10-26", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글(좋아요 382): '카스카텔리는 좌측 이미지 클릭시 쿠팡확인가능해용:)' + TMI. 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"},
+  {"id": "YaRmcSoY3WY", "title": "누텔라를 넘어섰다는 악마의 잼", "channel": "방구석 친구들", "published": "2025-10-19", "onscreen": "none_seen", "checked": "0.0/0.5/1.0/mid/last-1.0/last-0.2 (720x1280 직접 확인)", "title_mark": false, "description": "비어 있음", "pinned": "채널 최상단 댓글: '땅콩버터는 좌측제휴사화살표 클릭시 확인가능해용:)' + 칼로리 TMI. 수수료 문구 없음", "paidProductPlacement_api": "hasPaidProductPlacement=false"}
  ],
  "excluded_from_count": "classification_flag 6개(I9gpBhiQbmw, ClEzbmmZOAc, YoEqpGlGnjo, ckDo_SQZwKA, 7mvkxy428Ak, cI82elZGUUc), YxAfcBsUDXk, W0qBPDuwnKI, smsRGsz7sq8, fIsAjJ1hUoo, SwZAL9OJzsI, imXE66id-uo는 이번 조사에서 화면 확인 안 함",
  "summary": {
@@ -35,5 +43,22 @@
   "minimal_method": "화면·제목 표시 없이 고정댓글 맨 앞 줄에 '[수수료제공받음]' 한 줄 (근거 HluEhh1YCZ4, o3ggfYk73wc, XnuT2KynSIE, MlzZCYXTfbw, UEpXDgMRjr8). 화면 안 표시 최소 방식은 관찰되지 않음.",
   "meets_ftc_guideline": false,
   "reason": "공정위 기준은 제목 또는 영상 첫·끝 부분 표시와 중간 반복이다. 최소 방식은 고정댓글뿐이라 미달. 화면 안에 표시한 레퍼런스는 확인한 범위에서 0개."
- }
+ },
+ "T-040b": {
+ "task": "T-040b",
+ "date": "2026-11-12",
+ "channel": "방구석 친구들(@방구석친구들d, UChmVE-MBoZBGbiM5Q1w02Og) 구독자 21.7k, 쿠팡 쇼핑 쇼츠 운영(동명/유사 채널 다수 중 선택: 방구석 전자·방구석컴퍼니 등은 별개)",
+ "method_summary": [
+  "화면 내 수수료/광고 문구는 8개 모두 첫0.0s~끝0.2s 어디에도 없음. 하단 약 Y1400~1920은 흰 빈 공간(쇼핑 스티커 자리), 구매는 '좌측이미지 클릭시 쿠팡확인' 안내",
+  "쿠팡파트너스 수수료 문구는 최신 영상 rSvDWJJ218s(2026-10-26)에서만 설명란+채널 최상단 댓글에 전문 기재: \"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\" (직전 7개 2025-10 영상은 설명란 비어있고 댓글에 수수료 문구 없음)",
+  "제목 [광고] 표기 없음, YouTube 유료광고포함 라벨(paidProductPlacementDetails.hasPaidProductPlacement)=false(8개 모두)"
+ ],
+ "pinned_note": "commentThreads API로 고정 여부 판별 불가. 채널 본인 댓글이 관련도순 1위로 나와 고정으로 추정(미확인)",
+ "evidence": [
+  "rSvDWJJ218s",
+  "oc-SS7PPB5k",
+  "WgKSYShjOHA",
+  "omQdAxK_Y6c"
+ ]
+}
 }

@@ -47,11 +47,30 @@ def sanitize_folder_keyword(text: str, max_len: int = FOLDER_KEYWORD_MAX) -> str
     return out
 
 
-def build_osmu_captions(script_data: Dict[str, Any]) -> Dict[str, Any]:
+AFFILIATE_CONFIG_PATH = ROOT_DIR / "config" / "affiliate_disclosure.json"
+
+
+def load_affiliate_texts(script_data: Dict[str, Any], timeline_data: Optional[Dict[str, Any]] = None) -> Optional[Tuple[str, str]]:
+    """
+    DEC-032: `has_affiliate`(대본 또는 타임라인)가 true일 때만 (수수료 문구, 구매 안내 문구)를 돌려준다.
+    아니면 None. 문구는 config/affiliate_disclosure.json에서만 읽는다. `affiliate_partner`가 없으면 default_partner.
+    """
+    src = {**(timeline_data or {}), **script_data}  # 대본 값이 우선
+    if not src.get("has_affiliate"):
+        return None
+    cfg = json.loads(AFFILIATE_CONFIG_PATH.read_text(encoding="utf-8"))
+    partner = src.get("affiliate_partner") or cfg["default_partner"]
+    if partner not in cfg["disclosures"]:
+        raise ValueError(f"affiliate_partner '{partner}'는 config/affiliate_disclosure.json에 없습니다: {sorted(cfg['disclosures'])}")
+    return cfg["disclosures"][partner], cfg["purchase_guide"]
+
+
+def build_osmu_captions(script_data: Dict[str, Any], timeline_data: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     """
     meta.json 플랫폼별 문구 (T-007). 대본의 `upload_description` / `platform_captions` / `hashtags`가
     있으면 그 값을 쓰고, 없으면 제목·배너 제목·해시태그만으로 최소 문구를 만든다.
     문장을 지어내지 않고, product_name은 노출하지 않으며, 제휴 유도 문구는 넣지 않는다(DEC-018).
+    예외(DEC-032): `has_affiliate`가 true면 유튜브 설명란 첫 줄에 수수료 문구, 고정댓글 앞에 구매 안내 + 수수료 문구.
     """
     title = script_data["upload_short_title"]
     banner = " ".join(str(script_data.get("selected_banner_title", "")).split())
@@ -66,12 +85,18 @@ def build_osmu_captions(script_data: Dict[str, Any]) -> Dict[str, Any]:
         return "\n".join(parts)
 
     desc = script_data.get("upload_description") or minimal("#쇼츠")
+    pinned = script_data["pinned_comment_tmi"]
+    affiliate = load_affiliate_texts(script_data, timeline_data)
+    if affiliate:
+        disclosure, guide = affiliate
+        desc = f"{disclosure}\n{desc}"
+        pinned = f"{guide}\n{disclosure}\n\n{pinned}"
     platform = script_data.get("platform_captions") or {}
     return {
         "youtube_shorts": {
             "title": title,
             "description": desc,
-            "pinned_comment": script_data["pinned_comment_tmi"],
+            "pinned_comment": pinned,
         },
         "instagram_reels": platform.get("instagram_reels") or minimal("#릴스"),
         "tiktok": platform.get("tiktok") or minimal(),
@@ -436,7 +461,7 @@ def complete_video_from_preview(
         "category_type": cat_type,
         "status": "ready_for_review",
         "created_at": datetime.now().isoformat(),
-        "osmu_captions": build_osmu_captions(script_data),
+        "osmu_captions": build_osmu_captions(script_data, timeline_data),
         "applied_rules": [f"RULE-{account_code.upper()}-001", "DISC-01", "DISC-02", "DISC-03", "ATOMIC-80"],
         "scene_lineage": [
             {
