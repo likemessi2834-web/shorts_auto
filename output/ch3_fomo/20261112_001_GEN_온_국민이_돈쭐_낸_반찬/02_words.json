@@ -1,0 +1,478 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 30.77,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "크래미가 품절까지",
+      "highlight_word": "품절까지",
+      "start_sec": 0.0,
+      "end_sec": 1.08,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "갔던 이유 앎?",
+      "highlight_word": "이유",
+      "start_sec": 1.08,
+      "end_sec": 1.89,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "회사가 어렵다는 소식에",
+      "highlight_word": "어렵다는",
+      "start_sec": 1.89,
+      "end_sec": 3.3,
+      "duration_sec": 1.41
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "참전용사 음악회를",
+      "highlight_word": "참전용사",
+      "start_sec": 3.3,
+      "end_sec": 4.43,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "25년째 후원해 온",
+      "highlight_word": "25년째",
+      "start_sec": 4.43,
+      "end_sec": 5.56,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "착한 기업이라는",
+      "highlight_word": "착한 기업",
+      "start_sec": 5.56,
+      "end_sec": 6.55,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "글이 퍼졌음",
+      "highlight_word": "퍼졌음",
+      "start_sec": 6.55,
+      "end_sec": 7.25,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "돈쭐 내자는 사람들이 몰려",
+      "highlight_word": "돈쭐",
+      "start_sec": 7.25,
+      "end_sec": 8.8,
+      "duration_sec": 1.55
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "자사몰 주문이",
+      "highlight_word": "주문",
+      "start_sec": 8.8,
+      "end_sec": 9.64,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "평소 수십 배가 됐고",
+      "highlight_word": "수십 배",
+      "start_sec": 9.64,
+      "end_sec": 10.76,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "크래미까지 품절됨",
+      "highlight_word": "품절됨",
+      "start_sec": 10.76,
+      "end_sec": 11.89,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 회사는 고맙다면서도",
+      "highlight_word": "고맙다면서도",
+      "start_sec": 11.89,
+      "end_sec": 13.4,
+      "duration_sec": 1.51
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "오해 하나를",
+      "highlight_word": "오해",
+      "start_sec": 13.4,
+      "end_sec": 14.09,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "직접 바로잡았음",
+      "highlight_word": "바로잡았음",
+      "start_sec": 14.09,
+      "end_sec": 15.05,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "국산 원료만 쓰는 건",
+      "highlight_word": "국산 원료만",
+      "start_sec": 15.05,
+      "end_sec": 16.14,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "아니고 수입산도",
+      "highlight_word": "수입산도",
+      "start_sec": 16.14,
+      "end_sec": 17.1,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "쓴다고 밝힌 거임",
+      "highlight_word": "밝힌",
+      "start_sec": 17.1,
+      "end_sec": 18.06,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그리고 이번 달에",
+      "highlight_word": "이번 달",
+      "start_sec": 18.06,
+      "end_sec": 19.02,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "뒷이야기가 생겼음",
+      "highlight_word": "뒷이야기",
+      "start_sec": 19.02,
+      "end_sec": 20.12,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "지난 11월 9일",
+      "highlight_word": "11월 9일",
+      "start_sec": 20.12,
+      "end_sec": 21.07,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "25번째 음악회가",
+      "highlight_word": "25번째",
+      "start_sec": 21.07,
+      "end_sec": 22.42,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "열렸는데",
+      "highlight_word": "",
+      "start_sec": 22.42,
+      "end_sec": 22.96,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "회사는 1회부터",
+      "highlight_word": "1회부터",
+      "start_sec": 22.96,
+      "end_sec": 23.91,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "후원해 왔다고 함",
+      "highlight_word": "후원",
+      "start_sec": 23.91,
+      "end_sec": 24.85,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그때 택배 기사인데",
+      "highlight_word": "택배 기사",
+      "start_sec": 24.85,
+      "end_sec": 25.94,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "오늘 한성 제품을",
+      "highlight_word": "한성 제품",
+      "start_sec": 25.94,
+      "end_sec": 26.89,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "엄청 배송했다는",
+      "highlight_word": "엄청",
+      "start_sec": 26.89,
+      "end_sec": 27.84,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "댓글도 있음",
+      "highlight_word": "댓글",
+      "start_sec": 27.84,
+      "end_sec": 28.52,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "다음에 장 볼 땐",
+      "highlight_word": "장 볼 땐",
+      "start_sec": 28.52,
+      "end_sec": 29.31,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "나도 이거부터",
+      "highlight_word": "이거부터",
+      "start_sec": 29.31,
+      "end_sec": 30.1,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "담아야겠다",
+      "highlight_word": "",
+      "start_sec": 30.1,
+      "end_sec": 30.77,
+      "duration_sec": 0.67
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.08,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('회사가 어렵다는 소')"
+    },
+    {
+      "time_sec": 3.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('참전용사 음악회를')"
+    },
+    {
+      "time_sec": 4.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('25년째 후원해 온')"
+    },
+    {
+      "time_sec": 5.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('착한 기업이라는')"
+    },
+    {
+      "time_sec": 6.55,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('글이 퍼졌음')"
+    },
+    {
+      "time_sec": 7.21,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('돈쭐 내자는 사람들') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 7.25,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('돈쭐 내자는 사람들')"
+    },
+    {
+      "time_sec": 8.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('자사몰 주문이')"
+    },
+    {
+      "time_sec": 9.64,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('평소 수십 배가 됐')"
+    },
+    {
+      "time_sec": 10.76,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('크래미까지 품절됨')"
+    },
+    {
+      "time_sec": 11.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 회사는 고맙다')"
+    },
+    {
+      "time_sec": 13.4,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('오해 하나를')"
+    },
+    {
+      "time_sec": 14.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직접 바로잡았음')"
+    },
+    {
+      "time_sec": 15.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('국산 원료만 쓰는 ')"
+    },
+    {
+      "time_sec": 16.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아니고 수입산도')"
+    },
+    {
+      "time_sec": 17.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('쓴다고 밝힌 거임')"
+    },
+    {
+      "time_sec": 18.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그리고 이번 달에')"
+    },
+    {
+      "time_sec": 19.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뒷이야기가 생겼음')"
+    },
+    {
+      "time_sec": 20.12,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지난 11월 9일')"
+    },
+    {
+      "time_sec": 21.07,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('25번째 음악회가')"
+    },
+    {
+      "time_sec": 22.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('열렸는데')"
+    },
+    {
+      "time_sec": 22.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('회사는 1회부터')"
+    },
+    {
+      "time_sec": 23.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('후원해 왔다고 함')"
+    },
+    {
+      "time_sec": 24.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그때 택배 기사인데')"
+    },
+    {
+      "time_sec": 25.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('오늘 한성 제품을')"
+    },
+    {
+      "time_sec": 26.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('엄청 배송했다는')"
+    },
+    {
+      "time_sec": 27.84,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('댓글도 있음')"
+    },
+    {
+      "time_sec": 28.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다음에 장 볼 땐')"
+    },
+    {
+      "time_sec": 29.31,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('나도 이거부터')"
+    },
+    {
+      "time_sec": 30.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('담아야겠다')"
+    }
+  ]
+}

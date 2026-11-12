@@ -7,7 +7,7 @@
   "channel_layouts": {
     "ch1_story": {"layout_id": "LayoutA_GiftShopWhite", "channel_badge": "발견상점"},
     "ch2_pro": {"layout_id": "LayoutC_CelebrityRecipe", "channel_badge": "프로의비밀템"},
-    "ch3_fomo": {"layout_id": "LayoutB_DarkSplitYellow", "channel_badge": "품절대란템"}
+    "ch3_fomo": {"layout_id": "LayoutD_DarkNewsFomo", "channel_badge": "품절대란템"}
   },
   "layouts": {
     "LayoutA_GiftShopWhite": {
@@ -38,14 +38,32 @@
       "video_frame": null,
       "opening_spotlight": null
     },
-    "LayoutC_CelebrityRecipe": {
-      "label": "셀럽·전문가 와이드형 (이혜원·이효리 쇼츠 계열: 흰/연보라 배너 + 시안 강조)",
+    "LayoutD_DarkNewsFomo": {
+      "label": "ch3 품절대란: 블랙 + 흰/노랑 큰 2줄 배너 + 가로 영상 박스 + 박스 아래 1줄 자막 (따봉 계열)",
+      "_doc_T058":"T-058(ch3_fomo 첫 영상)에서 다시 정함. 근거: 따봉 REGFPBJsB3A·3jzyfx4sLdo(검은 바탕 + 흰/노랑 큰 2줄 제목 고정 + 가로 내용 박스 + 박스 바로 아래 1줄 자막, 오프닝은 어두운 클립 + 흰 띠 작은 문구 → 첫 문장 끝 하드 스텝), 선물가게 9uWBqcl2Zec. 흰 띠 문구: REGFPBJsB3A·3jzyfx4sLdo는 띠(3jzy는 흰 판)에 상단 제목을 작게 한 번 더 쓰지만, 같은 제목이 두 번 보이는 것을 피하려고 우리는 대본의 opening_strip_text(첫 문장 훅 질문)를 쓴다(T-058 오케스트레이터 검수). 띠 제거: 배너와 중복·빈 띠 모두 부적합(L-VIS-009) → strip null, 오프닝은 영상 박스 딤만 첫 문장 끝에 해제. 자막은 ⑨ 우측 아이콘(X880~)을 피해 center_x 455. 영상 박스는 뉴스·가로 클립용 1080x720.",
       "bg": [0, 0, 0],
-      "badge": {"mode": "text", "text_color": [215, 190, 255], "font": 36, "text_y": 160},
-      "banner": {"zone": [245, 390], "max_width": 900, "font": 62, "colors": [[255, 255, 255], [215, 190, 255]], "highlight_color": [0, 240, 255], "stroke": 5, "shadow": [4, 4], "max_single_line_chars": 15},
+      "badge": {"mode": "text", "text_color": [190, 190, 190], "font": 34, "text_y": 168},
+      "banner": {"zone": [228, 478], "max_width": 1000, "font": 96, "colors": [[255, 255, 255], [255, 230, 0]], "highlight_color": null, "stroke": 7, "shadow": null, "max_single_line_chars": 11},
       "divider": null,
-      "caption": {"mode": "single", "y": 1290, "font": 50, "center_x": 455, "max_width": 780, "color": [255, 255, 255], "highlight_color": [255, 230, 0], "stroke": 6, "shadow": [3, 4], "stroke_fill": [40, 10, 35], "shadow_color": [255, 105, 180, 140]},
-      "video": [0, 420, 1080, 980],
+      "caption": {"mode": "single", "y": 1262, "font": 60, "center_x": 455, "max_width": 780, "color": [255, 255, 255], "highlight_color": [255, 230, 0], "stroke": 6, "shadow": null,
+                  "anim": "pop", "pop_scale": 1.15, "pop_sec": 0.1, "tick_sfx": true},
+      "video": [0, 500, 1080, 720],
+      "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
+      "video_frame": null,
+      "opening_spotlight": {"mode": "strip", "sec": 1.55, "end_at": "first_sentence_end", "min_sec": 1.2, "max_sec": 3.0,
+                            "dim_alpha": 150, "video_saturation": 0.5, "strip": null, "window": [1240, 1340]}
+    },
+    "LayoutC_CelebrityRecipe": {
+      "label": "셀럽·전문가 와이드형 (셀러박스 계열: 검은 바탕 + 흰/연보라 큰 2줄 배너 + 가로 꽉 찬 영상 + 영상 바로 아래 1줄 자막)",
+      "_doc_T058": "T-058(ch2_pro 첫 영상)에서 다시 정함. 근거: 셀러박스 Vhcte4OLmBg(브라이언 다이소 청소템, 같은 소재)·W0qBPDuwnKI·7mvkxy428Ak — 검은 바탕, 배너 2줄(1줄 흰, 2줄 연보라·하늘색 색 나눔, 잉크 약 141~219/246~321), 영상 박스 가로 꽉 참(Y351~1542), 영상 안 아래 1줄 자막(흰 글자 + 보라 번짐, 강조 노랑), 오프닝 효과 없음, 배지 없음. 우리는 ① 배지를 작게 남기고, 자막은 영상 박스 **아래** 검은 바탕(잉크 1262~)에 둠: 롱폼 원본의 박힌 예능 자막(DEC-042 허용)이 영상 아래쪽에 있어 레퍼런스처럼 영상 안에 두면 겹쳐 읽을 수 없었음(T-058 첫 렌더 확인). 영상 박스는 원본 롱폼과 같은 16:9(1080x608, Y440~1048): DEC-043(로고·코너 그래픽은 그대로, 크롭은 비율 맞춤만)에 따라 원본을 자르지 않고 박힌 자막이 잘리지 않게 함(L-VIS-006). 자막 잉크 1090~. 하단 출처 글자는 넣지 않음(출처는 ⑧ 고정댓글, DEC-037). 자막은 ⑨ 우측 아이콘(X880~)을 피해 center_x 455. 움직임(자막 팝·틱 효과음·영상 push-in)은 ch1과 같은 값(L-VIS-001).",
+      "bg": [0, 0, 0],
+      "badge": {"mode": "text", "text_color": [205, 185, 255], "font": 32, "text_y": 168},
+      "banner": {"zone": [220, 416], "max_width": 1000, "font": 92, "colors": [[255, 255, 255], [205, 185, 255]], "highlight_color": [100, 220, 255], "stroke": 3, "shadow": [3, 3], "max_single_line_chars": 15},
+      "divider": null,
+      "caption": {"mode": "single", "y": 1090, "font": 72, "center_x": 455, "max_width": 800, "color": [255, 255, 255], "highlight_color": [255, 230, 0], "stroke": 5, "shadow": [3, 3], "stroke_fill": [45, 15, 70], "shadow_color": [150, 80, 255, 170],
+                  "anim": "pop", "pop_scale": 1.15, "pop_sec": 0.1, "tick_sfx": true},
+      "video": [0, 440, 1080, 608],
+      "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
       "video_frame": null,
       "opening_spotlight": null
     }
