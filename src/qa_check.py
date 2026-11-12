@@ -69,6 +69,12 @@ def scan_video(video: Path, spec: Dict[str, Any], open_secs: float) -> Dict[str,
         cap_rows = (spec["divider"]["y"] + 4, vy)
     open_n = int(open_secs * FPS) + 1
     win = spec.get("opening_spotlight", {}).get("window") if spec.get("opening_spotlight") else None
+    # T-058: dark "strip" openings (white strip over the dimmed video box) - the release is the strip disappearing;
+    # whole-frame brightness is dominated by clip cuts on a black layout, so measure the strip rows only.
+    strip = None
+    if (spec.get("opening_spotlight") or {}).get("mode") == "strip":
+        # strip rows if the strip is drawn, otherwise the dimmed video box rows (strip disabled)
+        strip = spec["opening_spotlight"].get("strip") or (vy, vy + vh)
     hits = {k: [] for k in rects}
     cap_right: List[int] = []
     luma: List[float] = []
@@ -90,7 +96,7 @@ def scan_video(video: Path, spec: Dict[str, Any], open_secs: float) -> Dict[str,
             if ink.any() and np.nonzero(ink)[1].max() >= 880:
                 cap_right.append(n)
         if n < open_n:
-            luma.append(float(f[::8, ::8].mean()))
+            luma.append(float(f[strip[0]:strip[1]:2, ::8].mean()) if strip else float(f[::8, ::8].mean()))
             if win:
                 g = f[win[0]:win[1], :, :].mean(axis=2)
                 capdiff.append(float(np.abs(g - prev_cap).sum()) if prev_cap is not None else 0.0)
@@ -151,7 +157,10 @@ def main() -> int:
         ok &= not fr
     if sp:
         luma, cd = res["luma"], res["capdiff"]
-        jumps = np.abs(np.diff(luma))
+        # strip mode without a strip: only the video box dim is released, which always brightens the box, while later
+        # clip cuts can be big drops -> take the largest brightening step only (T-058)
+        dim_only = sp.get("mode") == "strip" and not sp.get("strip")
+        jumps = np.diff(luma) if dim_only else np.abs(np.diff(luma))
         j = int(np.argmax(jumps))
         release_f = j + 1
         exp = _first_group_end(captions)

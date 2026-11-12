@@ -24,6 +24,7 @@
 | `upload_description` | str | 선택 (있으면 유튜브 설명란에 그대로 사용. 없으면 배너 제목 + 해시태그 + #쇼츠) | pipeline.py `build_osmu_captions` |
 | `platform_captions` | {instagram_reels?, tiktok?, threads?, naver_clip?: str} | 선택 (있는 키만 그대로 사용. 없으면 배너 제목 + 해시태그 최소 문구) | pipeline.py `build_osmu_captions` |
 | `hashtags` | list[str] | 선택 (`#` 없어도 됨. 최소 문구에 붙음) | pipeline.py `build_osmu_captions` |
+| `opening_strip_text` | str | 선택 (레이아웃 `opening_spotlight.mode`가 "strip"일 때 오프닝 흰 띠 안 문구. 없으면 띠만 표시. 배너와 같은 문구는 넣지 않는다, T-058) | renderer.py `create_opening_card_png` |
 | `has_affiliate` | bool | 선택 (없거나 false면 수수료 문구 없음. true면 유튜브 설명란 첫 줄 + 고정댓글에 수수료 문구·구매 안내, DEC-032). 타임라인(03)에 있어도 읽음(대본 우선) | pipeline.py `load_affiliate_texts` |
 | `affiliate_partner` | "coupang_partners" \| "youtube_shopping" | 선택 (없으면 `config/affiliate_disclosure.json`의 default_partner = youtube_shopping. 목록에 없는 값은 오류) | pipeline.py `load_affiliate_texts` |
 | `account_code`, `story_stages`, `bgm_mood`, `all_checklist_passed`, `failed_reasons` | - | 선택 (코드에서 읽히지 않음 확인) | - |

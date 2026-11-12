@@ -1,0 +1,308 @@
+{
+  "prod_id": "20261112_001_GEN_브라이언이_포기한_방충망_솔",
+  "account_code": "ch2_pro",
+  "ref_video_id": "Vhcte4OLmBg",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-12T17:57:57.144690",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "브라이언이 포기한 방충망 솔",
+      "description": "청소광이 방충망 솔에 1.5점 준 이유\n#브라이언 #청소광 #방충망청소 #다이소 #청소꿀팁 #쇼츠",
+      "pinned_comment": "📌 영상 속 물건 (청소광 브라이언 본인 별점 기준)\n· 극세사 청소 장갑 ★3 (방충망엔 전용 솔보다 나았다고 함)\n· 방충망 청소솔 ★1.5 (스퀴지 부분은 유리창에 잘 됐다고 함)\n· 같은 날 5점: 모던 유리창 닦이, 고강도 틈새 브러쉬\n※ 이름은 영상 속 표기 기준이라 매장 상품명과 다를 수 있어요.\n\n🎬 영상에 못 담은 비하인드\n· 브라이언도 방충망 청소는 거의 안 해 봤다고 함\n· 방충망은 결국 \"업체 부르거나 에어건이 훨씬 낫다\"가 본인 결론\n· 그날 TOP3는 거울 닦는 스펀지, 물 빨아들이는 워터 블럭, 천장까지 닿는 먼지청소 신축봉\n· 정작 5점 준 유리창 닦이·틈새 브러쉬는 TOP3에 없음\n· 신축봉을 고른 이유: \"청소기 써도 사다리를 맨날 꺼냈었다\"\n· 거울 스펀지는 2.5점이었다가 물을 충분히 적시니 3.5점으로 올라감\n\n📹 클립 출처: 더브라이언 The Brian 「국민가게 다이소 실태🔥 청소광 브라이언의 청소템 긴급 점검 (가성비템, 돈낭비템)」 (2026-05-05)\n💬 댓글 출처: Spring_butler 쇼츠 「'이 장갑' 하나면 끝! 물 안 튀고 깨끗해지는 역대급 방충망 청소법」 댓글"
+    },
+    "instagram_reels": "청소광이 방충망 솔에 1.5점 준 이유\n#브라이언 #청소광 #방충망청소 #다이소 #청소꿀팁 #릴스",
+    "tiktok": "청소광이 방충망 솔에 1.5점 준 이유\n#브라이언 #청소광 #방충망청소 #다이소 #청소꿀팁",
+    "threads": "청소광이 방충망 솔에 1.5점 준 이유",
+    "naver_clip": "청소광이 방충망 솔에 1.5점 준 이유\n#브라이언 #청소광 #방충망청소 #다이소 #청소꿀팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 413.0,
+      "end_sec": 416.0
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 499.6,
+      "end_sec": 500.95
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 384.0,
+      "end_sec": 387.0
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 390.0,
+      "end_sec": 393.0
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 382.0,
+      "end_sec": 383.95,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_382.00-383.95",
+        "start_sec": 382.0,
+        "end_sec": 383.95,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 417.0,
+      "end_sec": 418.4,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_428.00-431.00",
+        "start_sec": 428.0,
+        "end_sec": 431.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 419.0,
+      "end_sec": 421.0,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_419.00-421.00",
+        "start_sec": 419.0,
+        "end_sec": 421.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 469.6,
+      "end_sec": 470.9,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_423.00-426.00",
+        "start_sec": 423.0,
+        "end_sec": 426.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 454.0,
+      "end_sec": 456.0
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 462.0,
+      "end_sec": 463.4,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_458.00-462.00",
+        "start_sec": 458.0,
+        "end_sec": 462.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 493.4,
+      "end_sec": 495.3
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 524.0,
+      "end_sec": 524.95
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 571.0,
+      "end_sec": 572.4,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_545.00-548.00",
+        "start_sec": 545.0,
+        "end_sec": 548.0,
+        "reason": "T-058 DEC-043 재작업: 밖에서 보이는 방충망을 극세사 장갑으로 닦음 근데 방충망 닦을 때 (슬롯 25~27과 같은 자막 이거 괜찮다가 두 번 나오지 않게 앞쪽만)"
+      }
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 542.0,
+      "end_sec": 545.0
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 456.0,
+      "end_sec": 458.0
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 550.4,
+      "end_sec": 552.7,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_548.00-551.00",
+        "start_sec": 548.0,
+        "end_sec": 551.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 550.4,
+      "end_sec": 552.7,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_557.00-560.00",
+        "start_sec": 557.0,
+        "end_sec": 560.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 560.0,
+      "end_sec": 561.0,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_560.00-562.00",
+        "start_sec": 560.0,
+        "end_sec": 562.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 562.0,
+      "end_sec": 565.9
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 537.0,
+      "end_sec": 539.4
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 537.0,
+      "end_sec": 539.4
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 539.5,
+      "end_sec": 540.4,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_551.00-553.00",
+        "start_sec": 551.0,
+        "end_sec": 553.0,
+        "reason": "T-058 DEC-043 재작업: 브라이언 세차 용품으로 집 청소까지 (같은 구도 반복 피함)"
+      }
+    },
+    {
+      "slot": 22,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=uoWvLVpfhEg&lc=UgwwiwWsOzW9kXEx18V4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-12T16:58:57.123431+09:00",
+      "mosaic_applied": true
+    },
+    {
+      "slot": 23,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=uoWvLVpfhEg&lc=UgwwiwWsOzW9kXEx18V4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-12T16:58:57.123431+09:00",
+      "mosaic_applied": true
+    },
+    {
+      "slot": 24,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=uoWvLVpfhEg&lc=UgwwiwWsOzW9kXEx18V4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-12T16:58:57.123431+09:00",
+      "mosaic_applied": true
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 572.9,
+      "end_sec": 575.95,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_553.00-556.00",
+        "start_sec": 553.0,
+        "end_sec": 556.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 572.9,
+      "end_sec": 575.95,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_571.60-574.00",
+        "start_sec": 571.6,
+        "end_sec": 574.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=9D3x2-hVOOE",
+      "start_sec": 572.9,
+      "end_sec": 575.95,
+      "replaced_from": {
+        "scene_id": "9D3x2-hVOOE_574.00-576.00",
+        "start_sec": 574.0,
+        "end_sec": 576.0,
+        "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
+      }
+    }
+  ]
+}

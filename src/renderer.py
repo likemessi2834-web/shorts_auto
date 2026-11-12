@@ -129,6 +129,10 @@ def split_banner_into_two_lines(title: str, max_single_line_chars: int = 15) -> 
     at word boundaries, while dynamic captions remain strictly single-line!
     """
     title = title.strip()
+    if "\n" in title:
+        # T-058: an explicit line break in the banner title wins (max 2 lines)
+        parts = [p.strip() for p in title.split("\n") if p.strip()]
+        return [parts[0], " ".join(parts[1:])] if len(parts) > 1 else parts
     if len(title) <= max_single_line_chars:
         return [title]
     words = title.split()
@@ -330,7 +334,8 @@ def create_overlay_png_for_caption(
     return (vx, vy, vw, vh, cap_center)
 
 
-def create_opening_card_png(out_png: Path, layout_id: str, banner_title: str, banner_highlight_word: str = "") -> bool:
+def create_opening_card_png(out_png: Path, layout_id: str, banner_title: str, banner_highlight_word: str = "",
+                            strip_text: str = "") -> bool:
     """T-026 opening dim card (white_card refs 6/6): drawn OVER the normal frame for the first `sec` seconds, then
     removed in one frame (hard step, no fade). Layers: band (opaque, hides badge/avatar) + black rule, opaque dimmed
     zone hiding the normal banner, semi-transparent dim over the rest (video included), an undimmed feathered
@@ -342,6 +347,30 @@ def create_opening_card_png(out_png: Path, layout_id: str, banner_title: str, ba
         return False
     W, H = 1080, 1920
     a = sp["dim_alpha"]
+    if sp.get("mode") == "strip":
+        # T-058 (dark layouts, 따봉 REGFPBJsB3A·3jzyfx4sLdo): the normal frame stays; only the video box is dimmed and a
+        # white strip with small dark text sits on the top edge of the video box. The strip text is the script's
+        # `opening_strip_text` (e.g. the hook question) so the fixed banner is not shown twice; empty = no text.
+        vx, vy, vw, vh = spec["video"]
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(img)
+        draw.rectangle([vx, vy, vx + vw - 1, vy + vh - 1], fill=(0, 0, 0, a))
+        if not sp.get("strip"):
+            # strip disabled (T-058 L-VIS-009): only the video box dim, released at the end of the first sentence
+            img.save(out_png)
+            return True
+        s0, s1 = sp["strip"]
+        draw.rectangle([0, s0, W - 1, s1 - 1], fill=_rgb(sp["strip_fill"]) + (255,))
+        text = " ".join((strip_text or "").split())
+        if not text:
+            img.save(out_png)
+            return True
+        f = fit_font_to_width(draw, text, max_width=sp["strip_max_width"], start_size=sp["strip_font"], min_size=20)
+        ink = f.getbbox(text)
+        draw.text(((W - (ink[2] - ink[0])) // 2 - ink[0], (s0 + s1) // 2 - (ink[1] + ink[3]) // 2), text, font=f,
+                  fill=_rgb(sp["strip_text_color"]) + (255,))
+        img.save(out_png)
+        return True
     band_h = spec["badge"]["band_h"]
     alpha = Image.new("L", (W, H), a)
     s0, s1 = sp["window"]
@@ -412,7 +441,8 @@ def render_final_short(
     spot_spec = get_layout_spec(layout_id).get("opening_spotlight") or {}
     opening_png = temp_render_dir / "opening_card.png"
     opening_sec = float(spot_spec.get("sec", 0)) if create_opening_card_png(
-        opening_png, layout_id, banner_title, banner_hl_word) else 0.0
+        opening_png, layout_id, banner_title, banner_hl_word,
+        strip_text=script_data.get("opening_strip_text", "")) else 0.0
     if opening_sec and spot_spec.get("end_at") == "first_sentence_end" and captions:
         # T-030: release the dim exactly when the first sentence group's caption ends (= next group's first caption
         # starts, same frame). Clamped to [min_sec, max_sec]; the nominal `sec` stays as fallback for one-group scripts.
