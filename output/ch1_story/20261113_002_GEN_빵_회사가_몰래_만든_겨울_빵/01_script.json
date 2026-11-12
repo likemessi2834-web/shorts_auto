@@ -1,0 +1,543 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "삼립호빵 — 삼립식품(현 SPC삼립) 1971",
+  "upload_short_title": "빵 회사가 몰래 만든 겨울 빵",
+  "selected_banner_title": "빵 회사가 1년 넘게 몰래 만든 것",
+  "banner_highlight_word": "몰래",
+  "selected_formula": "② 비밀 누설 공식",
+  "selection_reason": "같은 계정 앞 영상 제목이 ④ 이유형(딤채·핫팩)과 ① 역설(뽁뽁이)이라 ②를 골랐다. '몰래'는 지어낸 말이 아니라 전자신문 원문 '보안을 유지한 끝에 1년여 연구개발'에 근거한다. 무엇을 만들었는지(호빵)는 제목에서 숨기고 대본 2단계에서 밝힌다.",
+  "title_candidates": [
+    {
+      "title": "빵 회사가 1년 넘게 몰래 만든 것",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "(추천·선택) 회사가 보안을 지키며 1년여 개발한 사실(전자신문 2017)을 '몰래'로 걸고, 정체(호빵)는 영상 안에서 공개."
+    },
+    {
+      "title": "찜통 앞에서 늘 고민하는 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "넓게 부르는 공감형(R-14)이고 마무리 질문과 이어지지만, 영상 대부분이 회사 이야기라 제목과 내용이 어긋남 → 버림."
+    },
+    {
+      "title": "호빵 이름이 호빵인 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "답(호호 불어 먹는 빵)이 너무 쉽게 짐작되고, 바로 앞 ch1 영상(딤채)과 같은 ④ 공식 → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "text": "겨울만 되면 / 빵이 안 팔리던 / 회사가 있음 / 사장이 일본 시장을 / 둘러보다가 / 길거리 찐빵에서 / 답을 찾음 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "text": "그렇게 1년 넘게 / 몰래 연구해서 / 1971년 10월에 / 내놓은 게 호빵임 / 근데 처음엔 / 가게에 데워 팔 / 찜통이 없었음 / 그래서 회사가 찜통을 / 직접 만들어서 / 가게마다 나눠 줌 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "text": "가게 앞에 놓인 찜통이 / 지나가던 사람들 / 입맛을 당겼음 / 첫 겨울 석 달은 / 회사 매출 절반 가까이가 / 호빵이었다고 함 / 호빵이란 이름도 / 호호 불어 먹는 / 빵이라서 붙었음 / 맛은 단팥 하나로 시작했고 / 야채호빵은 / 그다음에 나왔음 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "text": "찜통 앞에 서면 / 단팥부터 집음 / 야채부터 집음? /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
+      "display_text": "겨울만 되면",
+      "tts_text": "겨울만 되면",
+      "highlight_word": "겨울만",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "snowy winter, old Korean ad"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
+      "display_text": "빵이 안 팔리던",
+      "tts_text": "빵이 안 팔리던",
+      "highlight_word": "안",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "1960s steamed buns (archive)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
+      "display_text": "회사가 있음",
+      "tts_text": "회사가 있음",
+      "highlight_word": "회사가",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "Samlip company logo (archive ad)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "display_text": "사장이 일본 시장을",
+      "tts_text": "사장이 일본 시장을",
+      "highlight_word": "일본",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "Japanese street steamed bun stall"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "display_text": "둘러보다가",
+      "tts_text": "둘러보다가",
+      "highlight_word": "둘러보다가",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "customers at the bun stall"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "display_text": "길거리 찐빵에서",
+      "tts_text": "길거리 찐빵에서",
+      "highlight_word": "찐빵에서",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "steamed bun close-up"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "display_text": "답을 찾음",
+      "tts_text": "답을 찾음",
+      "highlight_word": "답을",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "bamboo steamers with steam"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "display_text": "그렇게 1년 넘게",
+      "tts_text": "그렇게 1년 넘게",
+      "highlight_word": "1년",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "dough in a bakery factory"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "display_text": "몰래 연구해서",
+      "tts_text": "몰래 연구해서",
+      "highlight_word": "몰래",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "filling machine making buns"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "display_text": "1971년 10월에",
+      "tts_text": "1971년 10월에",
+      "highlight_word": "1971년",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "1970s Samlip hoppang package"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "display_text": "내놓은 게 호빵임",
+      "tts_text": "내놓은 게 호빵임",
+      "highlight_word": "호빵임",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "1970s hoppang ad, people eating in snow"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
+      "display_text": "근데 처음엔",
+      "tts_text": "근데 처음엔",
+      "highlight_word": "처음엔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "old store front (archive)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
+      "display_text": "가게에 데워 팔",
+      "tts_text": "가게에 데워 팔",
+      "highlight_word": "데워",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "home steaming a bun in a pot"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
+      "display_text": "찜통이 없었음",
+      "tts_text": "찜통이 없었음",
+      "highlight_word": "없었음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "empty store shelf / no steamer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "display_text": "그래서 회사가 찜통을",
+      "tts_text": "그래서 회사가 찜통을",
+      "highlight_word": "찜통을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "old photo with Samlip steamer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "display_text": "직접 만들어서",
+      "tts_text": "직접 만들어서",
+      "highlight_word": "직접",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "factory steam chamber"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "display_text": "가게마다 나눠 줌",
+      "tts_text": "가게마다 나눠 줌",
+      "highlight_word": "가게마다",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "steamer in front of a store"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음",
+      "display_text": "가게 앞에 놓인 찜통이",
+      "tts_text": "가게 앞에 놓인 찜통이",
+      "highlight_word": "찜통이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "girl walking past a store steamer (old ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음",
+      "display_text": "지나가던 사람들",
+      "tts_text": "지나가던 사람들",
+      "highlight_word": "사람들",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "people passing by in winter"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음",
+      "display_text": "입맛을 당겼음",
+      "tts_text": "입맛을 당겼음",
+      "highlight_word": "입맛을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "girl blowing on a hot bun (old ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "display_text": "첫 겨울 석 달은",
+      "tts_text": "첫 겨울 석 달은",
+      "highlight_word": "석 달은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "steamed buns rack coming out"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "display_text": "회사 매출 절반 가까이가",
+      "tts_text": "회사 매출 절반 가까이가",
+      "highlight_word": "절반",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "rows of buns in the factory"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "display_text": "호빵이었다고 함",
+      "tts_text": "호빵이었다고 함",
+      "highlight_word": "호빵이었다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "finished hoppang in steamer"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
+      "display_text": "호빵이란 이름도",
+      "tts_text": "호빵이란 이름도",
+      "highlight_word": "이름도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "hoppang close-up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
+      "display_text": "호호 불어 먹는",
+      "tts_text": "호호 불어 먹는",
+      "highlight_word": "호호",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "blowing on a hot bun (old ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
+      "display_text": "빵이라서 붙었음",
+      "tts_text": "빵이라서 붙었음",
+      "highlight_word": "붙었음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "bun with steam"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음",
+      "display_text": "맛은 단팥 하나로 시작했고",
+      "tts_text": "맛은 단팥 하나로 시작했고",
+      "highlight_word": "단팥",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "red bean hoppang cut open"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음",
+      "display_text": "야채호빵은",
+      "tts_text": "야채호빵은",
+      "highlight_word": "야채호빵은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "vegetable hoppang ad (archive)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음",
+      "display_text": "그다음에 나왔음",
+      "tts_text": "그다음에 나왔음",
+      "highlight_word": "그다음에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "vegetable bun filling"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "display_text": "찜통 앞에 서면",
+      "tts_text": "찜통 앞에 서면",
+      "highlight_word": "찜통",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "convenience store steamer"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "display_text": "단팥부터 집음",
+      "tts_text": "단팥부터 집음",
+      "highlight_word": "단팥부터",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "red bean bun"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "display_text": "야채부터 집음?",
+      "tts_text": "야채부터 집음?",
+      "highlight_word": "야채부터",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "red bean vs vegetable buns side by side"
+    }
+  ],
+  "clean_tts_text": "겨울만 되면 빵이 안 팔리던 회사가 있음. 사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음. 그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임. 근데 처음엔 가게에 데워 팔 찜통이 없었음. 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌. 가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음. 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함. 호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음. 맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음. 찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 아이디어는 1968년 말 일본 제품 시장 조사에서 얻었고, 개발은 1970년 12월에 끝났대요(전자신문 2017).\n- 가게용 찜통은 1972년 1월 1일부터 만들어 나눠 줬어요. 알루미늄 원통형이라 통을 들어 올려야 호빵을 꺼낼 수 있었대요(전자신문 2017).\n- 첫 판매 시즌(1971년 10월 중순~이듬해 2월) 호빵 판매액이 회사 전체 매출의 15%였고, 12월부터 석 달은 절반에 가까웠대요(전자신문 2017).\n- 당시 다른 빵보다 비쌌는데도 인기가 많았다고 해요(뉴시스 2023).\n\n🎬 영상 출처(유튜브): 미래뉴스 by MBC(엠팩토리), MBCNEWS, 상미당스튜디오, 옛날뉴우스(추억의 CF), TravelSushi, 크랩 KLAB, 머니투데이(2분경제)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "근데 처음엔 가게에 데워 팔 찜통이 없었음 / 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "matched_trigger_words": [
+        "근데",
+        "몰래",
+        "직접"
+      ],
+      "explanation": "호빵 하면 떠오르는 가게 찜통이 처음엔 없었고, 빵 회사가 찜통까지 만들어 나눠 줬다는 사실로 뒤집는다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "1971년 10월에 내놓은 게 호빵임 / 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "matched_trigger_words": [
+        "1971년",
+        "1년",
+        "절반"
+      ],
+      "explanation": "출시 연월·찜통 배포·석 달 매출 비중은 전자신문 2017 원문, 비수기·이름 유래·단팥 먼저는 뉴시스 2023 원문으로 확인. 누적 판매량(출처마다 다름)과 가격은 쓰지 않았다."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "matched_trigger_words": [
+        "찜통",
+        "단팥",
+        "야채"
+      ],
+      "explanation": "편의점·가게 찜통은 누구나 본 장면이다. 따라 할 행동은 없다(비화형)."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "호호 불어 먹는 빵이라서 붙었음",
+      "matched_trigger_words": [
+        "호호",
+        "찜통"
+      ],
+      "explanation": "겨울에 뜨거운 호빵을 호호 불어 먹는 경험을 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "matched_trigger_words": [
+        "단팥",
+        "야채"
+      ],
+      "explanation": "마무리 ⑦ 질문(공감 찬반). 바로 앞 단팥→야채 순서 사실에서 이어져 '나는 뭐부터'를 떠올리게 한다. 앞 영상들(⑩ '~셈', ② '~거임', ③ '~다고 함')과 다른 뼈대."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "호빵 탄생",
+      "삼립호빵 역사",
+      "호빵 찜통",
+      "호빵 제작 과정",
+      "호빵 옛날 광고"
+    ],
+    "en": [
+      "hoppang Korean steamed bun history",
+      "Samlip hoppang how it's made",
+      "steamed bun warmer"
+    ],
+    "zh": [
+      "韩国 豆沙包 历史",
+      "包子 蒸笼 便利店",
+      "包子 生产 过程"
+    ]
+  },
+  "hashtags": [
+    "호빵",
+    "겨울간식",
+    "발명비하인드",
+    "탄생비화"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "같은 소재 유튜브 영상(시크릿팟 1MjWIrFIFCk '20원짜리 빵이 68억 개 팔리기까지', 크랩 sOE2x4KkxCI '언제부터 호빵')은 가격·누적 판매량·분식 장려 같은 숫자·시대 배경 중심이다. 우리는 가격·누적 판매량을 빼고 '몰래 만든 빵 → 처음엔 가게 찜통이 없었다 → 회사가 찜통까지 깔았다'를 30초로 풀고, 맛 순서(단팥 먼저)에서 공감 질문으로 끝낸다. 형식 근거: 선물가게 smsRGsz7sq8(한국 식품 이유형), 따봉햄찌 Kt1rQeGsJlU(안 팔리던 때 떡상한 제품). 같은 소재 경쟁 영상(시크릿팟)의 화면은 쓰지 않는다.",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 겨울은 빵 비수기, 겨울 매출을 늘리려고 개발",
+      "source": "https://www.newsis.com/view/NISX20231222_0002568463 (뉴시스 2023-12-22 [장수브랜드 탄생비화] 삼립호빵) ; https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "SPC삼립(당시 삼립식품)이 빵의 비수기인 겨울철 매출을 늘리기 위해 개발했다. (뉴시스) / 제빵업계 겨울철 판매 부진을 극복하기 위해 고안된 국내 1호 겨울철 빵이었다. (전자신문)"
+    },
+    {
+      "claim": "#2 창업주(사장)가 일본 시장 조사에서 아이디어, 일본 거리 찐빵에서 영감",
+      "source": "https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵) ; https://www.newstomato.com/ReadNews.aspx?no=1009784 (뉴스토마토 [김유연의 유통직썰] 호빵 50년)",
+      "quote": "1968년 말 일본 제품시장 조사에서 아이디어를 얻어 (전자신문) / 당시 일본 거리에서 판매하는 찐빵을 보고 영감을 얻어 귀국하자마자 직속 연구팀을 꾸리게 되는데요 (뉴스토마토)"
+    },
+    {
+      "claim": "#3 보안을 유지하며 1년여 연구개발, 1971년 10월 출시",
+      "source": "https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "보안을 유지한 끝에 1년여 연구개발을 거쳐 탄생한 / 1971년 10월 삼립식품공업주식회사(현 SPC삼립)에서 증기로 찐 '삼립호빵'이 출시되면서 처음 탄생했다."
+    },
+    {
+      "claim": "#4 처음엔 가게 찜통이 없었고(찜통은 출시 3개월 뒤 1972-01-01부터), 회사가 찜통을 직접 만들어 소매점에 나눠 줌",
+      "source": "https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵) ; https://www.newstomato.com/ReadNews.aspx?no=1009784 (뉴스토마토 [김유연의 유통직썰] 호빵 50년) ; https://www.newsis.com/view/NISX20231222_0002568463 (뉴시스 2023-12-22 [장수브랜드 탄생비화] 삼립호빵) ; https://www.insight.co.kr/news/187437 (인사이트 2018-10-29)",
+      "quote": "삼립식품은 1972년 1월 1일 국내 최초로 호빵 판매용 찜통을 제작 배포했다. (전자신문) / '찜통' 개발에 전념한 끝에 소매점에 찜통을 배포했죠. (뉴스토마토) / 1972년부터 빨간 찜통이 공급돼 인기가 커졌다. (뉴시스) / 그런데 빵을 따뜻하게 데워줄 만한 무언가가 부족했다. (인사이트)"
+    },
+    {
+      "claim": "#5 가게 앞 찜통이 지나가던 소비자의 식욕을 자극",
+      "source": "https://www.newstomato.com/ReadNews.aspx?no=1009784 (뉴스토마토 [김유연의 유통직썰] 호빵 50년)",
+      "quote": "전자레인지가 없던 시절 가게 앞쪽에 배치된 호빵 찜통은 지나가던 소비자의 식욕을 자극해"
+    },
+    {
+      "claim": "#6 첫 시즌 12월부터 3개월 동안 판매액이 회사 매출의 절반에 육박",
+      "source": "https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "그해 10월 중순부터 이듬해 2월까지의 판매액이 삼립식품 전체 매출의 15%를 차지했다. 12월부터 3개월 동안은 절반에 육박했다."
+    },
+    {
+      "claim": "#7 이름: 뜨거워서 호호 불어 먹는 빵",
+      "source": "https://www.newsis.com/view/NISX20231222_0002568463 (뉴시스 2023-12-22 [장수브랜드 탄생비화] 삼립호빵) ; https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "'호빵'은 '뜨거워서 입으로 호호 불어 먹는 빵'에서 나온 이름이다. (뉴시스) / 호빵이란 이름은 '호호 분다'에서 따왔다고 한다. (전자신문)"
+    },
+    {
+      "claim": "#8 처음엔 단팥호빵, 야채호빵은 그 뒤",
+      "source": "https://www.newsis.com/view/NISX20231222_0002568463 (뉴시스 2023-12-22 [장수브랜드 탄생비화] 삼립호빵) ; https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "SPC삼립은 초반에 단팥호빵을 선보였고 채소·김치·해물 등을 넣은 신제품을 출시했다. (뉴시스) / '단팥호빵'에 이어 다시 소비자가 입맛을 다시게 한 것은 '야채호빵'이었다. (전자신문)"
+    },
+    {
+      "claim": "(고정댓글) 1968년 말 아이디어, 1970-12-02 개발 완료, 알루미늄 원통형 찜통, 첫 시즌 15%",
+      "source": "https://www.etnews.com/20170102000075 (전자신문 2017-01-02 [숫자로 알아보는 국내 最古 16] 삼립호빵)",
+      "quote": "호빵의 개발을 마친 것은 1970년 12월 2일이다. / 알루미늄 재질로 별도의 문이 없는 원통형으로 설계해 원통을 들어야만 호빵을 판매할 수 있도록 제작했다."
+    },
+    {
+      "claim": "(고정댓글) 다른 빵보다 비쌌지만 인기",
+      "source": "https://www.newsis.com/view/NISX20231222_0002568463 (뉴시스 2023-12-22 [장수브랜드 탄생비화] 삼립호빵)",
+      "quote": "호빵은 당시 가격이 20원으로 다른 빵에 비해 다소 비쌌지만 문전성시를 이룰만큼 인기가 많았다. (금액은 R-03 취지로 쓰지 않음)"
+    }
+  ]
+}
