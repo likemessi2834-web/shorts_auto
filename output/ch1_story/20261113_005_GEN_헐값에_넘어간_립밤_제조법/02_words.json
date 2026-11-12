@@ -1,0 +1,463 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 29.59,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "립밤을 만들고도",
+      "highlight_word": "립밤을",
+      "start_sec": 0.0,
+      "end_sec": 1.01,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "못 판 약사가 있음",
+      "highlight_word": "못 판",
+      "start_sec": 1.01,
+      "end_sec": 2.03,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1800년대 미국에서",
+      "highlight_word": "1800년대",
+      "start_sec": 2.03,
+      "end_sec": 3.35,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "직접 립밤을 만들었는데",
+      "highlight_word": "직접",
+      "start_sec": 3.35,
+      "end_sec": 4.67,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "심지 없는 양초처럼 생겨서",
+      "highlight_word": "양초처럼",
+      "start_sec": 4.67,
+      "end_sec": 6.12,
+      "duration_sec": 1.45
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "은박지에 싸서 팔았음",
+      "highlight_word": "은박지에",
+      "start_sec": 6.12,
+      "end_sec": 7.3,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 동네에서도",
+      "highlight_word": "동네에서도",
+      "start_sec": 7.3,
+      "end_sec": 8.38,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "잘 안 팔렸음",
+      "highlight_word": "안 팔렸음",
+      "start_sec": 8.38,
+      "end_sec": 9.15,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "결국 1912년에",
+      "highlight_word": "1912년에",
+      "start_sec": 9.15,
+      "end_sec": 10.3,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "친구한테 제조법이랑",
+      "highlight_word": "제조법이랑",
+      "start_sec": 10.3,
+      "end_sec": 11.59,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "권리를 헐값에",
+      "highlight_word": "헐값에",
+      "start_sec": 11.59,
+      "end_sec": 12.45,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "넘겨 버림",
+      "highlight_word": "넘겨",
+      "start_sec": 12.45,
+      "end_sec": 13.03,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "하지만 이 친구 부부는",
+      "highlight_word": "부부는",
+      "start_sec": 13.03,
+      "end_sec": 14.3,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "전혀 다른 데서",
+      "highlight_word": "다른 데서",
+      "start_sec": 14.3,
+      "end_sec": 15.15,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "답을 찾았음",
+      "highlight_word": "답을",
+      "start_sec": 15.15,
+      "end_sec": 15.85,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "아내가 부엌에서",
+      "highlight_word": "부엌에서",
+      "start_sec": 15.85,
+      "end_sec": 16.78,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "재료를 녹이고 식혀서",
+      "highlight_word": "녹이고",
+      "start_sec": 16.78,
+      "end_sec": 17.97,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "막대로 자른 다음",
+      "highlight_word": "막대로",
+      "start_sec": 17.97,
+      "end_sec": 18.9,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "놋쇠 통에 넣은 거임",
+      "highlight_word": "놋쇠 통에",
+      "start_sec": 18.9,
+      "end_sec": 19.95,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "주머니에 쏙 들어가는",
+      "highlight_word": "주머니에",
+      "start_sec": 19.95,
+      "end_sec": 21.18,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이 립밤은",
+      "highlight_word": "립밤은",
+      "start_sec": 21.18,
+      "end_sec": 21.73,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "불티나게 팔렸고",
+      "highlight_word": "불티나게",
+      "start_sec": 21.73,
+      "end_sec": 22.69,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "부부는 그 돈으로",
+      "highlight_word": "그 돈으로",
+      "start_sec": 22.69,
+      "end_sec": 23.65,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "회사까지 세움",
+      "highlight_word": "회사까지",
+      "start_sec": 23.65,
+      "end_sec": 24.47,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그 립밤이",
+      "highlight_word": "립밤이",
+      "start_sec": 24.47,
+      "end_sec": 25.07,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "지금도 파는",
+      "highlight_word": "지금도",
+      "start_sec": 25.07,
+      "end_sec": 25.82,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "챕스틱임",
+      "highlight_word": "챕스틱임",
+      "start_sec": 25.82,
+      "end_sec": 26.41,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "알고 보니 안 팔린 건",
+      "highlight_word": "안 팔린 건",
+      "start_sec": 26.41,
+      "end_sec": 27.52,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "립밤 탓이 아니라",
+      "highlight_word": "립밤 탓이",
+      "start_sec": 27.52,
+      "end_sec": 28.49,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "포장 탓이었던 거임",
+      "highlight_word": "포장",
+      "start_sec": 28.49,
+      "end_sec": 29.59,
+      "duration_sec": 1.1
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.01,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1800년대 미국에')"
+    },
+    {
+      "time_sec": 3.35,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직접 립밤을 만들었')"
+    },
+    {
+      "time_sec": 4.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('심지 없는 양초처럼')"
+    },
+    {
+      "time_sec": 6.12,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('은박지에 싸서 팔았')"
+    },
+    {
+      "time_sec": 7.26,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 동네에서도') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 7.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 동네에서도')"
+    },
+    {
+      "time_sec": 8.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('잘 안 팔렸음')"
+    },
+    {
+      "time_sec": 9.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('결국 1912년에')"
+    },
+    {
+      "time_sec": 10.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('친구한테 제조법이랑')"
+    },
+    {
+      "time_sec": 11.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('권리를 헐값에')"
+    },
+    {
+      "time_sec": 12.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('넘겨 버림')"
+    },
+    {
+      "time_sec": 13.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하지만 이 친구 부')"
+    },
+    {
+      "time_sec": 14.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('전혀 다른 데서')"
+    },
+    {
+      "time_sec": 15.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('답을 찾았음')"
+    },
+    {
+      "time_sec": 15.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아내가 부엌에서')"
+    },
+    {
+      "time_sec": 16.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('재료를 녹이고 식혀')"
+    },
+    {
+      "time_sec": 17.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('막대로 자른 다음')"
+    },
+    {
+      "time_sec": 18.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('놋쇠 통에 넣은 거')"
+    },
+    {
+      "time_sec": 19.95,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('주머니에 쏙 들어가')"
+    },
+    {
+      "time_sec": 21.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 립밤은')"
+    },
+    {
+      "time_sec": 21.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('불티나게 팔렸고')"
+    },
+    {
+      "time_sec": 22.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('부부는 그 돈으로')"
+    },
+    {
+      "time_sec": 23.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('회사까지 세움')"
+    },
+    {
+      "time_sec": 24.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그 립밤이')"
+    },
+    {
+      "time_sec": 25.07,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지금도 파는')"
+    },
+    {
+      "time_sec": 25.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('챕스틱임')"
+    },
+    {
+      "time_sec": 26.41,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('알고 보니 안 팔린')"
+    },
+    {
+      "time_sec": 27.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('립밤 탓이 아니라')"
+    },
+    {
+      "time_sec": 28.49,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('포장 탓이었던 거임')"
+    }
+  ]
+}
