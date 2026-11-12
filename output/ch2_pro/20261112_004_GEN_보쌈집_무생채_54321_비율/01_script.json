@@ -1,0 +1,512 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "류수영(어남선생) 무생채 54321 양념 (KBS 편스토랑 2023-02-03)",
+  "upload_short_title": "보쌈집 무생채 54321 비율",
+  "selected_banner_title": "보쌈집 무생채 맛\n집에선 안 나는 사람",
+  "banner_highlight_word": "보쌈집",
+  "selected_formula": "③ 감정 타겟팅 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. 같은 계정 앞 두 영상이 ④ 이유형(002)·② 비밀 누설(003)이라 ③ 감정 타겟팅으로 바꿈. '보쌈집 무생채'는 원본 제목('보쌈집 무생채st')과 그래픽(6:50 '보쌈집에서 맛볼 수 있는 무김치')에 근거. 시안 A는 비율 공개 → '마늘을 뺌' 꺾기 → 넣는 순서 → '진짜는 다음 날' 재꺾기 → ⑧ 권유 마무리(앞 영상 ③ 정보 전언과 다름).",
+  "title_candidates": [
+    {
+      "title": "보쌈집 무생채 맛 집에선 안 나는 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "원본 제목 '보쌈집 무생채st', 6:50 그래픽 '보쌈집에서 맛볼 수 있는 무김치', 0:23 패널 '무생채 집에서 하기 어렵지..'"
+    },
+    {
+      "title": "마늘을 빼야 맛있는 무생채",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "4:56 '마늘을 넣으면 맛이 무거워진다', 5:01 '나의 선택은 마늘 빼고 양파도 빼고 그냥 파만'"
+    },
+    {
+      "title": "류수영이 외우라는 무생채 숫자",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "2:29 '쉬워요 비율만 외우면 돼요 54321'. 바로 앞 ch2 영상(003)과 같은 공식이라 뒤로 미룸"
+    }
+  ],
+  "pinned_comment_tmi": "📌 영상 속 54321 양념 (류수영 시연, 무 500g 기준, 숟가락=큰술)\n· 고춧가루 5 · 설탕 4 · 식초 3 · 양조간장 2 · 까나리액젓 1\n· 무는 껍질째 흙만 잘 털고 채 썰기\n· 설탕 4 + 천일염 0.5를 먼저 버무려 물을 낸 뒤 → 고춧가루 → 식초·간장·액젓 → 대파\n· 마늘·양파는 빼고 대파만 (마늘을 넣으면 맛이 무거워진다고 함)\n· 소금은 입맛에 맞게 더하기\n\n🎬 영상에 못 담은 비하인드\n· 손으로 무칠 때 제일 맛있다고 함 (본인 말로는 삼투압)\n· 바로 먹을 거면 그릇 옮기지 말고 비닐로 덮어 서늘한 곳에 두면 된다고 함\n· 맛은 \"무생채와 무말랭이의 중간 맛\"이라고 표현\n\n📹 클립 출처: KBS Entertain 「[어남선생 레시피] 보쌈집 무생채st 무생채! 54321 비율만 기억하세요! [신상출시 편스토랑/Fun-Staurant] | KBS 230203 방송」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 보통 넣는 / 다진 마늘은 / 아예 뺌",
+      "matched_trigger_words": [
+        "근데",
+        "아예"
+      ],
+      "explanation": "무생채에 보통 넣는 마늘을 뺀다는 꺾기 + 3단계 '근데 진짜는 다음 날임' 재꺾기 → 하루 지나 물이 흥건해질 때가 맛있다(새 사실)"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "무 500g에 / 고춧가루 5 설탕 4 / 식초 3 간장 2 / 액젓 1을",
+      "matched_trigger_words": [
+        "500g",
+        "54321"
+      ],
+      "explanation": "KBS 방송 화면 그래픽(54321, 무 500g 기준, 고춧가루 5T·식초 3T)으로 숫자를 그대로 증명 + 본인 시연(물이 나오는 장면, 하루 숙성 비교)"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "숟가락으로 넣음",
+      "matched_trigger_words": [
+        "숟가락"
+      ],
+      "explanation": "무·고춧가루·설탕·식초·간장·액젓·대파, 집에 있는 재료와 숟가락 하나로 끝"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "보쌈집 무생채 맛 / 집에선 안 나는 사람?",
+      "matched_trigger_words": [
+        "보쌈집",
+        "집에선"
+      ],
+      "explanation": "밖에서 먹던 무생채 맛이 집에서 안 나는 흔한 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "제철 겨울 무로 / 54321 / 한번 무쳐 보셈",
+      "matched_trigger_words": [
+        "보셈",
+        "겨울 무"
+      ],
+      "explanation": "⑧ 권유로 숫자 하나만 들고 바로 따라 하게 함 + 고정댓글에 순서 요약"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "무생채 54321",
+      "류수영 무생채",
+      "보쌈집 무생채"
+    ],
+    "en": [
+      "korean radish salad musaengchae recipe",
+      "musaengchae how to make"
+    ],
+    "zh": [
+      "韩式 萝卜丝 凉拌 做法",
+      "辣拌萝卜丝 演示"
+    ]
+  },
+  "hashtags": [
+    "무생채",
+    "류수영",
+    "편스토랑",
+    "54321양념",
+    "김장철",
+    "반찬"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "원본(KBS 편스토랑 Wv5DlgNWbBg)은 7분 레시피를 처음부터 순서대로 보여 주고 '54321 비율만 기억하세요'를 제목으로 씀. 우리는 '보쌈집 맛이 집에선 안 난다'는 불만으로 열고, 비율은 2단계에 짧게 공개한 뒤 '보통 넣는 마늘을 뺀다'로 꺾고, 3단계는 넣는 순서(설탕·소금 먼저로 물 내기)와 '다음 날이 진짜'로 재꺾음. 형식 근거 안나픽 Yu1YYz57WXI(연예인 레시피형)는 따라 하기 나열 — 우리는 공감 훅 → 꺾기 → 재꺾기 구조. 마무리는 바로 앞 ch2 영상(003, ③ 정보 전언)·002(④ 저장 CTA)와 다른 ⑧ 권유.",
+  "fact_sources": [
+    {
+      "claim": "영상은 '보쌈집 무생채st' 무생채, 보쌈집에서 맛볼 수 있는 맛",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=410",
+      "quote": "영상 제목 '[어남선생 레시피] 보쌈집 무생채st 무생채! 54321 비율만 기억하세요!' / 6:50 화면 그래픽 '보쌈집에서 맛볼 수 있는 무김치'"
+    },
+    {
+      "claim": "무생채를 집에서 하기 어렵다는 패널 반응",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=23",
+      "quote": "0:23~0:25 패널 자막 '무생채 집에서 하기 어렵지..'"
+    },
+    {
+      "claim": "비율만 외우면 됨, 54321",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=149",
+      "quote": "2:29~2:32 '쉬워요 비율만 외우면 돼요 54321' (화면 '쉬워요! 비율만 외우면 돼요!', '54321')"
+    },
+    {
+      "claim": "고춧가루 5 설탕 4 식초 3 간장 2 액젓 1, 무 500g 기준",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=154",
+      "quote": "2:34~2:40 '고춧가루 5개 설탕 4개 식초 3개 간장 2개 액젓 하나 끝이에요 500g 기준입니다' (화면 '무 500g 기준')"
+    },
+    {
+      "claim": "단위는 숟가락(큰술, T)",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=170",
+      "quote": "화면 '(설탕 4T)' 2:50, '고춧가루 5T' 3:40, '식초 3T' 4:02, '(까나리 액젓 1T)' 4:20"
+    },
+    {
+      "claim": "보통 무생채에 다진 마늘을 넣지만 류수영은 마늘을 안 넣음",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=290",
+      "quote": "4:48~4:52 '제가 마늘을 안 넣잖아 … 마늘 보통 (넣잖아요)' / 4:52 화면 '무생채에 넣는 다진 마늘'"
+    },
+    {
+      "claim": "마늘을 넣으면 맛이 무거워져서 빼고 대파만 넣음",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=295",
+      "quote": "4:54~5:08 '너무 무겁더라고 이거 얕은 맛이 중요하거든요 마늘 안 넣는 게 나는 더 좋더라고요 … 마늘 빼고 양파도 빼고 그냥 파만' / 화면 '마늘을 넣으면 맛이 무거워진다', '어남선생의 선택은 대파'"
+    },
+    {
+      "claim": "설탕과 소금을 먼저 넣어 버무리면 무에서 물이 나옴",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=170",
+      "quote": "2:47~2:59 '설탕 4개 설탕에 절여 놓고 … 천일염 … 절이고' / 화면 '(설탕 4T)' '(천일염 0.5T)' '벌써 물이 나오기 시작' '무의 수분과 설탕, 소금만으로 나온 물' (3:20~3:36)"
+    },
+    {
+      "claim": "고춧가루를 넣으면 금세 빨갛게 물듦, 그 다음 식초·간장·액젓",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=220",
+      "quote": "3:40 화면 '고춧가루 5T', 3:47 '금방 색깔이 물이 들어요' (화면 '금세 빨갛게 물든 무'), 3:53~3:57 '식초 3개 간장 2개 액젓 하나 그대로 넣으면 돼요' (화면 '식초 3 간장 2 액젓 1')"
+    },
+    {
+      "claim": "다음 날 물이 흥건해지면 그때가 맛있음",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=359",
+      "quote": "5:59~6:04 '한 두어 시간 지나면 물이 더 생기고 다음날 되면 물이 흥건해져요 그때가 맛있어요' / 화면 '하루 전에 만든 무생채', '방금 / 하루숙성'"
+    },
+    {
+      "claim": "겨울 무가 제일 맛있음",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=12",
+      "quote": "0:11~0:13 '그게 바로 겨울에 제일 맛있어요' (화면 '겨울에 제일 맛있는 무')"
+    },
+    {
+      "claim": "(고정댓글) 껍질째 흙만 털기 / 손으로 무칠 때 맛있음 / 비닐로 덮어 서늘한 곳 / 무생채와 무말랭이의 중간 맛 / 소금은 기호에 맞게",
+      "source": "https://www.youtube.com/watch?v=Wv5DlgNWbBg&t=49",
+      "quote": "0:49 '흙만 잘 털어주세요 껍질 안 벗겨도 돼요' / 4:36 화면 '손으로 무칠 때 제일 맛있어요!' 4:40 '삼투압이에요' / 6:57~7:05 '덮어놔 … 서늘한 데다 갖다 놓으시면 돼요' (화면 '무생채는 비닐로 덮어서', '서늘한 곳에 보관') / 6:53 화면 '무생채와 무말랭이의 중간 맛' / 3:22 화면 '소금은 기호에 맞게 조절'"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "text": "보쌈집 무생채 맛 / 집에선 안 나는 사람? / 류수영은 / 54321 / 이것만 외우면 된다고 함 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "text": "무 500g에 / 고춧가루 5 설탕 4 / 식초 3 간장 2 / 액젓 1을 / 숟가락으로 넣음 / 근데 보통 넣는 / 다진 마늘은 / 아예 뺌 / 마늘이 들어가면 / 맛이 무거워져서 / 대파만 넣는다고 함 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "text": "설탕이랑 소금부터 / 무에 버무리면 / 무에서 물이 쭉 나옴 / 여기에 고춧가루를 넣으면 / 금세 빨갛게 물들고 / 나머지 양념은 그다음임 / 근데 진짜는 다음 날임 / 하루 지나 / 물이 흥건해지면 / 그때가 맛있다고 함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "text": "제철 겨울 무로 / 54321 / 한번 무쳐 보셈 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "보쌈집 무생채 맛, 집에선 안 나는 사람?",
+      "display_text": "보쌈집 무생채 맛",
+      "tts_text": "보쌈집 무생채 맛",
+      "highlight_word": "보쌈집",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "bossam with radish salad graphic"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "보쌈집 무생채 맛, 집에선 안 나는 사람?",
+      "display_text": "집에선 안 나는 사람?",
+      "tts_text": "집에선 안 나는 사람?",
+      "highlight_word": "집에선",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "panel: hard to make at home"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
+      "display_text": "류수영은",
+      "tts_text": "류수영은",
+      "highlight_word": "류수영은",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "Ryu Soo-young close-up"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
+      "display_text": "54321",
+      "tts_text": "오사삼이일",
+      "highlight_word": "54321",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "54321 number graphic"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
+      "display_text": "이것만 외우면 된다고 함",
+      "tts_text": "이것만 외우면 된다고 함",
+      "highlight_word": "외우면",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "just memorize the ratio caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "display_text": "무 500g에",
+      "tts_text": "무 오백 그램에",
+      "highlight_word": "500g",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "radish 500g caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "display_text": "고춧가루 5 설탕 4",
+      "tts_text": "고춧가루 다섯 설탕 넷",
+      "highlight_word": "고춧가루 5",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "ratio labels chili 5 sugar 4"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "display_text": "식초 3 간장 2",
+      "tts_text": "식초 셋 간장 둘",
+      "highlight_word": "식초 3",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "ratio labels vinegar 3 soy 2"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "display_text": "액젓 1을",
+      "tts_text": "액젓 하나를",
+      "highlight_word": "액젓 1을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "ratio labels fish sauce 1"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "display_text": "숟가락으로 넣음",
+      "tts_text": "숟가락으로 넣음",
+      "highlight_word": "숟가락으로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "spooning sugar"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
+      "display_text": "근데 보통 넣는",
+      "tts_text": "근데 보통 넣는",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "minced garlic on radish salad graphic"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
+      "display_text": "다진 마늘은",
+      "tts_text": "다진 마늘은",
+      "highlight_word": "마늘은",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "minced garlic graphic"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
+      "display_text": "아예 뺌",
+      "tts_text": "아예 뺌",
+      "highlight_word": "아예 뺌",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "no garlic caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
+      "display_text": "마늘이 들어가면",
+      "tts_text": "마늘이 들어가면",
+      "highlight_word": "마늘이",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "garlic makes it heavy caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
+      "display_text": "맛이 무거워져서",
+      "tts_text": "맛이 무거워져서",
+      "highlight_word": "무거워져서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "clean taste instead of garlic"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
+      "display_text": "대파만 넣는다고 함",
+      "tts_text": "대파만 넣는다고 함",
+      "highlight_word": "대파만",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "chopping green onion"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴",
+      "display_text": "설탕이랑 소금부터",
+      "tts_text": "설탕이랑 소금부터",
+      "highlight_word": "소금부터",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "sugar on radish"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴",
+      "display_text": "무에 버무리면",
+      "tts_text": "무에 버무리면",
+      "highlight_word": "버무리면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "hands mixing radish"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴",
+      "display_text": "무에서 물이 쭉 나옴",
+      "tts_text": "무에서 물이 쭉 나옴",
+      "highlight_word": "물이 쭉",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "water coming out of radish"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
+      "display_text": "여기에 고춧가루를 넣으면",
+      "tts_text": "여기에 고춧가루를 넣으면",
+      "highlight_word": "고춧가루를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "chili powder 5T"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
+      "display_text": "금세 빨갛게 물들고",
+      "tts_text": "금세 빨갛게 물들고",
+      "highlight_word": "빨갛게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "radish turns red"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
+      "display_text": "나머지 양념은 그다음임",
+      "tts_text": "나머지 양념은 그다음임",
+      "highlight_word": "그다음임",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "vinegar 3 soy 2 fish sauce 1 caption"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "근데 진짜는 다음 날임",
+      "display_text": "근데 진짜는 다음 날임",
+      "tts_text": "근데 진짜는 다음 날임",
+      "highlight_word": "다음 날임",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "radish salad made a day before"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
+      "display_text": "하루 지나",
+      "tts_text": "하루 지나",
+      "highlight_word": "하루",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "one day aged radish salad"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
+      "display_text": "물이 흥건해지면",
+      "tts_text": "물이 흥건해지면",
+      "highlight_word": "흥건해지면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "juicy aged radish salad"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
+      "display_text": "그때가 맛있다고 함",
+      "tts_text": "그때가 맛있다고 함",
+      "highlight_word": "맛있다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "just made vs aged one day"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
+      "display_text": "제철 겨울 무로",
+      "tts_text": "제철 겨울 무로",
+      "highlight_word": "겨울 무로",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "winter radish is the tastiest caption"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
+      "display_text": "54321",
+      "tts_text": "오사삼이일",
+      "highlight_word": "54321",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "hands mixing radish salad"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
+      "display_text": "한번 무쳐 보셈",
+      "tts_text": "한번 무쳐 보셈",
+      "highlight_word": "무쳐 보셈",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "anyone can follow caption"
+    }
+  ],
+  "clean_tts_text": "보쌈집 무생채 맛, 집에선 안 나는 사람. 류수영은 오사삼이일, 이것만 외우면 된다고 함. 무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음. 근데 보통 넣는 다진 마늘은 아예 뺌. 마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함. 설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴. 여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임. 근데 진짜는 다음 날임. 하루 지나 물이 흥건해지면 그때가 맛있다고 함. 제철 겨울 무로 오사삼이일, 한번 무쳐 보셈."
+}

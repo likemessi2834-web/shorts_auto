@@ -1,0 +1,448 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 29.61,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "display_text": "보쌈집 무생채 맛",
+      "highlight_word": "보쌈집",
+      "start_sec": 0.0,
+      "end_sec": 1.01,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "display_text": "집에선 안 나는 사람?",
+      "highlight_word": "집에선",
+      "start_sec": 1.01,
+      "end_sec": 2.3,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "display_text": "류수영은",
+      "highlight_word": "류수영은",
+      "start_sec": 2.3,
+      "end_sec": 2.91,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "display_text": "54321",
+      "highlight_word": "54321",
+      "start_sec": 2.91,
+      "end_sec": 3.67,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "display_text": "이것만 외우면 된다고 함",
+      "highlight_word": "외우면",
+      "start_sec": 3.67,
+      "end_sec": 5.2,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "display_text": "무 500g에",
+      "highlight_word": "500g",
+      "start_sec": 5.2,
+      "end_sec": 6.19,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "display_text": "고춧가루 5 설탕 4",
+      "highlight_word": "고춧가루 5",
+      "start_sec": 6.19,
+      "end_sec": 7.67,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "display_text": "식초 3 간장 2",
+      "highlight_word": "식초 3",
+      "start_sec": 7.67,
+      "end_sec": 8.66,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "display_text": "액젓 1을",
+      "highlight_word": "액젓 1을",
+      "start_sec": 8.66,
+      "end_sec": 9.48,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_0",
+      "display_text": "숟가락으로 넣음",
+      "highlight_word": "숟가락으로",
+      "start_sec": 9.48,
+      "end_sec": 10.63,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 보통 넣는",
+      "highlight_word": "근데",
+      "start_sec": 10.63,
+      "end_sec": 11.57,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "display_text": "다진 마늘은",
+      "highlight_word": "마늘은",
+      "start_sec": 11.57,
+      "end_sec": 12.36,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_1",
+      "display_text": "아예 뺌",
+      "highlight_word": "아예 뺌",
+      "start_sec": 12.36,
+      "end_sec": 12.83,
+      "duration_sec": 0.47
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "display_text": "마늘이 들어가면",
+      "highlight_word": "마늘이",
+      "start_sec": 12.83,
+      "end_sec": 13.8,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "display_text": "맛이 무거워져서",
+      "highlight_word": "무거워져서",
+      "start_sec": 13.8,
+      "end_sec": 14.77,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
+      "sentence_group_id": "2단계_2",
+      "display_text": "대파만 넣는다고 함",
+      "highlight_word": "대파만",
+      "start_sec": 14.77,
+      "end_sec": 15.88,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "설탕이랑 소금부터",
+      "highlight_word": "소금부터",
+      "start_sec": 15.88,
+      "end_sec": 16.99,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "무에 버무리면",
+      "highlight_word": "버무리면",
+      "start_sec": 16.99,
+      "end_sec": 17.82,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "무에서 물이 쭉 나옴",
+      "highlight_word": "물이 쭉",
+      "start_sec": 17.82,
+      "end_sec": 18.94,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "여기에 고춧가루를 넣으면",
+      "highlight_word": "고춧가루를",
+      "start_sec": 18.94,
+      "end_sec": 20.46,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "금세 빨갛게 물들고",
+      "highlight_word": "빨갛게",
+      "start_sec": 20.46,
+      "end_sec": 21.56,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "나머지 양념은 그다음임",
+      "highlight_word": "그다음임",
+      "start_sec": 21.56,
+      "end_sec": 22.94,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "근데 진짜는 다음 날임",
+      "highlight_word": "다음 날임",
+      "start_sec": 22.94,
+      "end_sec": 24.44,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "하루 지나",
+      "highlight_word": "하루",
+      "start_sec": 24.44,
+      "end_sec": 24.97,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "물이 흥건해지면",
+      "highlight_word": "흥건해지면",
+      "start_sec": 24.97,
+      "end_sec": 25.91,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그때가 맛있다고 함",
+      "highlight_word": "맛있다고",
+      "start_sec": 25.91,
+      "end_sec": 26.98,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "제철 겨울 무로",
+      "highlight_word": "겨울 무로",
+      "start_sec": 26.98,
+      "end_sec": 27.91,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "54321",
+      "highlight_word": "54321",
+      "start_sec": 27.91,
+      "end_sec": 28.68,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "한번 무쳐 보셈",
+      "highlight_word": "무쳐 보셈",
+      "start_sec": 28.68,
+      "end_sec": 29.61,
+      "duration_sec": 0.93
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.01,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('류수영은')"
+    },
+    {
+      "time_sec": 2.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('54321')"
+    },
+    {
+      "time_sec": 3.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이것만 외우면 된다')"
+    },
+    {
+      "time_sec": 5.16,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('무 500g에') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('무 500g에')"
+    },
+    {
+      "time_sec": 6.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('고춧가루 5 설탕 ')"
+    },
+    {
+      "time_sec": 7.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('식초 3 간장 2')"
+    },
+    {
+      "time_sec": 8.66,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('액젓 1을')"
+    },
+    {
+      "time_sec": 9.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('숟가락으로 넣음')"
+    },
+    {
+      "time_sec": 10.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 보통 넣는')"
+    },
+    {
+      "time_sec": 11.57,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다진 마늘은')"
+    },
+    {
+      "time_sec": 12.36,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아예 뺌')"
+    },
+    {
+      "time_sec": 12.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마늘이 들어가면')"
+    },
+    {
+      "time_sec": 13.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('맛이 무거워져서')"
+    },
+    {
+      "time_sec": 14.77,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대파만 넣는다고 함')"
+    },
+    {
+      "time_sec": 15.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('설탕이랑 소금부터')"
+    },
+    {
+      "time_sec": 16.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('무에 버무리면')"
+    },
+    {
+      "time_sec": 17.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('무에서 물이 쭉 나')"
+    },
+    {
+      "time_sec": 18.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('여기에 고춧가루를 ')"
+    },
+    {
+      "time_sec": 20.46,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('금세 빨갛게 물들고')"
+    },
+    {
+      "time_sec": 21.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('나머지 양념은 그다')"
+    },
+    {
+      "time_sec": 22.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 진짜는 다음 ')"
+    },
+    {
+      "time_sec": 24.44,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하루 지나')"
+    },
+    {
+      "time_sec": 24.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('물이 흥건해지면')"
+    },
+    {
+      "time_sec": 25.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그때가 맛있다고 함')"
+    },
+    {
+      "time_sec": 26.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('제철 겨울 무로')"
+    },
+    {
+      "time_sec": 27.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('54321')"
+    },
+    {
+      "time_sec": 28.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한번 무쳐 보셈')"
+    }
+  ]
+}
