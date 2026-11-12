@@ -1,0 +1,516 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "에어캡(뽁뽁이) — 미국 실드에어 '버블랩' 1957",
+  "upload_short_title": "원래 벽지였던 뽁뽁이",
+  "selected_banner_title": "벽지로 팔려다 쫄딱 망한 물건",
+  "banner_highlight_word": "망한",
+  "selected_formula": "① 상식 파괴/역설 공식",
+  "selection_reason": "바로 앞 ch1 영상(핫팩)의 배너가 ④ 이유형이라 다른 공식을 골랐다. '벽지'와 '망한'이 붙은 역설로 정체(뽁뽁이)는 숨기고 결말(창문)까지 끌고 간다. 업로드 제목은 화면 밖이라 정체를 바로 말해 피드에서 눈에 걸리게 했다.",
+  "title_candidates": [
+    {
+      "title": "벽지로 팔려다 쫄딱 망한 물건",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "(추천·선택, 배너) 벽지+망함 역설, 정체는 숨김. 출처: 위키백과·Mental Floss(벽지로 안 팔림)."
+    },
+    {
+      "title": "뽁뽁이를 창문에 붙이는 진짜 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "원리(공기층 단열)를 묻는 제목. 바로 앞 ch1 배너가 ④라 연속이 되고, 발명 비화가 빠져 ch1 컨셉이 약해짐 → 버림."
+    },
+    {
+      "title": "택배 뽁뽁이 그냥 버리던 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "누구나 겪는 장면으로 넓게 부름(C-02). 다만 '버리지 말라'는 이득을 영상이 주지 않아 제목과 내용이 어긋남 → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "text": "벽지로 팔려다 / 쫄딱 망한 물건이 있음 / 1957년 미국 / 발명가 두 명이 / 샤워커튼 두 장을 붙였더니 / 사이에 공기 방울이 갇힘 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "text": "이걸 입체 벽지로 / 내놨지만 안 팔렸고 / 온실 단열재로 바꿔 봐도 / 마찬가지였음 / 근데 IBM이 / 새 컴퓨터를 실어 보낼 때 / 이걸로 감싸면서 / 첫 손님이 됨 / 그렇게 살아난 게 / 택배 상자 속 / 이 뽁뽁이임 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "text": "뽁뽁이 방울마다 / 공기가 갇혀 있는데 / 공기는 유리보다 / 열을 잘 못 옮김 / 그래서 겨울에 / 창문에 붙이면 / 집 안 열이 / 덜 빠져나가는 거임 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "text": "벽에 붙이려다 / 망한 물건이 / 돌고 돌아 / 결국 창문에 붙은 거임 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건이 있음",
+      "display_text": "벽지로 팔려다",
+      "tts_text": "벽지로 팔려다",
+      "highlight_word": "벽지로",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "inventors putting bubble sheet on a wall as wallpaper (re-enactment)"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건이 있음",
+      "display_text": "쫄딱 망한 물건이 있음",
+      "tts_text": "쫄딱 망한 물건이 있음",
+      "highlight_word": "망한",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "client rejecting the bubble wallpaper"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "display_text": "1957년 미국",
+      "tts_text": "1957년 미국",
+      "highlight_word": "1957년",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "1950s America caption (re-enactment)"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "display_text": "발명가 두 명이",
+      "tts_text": "발명가 두 명이",
+      "highlight_word": "발명가",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "two inventors Marc Chavannes and Alfred Fielding (re-enactment)"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "display_text": "샤워커튼 두 장을 붙였더니",
+      "tts_text": "샤워커튼 두 장을 붙였더니",
+      "highlight_word": "샤워커튼",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "two plastic films joined together on a machine"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "display_text": "사이에 공기 방울이 갇힘",
+      "tts_text": "사이에 공기 방울이 갇힘",
+      "highlight_word": "공기",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "air bubbles forming between two films on a drum"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음",
+      "display_text": "이걸 입체 벽지로",
+      "tts_text": "이걸 입체 벽지로",
+      "highlight_word": "입체",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "bubble sheet hung on a wall as 3D wallpaper"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음",
+      "display_text": "내놨지만 안 팔렸고",
+      "tts_text": "내놨지만 안 팔렸고",
+      "highlight_word": "안",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "unimpressed buyer looking at the wallpaper"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음",
+      "display_text": "온실 단열재로 바꿔 봐도",
+      "tts_text": "온실 단열재로 바꿔 봐도",
+      "highlight_word": "온실",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "bubble wrap on a greenhouse"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음",
+      "display_text": "마찬가지였음",
+      "tts_text": "마찬가지였음",
+      "highlight_word": "마찬가지였음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "failed bubble wallpaper (re-enactment)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "display_text": "근데 IBM이",
+      "tts_text": "근데 IBM이",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "IBM 1401 computer nameplate"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "display_text": "새 컴퓨터를 실어 보낼 때",
+      "tts_text": "새 컴퓨터를 실어 보낼 때",
+      "highlight_word": "컴퓨터를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "vintage IBM 1401 computer room"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "display_text": "이걸로 감싸면서",
+      "tts_text": "이걸로 감싸면서",
+      "highlight_word": "감싸면서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "wrapping a fragile item in bubble wrap"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "display_text": "첫 손님이 됨",
+      "tts_text": "첫 손님이 됨",
+      "highlight_word": "첫",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "inventors celebrating the deal (re-enactment)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
+      "display_text": "그렇게 살아난 게",
+      "tts_text": "그렇게 살아난 게",
+      "highlight_word": "살아난",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "bubble wrap roll coming off the factory machine"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
+      "display_text": "택배 상자 속",
+      "tts_text": "택배 상자 속",
+      "highlight_word": "택배",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "parcel box animation"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
+      "display_text": "이 뽁뽁이임",
+      "tts_text": "이 뽁뽁이임",
+      "highlight_word": "뽁뽁이임",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "hands squeezing bubble wrap close-up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "display_text": "뽁뽁이 방울마다",
+      "tts_text": "뽁뽁이 방울마다",
+      "highlight_word": "방울마다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "cross-section of bubble wrap"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "display_text": "공기가 갇혀 있는데",
+      "tts_text": "공기가 갇혀 있는데",
+      "highlight_word": "공기가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "diagram: air inside each bubble"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "display_text": "공기는 유리보다",
+      "tts_text": "공기는 유리보다",
+      "highlight_word": "유리보다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "diagram: air vs glass heat conduction"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "display_text": "열을 잘 못 옮김",
+      "tts_text": "열을 잘 못 옮김",
+      "highlight_word": "못",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "diagram: less heat passing through"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "display_text": "그래서 겨울에",
+      "tts_text": "그래서 겨울에",
+      "highlight_word": "겨울에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "person attaching bubble wrap to a window in winter"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "display_text": "창문에 붙이면",
+      "tts_text": "창문에 붙이면",
+      "highlight_word": "창문에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "bubble side pressed onto the window glass"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "display_text": "집 안 열이",
+      "tts_text": "집 안 열이",
+      "highlight_word": "열이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "warm house animation"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "display_text": "덜 빠져나가는 거임",
+      "tts_text": "덜 빠져나가는 거임",
+      "highlight_word": "덜",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "window covered with bubble wrap"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "display_text": "벽에 붙이려다",
+      "tts_text": "벽에 붙이려다",
+      "highlight_word": "벽에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "inventors sticking bubble sheet on a wall (re-enactment)"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "display_text": "망한 물건이",
+      "tts_text": "망한 물건이",
+      "highlight_word": "망한",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "failed bubble wallpaper reaction"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "display_text": "돌고 돌아",
+      "tts_text": "돌고 돌아",
+      "highlight_word": "돌고",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "large bubble wrap roll spinning in the factory"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "display_text": "결국 창문에 붙은 거임",
+      "tts_text": "결국 창문에 붙은 거임",
+      "highlight_word": "창문에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "hand smoothing bubble wrap on a window"
+    }
+  ],
+  "clean_tts_text": "벽지로 팔려다 쫄딱 망한 물건이 있음. 1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘. 이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음. 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨. 그렇게 살아난 게 택배 상자 속 이 뽁뽁이임. 뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김. 그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임. 벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임.",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 처음 만든 두 사람은 엔지니어 알프레드 필딩과 스위스 출신 발명가 마크 샤반이에요. 회사 이름 '실드에어(Sealed Air)'는 말 그대로 '가둔 공기'라는 뜻이에요.\n- 회사를 세운 해는 자료마다 1959년·1960년으로 달라요.\n- 2015년엔 이 회사가 '안 터지는 뽁뽁이(아이버블랩)'를 내놨어요. 방울을 길게 이어 붙여서 웬만큼 눌러도 안 터지고, 바람 넣기 전 부피가 기존의 약 50분의 1이라 배송이 쉽대요(Engadget 2015). 원래 터지는 뽁뽁이도 계속 판다고 했어요.\n- 창문에 붙일 땐 올록볼록한 면이 유리에 닿게 붙이라고 해요(MBC 뉴스투데이 2020, 강쌤철물).\n\n🎬 영상 출처(유튜브): YTN 사이언스, EBS Awesome Factory, TAEBBULI, CuriousMarc, Grow Paradise, 강쌤철물",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "온실 단열재로 바꿔 봐도 마찬가지였음 / 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "matched_trigger_words": [
+        "근데",
+        "망한",
+        "첫 손님"
+      ],
+      "explanation": "두 번 실패한 물건을 '근데'로 꺾어 IBM 포장재로 살아나게 하고, 그 물건이 뽁뽁이라고 공개한다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "공기는 유리보다 열을 잘 못 옮김 / 1957년 미국 발명가 두 명이",
+      "matched_trigger_words": [
+        "1957년",
+        "IBM",
+        "공기",
+        "유리보다"
+      ],
+      "explanation": "역사는 위키백과·Mental Floss, 원리는 YTN 사이언스·과학 설명 영상(TAEBBULI)에서 확인한 것만 썼다. 단열 효과 수치(몇 도, 몇 %)는 실험 출처가 없어 쓰지 않았다."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "matched_trigger_words": [
+        "택배 상자 속",
+        "창문에 붙이면"
+      ],
+      "explanation": "택배 상자 속 뽁뽁이와 겨울 창문 — 누구나 집에 있는 물건이다. 붙이는 방법은 고정댓글로 뺐다."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "택배 상자 속 이 뽁뽁이임",
+      "matched_trigger_words": [
+        "택배",
+        "뽁뽁이"
+      ],
+      "explanation": "누구나 뜯어 본 택배 속 뽁뽁이와 겨울 창문을 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "matched_trigger_words": [
+        "돌고 돌아",
+        "결국 창문에"
+      ],
+      "explanation": "마무리 ② 펀치라인 + 훅 회수(벽지 → 창문). 1인칭 다짐·정보 마무리는 쓰지 않았다(ch1 직전 두 영상이 ⑥·③). 고정댓글에 안 터지는 뽁뽁이·붙이는 요령."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "뽁뽁이 유래",
+      "에어캡 벽지",
+      "뽁뽁이 만드는 과정",
+      "뽁뽁이 단열 원리",
+      "창문 뽁뽁이 붙이기"
+    ],
+    "en": [
+      "bubble wrap history wallpaper",
+      "bubble wrap invention IBM 1401",
+      "bubble wrap factory",
+      "bubble wrap window insulation"
+    ],
+    "zh": [
+      "气泡膜 发明 壁纸",
+      "气泡膜 生产 过程",
+      "气泡膜 窗户 保温"
+    ]
+  },
+  "hashtags": [
+    "뽁뽁이",
+    "에어캡",
+    "발명비하인드",
+    "겨울단열"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "형식 근거(선물가게 yf_OrRKPkLI '평생 쓸 수 있는 귀마개', 실패→반전)는 제품을 파는 쪽이다. 이번엔 파는 물건이 아니라 '벽지로 망한 물건이 돌고 돌아 창문에 붙는다'는 발명 비화를 원리(공기층)와 함께 풀었다. 같은 소재 국내 영상(YTN 사이언스 재연, 브랜드실록 등)은 클립 소스(YTN)로만 썼고, 그들은 'IBM 포장재로 성공'에서 끝나지만 우리는 겨울 창문 단열로 훅을 회수했다.",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 1957년 미국(뉴저지 호손)에서 엔지니어 알프레드 필딩과 마크 샤반이 발명",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)",
+      "quote": "was invented in 1957 by engineers Alfred Fielding and Marc Chavannes in Hawthorne, New Jersey."
+    },
+    {
+      "claim": "#2 샤워커튼 두 장을 붙였더니 공기 방울이 생김",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) ; https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap",
+      "quote": "sealed two shower curtains together, creating a smattering of air bubbles / they glued two shower curtains together, sealing them so tightly that air bubbles were created."
+    },
+    {
+      "claim": "#3 처음엔 벽지로 팔려 했으나 실패",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) ; https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap ; https://www.youtube.com/watch?v=6Y_R2UbeJGw (YTN 사이언스)",
+      "quote": "originally tried to sell as wallpaper / the wrap-as-wallpaper idea never took off. / (YTN) 이렇게 에어캡은 벽지로 태어났지만 실패작이 되고 말았죠"
+    },
+    {
+      "claim": "#4 벽지 실패 뒤 온실 단열재로 팔았지만 사는 사람을 설득하기 어려웠음",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) ; https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap",
+      "quote": "When the product turned out to be unsuccessful as wallpaper, the team sold it as greenhouse insulation. / This worked, but it was still hard to convince buyers to enclose their environment in plastic."
+    },
+    {
+      "claim": "#5 포장재로서 첫 고객은 IBM, IBM 1401 컴퓨터 운송 보호",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) ; https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap",
+      "quote": "IBM was the first packaging client … used the product to protect the IBM 1401 computer during shipment / IBM was preparing to ship their 1401 decimal computer to buyers."
+    },
+    {
+      "claim": "#6 뽁뽁이는 비닐 막 사이 공기 방울에 공기가 차 있음, 공기는 유리보다 열이 잘 이동하지 못해 단열 효과",
+      "source": "https://www.youtube.com/watch?v=39c0Y4VN3-o (TAEBBULI '뽁뽁이가 집을 따뜻하게 해주는 이유', 자막)",
+      "quote": "비닐 막 사이에 공기 구슬이 있는 형태이며 … 공기가 빵빵하게 차 있습니다 / 공기는 유리보다 열이 잘 이동하지 못하게 하는 겁니다. 따라서 단열의 효과를 내게 되는 겁니다"
+    },
+    {
+      "claim": "#7 에어캡은 포장재 외에도 단열이 우수한 소재, 겨울에 유리창에 붙임",
+      "source": "https://www.youtube.com/watch?v=6Y_R2UbeJGw (YTN 사이언스, 자막·화면 글자) ; https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "quote": "(화면) 포장재의 역할 외에도 단열 소재로 사용되는 사물 / 추운 겨울을 좀 더 따뜻하게 나기 위한 방법으로 유리창에 뽁뽁이를 붙이는 모습을 볼 수 있습니다"
+    },
+    {
+      "claim": "(고정댓글) 2015년 안 터지는 iBubble Wrap, 긴 연결 기둥 구조, 부피 약 1/50",
+      "source": "https://www.engadget.com/2015/07/03/bubble-wrap-has-no-pop/ ; https://fortune.com/2015/07/02/bubble-wrap-is-not-poppable/",
+      "quote": "The bubbles are formed from long, interconnected columns, so they won't pop under normal pressure. It takes up roughly one-fiftieth of the space"
+    },
+    {
+      "claim": "(고정댓글) 기존 터지는 제품은 계속 판매",
+      "source": "WSJ·CBC 보도 요약(검색 결과). 원문 열람 실패(403)",
+      "quote": "our beloved Bubble Wrap is not going away (Sealed Air Facebook, 보도 인용)"
+    },
+    {
+      "claim": "(고정댓글) 회사 설립 1959/1960 출처 차이",
+      "source": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand) ; https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap",
+      "quote": "branded by Sealed Air Corporation (founded by Fielding and Chavannes) in 1960 / By 1959, Fielding and Chavannes had incorporated Sealed Air"
+    },
+    {
+      "claim": "(고정댓글) 올록볼록한 면이 유리에 닿게 부착",
+      "source": "https://www.youtube.com/watch?v=-lZ8L0j65qk (MBC 뉴스투데이 2020-12-16 스마트 리빙, 화면 자막)",
+      "quote": "올록볼록한 면이 유리에 닿게 부착 / (강쌤철물 https://www.youtube.com/watch?v=UM6uANITzNA 자막) 볼록한 부분을 창문에 붙여봅시다!"
+    }
+  ]
+}

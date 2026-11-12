@@ -1,0 +1,448 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 28.92,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "벽지로 팔려다",
+      "highlight_word": "벽지로",
+      "start_sec": 0.0,
+      "end_sec": 0.87,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "쫄딱 망한 물건이 있음",
+      "highlight_word": "망한",
+      "start_sec": 0.87,
+      "end_sec": 2.17,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1957년 미국",
+      "highlight_word": "1957년",
+      "start_sec": 2.17,
+      "end_sec": 3.27,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "발명가 두 명이",
+      "highlight_word": "발명가",
+      "start_sec": 3.27,
+      "end_sec": 4.21,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "샤워커튼 두 장을 붙였더니",
+      "highlight_word": "샤워커튼",
+      "start_sec": 4.21,
+      "end_sec": 5.93,
+      "duration_sec": 1.72
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "사이에 공기 방울이 갇힘",
+      "highlight_word": "공기",
+      "start_sec": 5.93,
+      "end_sec": 7.49,
+      "duration_sec": 1.56
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "이걸 입체 벽지로",
+      "highlight_word": "입체",
+      "start_sec": 7.49,
+      "end_sec": 8.46,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "내놨지만 안 팔렸고",
+      "highlight_word": "안",
+      "start_sec": 8.46,
+      "end_sec": 9.57,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "온실 단열재로 바꿔 봐도",
+      "highlight_word": "온실",
+      "start_sec": 9.57,
+      "end_sec": 10.96,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "마찬가지였음",
+      "highlight_word": "마찬가지였음",
+      "start_sec": 10.96,
+      "end_sec": 11.79,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 IBM이",
+      "highlight_word": "근데",
+      "start_sec": 11.79,
+      "end_sec": 12.61,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "새 컴퓨터를 실어 보낼 때",
+      "highlight_word": "컴퓨터를",
+      "start_sec": 12.61,
+      "end_sec": 13.98,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "이걸로 감싸면서",
+      "highlight_word": "감싸면서",
+      "start_sec": 13.98,
+      "end_sec": 14.94,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "첫 손님이 됨",
+      "highlight_word": "첫",
+      "start_sec": 14.94,
+      "end_sec": 15.63,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "그렇게 살아난 게",
+      "highlight_word": "살아난",
+      "start_sec": 15.63,
+      "end_sec": 16.63,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "택배 상자 속",
+      "highlight_word": "택배",
+      "start_sec": 16.63,
+      "end_sec": 17.34,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "이 뽁뽁이임",
+      "highlight_word": "뽁뽁이임",
+      "start_sec": 17.34,
+      "end_sec": 18.06,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "뽁뽁이 방울마다",
+      "highlight_word": "방울마다",
+      "start_sec": 18.06,
+      "end_sec": 19.09,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "공기가 갇혀 있는데",
+      "highlight_word": "공기가",
+      "start_sec": 19.09,
+      "end_sec": 20.27,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "공기는 유리보다",
+      "highlight_word": "유리보다",
+      "start_sec": 20.27,
+      "end_sec": 21.3,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "열을 잘 못 옮김",
+      "highlight_word": "못",
+      "start_sec": 21.3,
+      "end_sec": 22.19,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그래서 겨울에",
+      "highlight_word": "겨울에",
+      "start_sec": 22.19,
+      "end_sec": 23.01,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "창문에 붙이면",
+      "highlight_word": "창문에",
+      "start_sec": 23.01,
+      "end_sec": 23.83,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "집 안 열이",
+      "highlight_word": "열이",
+      "start_sec": 23.83,
+      "end_sec": 24.38,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "덜 빠져나가는 거임",
+      "highlight_word": "덜",
+      "start_sec": 24.38,
+      "end_sec": 25.48,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "벽에 붙이려다",
+      "highlight_word": "벽에",
+      "start_sec": 25.48,
+      "end_sec": 26.34,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "망한 물건이",
+      "highlight_word": "망한",
+      "start_sec": 26.34,
+      "end_sec": 27.06,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "돌고 돌아",
+      "highlight_word": "돌고",
+      "start_sec": 27.06,
+      "end_sec": 27.63,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "결국 창문에 붙은 거임",
+      "highlight_word": "창문에",
+      "start_sec": 27.63,
+      "end_sec": 28.92,
+      "duration_sec": 1.29
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.87,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.17,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1957년 미국')"
+    },
+    {
+      "time_sec": 3.27,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('발명가 두 명이')"
+    },
+    {
+      "time_sec": 4.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('샤워커튼 두 장을 ')"
+    },
+    {
+      "time_sec": 5.93,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('사이에 공기 방울이')"
+    },
+    {
+      "time_sec": 7.45,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('이걸 입체 벽지로') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 7.49,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이걸 입체 벽지로')"
+    },
+    {
+      "time_sec": 8.46,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('내놨지만 안 팔렸고')"
+    },
+    {
+      "time_sec": 9.57,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('온실 단열재로 바꿔')"
+    },
+    {
+      "time_sec": 10.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마찬가지였음')"
+    },
+    {
+      "time_sec": 11.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 IBM이')"
+    },
+    {
+      "time_sec": 12.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('새 컴퓨터를 실어 ')"
+    },
+    {
+      "time_sec": 13.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이걸로 감싸면서')"
+    },
+    {
+      "time_sec": 14.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('첫 손님이 됨')"
+    },
+    {
+      "time_sec": 15.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그렇게 살아난 게')"
+    },
+    {
+      "time_sec": 16.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('택배 상자 속')"
+    },
+    {
+      "time_sec": 17.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 뽁뽁이임')"
+    },
+    {
+      "time_sec": 18.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뽁뽁이 방울마다')"
+    },
+    {
+      "time_sec": 19.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공기가 갇혀 있는데')"
+    },
+    {
+      "time_sec": 20.27,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공기는 유리보다')"
+    },
+    {
+      "time_sec": 21.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('열을 잘 못 옮김')"
+    },
+    {
+      "time_sec": 22.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 겨울에')"
+    },
+    {
+      "time_sec": 23.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('창문에 붙이면')"
+    },
+    {
+      "time_sec": 23.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('집 안 열이')"
+    },
+    {
+      "time_sec": 24.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('덜 빠져나가는 거임')"
+    },
+    {
+      "time_sec": 25.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('벽에 붙이려다')"
+    },
+    {
+      "time_sec": 26.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('망한 물건이')"
+    },
+    {
+      "time_sec": 27.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('돌고 돌아')"
+    },
+    {
+      "time_sec": 27.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('결국 창문에 붙은 ')"
+    }
+  ]
+}
