@@ -1,0 +1,502 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "패딩(다운재킷) 집 세탁법 (세탁예술가 성선영 대표 시연)",
+  "upload_short_title": "드라이 맡기면 숨 죽는 패딩",
+  "selected_banner_title": "패딩 드라이 맡기면 숨 죽는 이유",
+  "banner_highlight_word": "숨 죽는",
+  "selected_formula": "④ 이유형 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #2 + 시안 A. 영상에서 가장 의외인 사실(드라이가 오히려 보온력을 떨어뜨릴 수 있음)이 '이유'라서 이유형이 가장 직접적. 시안 A는 프로(세탁 장인) 시연이 화면 증거로 이어지고 마무리 ④ CTA가 실용 팁 소재에 맞음.",
+  "title_candidates": [
+    {
+      "title": "세탁 30년 넘은 장인의 패딩 빨래법",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "사실 #5 (YTN 라디오 '올해 31년째'), ch2 컨셉(프로) 직결"
+    },
+    {
+      "title": "패딩 드라이 맡기면 숨 죽는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "사실 #2·#3 (KNN '유지분을 녹여 숨이 죽고')"
+    },
+    {
+      "title": "패딩은 10분만 빨아야 함",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "사실 #8 (집터뷰 08:35 '10분도 안 걸려')"
+    }
+  ],
+  "pinned_comment_tmi": "📌 영상 속 방법 (세탁예술가 성선영 대표 시연 기준)\n· 물 온도는 30~35도, 집 세탁기 37도까지는 괜찮다고 함\n· 소매·주머니 옆·목깃만 세제 원액 + 수세미로 먼저 문지르기\n· 오리털은 표면 세탁이라 오래 담가 두는 세탁은 금지\n· 지퍼는 실리콘 보호대(없으면 비닐을 말아 케이블타이로)로 감싸 세탁통에 부딪히지 않게\n· 건조는 가장 낮은 냉풍부터\n\n🎬 영상에 못 담은 비하인드\n· 드라이 표시가 붙은 패딩은 겉감·충전재보다 접착 심지·끈·가죽 장식 때문인 경우가 많다고 함 → 세탁 라벨부터 확인\n· 높은 온도는 봉제선 안쪽 테이핑 접착을 약하게 할 수 있어서 낮은 온도로 빤다고 함\n· 탈수 뒤 수건으로 밟아 물을 빼면 두꺼운 패딩은 100g 가까이 가벼워진다고 함\n· 세제는 종류보다 쓰는 방법이 중요하다는 게 본인 말 (\"나쁜 세제는 이 세상에 없어요\")\n\n📹 클립 출처: 집터뷰 「겨울 내내 입었던 패딩은 세탁소 맡기지 말고 집에서 '이렇게' 빨고 보관하세요 I 세탁예술가 EP. 10」 (2026-03-29) · KNN NEWS 「\"패딩, 드라이클리닝 절대 금물\" 올바른 패딩 세탁법 알고 보니?」 (2025-12-23)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고 함",
+      "matched_trigger_words": [
+        "하지만"
+      ],
+      "explanation": "'패딩은 세탁소 드라이'라는 통념을 뒤집음"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "이 기름기가 / 공기층을 만들어 주는 거라 / 녹으면 숨이 죽는 거",
+      "matched_trigger_words": [
+        "공기층"
+      ],
+      "explanation": "원리(유지분·공기층, KNN 보도) + 세탁 31년 경력자 본인 시연"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "본세탁은 / 10분도 안 걸린다고 함",
+      "matched_trigger_words": [
+        "10분"
+      ],
+      "explanation": "집 세탁기·수건·세제만으로 가능"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "패딩은 보통 / 세탁소 드라이에 맡기는데",
+      "matched_trigger_words": [
+        "보통"
+      ],
+      "explanation": "11월, 패딩 꺼내 입는 시기에 누구나 하는 고민"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "패딩 빠는 날 쓰게 / 저장해 두셈",
+      "matched_trigger_words": [
+        "저장"
+      ],
+      "explanation": "④ CTA(저장) + 고정댓글 방법 요약"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "패딩 집 세탁",
+      "패딩 드라이클리닝",
+      "세탁예술가 패딩"
+    ],
+    "en": [
+      "how to wash down jacket at home",
+      "down jacket dry cleaning damage"
+    ],
+    "zh": [
+      "羽绒服 水洗 方法",
+      "羽绒服 干洗 演示"
+    ]
+  },
+  "hashtags": [
+    "패딩세탁",
+    "패딩빨래",
+    "세탁꿀팁",
+    "드라이클리닝",
+    "살림팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "레퍼런스 봄집사 4WihBGtFmxI(패딩 수납&관리)·RxwnP9YWdCU(세탁소 사장님 전수 팁)는 수납·여러 팁 나열형. 우리는 '드라이가 왜 손해인지'(KNN 원리) 하나로 꺾고, 세탁 장인 본인 시연(전처리·10분 본세탁·수건 밟기)으로 증거를 보여 주며 저장 CTA로 닫음. 마무리는 바로 앞 ch2 영상(⑥ 1인칭 다짐 + 댓글)과 다른 ④.",
+  "fact_sources": [
+    {
+      "claim": "패딩은 세탁소 드라이클리닝에 맡기는 경우가 많음",
+      "source": "https://www.youtube.com/watch?v=OTuir8qHYbY&t=1",
+      "quote": "겨울철 필수품인 패딩 세탁소 드라이 클리닝에 맡기는 경우가 많습니다 (00:01~00:05)"
+    },
+    {
+      "claim": "털 속 천연 기름기(유지분)가 공기층을 만들어 보온력 유지",
+      "source": "https://www.youtube.com/watch?v=OTuir8qHYbY&t=9",
+      "quote": "거위 오리털에는 유지분이라 불리는 천연 기름기가 포함돼 있습니다. 이 기름기가 공기층을 형성해 보온력과 열차단 기능을 유지 (00:09~00:19)"
+    },
+    {
+      "claim": "드라이 세제가 기름기를 녹여 숨이 죽고 보온 성능이 떨어질 수 있음",
+      "source": "https://www.youtube.com/watch?v=OTuir8qHYbY&t=19",
+      "quote": "드라이 클리닝 세제는 이 유지분을 녹여 세탁후 패딩에 숨이 죽고 보온 성능이 크게 떨어질 수 있습니다 (00:19~00:26)"
+    },
+    {
+      "claim": "집에서 빠는 법을 직접 시연(세탁소 대신 집 세탁)",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "quote": "영상 제목: 겨울 내내 입었던 패딩은 세탁소 맡기지 말고 집에서 '이렇게' 빨고 보관하세요 I 세탁예술가 EP. 10 / 설명란: 오늘은 성선영 사장님을 모시고"
+    },
+    {
+      "claim": "성선영 대표 세탁 경력 31년(2024년 기준) → '30년 넘은'",
+      "source": "https://www.ytn.co.kr/_ln/0103_202411191434070655",
+      "quote": "세탁 예술가 대표 성선영입니다 / 올해 31년째 됐습니다 (YTN 라디오 2024-11-19)"
+    },
+    {
+      "claim": "물 온도 30~35도(집 세탁기 37도까지 괜찮음)",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo&t=131",
+      "quote": "패딩은 몇 도에 빨아야 될까요? 30도에서 35도 사이로만 빠는 거예요 (02:11~02:20)"
+    },
+    {
+      "claim": "소매·주머니 옆·카라만 세제 원액으로 전처리",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo&t=221",
+      "quote": "소매, 주머니 옆, 카라 여기만 전처리를 해 주는 거예요 (03:41) / 그냥 세제 원액으로 쓱 지나가주면 끝나는 거야 (05:22)"
+    },
+    {
+      "claim": "전처리를 하면 본세탁은 10분도 안 걸림",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo&t=515",
+      "quote": "여기에 맞춰서 세탁을 하면 되는 거야. 그럼 10분도 안 걸려 (08:32~08:35)"
+    },
+    {
+      "claim": "탈수 뒤 마른 수건 사이에 놓고 발로 지그시 밟아 물을 뺌",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo&t=795",
+      "quote": "아래에다 마른 수건 깔고 패딩 놓고 수건 덮고 발로 밟아. 꽉꽉 밟는게 아니라 지긋이 체중으로 쭉쭉 밟아 (13:15~13:27)"
+    },
+    {
+      "claim": "세제 왕창 + 뜨거운 물 + 담그기가 제일 나쁨",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo&t=845",
+      "quote": "한 방에 막 때를 빼 주려고 세제를 엄청 넣고 뜨거운 물에 담그고 이거 하는게 제일 나쁜 거예요 (14:05~14:09)"
+    },
+    {
+      "claim": "(고정댓글) 침전 세탁 금지, 지퍼 보호, 냉풍 건조, 테이핑 접착, 100g, 나쁜 세제 없음, 드라이 표시 이유",
+      "source": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "quote": "02:49~02:58 '침전 세탁은 오리털에서 금지다' / 01:02~01:38 지퍼 보호대·케이블 타이 / 13:40 '가장 낮은 냉풍 건조' / 09:37~09:44 테이핑 접착력 / 13:35 '헤비 패딩 같은 거는 진짜 100g 차이가 나요' / 12:37 '나쁜 세제는 이 세상에 없어요' / YTN 2024-11-19 접착 심지·끈·가죽 장식"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "text": "패딩 드라이 맡기면 / 숨 죽는 이유? / 세탁 30년 넘은 장인도 / 집에서 빠는 법을 / 직접 보여 줬음 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "text": "패딩은 보통 / 세탁소 드라이에 맡기는데 / 하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고 함 / 이 기름기가 / 공기층을 만들어 주는 거라 / 녹으면 숨이 죽는 거 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "text": "장인은 30도 정도 / 미지근한 물을 씀 / 소매랑 주머니, 목깃만 / 세제 원액으로 / 먼저 문질러 두면 / 본세탁은 / 10분도 안 걸린다고 함 / 탈수 뒤엔 / 수건 사이에 끼우고 / 발로 지그시 밟아 / 물부터 빼 줌 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "text": "뜨거운 물에 / 세제 왕창 넣고 담그는 게 / 제일 나쁜 방법이라고 함 / 패딩 빠는 날 쓰게 / 저장해 두셈 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "패딩 드라이 맡기면 숨 죽는 이유?",
+      "display_text": "패딩 드라이 맡기면",
+      "tts_text": "패딩 드라이 맡기면",
+      "highlight_word": "드라이",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "down jacket at dry cleaner"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "패딩 드라이 맡기면 숨 죽는 이유?",
+      "display_text": "숨 죽는 이유?",
+      "tts_text": "숨 죽는 이유?",
+      "highlight_word": "숨 죽는",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "flattened down jacket"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
+      "display_text": "세탁 30년 넘은 장인도",
+      "tts_text": "세탁 30년 넘은 장인도",
+      "highlight_word": "30년",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "laundry expert introducing himself"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
+      "display_text": "집에서 빠는 법을",
+      "tts_text": "집에서 빠는 법을",
+      "highlight_word": "집에서",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "home washing machine with padding"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
+      "display_text": "직접 보여 줬음",
+      "tts_text": "직접 보여 줬음",
+      "highlight_word": "직접",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "expert demonstrating padding wash"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "패딩은 보통 세탁소 드라이에 맡기는데",
+      "display_text": "패딩은 보통",
+      "tts_text": "패딩은 보통",
+      "highlight_word": "보통",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "people wearing padding in winter"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "패딩은 보통 세탁소 드라이에 맡기는데",
+      "display_text": "세탁소 드라이에 맡기는데",
+      "tts_text": "세탁소 드라이에 맡기는데",
+      "highlight_word": "세탁소",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "dry cleaning shop"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
+      "display_text": "하지만 드라이 세제가",
+      "tts_text": "하지만 드라이 세제가",
+      "highlight_word": "드라이 세제가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "dry cleaning machine"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
+      "display_text": "털 속 천연 기름기를",
+      "tts_text": "털 속 천연 기름기를",
+      "highlight_word": "기름기를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "goose down feather close-up"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
+      "display_text": "녹일 수 있다고 함",
+      "tts_text": "녹일 수 있다고 함",
+      "highlight_word": "녹일 수",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "down feathers"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거",
+      "display_text": "이 기름기가",
+      "tts_text": "이 기름기가",
+      "highlight_word": "기름기가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "down filling"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거",
+      "display_text": "공기층을 만들어 주는 거라",
+      "tts_text": "공기층을 만들어 주는 거라",
+      "highlight_word": "공기층을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "fluffy down air layer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거",
+      "display_text": "녹으면 숨이 죽는 거",
+      "tts_text": "녹으면 숨이 죽는 거",
+      "highlight_word": "숨이 죽는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "flat padding"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "장인은 30도 정도 미지근한 물을 씀",
+      "display_text": "장인은 30도 정도",
+      "tts_text": "장인은 30도 정도",
+      "highlight_word": "30도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "expert explaining wash temperature"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "장인은 30도 정도 미지근한 물을 씀",
+      "display_text": "미지근한 물을 씀",
+      "tts_text": "미지근한 물을 씀",
+      "highlight_word": "미지근한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "washing machine 30 degrees"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "display_text": "소매랑 주머니, 목깃만",
+      "tts_text": "소매랑 주머니, 목깃만",
+      "highlight_word": "소매랑",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "scrubbing sleeve with sponge"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "display_text": "세제 원액으로",
+      "tts_text": "세제 원액으로",
+      "highlight_word": "원액으로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "applying detergent directly"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "display_text": "먼저 문질러 두면",
+      "tts_text": "먼저 문질러 두면",
+      "highlight_word": "문질러",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "scrubbing collar dirt off"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "display_text": "본세탁은",
+      "tts_text": "본세탁은",
+      "highlight_word": "본세탁은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "putting padding in washer"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "display_text": "10분도 안 걸린다고 함",
+      "tts_text": "10분도 안 걸린다고 함",
+      "highlight_word": "10분도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "short wash cycle display"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "display_text": "탈수 뒤엔",
+      "tts_text": "탈수 뒤엔",
+      "highlight_word": "탈수",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "spin dried padding"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "display_text": "수건 사이에 끼우고",
+      "tts_text": "수건 사이에 끼우고",
+      "highlight_word": "수건 사이에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "padding between towels"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "display_text": "발로 지그시 밟아",
+      "tts_text": "발로 지그시 밟아",
+      "highlight_word": "발로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "stepping on towel gently"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "display_text": "물부터 빼 줌",
+      "tts_text": "물부터 빼 줌",
+      "highlight_word": "물부터",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "lighter padding after removing water"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함",
+      "display_text": "뜨거운 물에",
+      "tts_text": "뜨거운 물에",
+      "highlight_word": "뜨거운 물에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "expert warning"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함",
+      "display_text": "세제 왕창 넣고 담그는 게",
+      "tts_text": "세제 왕창 넣고 담그는 게",
+      "highlight_word": "왕창",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "expert explaining worst method"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함",
+      "display_text": "제일 나쁜 방법이라고 함",
+      "tts_text": "제일 나쁜 방법이라고 함",
+      "highlight_word": "제일 나쁜",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "expert talking"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두셈",
+      "display_text": "패딩 빠는 날 쓰게",
+      "tts_text": "패딩 빠는 날 쓰게",
+      "highlight_word": "빠는 날",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "fluffy padding after drying"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두셈",
+      "display_text": "저장해 두셈",
+      "tts_text": "저장해 두셈",
+      "highlight_word": "저장해",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "fluffy padding final"
+    }
+  ],
+  "clean_tts_text": "패딩 드라이 맡기면 숨 죽는 이유? 세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음. 패딩은 보통 세탁소 드라이에 맡기는데. 하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함. 이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거. 장인은 30도 정도 미지근한 물을 씀. 소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함. 탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌. 뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함. 패딩 빠는 날 쓰게 저장해 두셈."
+}

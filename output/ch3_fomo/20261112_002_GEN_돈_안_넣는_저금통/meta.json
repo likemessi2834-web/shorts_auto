@@ -1,0 +1,273 @@
+{
+  "prod_id": "20261112_002_GEN_돈_안_넣는_저금통",
+  "account_code": "ch3_fomo",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-12T22:07:32.673399",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "돈 안 넣는 저금통",
+      "description": "돈 안 넣는 저금통이 품절된 이유\n#다이소 #별저금통 #치이카와 #별똥별 #품절대란 #쇼츠 #쇼츠",
+      "pinned_comment": "📌 영상 속 물건: 다이소 '별 모양 저금통'\n(제휴 링크가 없어 구매 링크는 넣지 않았어요)\n\n💡 영상에 못 담은 비하인드\n- 유행은 9월 30일 개봉한 '극장판 치이카와: 인어 섬의 비밀'과 맞물려 시작됐대요.\n- 저금통 생김새(노란 별 + 온화한 눈과 입)가 영화 속 별똥별 캐릭터와 닮아서 생긴 놀이예요.\n- 홍대입구역 근처 매장 직원은 \"지금 물류도, 재고도 없다\"고 했대요.\n- 다이소 쪽은 입고되는 족족 나가 일부 매장에서 품절이 났다고 밝혔어요.\n- 재입고 일정은 확인하지 못했어요. 매장마다 다를 수 있어요.\n\n🎬 영상 출처: 리댜 | Lidia·남겨울(별똥별 저금통 만들기), hi young(다이소 하울), 14F 일사에프·아라보아(품절 소식 영상)\n📰 내용 출처: 한국경제 [덕질경제학](2026년 11월 4일), 주간경향(2026년 11월 8일)"
+    },
+    "instagram_reels": "돈 안 넣는 저금통이 품절된 이유\n#다이소 #별저금통 #치이카와 #별똥별 #품절대란 #쇼츠 #릴스",
+    "tiktok": "돈 안 넣는 저금통이 품절된 이유\n#다이소 #별저금통 #치이카와 #별똥별 #품절대란 #쇼츠",
+    "threads": "돈 안 넣는 저금통이 품절된 이유",
+    "naver_clip": "돈 안 넣는 저금통이 품절된 이유\n#다이소 #별저금통 #치이카와 #별똥별 #품절대란 #쇼츠"
+  },
+  "applied_rules": [
+    "RULE-CH3_FOMO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 75.0,
+      "end_sec": 76.47
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 1.0,
+      "end_sec": 2.32
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=CbWF9sd7QDk",
+      "start_sec": 32.0,
+      "end_sec": 33.39
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=QQlI3UEwPdQ",
+      "start_sec": 257.0,
+      "end_sec": 257.98
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=CbWF9sd7QDk",
+      "start_sec": 12.0,
+      "end_sec": 12.98
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=CbWF9sd7QDk",
+      "start_sec": 61.6,
+      "end_sec": 63.52
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=CbWF9sd7QDk",
+      "start_sec": 61.6,
+      "end_sec": 63.52
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=QQlI3UEwPdQ",
+      "start_sec": 272.5,
+      "end_sec": 273.97
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=QQlI3UEwPdQ",
+      "start_sec": 269.0,
+      "end_sec": 270.46
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 3.0,
+      "end_sec": 4.42
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 17.5,
+      "end_sec": 18.64
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 36.0,
+      "end_sec": 37.0
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 45.0,
+      "end_sec": 46.41
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 54.0,
+      "end_sec": 56.03
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 54.0,
+      "end_sec": 56.03
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 182.0,
+      "end_sec": 183.9
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 182.0,
+      "end_sec": 183.9
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 48.5,
+      "end_sec": 50.15
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 55.0,
+      "end_sec": 56.79
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 55.0,
+      "end_sec": 56.79
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 6.0,
+      "end_sec": 7.25
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 27.0,
+      "end_sec": 27.97
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=CbWF9sd7QDk",
+      "start_sec": 36.0,
+      "end_sec": 37.44
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 83.6,
+      "end_sec": 85.97
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 83.6,
+      "end_sec": 85.97
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 8.3,
+      "end_sec": 11.61
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 8.3,
+      "end_sec": 11.61
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hCd4Uvq7DAY",
+      "start_sec": 8.3,
+      "end_sec": 11.61
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 332.0,
+      "end_sec": 333.72
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 332.0,
+      "end_sec": 333.72
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 343.0,
+      "end_sec": 344.85
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wsiD2UlumMo",
+      "start_sec": 343.0,
+      "end_sec": 344.85
+    },
+    {
+      "slot": 32,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 126.5,
+      "end_sec": 129.46
+    },
+    {
+      "slot": 33,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 126.5,
+      "end_sec": 129.46
+    },
+    {
+      "slot": 34,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AqBkOEdRVOE",
+      "start_sec": 126.5,
+      "end_sec": 129.46
+    }
+  ]
+}
