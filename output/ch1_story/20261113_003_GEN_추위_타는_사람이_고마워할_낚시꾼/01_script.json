@@ -1,0 +1,529 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "다운재킷 '스카이라이너' — 에디 바우어(Eddie Bauer), 1940년 미국 디자인 특허 D119,122",
+  "upload_short_title": "추위 타는 사람이 고마워할 낚시꾼",
+  "selected_banner_title": "추위 타는 사람이 고마워해야 할 낚시꾼",
+  "banner_highlight_word": "낚시꾼",
+  "selected_formula": "③ 감정 타겟팅 공식",
+  "selection_reason": "같은 계정 앞 영상 제목이 ④ 이유형(핫팩·딤채), ① 역설(뽁뽁이), ② 비밀 누설(호빵)이라 아직 안 쓴 ③을 골랐다. 대상은 '추위 타는 사람'으로 넓게 불렀다(R-14). 첫 문장(낚시하다 얼어 죽을 뻔한 남자)과 다른 말로 같은 인물을 가리켜 배너와 자막이 겹치지 않는다. 무엇을 만들었는지(패딩)는 제목에서 숨긴다.",
+  "title_candidates": [
+    {
+      "title": "추위 타는 사람이 고마워해야 할 낚시꾼",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "(추천·선택) 추위 타는 사람 누구나를 부르고, 낚시꾼이 왜 고마운지(패딩)는 영상에서 푼다. ch1 앞 영상들에 없던 공식."
+    },
+    {
+      "title": "얼어 죽을 뻔한 남자가 만든 따뜻한 옷",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "역설은 살아 있지만 대본 첫 문장과 거의 같은 말이라 배너와 자막이 겹친다(L-VIS-009) → 버림."
+    },
+    {
+      "title": "패딩이 칸칸이 누벼져 있는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "답(털 쏠림 방지)이 대본 한 문장뿐이라 이야기 전체를 못 담고, ④는 ch1에서 이미 두 번(핫팩·딤채) 씀 → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "text": "낚시하다 / 얼어 죽을 뻔한 / 남자가 있음 / 겨울 강에서 / 물고기를 잔뜩 잡고 / 덥다고 코트를 / 친구한테 맡김 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "text": "근데 물고기 45킬로를 / 메고 절벽을 오르는데 / 땀에 젖은 셔츠가 / 그대로 얼어붙음 / 꼭대기에서 나무에 기대 / 선 채로 잠들어 버림 / 겨우 깨서 총을 세 번 쏴 / 친구 덕에 살았음 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "text": "그때 떠오른 게 / 삼촌이 해 준 / 러시아 군인 얘기였음 / 깃털 채운 코트로 / 만주 겨울을 / 버텼다는 거 / 그래서 거위털을 사다가 / 누빈 재킷을 만들었음 / 털이 한쪽으로 안 쏠리게 / 마름모로 누빈 이 옷이 / 1940년에 미국 첫 / 다운재킷 특허를 받음 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "text": "올겨울엔 이 패딩 입고 / 낚시 한번 / 가 봐야겠음 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
+      "display_text": "낚시하다",
+      "tts_text": "낚시하다",
+      "highlight_word": "낚시하다",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "snowy winter river, lone angler (dark)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
+      "display_text": "얼어 죽을 뻔한",
+      "tts_text": "얼어 죽을 뻔한",
+      "highlight_word": "죽을",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "angler in heavy snowfall"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
+      "display_text": "남자가 있음",
+      "tts_text": "남자가 있음",
+      "highlight_word": "남자가",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "Eddie Bauer archival portrait"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "display_text": "겨울 강에서",
+      "tts_text": "겨울 강에서",
+      "highlight_word": "겨울",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "winter steelhead river wide"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "display_text": "물고기를 잔뜩 잡고",
+      "tts_text": "물고기를 잔뜩 잡고",
+      "highlight_word": "잔뜩",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "old photo, men with a line of caught fish"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "display_text": "덥다고 코트를",
+      "tts_text": "덥다고 코트를",
+      "highlight_word": "코트를",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "angler in waders on river"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "display_text": "친구한테 맡김",
+      "tts_text": "친구한테 맡김",
+      "highlight_word": "맡김",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "two people hiking out with gear"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "display_text": "근데 물고기 45킬로를",
+      "tts_text": "근데 물고기 45킬로를",
+      "highlight_word": "45킬로를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "steelhead fish held up"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "display_text": "메고 절벽을 오르는데",
+      "tts_text": "메고 절벽을 오르는데",
+      "highlight_word": "절벽을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "steep snowy slope climb"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "display_text": "땀에 젖은 셔츠가",
+      "tts_text": "땀에 젖은 셔츠가",
+      "highlight_word": "젖은",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "wet shirt in freezing cold"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "display_text": "그대로 얼어붙음",
+      "tts_text": "그대로 얼어붙음",
+      "highlight_word": "얼어붙음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "shirt frozen stiff"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버림",
+      "display_text": "꼭대기에서 나무에 기대",
+      "tts_text": "꼭대기에서 나무에 기대",
+      "highlight_word": "나무에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "snowy forest trees"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버림",
+      "display_text": "선 채로 잠들어 버림",
+      "tts_text": "선 채로 잠들어 버림",
+      "highlight_word": "잠들어",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "snowy forest, still"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았음",
+      "display_text": "겨우 깨서 총을 세 번 쏴",
+      "tts_text": "겨우 깨서 총을 세 번 쏴",
+      "highlight_word": "세",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "snowy woods"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았음",
+      "display_text": "친구 덕에 살았음",
+      "tts_text": "친구 덕에 살았음",
+      "highlight_word": "살았음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "archival photo of fishing partners"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
+      "display_text": "그때 떠오른 게",
+      "tts_text": "그때 떠오른 게",
+      "highlight_word": "떠오른",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "Eddie Bauer archival photo"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
+      "display_text": "삼촌이 해 준",
+      "tts_text": "삼촌이 해 준",
+      "highlight_word": "삼촌이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "1904 Russo-Japanese war archival film"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
+      "display_text": "러시아 군인 얘기였음",
+      "tts_text": "러시아 군인 얘기였음",
+      "highlight_word": "러시아",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "Russian soldiers archival film"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "깃털 채운 코트로 만주 겨울을 버텼다는 거",
+      "display_text": "깃털 채운 코트로",
+      "tts_text": "깃털 채운 코트로",
+      "highlight_word": "깃털",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "down feathers close-up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "깃털 채운 코트로 만주 겨울을 버텼다는 거",
+      "display_text": "만주 겨울을",
+      "tts_text": "만주 겨울을",
+      "highlight_word": "만주",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "snowy field soldiers marching (archive)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "깃털 채운 코트로 만주 겨울을 버텼다는 거",
+      "display_text": "버텼다는 거",
+      "tts_text": "버텼다는 거",
+      "highlight_word": "버텼다는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "archive soldiers in winter"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "full_sentence_tts": "그래서 거위털을 사다가 누빈 재킷을 만들었음",
+      "display_text": "그래서 거위털을 사다가",
+      "tts_text": "그래서 거위털을 사다가",
+      "highlight_word": "거위털을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "goose down fluff"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "full_sentence_tts": "그래서 거위털을 사다가 누빈 재킷을 만들었음",
+      "display_text": "누빈 재킷을 만들었음",
+      "tts_text": "누빈 재킷을 만들었음",
+      "highlight_word": "누빈",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "sewing quilted jacket"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "display_text": "털이 한쪽으로 안 쏠리게",
+      "tts_text": "털이 한쪽으로 안 쏠리게",
+      "highlight_word": "쏠리게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "filling down into quilted channels"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "display_text": "마름모로 누빈 이 옷이",
+      "tts_text": "마름모로 누빈 이 옷이",
+      "highlight_word": "마름모로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "original Skyliner diamond quilted jacket"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "display_text": "1940년에 미국 첫",
+      "tts_text": "1940년에 미국 첫",
+      "highlight_word": "1940년에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "1940 US patent document"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "display_text": "다운재킷 특허를 받음",
+      "tts_text": "다운재킷 특허를 받음",
+      "highlight_word": "특허를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
+      "visual_query": "patent drawing diamond quilting"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "display_text": "올겨울엔 이 패딩 입고",
+      "tts_text": "올겨울엔 이 패딩 입고",
+      "highlight_word": "패딩",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 착지 장면",
+      "visual_query": "man wearing Skyliner jacket in forest"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "display_text": "낚시 한번",
+      "tts_text": "낚시 한번",
+      "highlight_word": "낚시",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 착지 장면",
+      "visual_query": "fly casting on river"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "display_text": "가 봐야겠음",
+      "tts_text": "가 봐야겠음",
+      "highlight_word": "봐야겠음",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 착지 장면",
+      "visual_query": "walking into the forest in quilted jacket"
+    }
+  ],
+  "clean_tts_text": "낚시하다 얼어 죽을 뻔한 남자가 있음. 겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김. 근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음. 꼭대기에서 나무에 기대 선 채로 잠들어 버림. 겨우 깨서 총을 세 번 쏴 친구 덕에 살았음. 그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음. 깃털 채운 코트로 만주 겨울을 버텼다는 거. 그래서 거위털을 사다가 누빈 재킷을 만들었음. 털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음. 올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 주인공은 미국 시애틀의 아웃도어 사업가 에디 바우어(Eddie Bauer)예요. 회사 블로그는 이 일을 1935년 1월, 2011년 회사 보도자료는 1936년 겨울로 적어서 연도는 자료마다 달라요.\n- 처음 이름은 '블리자드 프루프(눈보라 막는) 재킷'이었고, 동네 재봉사에게 샘플을 맡겨 만들었대요. 나중에 '스카이라이너'로 이름을 바꿨어요(Eddie Bauer 공식 블로그).\n- 특허는 미국 디자인 특허 D119,122(1940)예요(Wikipedia).\n- 2차대전 때는 다운 비행복(B-9 파카)을 약 5만 벌 만들었대요(Wikipedia).\n\n🎬 영상 출처(유튜브): Catch Magazine, Eddie Bauer/First Ascent, nombski, KWWL 7, News 5 Cleveland, zak & blue, wwi4, EBSDocumentary (EBS 다큐), Huckberry",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "덥다고 코트를 친구한테 맡김 / 근데 … 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "matched_trigger_words": [
+        "근데",
+        "얼어붙음"
+      ],
+      "explanation": "덥다고 벗은 코트 → 땀에 젖은 셔츠가 얼어붙는 반전. 죽을 뻔한 경험이 따뜻한 옷의 시작이 된다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "matched_trigger_words": [
+        "1940년",
+        "특허",
+        "마름모로"
+      ],
+      "explanation": "원리(마름모 누빔으로 털이 고르게) + 특허 연도(1940, D119,122). 사건 세부는 회사 블로그·보도자료 원문, 특허는 보도자료·Wikipedia. 사건 연도는 출처마다 달라(1935/1936) 대본에 넣지 않음."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "올겨울엔 이 패딩 입고",
+      "matched_trigger_words": [
+        "올겨울엔",
+        "패딩"
+      ],
+      "explanation": "패딩은 누구나 옷장에 있는 물건이다. 따라 할 행동은 없다(비화형)."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "덥다고 코트를 친구한테 맡김 / 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "matched_trigger_words": [
+        "덥다고",
+        "땀에"
+      ],
+      "explanation": "겨울에 움직이다 더워서 겉옷을 벗고, 땀이 식으며 추워지는 경험을 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "matched_trigger_words": [
+        "패딩",
+        "봐야겠음"
+      ],
+      "explanation": "마무리 ⑥ 1인칭 다짐 + 훅 회수(낚시). 영상 속 패딩(스카이라이너)을 가리킨다. 옛 뼈대('나도 이거부터 ~해야겠다', '댓글도 있음')는 안 씀. 바로 앞 영상(⑦ 질문)과 다른 유형."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "패딩 탄생",
+      "다운재킷 역사",
+      "에디바우어 스카이라이너",
+      "패딩 만드는 과정",
+      "거위털 패딩"
+    ],
+    "en": [
+      "Eddie Bauer Skyliner history",
+      "first down jacket patent 1940",
+      "down jacket how it's made"
+    ],
+    "zh": [
+      "羽绒服 历史",
+      "羽绒服 发明",
+      "羽绒服 生产 过程"
+    ]
+  },
+  "hashtags": [
+    "패딩",
+    "다운재킷",
+    "발명비하인드",
+    "탄생비화"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "같은 소재 유튜브 영상(qZ4e2PxEvcQ '패딩은 왜 낚시하다 얼어 죽을 뻔한 남자가', Den Magazine Bzvo2lcxu-g)이 있다. 우리는 '덥다고 벗은 코트 → 젖은 셔츠가 얼어붙음 → 선 채로 잠듦'의 반전과 삼촌의 러시아 군인 얘기, 마름모 누빔 특허를 30초로 풀고, 1인칭 다짐(올겨울 이 패딩 입고 낚시)으로 훅을 회수한다. 사건 연도·가격은 쓰지 않는다. 같은 주제 경쟁 채널의 화면은 쓰지 않는다(L-VIS-026). 형식 근거: 선물가게 yf_OrRKPkLI(만든 사람의 고생 → 발명).",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 겨울 낚시 중 저체온증으로 죽을 뻔함",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20) ; https://en.wikipedia.org/wiki/Eddie_Bauer_(outdoorsman) (Wikipedia 'Eddie Bauer (outdoorsman)')",
+      "quote": "starting to feel the effects of hypothermia (EB 블로그) / on a winter fishing trip to the Olympic Peninsula, Eddie Bauer nearly died from hypothermia (보도자료) / suffering nearly fatal hypothermia on a winter fishing trip in 1935 (Wikipedia)"
+    },
+    {
+      "claim": "#2 겨울 강(스틸헤드 낚시)에서 물고기를 잔뜩(100파운드 = 약 45kg) 잡음",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20)",
+      "quote": "In January 1935, Eddie invited his friend, Alaskan fur trapper Red Carlson, to join him on Washington's Olympic Peninsula / they'd caught a hundred pounds of steelhead (EB 블로그) / Eddie was in charge of carrying the 100 pounds of fish. (보도자료)"
+    },
+    {
+      "claim": "#3 오르다 더워질까 봐 두꺼운 코트를 벗어 친구(레드)에게 들려 먼저 보냄",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06)",
+      "quote": "they quickly shed the dense jackets to avoid overheating as they climbed. / Eddie sent Red ahead with the bulky coats and the rest of the gear"
+    },
+    {
+      "claim": "#4 물고기 자루를 메고 절벽을 오르는데 땀·물고기에 젖은 셔츠가 얼어붙음",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20)",
+      "quote": "he shouldered the 100-pound bag of steelhead and started up the cliff in just his base layers. / His fish- and sweat-soaked shirt began to crust with ice before he had even reached the top of the climb. (EB 블로그) / his wool shirt a sheet of ice (보도자료)"
+    },
+    {
+      "claim": "#5 꼭대기에서 나무에 기대 선 채로 잠듦",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06)",
+      "quote": "Eddie struggled to the top, leaned against a tree, and quickly fell asleep standing up."
+    },
+    {
+      "claim": "#6 총을 세 번 쏴 친구(레드)에게 구조됨",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20)",
+      "quote": "fired off three shots from his pistol to signal to Red for help (EB 블로그) / After firing three distress shots into the air, Eddie was rescued by Red, who got him home safely. (보도자료)"
+    },
+    {
+      "claim": "#7 러일전쟁 때 러시아군으로 만주에 있던 삼촌이 들려준, 깃털 채운 코트로 겨울을 버틴 군인 얘기",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06)",
+      "quote": "Eddie's uncle had served in the Russian army during the Russo-Japanese War in Manchuria / Eddie remembered his stories of soldiers huddled in down feather-stuffed coats to protect them from the bitter winter."
+    },
+    {
+      "claim": "#8 거위털을 사서 누빈(퀼팅) 재킷을 만듦",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20)",
+      "quote": "Eddie quickly designed a pattern for a quilted jacket, bought several pounds of goose down, (EB 블로그) / He chose goose down for its warmth and breathability (보도자료)"
+    },
+    {
+      "claim": "#9 털이 고르게 있도록 한 마름모 누빔 방식으로 특허, 1940년 미국 첫 다운재킷 특허(스카이라이너)",
+      "source": "https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20) ; https://en.wikipedia.org/wiki/Eddie_Bauer_(outdoorsman) (Wikipedia 'Eddie Bauer (outdoorsman)')",
+      "quote": "ultimately patented his diamond quilting system to keep the feathers evenly distributed / the first down jacket patented in America in 1940 -became known as the \"Skyliner\" (보도자료) / the first down jacket patented in America (U.S. Patent D119,122; 1940) (Wikipedia)"
+    },
+    {
+      "claim": "#10(고정댓글) 처음 이름은 '블리자드 프루프 재킷', 동네 재봉사가 샘플 제작, 나중에 스카이라이너로 이름 바꿈",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06)",
+      "quote": "what Eddie called the \"Blizzard Proof Jacket.\" / asked a local seamstress to build a sample based on his pattern. / He changed the name to the Skyliner"
+    },
+    {
+      "claim": "#11(고정댓글) 2차대전 때 다운 비행복(B-9 파카) 약 5만 벌",
+      "source": "https://en.wikipedia.org/wiki/Eddie_Bauer_(outdoorsman) (Wikipedia 'Eddie Bauer (outdoorsman)')",
+      "quote": "Bauer designed the down-insulated B-9 Parka and A-8 Flight Pants. / During the course of the war, Bauer manufactured approximately 50,000 of these suits."
+    },
+    {
+      "claim": "#12(고정댓글) 사건 연도 출처 차이: 블로그 1935년 1월, 보도자료 1936년",
+      "source": "https://www.eddiebauer.com/blogs/blog/hypothermia-the-origin-of-the-skyliner-down-jacket (Eddie Bauer 공식 블로그 'Hypothermia: The Origin of the Skyliner Down Jacket', 2024-08-06) ; https://prnewswire.com/news-releases/eddie-bauer-invented-the-first-down-jacket-patented-in-america-and-reinvents-down-outerwear-this-year-132245208.html (Eddie Bauer 보도자료, PR Newswire 2011-10-20)",
+      "quote": "In January 1935, Eddie invited his friend (EB 블로그) / when in 1936, on a winter fishing trip to the Olympic Peninsula (보도자료)"
+    }
+  ]
+}
