@@ -1,0 +1,245 @@
+{
+  "prod_id": "20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기",
+  "account_code": "ch2_pro",
+  "ref_video_id": "W0qBPDuwnKI",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-13T02:19:23.358700",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "미쓰라가 6개월 찾은 신발 건조기",
+      "description": "에픽하이 미쓰라가 신발 건조기 산 진짜 이유\n#신발건조기 #에픽하이 #미쓰라 #살림템 #운동화건조 #쇼츠",
+      "pinned_comment": "📌 영상 속 신발 건조기 (에픽하이 미쓰라 진 소개)\n· 위에서 바람을 쏘는 게 아니라 신발 안에 관을 꽂아 속까지 말리는 방식\n· 바람은 약한 편 → 켜 두고 자는 용도라고 함\n· 공연 끝나 물 찬 신발, 장마철 아이들 신발 때문에 찾았고, 복싱 글러브도 매일 말린다고 함\n· 브랜드·모델명은 영상에서 밝히지 않음\n\n🎬 영상에 못 담은 비하인드\n· \"향기롭게도 해 줘?\"라는 질문에 \"향은 아직 안 돼\"\n· 다른 멤버는 겨울 어그 부츠를 올려 두고 씻고 자면 아침에 뽀송할 거라고 상상\n\nℹ️ 광고 여부: 원본 영상에는 냉동치킨 광고 1건이 들어 있음. 멤버들은 영상 초반에 \"올라와 있는 물건 중에 PPL 받은 건 하나도 없다\"고 말했고, 신발 건조기는 그 광고와 관계없는 물건으로 소개됨. 이 쇼츠는 협찬·제휴 없음.\n\n📹 클립 출처: EPIK HIGH 「와이프한테 칭찬받은 내돈내산 살림템 공개」"
+    },
+    "instagram_reels": "에픽하이 미쓰라가 신발 건조기 산 진짜 이유\n#신발건조기 #에픽하이 #미쓰라 #살림템 #운동화건조 #릴스",
+    "tiktok": "에픽하이 미쓰라가 신발 건조기 산 진짜 이유\n#신발건조기 #에픽하이 #미쓰라 #살림템 #운동화건조",
+    "threads": "에픽하이 미쓰라가 신발 건조기 산 진짜 이유",
+    "naver_clip": "에픽하이 미쓰라가 신발 건조기 산 진짜 이유\n#신발건조기 #에픽하이 #미쓰라 #살림템 #운동화건조"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 483.47,
+      "end_sec": 484.82
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 483.47,
+      "end_sec": 484.82
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 486.07,
+      "end_sec": 486.75
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 606.03,
+      "end_sec": 608.17
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 606.03,
+      "end_sec": 608.17
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 487.21,
+      "end_sec": 488.66
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 489.35,
+      "end_sec": 490.66
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 493.45,
+      "end_sec": 494.89
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 493.45,
+      "end_sec": 494.89
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 494.95,
+      "end_sec": 495.93
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 496.02,
+      "end_sec": 496.86
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 505.26,
+      "end_sec": 506.23
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 507.63,
+      "end_sec": 509.38
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 507.63,
+      "end_sec": 509.38
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 509.95,
+      "end_sec": 510.68
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 515.74,
+      "end_sec": 518.51
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 515.74,
+      "end_sec": 518.51
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 515.74,
+      "end_sec": 518.51
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 526.42,
+      "end_sec": 526.96
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 530.25,
+      "end_sec": 531.44
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 531.6,
+      "end_sec": 532.34
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 534.59,
+      "end_sec": 536.53
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 534.59,
+      "end_sec": 536.53
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 543.27,
+      "end_sec": 545.35
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 543.27,
+      "end_sec": 545.35
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 550.68,
+      "end_sec": 551.86
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 552.65,
+      "end_sec": 553.69
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 556.45,
+      "end_sec": 557.93
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 593.62,
+      "end_sec": 596.47
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 593.62,
+      "end_sec": 596.47
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ptY-k37UXK4",
+      "start_sec": 593.62,
+      "end_sec": 596.47
+    }
+  ]
+}
