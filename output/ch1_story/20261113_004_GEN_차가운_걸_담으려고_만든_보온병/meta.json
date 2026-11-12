@@ -1,0 +1,224 @@
+{
+  "prod_id": "20261113_004_GEN_차가운_걸_담으려고_만든_보온병",
+  "account_code": "ch1_story",
+  "ref_video_id": "MUPk8KnmOz4",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-13T07:50:09.933810",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "차가운 걸 담으려고 만든 보온병",
+      "description": "차가운 걸 담으려고 만든 보온병\n#보온병 #발명비하인드 #탄생비화 #과학 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 주인공은 스코틀랜드 출신 과학자 제임스 듀어(James Dewar)예요. 런던 왕립연구소(Royal Institution)에서 이 병을 1892년 크리스마스에 처음 선보였대요.\n- 듀어가 만든 원조 병은 지금도 왕립연구소 지하 패러데이 박물관에 전시돼 있어요(왕립연구소 공식 페이지).\n- 듀어 이름을 따서 이 병을 지금도 '듀어병(Dewar flask)'이라고도 불러요(Wikipedia).\n- 1904년에 상표를 등록한 사람은 독일의 라인홀트 부르거(Reinhold Burger)예요(Wikipedia).\n- 미국 판결은 1962년 1심, 1963년 항소심이에요(King-Seeley Thermos v. Aladdin). 듀어 소송의 연도와 자세한 내용은 자료에 나오지 않아 영상에 넣지 않았어요.\n\n🎬 영상 출처(유튜브): DW News, Discover London, British Pathé, ProcessX, Ball State University Libraries, Life Where I'm From"
+    },
+    "instagram_reels": "차가운 걸 담으려고 만든 보온병\n#보온병 #발명비하인드 #탄생비화 #과학 #릴스",
+    "tiktok": "차가운 걸 담으려고 만든 보온병\n#보온병 #발명비하인드 #탄생비화 #과학",
+    "threads": "차가운 걸 담으려고 만든 보온병",
+    "naver_clip": "차가운 걸 담으려고 만든 보온병\n#보온병 #발명비하인드 #탄생비화 #과학"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 22.4,
+      "end_sec": 23.41
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 58.75,
+      "end_sec": 59.75
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 18.6,
+      "end_sec": 19.79
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 110.75,
+      "end_sec": 111.66
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=pRny25n8c0U",
+      "start_sec": 35.3,
+      "end_sec": 36.77
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 118.8,
+      "end_sec": 120.42
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 72.1,
+      "end_sec": 73.16
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=5a8rIoN6kJA",
+      "start_sec": 336.6,
+      "end_sec": 337.38
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=5a8rIoN6kJA",
+      "start_sec": 343.0,
+      "end_sec": 344.34
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 60.0,
+      "end_sec": 61.18
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 115.4,
+      "end_sec": 116.43
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 38.0,
+      "end_sec": 38.79
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 53.2,
+      "end_sec": 54.42
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 65.0,
+      "end_sec": 65.79
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 75.6,
+      "end_sec": 76.97
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 104.0,
+      "end_sec": 105.27
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 118.65,
+      "end_sec": 119.39
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 142.6,
+      "end_sec": 144.01
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=eXPY08ei40Y",
+      "start_sec": 13.6,
+      "end_sec": 14.65
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=WPU67niqnrU",
+      "start_sec": 117.2,
+      "end_sec": 118.52
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 107.0,
+      "end_sec": 108.0
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wbuwzLaDa8U",
+      "start_sec": 159.7,
+      "end_sec": 160.85
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=eXPY08ei40Y",
+      "start_sec": 6.4,
+      "end_sec": 7.91
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mQZJDY2afCk",
+      "start_sec": 103.0,
+      "end_sec": 104.37
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=eXPY08ei40Y",
+      "start_sec": 45.0,
+      "end_sec": 46.36
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wbuwzLaDa8U",
+      "start_sec": 162.1,
+      "end_sec": 163.05
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 181.1,
+      "end_sec": 182.05
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=tV0QYsOnroU",
+      "start_sec": 182.75,
+      "end_sec": 183.85
+    }
+  ]
+}
