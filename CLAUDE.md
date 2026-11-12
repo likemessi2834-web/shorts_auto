@@ -54,6 +54,7 @@
    - 공유 코드(`renderer.py`·`qa_check.py`·`pipeline.py`)를 고치면 **승인된 모든 정본 영상의 qa_check를 다시 통과**시킨다.
    - 잠금: 동시에 쓸 가능성이 있는 공유 파일을 고칠 때는 `temp/locks/<파일이름>.lock`(작업 ID·시각 한 줄)을 만들고 끝나면 지운다. 잠금 파일이 있으면 기다리거나 오케스트레이터에 보고한다.
 3. **대장·커밋은 오케스트레이터만**: `docs/tasks.md`·`decisions.md`·`agenda.md`·`feedback.md`·`lessons/`는 오케스트레이터만 쓴다(에이전트는 보고서에 줄 초안). git 커밋·푸시도 오케스트레이터만 하며, 커밋 전 `git diff`로 다른 작업이 남긴 변경을 확인하고, 푸시 전 `git pull --ff-only`.
+   - **예외 — 클라우드 예약 작업**: 예약 작업은 자기 소유 파일만 커밋한다. 푸시 전 `git pull --rebase`로 맞추고, 충돌하면 `claude/<작업>-<날짜>` 브랜치에 올리고 보고한다. 소유 파일: 수집 예약 = `data/shorts_db.sqlite`·`data/channel_rules.json`·`data/discover_keywords.json`, 학습 예약 = 새 학습 카드 `learning/samples/<영상ID>.md`·`learning/samples/_measure/<영상ID>.json`·제안 파일 `learning/inbox/<날짜>.md`. 학습 예약은 `learning/patterns/`·`criteria.md`·`changelog.md` 같은 공유 학습 파일을 직접 고치지 않고 inbox에 제안만 쓴다(오케스트레이터가 반영). 학습 예약은 DB를 읽기만 하며 수집 예약(09:07 KST) 뒤에 돈다.
 4. **DB 단일 쓰기**: 레퍼런스 DB의 정기 수집은 클라우드 예약(매일 09:07 KST)이 맡는다. 로컬에서 DB를 쓰기 전에는 `git pull`, 09:00~09:30에는 로컬 수집을 하지 않는다. DB 쓰기는 트랜잭션 + 덮어쓰기형 삽입(같은 키면 갱신)으로 한다.
 5. **멱등성**: 모든 스크립트는 같은 입력으로 다시 돌려도 같은 결과·중복 없음이어야 한다. 정본은 덮어쓰고(DEC-027), 같은 날 재실행은 그날 행을 갱신한다. 파일은 임시 이름으로 다 쓴 뒤 한 번에 바꿔치기(원자적 쓰기)해서 반쯤 쓴 파일이 남지 않게 한다.
 6. **작업 폴더 분리**: 병렬 에이전트마다 전용 temp·스크래치 하위 폴더를 쓴다(L-ORC-006).
