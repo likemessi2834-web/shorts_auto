@@ -1,0 +1,418 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 28.67,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만(검은 가루 씻는 사람?)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "칼 갈다 나온 검은 가루",
+      "highlight_word": "검은",
+      "start_sec": 0.0,
+      "end_sec": 1.18,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만(검은 가루 씻는 사람?)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "씻어 내는 사람?",
+      "highlight_word": "씻어",
+      "start_sec": 1.18,
+      "end_sec": 2.1,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 2,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 24년 동안 요리한",
+      "highlight_word": "근데",
+      "start_sec": 2.1,
+      "end_sec": 3.62,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 3,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "display_text": "신동민 셰프는",
+      "highlight_word": "신동민",
+      "start_sec": 3.62,
+      "end_sec": 4.53,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그거 씻으면 안 된다고 함",
+      "highlight_word": "안",
+      "start_sec": 4.53,
+      "end_sec": 6.05,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그 가루가 칼이랑",
+      "highlight_word": "가루",
+      "start_sec": 6.05,
+      "end_sec": 7.04,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "display_text": "같이 마찰되면서",
+      "highlight_word": "마찰",
+      "start_sec": 7.04,
+      "end_sec": 8.03,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "display_text": "날을 갈아 주기 때문임",
+      "highlight_word": "날을",
+      "start_sec": 8.03,
+      "end_sec": 9.29,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "display_text": "셰프는 아예",
+      "highlight_word": "아예",
+      "start_sec": 9.29,
+      "end_sec": 9.96,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "display_text": "칼이 아니라",
+      "highlight_word": "칼이",
+      "start_sec": 9.96,
+      "end_sec": 10.63,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "display_text": "돌을 간다고 생각한다고 함",
+      "highlight_word": "돌을",
+      "start_sec": 10.63,
+      "end_sec": 12.1,
+      "duration_sec": 1.47
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "display_text": "보통은 가운데만",
+      "highlight_word": "가운데만",
+      "start_sec": 12.1,
+      "end_sec": 13.04,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "display_text": "세게 갈아서",
+      "highlight_word": "세게",
+      "start_sec": 13.04,
+      "end_sec": 13.71,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "display_text": "돌이 휘고",
+      "highlight_word": "휘고",
+      "start_sec": 13.71,
+      "end_sec": 14.25,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "display_text": "칼도 같이 꺾인다는 거",
+      "highlight_word": "꺾인다는",
+      "start_sec": 14.25,
+      "end_sec": 15.47,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그래서 중간중간",
+      "highlight_word": "중간중간",
+      "start_sec": 15.47,
+      "end_sec": 16.52,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "display_text": "숫돌을 평평한 데 대 보고",
+      "highlight_word": "평평한",
+      "start_sec": 16.52,
+      "end_sec": 18.02,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "display_text": "뜬 데가 없는지 봄",
+      "highlight_word": "뜬",
+      "start_sec": 18.02,
+      "end_sec": 19.06,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "display_text": "다 갈고 나서",
+      "highlight_word": "다",
+      "start_sec": 19.06,
+      "end_sec": 19.79,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "display_text": "돌이 평평하게 남아야",
+      "highlight_word": "평평하게",
+      "start_sec": 19.79,
+      "end_sec": 21.11,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "display_text": "잘 간 거라고 함",
+      "highlight_word": "잘",
+      "start_sec": 21.11,
+      "end_sec": 22.0,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "display_text": "각도가 헷갈리면",
+      "highlight_word": "각도",
+      "start_sec": 22.0,
+      "end_sec": 22.97,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "display_text": "100원짜리 동전을",
+      "highlight_word": "100원짜리",
+      "start_sec": 22.97,
+      "end_sec": 24.21,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "display_text": "칼 밑에 끼워 맞춤",
+      "highlight_word": "끼워",
+      "start_sec": 24.21,
+      "end_sec": 25.18,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그 검은 가루는",
+      "highlight_word": "검은",
+      "start_sec": 25.18,
+      "end_sec": 26.05,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "씻을 때가 아니라",
+      "highlight_word": "때가",
+      "start_sec": 26.05,
+      "end_sec": 27.07,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "숫돌이 일하는 중이란 뜻임",
+      "highlight_word": "일하는",
+      "start_sec": 27.07,
+      "end_sec": 28.67,
+      "duration_sec": 1.6
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.18,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.06,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 24년 동안 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 2.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 24년 동안 ')"
+    },
+    {
+      "time_sec": 3.62,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신동민 셰프는')"
+    },
+    {
+      "time_sec": 4.53,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그거 씻으면 안 된')"
+    },
+    {
+      "time_sec": 6.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그 가루가 칼이랑')"
+    },
+    {
+      "time_sec": 7.04,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('같이 마찰되면서')"
+    },
+    {
+      "time_sec": 8.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('날을 갈아 주기 때')"
+    },
+    {
+      "time_sec": 9.29,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('셰프는 아예')"
+    },
+    {
+      "time_sec": 9.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('칼이 아니라')"
+    },
+    {
+      "time_sec": 10.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('돌을 간다고 생각한')"
+    },
+    {
+      "time_sec": 12.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('보통은 가운데만')"
+    },
+    {
+      "time_sec": 13.04,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세게 갈아서')"
+    },
+    {
+      "time_sec": 13.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('돌이 휘고')"
+    },
+    {
+      "time_sec": 14.25,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('칼도 같이 꺾인다는')"
+    },
+    {
+      "time_sec": 15.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 중간중간')"
+    },
+    {
+      "time_sec": 16.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('숫돌을 평평한 데 ')"
+    },
+    {
+      "time_sec": 18.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뜬 데가 없는지 봄')"
+    },
+    {
+      "time_sec": 19.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다 갈고 나서')"
+    },
+    {
+      "time_sec": 19.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('돌이 평평하게 남아')"
+    },
+    {
+      "time_sec": 21.11,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('잘 간 거라고 함')"
+    },
+    {
+      "time_sec": 22.0,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('각도가 헷갈리면')"
+    },
+    {
+      "time_sec": 22.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('100원짜리 동전을')"
+    },
+    {
+      "time_sec": 24.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('칼 밑에 끼워 맞춤')"
+    },
+    {
+      "time_sec": 25.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그 검은 가루는')"
+    },
+    {
+      "time_sec": 26.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('씻을 때가 아니라')"
+    },
+    {
+      "time_sec": 27.07,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('숫돌이 일하는 중이')"
+    }
+  ]
+}
