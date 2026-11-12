@@ -1,0 +1,508 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 29.92,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "호텔 반장님은",
+      "highlight_word": "반장님은",
+      "start_sec": 0.0,
+      "end_sec": 0.93,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이불 커버에",
+      "highlight_word": "이불 커버",
+      "start_sec": 0.93,
+      "end_sec": 1.71,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "힘을 안 씀",
+      "highlight_word": "안 씀",
+      "start_sec": 1.71,
+      "end_sec": 2.33,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "숙박업 침구 교육에서도",
+      "highlight_word": "침구 교육",
+      "start_sec": 2.33,
+      "end_sec": 3.64,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "힘 말고 요령이",
+      "highlight_word": "요령이",
+      "start_sec": 3.64,
+      "end_sec": 4.43,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "핵심이라고 함",
+      "highlight_word": "핵심",
+      "start_sec": 4.43,
+      "end_sec": 5.21,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "보통은 커버 속에",
+      "highlight_word": "커버 속에",
+      "start_sec": 5.21,
+      "end_sec": 6.17,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "팔을 넣고",
+      "highlight_word": "팔을",
+      "start_sec": 6.17,
+      "end_sec": 6.72,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "이불이랑 씨름하는데",
+      "highlight_word": "씨름",
+      "start_sec": 6.72,
+      "end_sec": 7.94,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 침구 교육에선",
+      "highlight_word": "근데",
+      "start_sec": 7.94,
+      "end_sec": 9.03,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "뒤집힌 커버를",
+      "highlight_word": "뒤집힌",
+      "start_sec": 9.03,
+      "end_sec": 9.85,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그대로 펴서",
+      "highlight_word": "그대로",
+      "start_sec": 9.85,
+      "end_sec": 10.53,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "거꾸로 씌움",
+      "highlight_word": "거꾸로",
+      "start_sec": 10.53,
+      "end_sec": 11.21,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "커버랑 이불 모서리를",
+      "highlight_word": "모서리",
+      "start_sec": 11.21,
+      "end_sec": 12.48,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "같이 쥐고",
+      "highlight_word": "같이 쥐고",
+      "start_sec": 12.48,
+      "end_sec": 13.05,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "이불은 앞으로 던지면서",
+      "highlight_word": "던지면서",
+      "start_sec": 13.05,
+      "end_sec": 14.47,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "팔은 몸 쪽으로 당김",
+      "highlight_word": "몸 쪽으로",
+      "start_sec": 14.47,
+      "end_sec": 15.6,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그다음 삼각형으로",
+      "highlight_word": "삼각형",
+      "start_sec": 15.6,
+      "end_sec": 16.67,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "털어 내리면",
+      "highlight_word": "털어",
+      "start_sec": 16.67,
+      "end_sec": 17.34,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바람을 타고",
+      "highlight_word": "바람",
+      "start_sec": 17.34,
+      "end_sec": 18.01,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "끝까지 들어감",
+      "highlight_word": "끝까지",
+      "start_sec": 18.01,
+      "end_sec": 18.82,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "근데 다들",
+      "highlight_word": "다들",
+      "start_sec": 18.82,
+      "end_sec": 19.35,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "마지막에 망치는 게 있음",
+      "highlight_word": "망치는",
+      "start_sec": 19.35,
+      "end_sec": 20.68,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "구김 편다고",
+      "highlight_word": "구김",
+      "start_sec": 20.68,
+      "end_sec": 21.38,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "속 이불을 당기면",
+      "highlight_word": "속 이불",
+      "start_sec": 21.38,
+      "end_sec": 22.36,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "반대쪽이 울어서",
+      "highlight_word": "울어서",
+      "start_sec": 22.36,
+      "end_sec": 23.34,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "겉 커버만",
+      "highlight_word": "겉 커버만",
+      "start_sec": 23.34,
+      "end_sec": 23.9,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "살짝 당겨야 한다고 함",
+      "highlight_word": "살짝",
+      "start_sec": 23.9,
+      "end_sec": 25.14,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "실제 반장님 시연 보면",
+      "highlight_word": "반장님",
+      "start_sec": 25.14,
+      "end_sec": 26.45,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "힘 하나 안 들이고",
+      "highlight_word": "힘 하나",
+      "start_sec": 26.45,
+      "end_sec": 27.47,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "툭툭 털어서 끝냄",
+      "highlight_word": "툭툭",
+      "start_sec": 27.47,
+      "end_sec": 28.5,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "이건 거의",
+      "highlight_word": "거의",
+      "start_sec": 28.5,
+      "end_sec": 29.13,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "마술 수준임",
+      "highlight_word": "마술",
+      "start_sec": 29.13,
+      "end_sec": 29.92,
+      "duration_sec": 0.79
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.93,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('힘을 안 씀')"
+    },
+    {
+      "time_sec": 2.33,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('숙박업 침구 교육에')"
+    },
+    {
+      "time_sec": 3.64,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('힘 말고 요령이')"
+    },
+    {
+      "time_sec": 4.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('핵심이라고 함')"
+    },
+    {
+      "time_sec": 5.17,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('보통은 커버 속에') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('보통은 커버 속에')"
+    },
+    {
+      "time_sec": 6.17,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('팔을 넣고')"
+    },
+    {
+      "time_sec": 6.72,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이불이랑 씨름하는데')"
+    },
+    {
+      "time_sec": 7.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 침구 교육에선')"
+    },
+    {
+      "time_sec": 9.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뒤집힌 커버를')"
+    },
+    {
+      "time_sec": 9.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그대로 펴서')"
+    },
+    {
+      "time_sec": 10.53,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('거꾸로 씌움')"
+    },
+    {
+      "time_sec": 11.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('커버랑 이불 모서리')"
+    },
+    {
+      "time_sec": 12.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('같이 쥐고')"
+    },
+    {
+      "time_sec": 13.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이불은 앞으로 던지')"
+    },
+    {
+      "time_sec": 14.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('팔은 몸 쪽으로 당')"
+    },
+    {
+      "time_sec": 15.6,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그다음 삼각형으로')"
+    },
+    {
+      "time_sec": 16.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('털어 내리면')"
+    },
+    {
+      "time_sec": 17.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바람을 타고')"
+    },
+    {
+      "time_sec": 18.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('끝까지 들어감')"
+    },
+    {
+      "time_sec": 18.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 다들')"
+    },
+    {
+      "time_sec": 19.35,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마지막에 망치는 게')"
+    },
+    {
+      "time_sec": 20.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('구김 편다고')"
+    },
+    {
+      "time_sec": 21.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('속 이불을 당기면')"
+    },
+    {
+      "time_sec": 22.36,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('반대쪽이 울어서')"
+    },
+    {
+      "time_sec": 23.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겉 커버만')"
+    },
+    {
+      "time_sec": 23.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('살짝 당겨야 한다고')"
+    },
+    {
+      "time_sec": 25.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('실제 반장님 시연 ')"
+    },
+    {
+      "time_sec": 26.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('힘 하나 안 들이고')"
+    },
+    {
+      "time_sec": 27.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('툭툭 털어서 끝냄')"
+    },
+    {
+      "time_sec": 28.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이건 거의')"
+    },
+    {
+      "time_sec": 29.13,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마술 수준임')"
+    }
+  ]
+}
