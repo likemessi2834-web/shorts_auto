@@ -1,7 +1,7 @@
 ﻿# 01_script.json 스키마 (실제로 읽히는 필드만)
 
 기존 필드명을 유지한다. 검증은 `src/pipeline.py:41` `load_and_validate_script`. 목록에 없는 추가 필드(예: 청크별 `visual_query`)는 지우지 않고 통과시킨다.
-샘플: `output/ch1_story/20261027_001_SHOP_평생_쓸_수_있는_귀마개/01_script.json`
+샘플: `output/ch1_story/20261111_002_SHOP_소리를_막지_않는_귀마개/01_script.json`
 
 ## 최상위 필드
 
