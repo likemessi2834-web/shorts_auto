@@ -1,0 +1,518 @@
+{
+ "account_code": "ch3_fomo",
+ "category_type": "GENERAL",
+ "has_affiliate": false,
+ "product_name": "롯데웰푸드 꼬깔콘 쌈장삼겹살맛 (2026년 7월 말 출시, 시즌 한정 '야장시리즈')",
+ "upload_short_title": "삼겹살 옆에 놓인 과자",
+ "selected_banner_title": "삼겹살 매대 옆에\n과자를 둔 이유",
+ "banner_highlight_word": "과자를 둔 이유",
+ "selected_formula": "④ 이유형 공식",
+ "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1(④ 이유형) + 시안 A. '정육 코너 삼겹살 옆에 과자'라는 장면 자체가 궁금증이고(사실 #4), 답(쌈장삼겹살맛, 석 달 치가 한 달 만에)이 영상 안에 있다. 바로 앞 ch3 영상(이솝)은 ③ 공식, 그 앞 땅콩 ②, 스타벅스 ①이라 ④가 가장 덜 겹친다.",
+ "title_candidates": [
+  {
+   "title": "삼겹살 매대 옆에\n과자를 둔 이유",
+   "formula": "④ 이유형 공식",
+   "rationale": "(추천) 일부 대형마트가 과자를 정육 코너 삼겹살 옆에 둔 사실(#4). 답은 영상 안(#2·#3·#6). 브랜드명 없음."
+  },
+  {
+   "title": "과자에 쌈장 넣었더니\n석 달 치가 한 달 만에",
+   "formula": "① 상식 파괴/역설 공식",
+   "rationale": "쌈장 과자(#1)와 석 달 치 물량 한 달 소진(#2·#3). 결과를 제목에서 다 말해 버려 영상 끝까지 볼 이유가 약하고, 세 영상 전(스타벅스)과 같은 공식."
+  },
+  {
+   "title": "삼겹살 먹는 날\n같이 집게 되는 과자",
+   "formula": "③ 감정 / 타겟 직격 공식",
+   "rationale": "삼겹살 장 보는 사람을 부름(#4·#8). 바로 앞 영상(이솝)과 같은 ③ 공식이라 제외."
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "text": "삼겹살 매대 옆에 / 과자를 둔 이유 / 올여름 일부 대형마트는 / 이 과자를 스낵 코너 외에 / 정육 코너에도 놨음 /"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "text": "과자에 쌈장이라니 / 이상해 보이지만 / 꼬깔콘 쌈장삼겹살맛은 / 한 달여 만에 / 납품 기준으로 / 21만 봉이 나감 / 석 달 치로 준비한 물량이 / 한 달 만에 바닥난 거임 /"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "text": "마트 스낵 코너는 / 하루 10봉만 팔려도 / 인기 상품인데 / 이건 주요 점포에서 / 하루 50봉 넘게 팔림 / 2030의 야장 문화에 / 삼겹살 안주를 / 과자로 옮긴 게 / 통했다는 분석임 / SNS엔 / 쌈장에 찍어 먹거나 / 고기랑 쌈 싸 먹는 / 후기도 올라옴 /"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수 (88~100%)",
+   "text": "결국 삼겹살 사러 갔다가 / 옆에서 같이 집어 오는 / 과자였던 거임 /"
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "삼겹살 매대 옆에 과자를 둔 이유",
+   "display_text": "삼겹살 매대 옆에",
+   "tts_text": "삼겹살 매대 옆에",
+   "highlight_word": "삼겹살",
+   "visual_stage_tag": "hook_impact",
+   "visual_stage_label": "⚡ 1단계: 삼겹살 옆 과자",
+   "visual_query": "pork belly packs in supermarket meat counter"
+  },
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "삼겹살 매대 옆에 과자를 둔 이유",
+   "display_text": "과자를 둔 이유",
+   "tts_text": "과자를 둔 이유",
+   "highlight_word": "과자",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 삼겹살 옆 과자",
+   "visual_query": "snack bag held up close"
+  },
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "올여름 일부 대형마트는 이 과자를 스낵 코너 외에 정육 코너에도 놨음",
+   "display_text": "올여름 일부 대형마트는",
+   "tts_text": "올여름 일부 대형마트는",
+   "highlight_word": "대형마트",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 삼겹살 옆 과자",
+   "visual_query": "supermarket meat section shoppers"
+  },
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "올여름 일부 대형마트는 이 과자를 스낵 코너 외에 정육 코너에도 놨음",
+   "display_text": "이 과자를 스낵 코너 외에",
+   "tts_text": "이 과자를 스낵 코너 외에",
+   "highlight_word": "스낵 코너",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 삼겹살 옆 과자",
+   "visual_query": "kkokkalcorn ssamjang samgyeopsal bag"
+  },
+  {
+   "stage": "1단계: 후킹 - 이유 질문 / 삼겹살 매대 옆 과자 (0~17%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "올여름 일부 대형마트는 이 과자를 스낵 코너 외에 정육 코너에도 놨음",
+   "display_text": "정육 코너에도 놨음",
+   "tts_text": "정육 코너에도 놨음",
+   "highlight_word": "정육 코너",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 삼겹살 옆 과자",
+   "visual_query": "meat counter pork belly"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "과자에 쌈장이라니 이상해 보이지만",
+   "display_text": "과자에 쌈장이라니",
+   "tts_text": "과자에 쌈장이라니",
+   "highlight_word": "쌈장",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "ssamjang flavor bag text"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "과자에 쌈장이라니 이상해 보이지만",
+   "display_text": "이상해 보이지만",
+   "tts_text": "이상해 보이지만",
+   "highlight_word": "이상해",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "reviewer tasting puzzled"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 이십일만 봉이 나감",
+   "display_text": "꼬깔콘 쌈장삼겹살맛은",
+   "tts_text": "꼬깔콘 쌈장삼겹살맛은",
+   "highlight_word": "꼬깔콘",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "kkokkalcorn bag front"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 이십일만 봉이 나감",
+   "display_text": "한 달여 만에",
+   "tts_text": "한 달여 만에",
+   "highlight_word": "한 달여",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "bag opened chips"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 이십일만 봉이 나감",
+   "display_text": "납품 기준으로",
+   "tts_text": "납품 기준으로",
+   "highlight_word": "납품",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "bag opened chips close"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 이십일만 봉이 나감",
+   "display_text": "21만 봉이 나감",
+   "tts_text": "이십일만 봉이 나감",
+   "highlight_word": "21만 봉",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "many bags on shelf"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_2",
+   "full_sentence_tts": "석 달 치로 준비한 물량이 한 달 만에 바닥난 거임",
+   "display_text": "석 달 치로 준비한 물량이",
+   "tts_text": "석 달 치로 준비한 물량이",
+   "highlight_word": "석 달 치",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "shelves of kkokkalcorn"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 쌈장 과자인데 석 달 치가 한 달 만에 (17~42%)",
+   "sentence_group_id": "2단계_2",
+   "full_sentence_tts": "석 달 치로 준비한 물량이 한 달 만에 바닥난 거임",
+   "display_text": "한 달 만에 바닥난 거임",
+   "tts_text": "한 달 만에 바닥난 거임",
+   "highlight_word": "바닥",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 석 달 치가 한 달 만에",
+   "visual_query": "almost empty bag"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "마트 스낵 코너는 하루 열 봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 오십 봉 넘게 팔림",
+   "display_text": "마트 스낵 코너는",
+   "tts_text": "마트 스낵 코너는",
+   "highlight_word": "스낵 코너",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "snack aisle"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "마트 스낵 코너는 하루 열 봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 오십 봉 넘게 팔림",
+   "display_text": "하루 10봉만 팔려도",
+   "tts_text": "하루 열 봉만 팔려도",
+   "highlight_word": "10봉",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "snack shelf"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "마트 스낵 코너는 하루 열 봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 오십 봉 넘게 팔림",
+   "display_text": "인기 상품인데",
+   "tts_text": "인기 상품인데",
+   "highlight_word": "인기 상품",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "popular snack shelf"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "마트 스낵 코너는 하루 열 봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 오십 봉 넘게 팔림",
+   "display_text": "이건 주요 점포에서",
+   "tts_text": "이건 주요 점포에서",
+   "highlight_word": "주요 점포",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "store shoppers"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "마트 스낵 코너는 하루 열 봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 오십 봉 넘게 팔림",
+   "display_text": "하루 50봉 넘게 팔림",
+   "tts_text": "하루 오십 봉 넘게 팔림",
+   "highlight_word": "50봉",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "kkokkalcorn bags"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이공삼공의 야장 문화에 삼겹살 안주를 과자로 옮긴 게 통했다는 분석임",
+   "display_text": "2030의 야장 문화에",
+   "tts_text": "이공삼공의 야장 문화에",
+   "highlight_word": "야장",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "outdoor night drinking street tables"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이공삼공의 야장 문화에 삼겹살 안주를 과자로 옮긴 게 통했다는 분석임",
+   "display_text": "삼겹살 안주를",
+   "tts_text": "삼겹살 안주를",
+   "highlight_word": "삼겹살",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "grilled pork belly"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이공삼공의 야장 문화에 삼겹살 안주를 과자로 옮긴 게 통했다는 분석임",
+   "display_text": "과자로 옮긴 게",
+   "tts_text": "과자로 옮긴 게",
+   "highlight_word": "과자로",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "cone snack as bar food"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이공삼공의 야장 문화에 삼겹살 안주를 과자로 옮긴 게 통했다는 분석임",
+   "display_text": "통했다는 분석임",
+   "tts_text": "통했다는 분석임",
+   "highlight_word": "통했다",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "people enjoying snack"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "에스엔에스엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴",
+   "display_text": "SNS엔",
+   "tts_text": "에스엔에스엔",
+   "highlight_word": "SNS",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "snack close up"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "에스엔에스엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴",
+   "display_text": "쌈장에 찍어 먹거나",
+   "tts_text": "쌈장에 찍어 먹거나",
+   "highlight_word": "찍어",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "ssamjang dip"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "에스엔에스엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴",
+   "display_text": "고기랑 쌈 싸 먹는",
+   "tts_text": "고기랑 쌈 싸 먹는",
+   "highlight_word": "쌈",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "pork wrapped in lettuce on package"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 하루 50봉·야장 문화·SNS 먹는 법 (42~88%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "에스엔에스엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴",
+   "display_text": "후기도 올라옴",
+   "tts_text": "후기도 올라옴",
+   "highlight_word": "후기",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 하루 50봉·야장",
+   "visual_query": "reviewer eating"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수 (88~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임",
+   "display_text": "결국 삼겹살 사러 갔다가",
+   "tts_text": "결국 삼겹살 사러 갔다가",
+   "highlight_word": "삼겹살",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 같이 집는 과자",
+   "visual_query": "shopper picking meat"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수 (88~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임",
+   "display_text": "옆에서 같이 집어 오는",
+   "tts_text": "옆에서 같이 집어 오는",
+   "highlight_word": "같이",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 같이 집는 과자",
+   "visual_query": "hand grabbing bag"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수 (88~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임",
+   "display_text": "과자였던 거임",
+   "tts_text": "과자였던 거임",
+   "highlight_word": "과자",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 같이 집는 과자",
+   "visual_query": "kkokkalcorn bag final"
+  }
+ ],
+ "clean_tts_text": "삼겹살 매대 옆에 과자를 둔 이유. 올여름 일부 대형마트는 이 과자를 스낵 코너 외에 정육 코너에도 놨음. 과자에 쌈장이라니 이상해 보이지만. 꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 21만 봉이 나감. 석 달 치로 준비한 물량이 한 달 만에 바닥난 거임. 마트 스낵 코너는 하루 10봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 50봉 넘게 팔림. 2030의 야장 문화에 삼겹살 안주를 과자로 옮긴 게 통했다는 분석임. SNS엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴. 결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임.",
+ "opening_strip_text": "",
+ "pinned_comment_tmi": "📌 영상 속 과자: 롯데웰푸드 '꼬깔콘 쌈장삼겹살맛'(올해 7월 말 나온 시즌 한정 '야장시리즈')\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 야장시리즈는 쌈장삼겹살맛·마성옥수수맛·워킹타코맛·버터구이오징어맛 4종이에요. 쌈장삼겹살맛 말고 3종은 편의점마다 따로 팔았어요.\n- 4종 합쳐서 출시 보름 만에 80만 봉이 넘게 팔렸다고 해요(8월 12일 발표).\n- '21만 봉'은 가게에 넘긴 물량(납품) 기준이에요.\n- 회사는 9월 초에 생산 라인을 최대한 돌리고 있다고 했어요. 지금도 파는지, 다시 나오는지는 확인하지 못했어요.\n- 꼬깔콘은 1983년에 처음 나왔어요. 올여름엔 샤로수길에 '낭만포차'라는 야장 팝업도 열었어요.\n\n🎬 영상 출처: MBN News, 서울경제TV, 맛깔스튜디오 by롯데웰푸드, 김알파카, 킹현준, Galchae 갈채, 나무심는사람, Babab (YouTube)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise (반전)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "과자에 쌈장이라니 이상해 보이지만 꼬깔콘 쌈장삼겹살맛은 한 달여 만에 납품 기준으로 21만 봉이 나감",
+   "matched_trigger_words": [
+    "이상해 보이지만",
+    "21만 봉",
+    "바닥난"
+   ],
+   "explanation": "쌈장 맛 과자는 이상하다는 예상을 석 달 치 물량 한 달 소진(#2·#3)으로 뒤집음. 정육 코너 진열(#4)도 상식 밖."
+  },
+  "T_Trust": {
+   "label": "Trust (신뢰)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "마트 스낵 코너는 하루 10봉만 팔려도 인기 상품인데 이건 주요 점포에서 하루 50봉 넘게 팔림",
+   "matched_trigger_words": [
+    "10봉",
+    "50봉",
+    "분석"
+   ],
+   "explanation": "숫자는 모두 기사 원문(#2·#3·#5), '납품 기준'까지 정확히. 이유는 기사 분석(#6)으로 전언."
+  },
+  "O_Ownership": {
+   "label": "Ownership (내 것)",
+   "passed": true,
+   "status_badge": "🟡 약하게 통과",
+   "quoted_evidence": "SNS엔 쌈장에 찍어 먹거나 고기랑 쌈 싸 먹는 후기도 올라옴",
+   "matched_trigger_words": [
+    "찍어 먹거나",
+    "쌈 싸"
+   ],
+   "explanation": "마트 정육 코너·삼겹살은 누구나 아는 장면이고 먹는 법도 따라 하기 쉬움. 다만 한정판이라 지금 살 수 있는지는 확인 안 됨."
+  },
+  "R_Relatability": {
+   "label": "Relatability (공감)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임",
+   "matched_trigger_words": [
+    "삼겹살 사러",
+    "같이 집어"
+   ],
+   "explanation": "삼겹살 장 보다가 옆 물건을 같이 집는 경험."
+  },
+  "Y_Yearning": {
+   "label": "Yearning (여운)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "결국 삼겹살 사러 갔다가 옆에서 같이 집어 오는 과자였던 거임",
+   "matched_trigger_words": [
+    "과자였던 거임"
+   ],
+   "explanation": "② 펀치라인으로 첫 문장(삼겹살 옆에 과자를 둔 이유)에 답하며 닫음 + 고정댓글에 시리즈 4종·현재 판매 확인 안 됨 안내."
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "꼬깔콘 쌈장삼겹살맛",
+   "꼬깔콘 야장시리즈",
+   "쌈장삼겹살 과자",
+   "삼겹살 매대 과자"
+  ],
+  "en": [
+   "Kokalcorn ssamjang samgyeopsal flavor",
+   "Korean cone snack pork belly ssamjang",
+   "Kkokkalcorn yajang series review"
+  ],
+  "zh": [
+   "韩国 玉米锥 包饭酱五花肉味",
+   "韩国 零食 五花肉味 测评"
+  ]
+ },
+ "hashtags": [
+  "꼬깔콘",
+  "쌈장삼겹살맛",
+  "야장",
+  "품절대란",
+  "쇼츠"
+ ],
+ "bgm_mood": "playful",
+ "angle_diff_note": "형식 근거는 득템 VzeivsqdjyQ(식품회사 이슈, 7.5배)·냠냠 CPRi1vGo4wU(신상 과자). 같은 과자를 다룬 롱폼들은 맛 리뷰·비교(포스틱 vs 꼬깔콘)가 중심이다. 이번 대본은 '정육 코너 삼겹살 옆에 놓인 과자'라는 진열 장면으로 열고, 쌈장 과자라는 의외성 → 석 달 치 물량이 한 달여 만에(납품 기준 21만 봉) → 인기 기준 하루 10봉 대비 50봉 → 야장 문화+삼겹살 안주 분석 → SNS 먹는 법 → '삼겹살 사러 갔다가 같이 집는 과자'로 첫 문장에 답했다. 가격, 맛 평가(리뷰어 호불호), 지금 판매 여부(확인 안 됨)는 쓰지 않았다.",
+ "all_checklist_passed": true,
+ "failed_reasons": [],
+ "fact_sources": [
+  {
+   "claim": "#1 7월 말 출시한 한정판 '꼬깔콘 쌈장삼겹살맛'",
+   "source": "https://biz.sbs.co.kr/amp/article/20000332118",
+   "quote": "지난 7월 말 출시한 한정판 신제품 '꼬깔콘 쌈장삼겹살맛'(SBS Biz 2026-09-01) / 아시아경제 2026-09-05 같은 표현"
+  },
+  {
+   "claim": "#2 출시 한 달여 만에 납품 기준 21만 봉, 초도 물량 모두 소진",
+   "source": "https://biz.sbs.co.kr/amp/article/20000332118",
+   "quote": "출시 한 달여 만에 납품 기준 21만 봉 판매를 기록하며 초도 물량을 모두 소진했다고 1일 밝혔습니다"
+  },
+  {
+   "claim": "#3 당초 약 3개월 동안 팔 것으로 예상하고 마련한 물량",
+   "source": "https://view.asiae.co.kr/article/2026090316031916061",
+   "quote": "당초 약 3개월에 걸쳐 판매할 것으로 예상하고 마련한 물량이었다 / 부제 '한 달 만에 21만 봉 완판…3개월 물량 동나'"
+  },
+  {
+   "claim": "#4 일부 대형마트는 스낵 코너만이 아니라 삼겹살 매대 인근에 함께 진열",
+   "source": "https://view.asiae.co.kr/article/2026090316031916061",
+   "quote": "일부 대형마트는 꼬깔콘을 일반적인 스낵 코너에만 진열하지 않고 삼겹살 매대 인근에 함께 배치했다 / SBS Biz: 대형마트 정육 코너의 삼겹살 매대 옆에 과자가 등장했습니다"
+  },
+  {
+   "claim": "#5 대형마트 스낵 코너는 하루 10봉 이상이면 인기 상품, 이 제품은 주요 점포당 하루 50봉 이상",
+   "source": "https://view.asiae.co.kr/article/2026090316031916061",
+   "quote": "통상 대형마트 스낵 코너에서 하루 10봉 이상 판매되면 '인기 상품'으로 분류되는데, 이 제품은 주요 점포당 일일 50봉 이상 팔리고 있다"
+  },
+  {
+   "claim": "#6 2030 사이에 번진 야장 문화와 익숙한 안주(삼겹살)를 과자에 접목한 기획이 주효했다는 분석",
+   "source": "https://biz.sbs.co.kr/amp/article/20000332118",
+   "quote": "2030세대를 중심으로 확산된 야장 문화와 익숙한 안주 메뉴를 과자에 접목한 기획이 주효했다는 분석입니다 / 아시아경제: 야장 문화와 삼겹살이라는 익숙한 안주를 과자에 접목했다"
+  },
+  {
+   "claim": "#7 SNS에 쌈장에 찍어 먹거나 고기와 함께 쌈 싸 먹는 후기",
+   "source": "https://www.mt.co.kr/living/2026/09/01/2026090108483750971",
+   "quote": "SNS에서 쌈장에 찍어먹거나 고기와 함께 쌈싸먹는 등 … 후기 (머니투데이 2026-09-01, 제목 '고기와 쌈 싸먹고 쌈장에 찍어먹고 …꼬깔콘 쌈장삼겹살맛 한 달 만에 완판')"
+  },
+  {
+   "claim": "#8 '삼겹살 사러 갔다가 이것도 집었다'(SBS Biz 기사 제목 — 마무리 펀치라인의 근거)",
+   "source": "https://supple.kr/news/cmtie5q3d00k6ahb1mbp1jyq2",
+   "quote": "SBS Biz 2026-09-01 기사 제목 '삼겹살 사러 갔다가 '이것'도 집었다…21만 봉 '불티'' / 삼겹살 매대 인근 진열이 판매를 끌어올린 요인으로 꼽힙니다"
+  },
+  {
+   "claim": "#9 (고정댓글) 야장시리즈 4종: 쌈장삼겹살맛·마성옥수수맛·워킹타코맛·버터구이오징어맛, 시즌 한정, 보름 만에 누적 80만 봉, 쌈장삼겹살맛 외 3종은 편의점별 판매",
+   "source": "https://www.starnewskorea.com/business-life/2026/08/12/2026081209523612983",
+   "quote": "시즌 한정 신제품 '꼬깔콘 야장시리즈' 4종이 출시 보름 만에 누적 판매량 80만 봉을 돌파 (2026-08-12)"
+  },
+  {
+   "claim": "#10 (고정댓글) 맛: 구운 삼겹살 풍미에 달콤하고 짭조름한 쌈장 맛",
+   "source": "https://biz.sbs.co.kr/amp/article/20000332118",
+   "quote": "구운 삼겹살의 풍미에 달콤하고 짭조름한 쌈장 맛을 더하고"
+  },
+  {
+   "claim": "#11 (고정댓글) 생산라인 최대 가동",
+   "source": "https://www.mt.co.kr/living/2026/09/01/2026090108483750971",
+   "quote": "생산라인을 최대한 가동하며 소비자들의 뜨거운 반응에 대응하고 있다(롯데웰푸드 관계자)"
+  },
+  {
+   "claim": "#12 (고정댓글) 꼬깔콘 1983년 첫선, 올여름 샤로수길 '낭만포차' 야장 팝업",
+   "source": "https://www.youtube.com/watch?v=PjYCPCUESpA",
+   "quote": "1983년 첫선을 보인 꼬깔콘은 올여름 복고풍 야장 콘셉트의 팝업으로 … 서울 샤로수길 '낭만포차'(서울경제TV 2026-08-14 설명란)"
+  }
+ ]
+}
