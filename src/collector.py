@@ -1,4 +1,4 @@
-"""
+﻿"""
 레퍼런스 수집기 (T-055). YouTube Data API v3 + SQLite(data/shorts_db.sqlite).
 
 한 줄 실행(클라우드 예약용):  python src/collector.py --run-all
@@ -33,6 +33,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 SAMPLES_DIR = ROOT_DIR / "learning" / "samples"
 KEYWORDS_PATH = ROOT_DIR / "data" / "discover_keywords.json"
+RULES_PATH = ROOT_DIR / "data" / "channel_rules.json"   # 채널 제외 목록 + 조회수 상한 필터 채널 (T-055b)
 LOG_DIR = ROOT_DIR / "data" / "logs"
 
 # ---- 상한·기준 (AG-20, T-055) ----
@@ -43,6 +44,7 @@ STORE_MIN_VIEWS = 500_000       # 이 이상이면 저장
 STORE_OUTLIER_VIEWS, STORE_OUTLIER_RATIO = 100_000, 2.0   # 또는 10만+ 이면서 채널 평균의 2배+
 JOIN_MIN_MAX_VIEWS_30D = 500_000  # 편입: 최근 30일 안에 50만+ 영상 1개 이상
 JOIN_MIN_AVG_VIEWS = 50_000       # 또는 평균 조회수 5만+ (같은 종류 영상 3개 이상 기준)
+HIGH_VIEWS_ONLY_MIN = 1_000_000   # high_views_only 채널은 이 조회수 이상만 저장 (T-055b)
 MAX_NEW_WEEKDAY, MAX_NEW_MONDAY = 3, 5   # 한 번에 편입하는 새 채널 상한
 MAX_EVAL_CANDIDATES = 80        # 검색에서 나온 새 채널 중 평가할 최대 수
 WEEKDAY_KEYWORDS = 6            # 월요일 아닌 날 쓰는 키워드 수(날짜로 순환)
@@ -211,6 +213,16 @@ def learned_ids() -> set:
     return {p.stem for p in SAMPLES_DIR.glob("*.md")} if SAMPLES_DIR.exists() else set()
 
 
+# ---------------------------------------------------------------- 채널 규칙 (T-055b)
+def load_rules() -> Dict[str, Dict]:
+    """data/channel_rules.json: {"excluded": {채널ID: 사유}, "high_views_only": {채널ID: 사유}}. 없으면 빈 규칙."""
+    try:
+        d = json.loads(RULES_PATH.read_text(encoding="utf-8-sig"))
+    except Exception:
+        d = {}
+    return {"excluded": dict(d.get("excluded") or {}), "high_views_only": dict(d.get("high_views_only") or {})}
+
+
 # ---------------------------------------------------------------- 채널 수집
 def fetch_recent_videos(uploads_playlist_id: str, api_key: str, max_pages: int) -> List[Dict]:
     """업로드 목록 최근순 max_pages*50개의 상세(조회수·길이·설명). 비용: 페이지당 playlistItems 1 + videos 1유닛."""
@@ -267,6 +279,11 @@ def scan_channel_via_api(channel_id: str, api_key: str, is_seed: bool = True, ma
         say(f"[SKIP] 채널을 찾을 수 없음: {channel_id}")
         return 0
     ch = ch_data["items"][0]
+    rules = load_rules()
+    if channel_id in rules["excluded"]:
+        say(f"[SKIP] 제외 목록 채널: {ch['snippet']['title']} ({channel_id}) - {rules['excluded'][channel_id]}")
+        return 0
+    hv_only = channel_id in rules["high_views_only"]
     title = ch["snippet"]["title"]
     handle = ch["snippet"].get("customUrl", "")
     country = ch["snippet"].get("country", "")
@@ -309,7 +326,8 @@ def scan_channel_via_api(channel_id: str, api_key: str, is_seed: bool = True, ma
                 conn.execute("UPDATE reference_shorts SET view_count=?, like_count=?, comment_count=?, outlier_ratio=?, video_kind=? WHERE video_id=?",
                              (v["view_count"], v["like_count"], v["comment_count"], ratio, v["kind"], vid))
             saved += 1
-        elif v["view_count"] >= STORE_MIN_VIEWS or (v["view_count"] >= STORE_OUTLIER_VIEWS and ratio >= STORE_OUTLIER_RATIO):
+        elif (v["view_count"] >= HIGH_VIEWS_ONLY_MIN if hv_only else
+              v["view_count"] >= STORE_MIN_VIEWS or (v["view_count"] >= STORE_OUTLIER_VIEWS and ratio >= STORE_OUTLIER_RATIO)):
             pinned = ""
             cat, _ = classify_c05(v["description"], "")
             if cat == "GENERAL" and v["comment_count"] > 0:
@@ -358,6 +376,9 @@ def add_channel(ref: str, api_key: str, seed: bool = False) -> Optional[str]:
     if not cid:
         say(f"[ADD] 채널을 찾지 못함: {ref}")
         return None
+    if cid in load_rules()["excluded"]:
+        say(f"[ADD] 제외 목록 채널이라 편입하지 않음: {cid} - {load_rules()['excluded'][cid]}")
+        return None
     conn = get_connection()
     exists = conn.execute("SELECT title FROM channels WHERE channel_id=?", (cid,)).fetchone()
     conn.close()
@@ -392,6 +413,7 @@ def find_candidates(api_key: str, keywords: List[str]) -> List[Dict]:
     conn = get_connection()
     existing = {r["channel_id"] for r in conn.execute("SELECT channel_id FROM channels")}
     conn.close()
+    existing |= set(load_rules()["excluded"])   # 제외 채널은 후보에서 뺀다
     after = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%SZ")
     found: Dict[str, Dict] = {}
     for kw in keywords:

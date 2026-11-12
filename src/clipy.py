@@ -1,4 +1,4 @@
-"""
+﻿"""
 로컬 CLIPY — 레퍼런스 영상·채널 탐색 화면 (T-052). 읽기 전용, 배포 안 함.
 실행: $env:PYTHONPATH='src'; python -m streamlit run src/clipy.py --server.port 8502
 DB(data/shorts_db.sqlite)는 읽기 전용으로만 연다. 새로 수집하는 기능은 없다(수집: python src/collector.py --run-all).
@@ -10,7 +10,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from collector import classify_c05  # 쇼핑 판정(C-05) 정본은 collector.py 하나
+from collector import classify_c05, load_rules  # 쇼핑 판정(C-05)·채널 규칙 정본은 collector.py 하나
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "shorts_db.sqlite"
@@ -110,9 +110,15 @@ channels, videos, daily_rows, ch_daily_rows, snap_at = load_data()
 v_gain = daily_gain(daily_rows)
 c_gain = daily_gain(ch_daily_rows)
 snap_days = len({r[1] for r in daily_rows})
-ch_by_id = {c["channel_id"]: c for c in channels}
 learned = {p.stem for p in SAMPLES.glob("*.md")} if SAMPLES.exists() else set()
+_rules = load_rules()
+no_ratio = set(_rules["high_views_only"])  # 구독자 대비 조회수가 왜곡된 채널: 배수 제외(T-055b)
+channels = [c for c in channels if c["channel_id"] not in _rules["excluded"]]   # 제외 목록 채널은 보이지 않게
+videos = [v for v in videos if v["channel_id"] not in _rules["excluded"]]
+ch_by_id = {c["channel_id"]: c for c in channels}
 for v in videos:
+    if v["channel_id"] in no_ratio:
+        v["outlier_ratio"] = None
     v["dt"] = parse_dt(v["published_at"])
     c = ch_by_id.get(v["channel_id"], {})
     v["ch_title"] = c.get("title", "?")
@@ -172,6 +178,8 @@ with tab_v:
         if not (lo <= (v["view_count"] or 0) < hi):
             return False
         r = v["outlier_ratio"] or 0
+        if (mut_min > 0 or mut_max < 9999.0) and v["outlier_ratio"] is None:   # 배수 제외 채널은 배수 필터에서 빠짐
+            return False
         if not (mut_min <= r <= mut_max):
             return False
         if vkind.startswith("쇼츠") and v["video_kind"] != "SHORT":
@@ -205,11 +213,12 @@ with tab_v:
                 st.image(f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg", use_container_width=True)
                 r = v["outlier_ratio"] or 0
                 cls = "fire" if r >= 10 else ("hot" if r >= 3 else "")
+                ratio_txt = "배수 제외(소채널)" if v["outlier_ratio"] is None else f"🔥 {r:.1f}x"
                 kind_txt = "쇼핑" if v["cls"] == "SHOP" else "일반"
                 why = v["why"].replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;")
                 lbadge = ' <span class="badge learn">학습 카드</span>' if vid in learned else ""
                 st.markdown(
-                    f'<span class="badge {cls}">🔥 {r:.1f}x</span> <span class="badge" title="판정 근거(C-05) {why}">{kind_txt}</span> <span style="font-size:11px;color:#64748B">{why[:26]}</span>{lbadge}'
+                    f'<span class="badge {cls}">{ratio_txt}</span> <span class="badge" title="판정 근거(C-05) {why}">{kind_txt}</span> <span style="font-size:11px;color:#64748B">{why[:26]}</span>{lbadge}'
                     f'<div class="vtitle">{(v["title"] or "").replace("<", "&lt;")}</div>'
                     f'<div class="meta">{v["ch_title"]} (구독자 {fmt_n(v["subs"])})<br>'
                     f'👁 {fmt_n(v["view_count"])} · 👍 {fmt_n(v["like_count"])} · {"쇼츠" if v["video_kind"] == "SHORT" else "롱폼"} {int(v["duration_sec"] or 0)}초<br>'
@@ -248,7 +257,7 @@ with tab_c:
             "수집된 영상 수": len(vs),
             "최근 90일 영상 수": len(recent),
             "최근 90일 평균 조회수": int(sum(v["view_count"] for v in recent) / len(recent)) if recent else None,
-            "최고 배수": max([v["outlier_ratio"] or 0 for v in vs], default=None),
+            "최고 배수": max([v["outlier_ratio"] or 0 for v in vs if v["outlier_ratio"] is not None], default=None),
             "마지막 수집": (c["last_scanned_at"] or "")[:10] or "없음",
             "구독자 하루 증가": fmt_gain(c_gain.get(c["channel_id"], (None, 0))[0]),
             "영상 조회수 하루 증가 합": fmt_gain(sum(g for g in (v["gain"] for v in vs) if g is not None) if any(v["gain"] is not None for v in vs) else None),
