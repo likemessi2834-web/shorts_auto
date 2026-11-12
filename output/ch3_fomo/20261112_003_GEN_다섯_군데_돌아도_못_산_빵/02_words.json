@@ -1,0 +1,478 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 31.32,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 헛걸음 품절 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "다섯 군데를 돌고도",
+      "highlight_word": "다섯 군데",
+      "start_sec": 0.0,
+      "end_sec": 1.17,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 헛걸음 품절 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "빈손이었다는 빵",
+      "highlight_word": "빈손",
+      "start_sec": 1.17,
+      "end_sec": 2.19,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 헛걸음 품절 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "파리바게뜨",
+      "highlight_word": "",
+      "start_sec": 2.19,
+      "end_sec": 2.88,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 헛걸음 품절 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "초코쫀득츄러스임",
+      "highlight_word": "초코쫀득츄러스",
+      "start_sec": 2.88,
+      "end_sec": 3.98,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 알고 보면",
+      "highlight_word": "근데",
+      "start_sec": 3.98,
+      "end_sec": 4.85,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "원래 팔던 츄러스에",
+      "highlight_word": "원래",
+      "start_sec": 4.85,
+      "end_sec": 6.01,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "초코만 더한 거임",
+      "highlight_word": "초코만",
+      "start_sec": 6.01,
+      "end_sec": 7.02,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "초코 반죽을 튀겨서",
+      "highlight_word": "초코 반죽",
+      "start_sec": 7.02,
+      "end_sec": 8.28,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "겉은 바삭하고",
+      "highlight_word": "바삭",
+      "start_sec": 8.28,
+      "end_sec": 9.22,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "속은 쫄깃함",
+      "highlight_word": "쫄깃",
+      "start_sec": 9.22,
+      "end_sec": 10.01,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "생크림이나 아이스크림을",
+      "highlight_word": "생크림",
+      "start_sec": 10.01,
+      "end_sec": 11.42,
+      "duration_sec": 1.41
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "곁들이는 조합이",
+      "highlight_word": "조합",
+      "start_sec": 11.42,
+      "end_sec": 12.31,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "SNS에 퍼지면서",
+      "highlight_word": "SNS",
+      "start_sec": 12.31,
+      "end_sec": 13.59,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 알고 보면 원래 츄러스 + 초코 / SNS 조합으로 품절 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "일부 매장은 품절됨",
+      "highlight_word": "품절됨",
+      "start_sec": 13.59,
+      "end_sec": 14.61,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "하루 평균 10만 개씩",
+      "highlight_word": "10만 개",
+      "start_sec": 14.61,
+      "end_sec": 15.79,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "팔리면서",
+      "highlight_word": "",
+      "start_sec": 15.79,
+      "end_sec": 16.38,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "누적 600만 개를",
+      "highlight_word": "600만 개",
+      "start_sec": 16.38,
+      "end_sec": 17.42,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "넘었다고 함",
+      "highlight_word": "",
+      "start_sec": 17.42,
+      "end_sec": 18.16,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "본사가 수량을 막지 않고",
+      "highlight_word": "본사",
+      "start_sec": 18.16,
+      "end_sec": 19.55,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "매장이 직접 주문해서",
+      "highlight_word": "직접 주문",
+      "start_sec": 19.55,
+      "end_sec": 20.8,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "품절 시간도",
+      "highlight_word": "품절 시간",
+      "start_sec": 20.8,
+      "end_sec": 21.49,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "매장마다 다르다고 함",
+      "highlight_word": "매장마다",
+      "start_sec": 21.49,
+      "end_sec": 22.74,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "심지어 길이를",
+      "highlight_word": "심지어",
+      "start_sec": 22.74,
+      "end_sec": 23.63,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "더 늘린 버전은",
+      "highlight_word": "늘린",
+      "start_sec": 23.63,
+      "end_sec": 24.52,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "닷새 만에",
+      "highlight_word": "닷새",
+      "start_sec": 24.52,
+      "end_sec": 25.12,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 숫자·매장별 품절 이유 + 재꺾기(롱 버전) (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "10만 개가 팔림",
+      "highlight_word": "10만 개",
+      "start_sec": 25.12,
+      "end_sec": 26.02,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 질문(열린·공감) (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "길쭉한 모양이",
+      "highlight_word": "길쭉한",
+      "start_sec": 26.02,
+      "end_sec": 26.83,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 질문(열린·공감) (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "빼빼로를 닮아서",
+      "highlight_word": "빼빼로",
+      "start_sec": 26.83,
+      "end_sec": 27.78,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 질문(열린·공감) (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "선물로도 주목받았다고 함",
+      "highlight_word": "선물",
+      "start_sec": 27.78,
+      "end_sec": 29.28,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 질문(열린·공감) (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "이번 빼빼로데이에",
+      "highlight_word": "빼빼로데이",
+      "start_sec": 29.28,
+      "end_sec": 30.24,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 질문(열린·공감) (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "이거 받은 사람 있음?",
+      "highlight_word": "이거",
+      "start_sec": 30.24,
+      "end_sec": 31.32,
+      "duration_sec": 1.08
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.17,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('파리바게뜨')"
+    },
+    {
+      "time_sec": 2.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('초코쫀득츄러스임')"
+    },
+    {
+      "time_sec": 3.94,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 알고 보면') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 3.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 알고 보면')"
+    },
+    {
+      "time_sec": 4.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('원래 팔던 츄러스에')"
+    },
+    {
+      "time_sec": 6.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('초코만 더한 거임')"
+    },
+    {
+      "time_sec": 7.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('초코 반죽을 튀겨서')"
+    },
+    {
+      "time_sec": 8.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겉은 바삭하고')"
+    },
+    {
+      "time_sec": 9.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('속은 쫄깃함')"
+    },
+    {
+      "time_sec": 10.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('생크림이나 아이스크')"
+    },
+    {
+      "time_sec": 11.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('곁들이는 조합이')"
+    },
+    {
+      "time_sec": 12.31,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('SNS에 퍼지면서')"
+    },
+    {
+      "time_sec": 13.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('일부 매장은 품절됨')"
+    },
+    {
+      "time_sec": 14.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하루 평균 10만 ')"
+    },
+    {
+      "time_sec": 15.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('팔리면서')"
+    },
+    {
+      "time_sec": 16.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('누적 600만 개를')"
+    },
+    {
+      "time_sec": 17.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('넘었다고 함')"
+    },
+    {
+      "time_sec": 18.16,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('본사가 수량을 막지')"
+    },
+    {
+      "time_sec": 19.55,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('매장이 직접 주문해')"
+    },
+    {
+      "time_sec": 20.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('품절 시간도')"
+    },
+    {
+      "time_sec": 21.49,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('매장마다 다르다고 ')"
+    },
+    {
+      "time_sec": 22.74,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('심지어 길이를')"
+    },
+    {
+      "time_sec": 23.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('더 늘린 버전은')"
+    },
+    {
+      "time_sec": 24.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('닷새 만에')"
+    },
+    {
+      "time_sec": 25.12,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('10만 개가 팔림')"
+    },
+    {
+      "time_sec": 26.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('길쭉한 모양이')"
+    },
+    {
+      "time_sec": 26.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('빼빼로를 닮아서')"
+    },
+    {
+      "time_sec": 27.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('선물로도 주목받았다')"
+    },
+    {
+      "time_sec": 29.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이번 빼빼로데이에')"
+    },
+    {
+      "time_sec": 30.24,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이거 받은 사람 있')"
+    }
+  ]
+}
