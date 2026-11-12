@@ -1,0 +1,499 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "김치냉장고 '딤채' — 만도기계(현 위니아) 1995",
+  "upload_short_title": "에어컨 공장이 김치 담근 이유",
+  "selected_banner_title": "에어컨 공장이 김치를 담근 이유",
+  "banner_highlight_word": "김치를",
+  "selected_formula": "④ 이유형 공식",
+  "selection_reason": "바로 앞 ch1 영상(뽁뽁이)의 배너·업로드 제목이 모두 ① 역설이라 다른 공식을 골랐다. '에어컨 공장'과 '김치'의 어긋난 조합을 이유 질문으로 묶고, 이름(딤채)은 마지막까지 숨긴다.",
+  "title_candidates": [
+    {
+      "title": "에어컨 공장이 김치를 담근 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "(추천·선택) 에어컨+김치 조합을 이유로 묻고 답(여름 뒤 쉬는 공장)은 영상 안에서. 출처: 아주경제 2020-06-12."
+    },
+    {
+      "title": "김장철마다 김치냉장고 여는 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "넓게 부르는 공감형(C-02)이지만 영상이 시청자 생활 팁을 주지 않아 제목과 내용이 어긋남 → 버림."
+    },
+    {
+      "title": "김치냉장고 회사가 3년 동안 한 일",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "내부자 발언 출처가 없어 '비밀'이라 부를 근거가 약하고, 에어컨 반전이 빠짐 → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "text": "에어컨 공장에 / 황당한 지시가 떨어짐 / 전국을 돌면서 / 김치 맛을 연구하라는 거임 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "text": "웬 김치냐 싶지만 / 알고 보니 계산이 있었음 / 에어컨은 여름에 / 바짝 만들고 나면 / 공장이 노는데 / 대리점 사장 한 명이 / 그 공장으로 / 김치냉장고를 / 만들자고 한 거 / 프랑스엔 / 와인 냉장고가 있듯이 / 한국엔 김치냉장고가 / 필요하다면서 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "text": "직원들은 3년 동안 / 김치를 직접 담가 가며 / 연구했음 / 보통 냉장고처럼 / 찬 바람을 돌리지 않고 / 땅에 묻은 김장독처럼 / 김치 칸 자체를 식힘 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "text": "그렇게 1995년에 / 나온 게 바로 딤채임 / 여름 장사하던 공장이 / 겨울 김장독을 / 새로 만든 셈 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "에어컨 공장에 황당한 지시가 떨어짐",
+      "display_text": "에어컨 공장에",
+      "tts_text": "에어컨 공장에",
+      "highlight_word": "에어컨",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "air conditioner factory assembly line"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "에어컨 공장에 황당한 지시가 떨어짐",
+      "display_text": "황당한 지시가 떨어짐",
+      "tts_text": "황당한 지시가 떨어짐",
+      "highlight_word": "황당한",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "workers on the line, puzzled"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거임",
+      "display_text": "전국을 돌면서",
+      "tts_text": "전국을 돌면서",
+      "highlight_word": "전국을",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "1980s-90s Korean kimchi making (archive)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거임",
+      "display_text": "김치 맛을 연구하라는 거임",
+      "tts_text": "김치 맛을 연구하라는 거임",
+      "highlight_word": "김치",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "tasting kimchi"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었음",
+      "display_text": "웬 김치냐 싶지만",
+      "tts_text": "웬 김치냐 싶지만",
+      "highlight_word": "김치냐",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "kimchi cabbage pile"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었음",
+      "display_text": "알고 보니 계산이 있었음",
+      "tts_text": "알고 보니 계산이 있었음",
+      "highlight_word": "계산이",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "factory floor"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "에어컨은 여름에",
+      "tts_text": "에어컨은 여름에",
+      "highlight_word": "여름에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "air conditioners being assembled"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "바짝 만들고 나면",
+      "tts_text": "바짝 만들고 나면",
+      "highlight_word": "바짝",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "finished air conditioners stacked"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "공장이 노는데",
+      "tts_text": "공장이 노는데",
+      "highlight_word": "노는데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "quiet factory line"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "대리점 사장 한 명이",
+      "tts_text": "대리점 사장 한 명이",
+      "highlight_word": "대리점",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "appliance store (archive)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "그 공장으로",
+      "tts_text": "그 공장으로",
+      "highlight_word": "공장으로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "factory line"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "김치냉장고를",
+      "tts_text": "김치냉장고를",
+      "highlight_word": "김치냉장고를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "kimchi refrigerator production line"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "display_text": "만들자고 한 거",
+      "tts_text": "만들자고 한 거",
+      "highlight_word": "만들자고",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "kimchi refrigerator assembled"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "display_text": "프랑스엔",
+      "tts_text": "프랑스엔",
+      "highlight_word": "프랑스엔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "wine bottles"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "display_text": "와인 냉장고가 있듯이",
+      "tts_text": "와인 냉장고가 있듯이",
+      "highlight_word": "와인",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "wine cellar fridge"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "display_text": "한국엔 김치냉장고가",
+      "tts_text": "한국엔 김치냉장고가",
+      "highlight_word": "한국엔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "kimchi jars / kimchi"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "display_text": "필요하다면서",
+      "tts_text": "필요하다면서",
+      "highlight_word": "필요하다면서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "kimchi container in fridge"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음",
+      "display_text": "직원들은 3년 동안",
+      "tts_text": "직원들은 3년 동안",
+      "highlight_word": "3년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "making kimchi by hand"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음",
+      "display_text": "김치를 직접 담가 가며",
+      "tts_text": "김치를 직접 담가 가며",
+      "highlight_word": "담가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "rubbing seasoning into cabbage"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음",
+      "display_text": "연구했음",
+      "tts_text": "연구했음",
+      "highlight_word": "연구했음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "kimchi in jars"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "display_text": "보통 냉장고처럼",
+      "tts_text": "보통 냉장고처럼",
+      "highlight_word": "보통",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "fan-cooled fridge airflow diagram"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "display_text": "찬 바람을 돌리지 않고",
+      "tts_text": "찬 바람을 돌리지 않고",
+      "highlight_word": "않고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "cold air circulating diagram"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "display_text": "땅에 묻은 김장독처럼",
+      "tts_text": "땅에 묻은 김장독처럼",
+      "highlight_word": "김장독처럼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "kimchi jar buried in the ground"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "display_text": "김치 칸 자체를 식힘",
+      "tts_text": "김치 칸 자체를 식힘",
+      "highlight_word": "자체를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "direct cooling diagram"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채임",
+      "display_text": "그렇게 1995년에",
+      "tts_text": "그렇게 1995년에",
+      "highlight_word": "1995년에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "old kimchi refrigerator commercial"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채임",
+      "display_text": "나온 게 바로 딤채임",
+      "tts_text": "나온 게 바로 딤채임",
+      "highlight_word": "딤채임",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "Dimchae logo / product reveal"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "display_text": "여름 장사하던 공장이",
+      "tts_text": "여름 장사하던 공장이",
+      "highlight_word": "여름",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "air conditioner factory"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "display_text": "겨울 김장독을",
+      "tts_text": "겨울 김장독을",
+      "highlight_word": "김장독을",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "kimchi refrigerator lid opening"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "display_text": "새로 만든 셈",
+      "tts_text": "새로 만든 셈",
+      "highlight_word": "새로",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "kimchi in the fridge"
+    }
+  ],
+  "clean_tts_text": "에어컨 공장에 황당한 지시가 떨어짐. 전국을 돌면서 김치 맛을 연구하라는 거임. 웬 김치냐 싶지만 알고 보니 계산이 있었음. 에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거. 프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서. 직원들은 3년 동안 김치를 직접 담가 가며 연구했음. 보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘. 그렇게 1995년에 나온 게 바로 딤채임. 여름 장사하던 공장이 겨울 김장독을 새로 만든 셈.",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- '딤채'는 김치의 옛 이름에서 따온 이름이에요. 사내 공모로 정했대요(아주경제 2020).\n- 처음엔 차량용·가정용 에어컨을 만들던 만도기계 가전 부문에서 시작했어요. 와인 냉장고, 일본의 생선 냉장고처럼 '한국 전통 냉장고'를 만들자는 게 대리점 사장의 제안이었대요.\n- 땅에 묻은 김장독은 속 온도가 0도에서 영하 1도 사이로 유지된다고 해요. 찬 바람을 돌리는 보통 냉장고는 안쪽 온도 차이가 10도 넘게 날 수 있어서 국물 많은 김치엔 안 맞았대요(아주경제 2020).\n- 출시 첫해엔 약 4천 대, 이듬해엔 약 2만 대가 팔렸대요(뉴데일리 2015). 주부 모니터를 모아 먼저 써 보게 하는 방식으로 입소문을 냈다고 해요.\n\n🎬 영상 출처(유튜브): IBK기업은행 팩토리 유니버스, MBC강원영동 옛날티브이, 위니아 딤채 광고(Winia Story), 한국산업단지공단, 주당한병, 더함 thehaam",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "웬 김치냐 싶지만 알고 보니 계산이 있었음 / 에어컨은 여름에 바짝 만들고 나면 공장이 노는데",
+      "matched_trigger_words": [
+        "황당한",
+        "알고 보니",
+        "노는데"
+      ],
+      "explanation": "에어컨 공장에 김치 연구라는 어긋난 지시를 '알고 보니'로 꺾어, 여름 뒤 쉬는 공장을 쓰려는 계산이었다고 뒤집는다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음 / 찬 바람을 돌리는 대신 김치 칸 자체를 식힘",
+      "matched_trigger_words": [
+        "3년",
+        "김장독",
+        "1995년"
+      ],
+      "explanation": "역사·원리는 아주경제 브랜드 이야기(2020), 출시 연도는 경향·뉴데일리로 확인한 것만. 출시 월(11월/12월)은 출처가 갈려 쓰지 않았다. '최초'는 쓰지 않았다."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "한국엔 김치냉장고가 필요하다면서",
+      "matched_trigger_words": [
+        "김치냉장고",
+        "김장독"
+      ],
+      "explanation": "집집마다 있는 김치냉장고 이야기다. 따라 할 행동은 없다(정보·비화형)."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "땅에 묻은 김장독처럼",
+      "matched_trigger_words": [
+        "김장독",
+        "김치"
+      ],
+      "explanation": "김장철(11월)에 누구나 아는 김장독·김치냉장고를 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "그렇게 1995년에 나온 게 바로 딤채임 / 여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "matched_trigger_words": [
+        "딤채",
+        "김장독"
+      ],
+      "explanation": "마무리 ⑩ 정체 공개 + 한 줄 평. 끝까지 숨긴 이름을 공개하고 한 줄로 정리한다. 앞 영상(② 펀치라인 '~거임', ③ 정보 '~다고 함')과 다른 뼈대. 고정댓글에 이름 뜻·판매량."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "딤채 탄생",
+      "김치냉장고 역사",
+      "만도기계 딤채",
+      "김장독 원리",
+      "직접냉각 김치냉장고"
+    ],
+    "en": [
+      "kimchi refrigerator history Dimchae",
+      "Winia Mando Dimchae",
+      "kimchi fridge how it works"
+    ],
+    "zh": [
+      "泡菜冰箱 历史",
+      "泡菜冰箱 原理",
+      "泡菜冰箱 生产 过程"
+    ]
+  },
+  "hashtags": [
+    "김치냉장고",
+    "딤채",
+    "김장",
+    "발명비하인드"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "형식 근거(따봉햄찌 MUPk8KnmOz4 한국 기업 비화, 선물가게 smsRGsz7sq8 한국 대 외국)는 기업 사건 중심이다. 같은 소재 유튜브 영상(왜이럴까 '김치보다 에어컨 공장이 먼저 불렀다', 시대를기억하다 '회사는 망했는데 딤채는…')은 10분 안팎 회사사·몰락 이야기다. 우리는 회사 흥망을 빼고 '에어컨 공장의 여름 뒤 빈 시간 → 김장독 원리'만 30초로 풀고, 이름(딤채)을 끝에 공개했다.",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 만도기계는 차량용·가정용 에어컨을 만들던 회사, 1993년 대표가 에어컨 만들던 직원들에게 전국을 돌며 김치 맛을 연구하라는 지시(난데없는 지령)",
+      "source": "https://www.ajunews.com/view/20200611232524022 (아주경제 2020-06-12 [브랜드 이야기-딤채] ①)",
+      "quote": "상용차·기차에 들어가는 차량용 에어컨과 가정용 에어컨을 생산하던 만도기계 직원들에게 난데없는 지령이 내려졌다. / (요지) 1993년 정몽원 대표가 '전국 팔도를 돌아다니며 김치맛을 연구해라'"
+    },
+    {
+      "claim": "#2 시작은 한 대리점 사장의 제안, 여름 생산 뒤 쉬는 공장을 이용해 와인 냉장고·생선 냉장고처럼 한국 전통 냉장고를 만들자",
+      "source": "https://www.ajunews.com/view/20200611232524022",
+      "quote": "에어컨을 만들던 만도기계가 김치냉장고 생산에 들어가게 된 것은 한 대리점 사장의 제안이었다. / 여름철 바짝 생산을 한 뒤 쉬는 공장을 이용해 프랑스의 와인 냉장고, 일본의 생선 냉장고처럼 한국 전통 냉장고를 만들자는 말이었다."
+    },
+    {
+      "claim": "#3 3년간 김치를 직접 담그고 테스트하며 연구(김치연구소)",
+      "source": "https://www.ajunews.com/view/20200611232524022",
+      "quote": "정 대표는 아예 '김치연구소'를 만들고 김치 연구에 들어갔다. / 3년간 100만 포기의 김치를 담그고 테스트하며 전국 각지의 김치에 대해 분석했다."
+    },
+    {
+      "claim": "#4 땅속 김장독은 냉기 유출을 막고 공기 접촉을 줄여 온도가 0~-1도로 유지, 딤채는 저장실 자체를 식히는 직접 냉각(일반 냉장고는 냉기 순환 간접 냉각)",
+      "source": "https://www.ajunews.com/view/20200611232524022 ; https://biz.newdaily.co.kr/site/data/html/2015/12/10/2015121010125.html",
+      "quote": "겨울철 땅속에 묻힌 김장독은 냉기 유출을 차단하고, 외부 공기 접촉을 최소화한다. / 저장실 자체가 냉각하는 '직접 냉각 방식'을 딤채는 새로운 기술로 구현했다. / (뉴데일리) 저장실 표면 자체를 냉각시키는 '직접냉각 방식'을 개발·도입하고"
+    },
+    {
+      "claim": "#5 1995년 딤채 출시",
+      "source": "https://www.khan.co.kr/article/201408102132165 ; https://biz.newdaily.co.kr/site/data/html/2015/12/10/2015121010125.html ; https://www.ajunews.com/view/20200611232524022",
+      "quote": "1995년 김치냉장고 '딤채'를 출시하며 (경향) / 1995년 김치냉장고 '딤채'를 처음 선보이며 (뉴데일리) / 1995년 11월 '딤채'를 세상에 내놓게 됐다 (아주경제; 위키백과는 12월 — 월은 쓰지 않음)"
+    },
+    {
+      "claim": "(고정댓글) 딤채 = 김치의 옛 이름, 사내 공모",
+      "source": "https://www.ajunews.com/view/20200611232524022",
+      "quote": "사내 공모를 통해 선발된 딤채라는 이름은 조선 중종 때 사용되던 김치의 옛 이름이다."
+    },
+    {
+      "claim": "(고정댓글) 첫해 약 4천 대, 이듬해 약 2만 대, 주부 모니터 체험",
+      "source": "https://biz.newdaily.co.kr/site/data/html/2015/12/10/2015121010125.html",
+      "quote": "출시 첫 해 약 4000대가 판매됐고, 이듬해엔 약 2만대가 팔리는 / 주부모니터 등을 모집해 체험과 구전을 촉발시키는"
+    },
+    {
+      "claim": "(고정댓글) 1984년 금성사 김치냉장고가 먼저 있었음 → '최초' 표현 안 씀",
+      "source": "검색 요약(topic_plan, 웹 검색 결과). 원문 미열람",
+      "quote": "1984년 금성사(현 LG전자)가 김장철에 맞춰 '국내 최초 김치냉장고'라며 내놨다."
+    }
+  ]
+}
