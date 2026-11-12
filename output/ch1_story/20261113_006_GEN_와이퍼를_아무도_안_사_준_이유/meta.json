@@ -1,0 +1,238 @@
+{
+  "prod_id": "20261113_006_GEN_와이퍼를_아무도_안_사_준_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "Kt1rQeGsJlU",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-13T08:54:46.658917",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "와이퍼를 아무도 안 사 준 이유",
+      "description": "와이퍼를 아무도 안 사 준 이유\n#와이퍼 #발명비하인드 #탄생비화 #메리앤더슨 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 주인공은 미국 앨라배마주 버밍엄의 메리 앤더슨(1866~1953)이에요. 뉴욕에 간 해는 자료마다 1902년/1903년으로 달라서 영상엔 넣지 않았어요.\n- 특허 이름은 '창문 닦는 장치(Window Cleaning Device)', 번호 743,801. 1903년 11월 10일에 나왔으니 이번 주가 딱 123년째예요.\n- 거절한 캐나다 회사(Dinning and Eckenstein)는 \"그만큼 팔 가치가 있다고 보지 않는다\"고 답했대요.\n- 와이퍼가 차에 기본으로 달린 시기는 자료마다 달라요(History.com은 1913년쯤, 미국 발명가 명예의 전당은 1922년 캐딜락).\n- 본인은 이 발명으로 돈을 벌지 못한 것으로 알려져 있어요(History.com).\n\n🎬 영상 출처(유튜브): REVELATION, Hagerty, GR Auto Gallery, Library of Congress, British Pathé, TheItalianWheelman, MICROFILMVIDEO, Jason Cunningham, National Inventors Hall of Fame - NIHF / 문서·사진: 미국 특허 743,801 도면·명세서(Google Patents), 메리 앤더슨 사진(Wikimedia Commons, 퍼블릭 도메인)"
+    },
+    "instagram_reels": "와이퍼를 아무도 안 사 준 이유\n#와이퍼 #발명비하인드 #탄생비화 #메리앤더슨 #릴스",
+    "tiktok": "와이퍼를 아무도 안 사 준 이유\n#와이퍼 #발명비하인드 #탄생비화 #메리앤더슨",
+    "threads": "와이퍼를 아무도 안 사 준 이유",
+    "naver_clip": "와이퍼를 아무도 안 사 준 이유\n#와이퍼 #발명비하인드 #탄생비화 #메리앤더슨"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 95.2,
+      "end_sec": 95.99
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 125.2,
+      "end_sec": 126.26
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 20.0,
+      "end_sec": 21.13
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 98.0,
+      "end_sec": 98.99
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dG-9Xi0lKMY",
+      "start_sec": 26.25,
+      "end_sec": 26.96
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dG-9Xi0lKMY",
+      "start_sec": 19.7,
+      "end_sec": 21.11
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hTiYHuhQbGA",
+      "start_sec": 130.0,
+      "end_sec": 131.27
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US743801A/en",
+      "start_sec": 0.0,
+      "end_sec": 1.01
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dG-9Xi0lKMY",
+      "start_sec": 29.9,
+      "end_sec": 30.79
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US743801A/en",
+      "start_sec": 0.0,
+      "end_sec": 1.39
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qYMFJTkjV74",
+      "start_sec": 37.4,
+      "end_sec": 38.2
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qYMFJTkjV74",
+      "start_sec": 45.6,
+      "end_sec": 46.39
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=2Wgu5hnrAnI",
+      "start_sec": 5.6,
+      "end_sec": 6.68
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=2Wgu5hnrAnI",
+      "start_sec": 16.1,
+      "end_sec": 17.05
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=2Wgu5hnrAnI",
+      "start_sec": 22.6,
+      "end_sec": 23.14
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=jgO3wR4MmUE",
+      "start_sec": 100.2,
+      "end_sec": 101.28
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=jgO3wR4MmUE",
+      "start_sec": 102.5,
+      "end_sec": 103.58
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=jgO3wR4MmUE",
+      "start_sec": 107.0,
+      "end_sec": 107.81
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 128.3,
+      "end_sec": 129.8
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SL4LEzEuDG4",
+      "start_sec": 101.2,
+      "end_sec": 101.95
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US743801A/en",
+      "start_sec": 0.0,
+      "end_sec": 0.77
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US743801A/en",
+      "start_sec": 0.0,
+      "end_sec": 1.23
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=SA18cp_J0Ds",
+      "start_sec": 41.1,
+      "end_sec": 42.64
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mc2CZgcQSHU",
+      "start_sec": 17.2,
+      "end_sec": 18.33
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hTiYHuhQbGA",
+      "start_sec": 60.6,
+      "end_sec": 61.73
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mc2CZgcQSHU",
+      "start_sec": 7.9,
+      "end_sec": 9.17
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MaryAnderson(inventora).jpg",
+      "start_sec": 0.0,
+      "end_sec": 1.38
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bOrAl2jZf1k",
+      "start_sec": 43.0,
+      "end_sec": 43.97
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bOrAl2jZf1k",
+      "start_sec": 98.0,
+      "end_sec": 99.52
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bOrAl2jZf1k",
+      "start_sec": 118.3,
+      "end_sec": 118.99
+    }
+  ]
+}
