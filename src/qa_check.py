@@ -3,8 +3,8 @@ QA check for a rendered output folder (read-only: never touches the output folde
     python src/qa_check.py --out output/ch1_story/<folder> [--sheet-dir temp/qa]
 
 Checks `final.mp4` against `config/layouts.json` (via renderer) and `02_words.json`:
-1. YouTube deadzones (CLAUDE.md 9): top 0..130, right icons X880..1080/Y850..1650, bottom Y1400..1920.
-   Every pixel there that is not inside the video box must be one flat color. Reports frames with hits.
+1. Deadzones (CLAUDE.md 9, T-060 Shorts+Reels common): top 0..288, bottom Y1248..1920, sides X<65 / X>=1015,
+   right icons X880..1080/Y850..1650. Every row there outside the video box must be one flat color.
 2. Caption ink (stack2 layouts): dark text between divider and video must stay at X < 880.
 3. Opening (layouts with `opening_spotlight`): the brightness jump where the dim card is released must be on the
    same frame as the caption change at the end of the first sentence group (and inside min_sec..max_sec).
@@ -29,7 +29,11 @@ FFMPEG = str(BIN_DIR / "ffmpeg.exe")
 W, H, FPS = 1080, 1920, 30
 EDGE = 4
 FLAT_TOL = 45  # summed |RGB| difference from the region's own corner pixel
-DEADZONES = {"top": (0, 0, 1080, 130), "right_icons": (880, 850, 1080, 1650), "bottom": (0, 1400, 1080, 1920)}
+# T-060 (FB-020): Shorts + Reels common text safe area = Y 288..1248, X 65..1015 (official ad safe zones: Google
+# "Universal Video Ad Safe Zones" vertical top 288 / bottom 672 / left 48 / right 192, Meta Reels ads 14% / 35% / 6%),
+# plus the right icon column X 880.. in Y 850..1650. The video box may cover these zones (FB-020); text may not.
+DEADZONES = {"top": (0, 0, 1080, 288), "bottom": (0, 1248, 1080, 1920), "left": (0, 288, 65, 1248),
+             "right": (1015, 288, 1080, 850), "right_icons": (880, 850, 1080, 1650)}
 
 
 def _subtract(zone: Tuple[int, int, int, int], v: Tuple[int, int, int, int]) -> List[Tuple[int, int, int, int]]:
@@ -44,7 +48,9 @@ def _subtract(zone: Tuple[int, int, int, int], v: Tuple[int, int, int, int]) -> 
 
 
 def _flat(region: np.ndarray) -> bool:
-    return not (np.abs(region - region[0, 0]).sum(axis=2) > FLAT_TOL).any()
+    """Every row is one flat color (rows may differ: full-width bands such as LayoutA's badge band and its edge line
+    cross the zones; any text or picture breaks a row)."""
+    return not (np.abs(region - region[:, :1]).sum(axis=2) > FLAT_TOL).any()
 
 
 def _first_group_end(captions: List[Dict[str, Any]]) -> float:
