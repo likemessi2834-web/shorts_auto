@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, List
 
-from collector import expand_related_shopping_channels, load_env, scan_channel_via_api, yt_api_get
+from collector import WEEKDAY_KEYWORDS, _flush_usage, _load_usage_base, find_candidates, load_env, load_keywords
 from db import get_connection
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -105,36 +105,22 @@ def discover_candidate_channels_for_user_approval() -> List[Dict[str, Any]]:
     if not yt_key:
         return []
 
-    new_ids = expand_related_shopping_channels(yt_key, max_new_channels=5)
-    if not new_ids:
-        return []
-
-    ch_data = yt_api_get(
-        "channels",
-        {"part": "snippet,statistics", "id": ",".join(new_ids)},
-        yt_key,
-    )
-    if not ch_data or "items" not in ch_data:
-        return []
-
-    candidates = []
-    for item in ch_data["items"]:
-        subs = int(item["statistics"].get("subscriberCount", 0))
-        views = int(item["statistics"].get("viewCount", 0))
-        videos = max(int(item["statistics"].get("videoCount", 1)), 1)
-        avg_v = views // videos
-        if avg_v >= 50_000 or subs >= 10_000:
-            candidates.append(
-                {
-                    "channel_id": item["id"],
-                    "title": item["snippet"]["title"],
-                    "handle": item["snippet"].get("customUrl", ""),
-                    "subscriber_count": subs,
-                    "estimated_avg_views": avg_v,
-                    "description": (item["snippet"].get("description", "") or "")[:100],
-                }
-            )
-    return candidates
+    _load_usage_base()
+    try:
+        cands = find_candidates(yt_key, load_keywords()[:WEEKDAY_KEYWORDS])[:5]
+    finally:
+        _flush_usage()
+    return [
+        {
+            "channel_id": c["channel_id"],
+            "title": c["title"],
+            "handle": c["handle"],
+            "subscriber_count": c["subscriber_count"],
+            "estimated_avg_views": c["avg_views"],
+            "description": c["reason"],
+        }
+        for c in cands
+    ]
 
 
 def open_isolated_browser_for_login_recovery(profile_name: str, target_url: str) -> None:

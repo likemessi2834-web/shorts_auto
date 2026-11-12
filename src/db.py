@@ -121,8 +121,37 @@ def init_db() -> None:
     )
     """)
 
+    # 6. 하루 API 사용량 (T-055): 같은 날 여러 번 실행해도 상한을 넘지 않게 합산
+    cur.execute("""
+    CREATE TABLE IF NOT EXISTS api_usage (
+        date_kst TEXT PRIMARY KEY,
+        units INTEGER DEFAULT 0,
+        searches INTEGER DEFAULT 0
+    )
+    """)
+
+    # 7. 컬럼 추가(T-055): 기존 DB도 안전하게 확장. 기존 값은 건드리지 않고 빈 칸만 채운다.
+    _add_columns(cur, "channels", {
+        "added_via": "TEXT",          # seed | link | keyword:<검색어> | unknown(T-055 이전 자동 확장)
+        "added_at": "TEXT",
+        "country": "TEXT",
+        "avg_views_short": "INTEGER",
+        "avg_views_long": "INTEGER",
+    })
+    _add_columns(cur, "reference_shorts", {"video_kind": "TEXT"})  # SHORT(180초 이하) | LONG
+    cur.execute("UPDATE channels SET added_via = CASE WHEN is_seed=1 THEN 'seed' ELSE 'unknown' END WHERE added_via IS NULL")
+    cur.execute("UPDATE channels SET added_at = created_at WHERE added_at IS NULL")
+    cur.execute("UPDATE reference_shorts SET video_kind = CASE WHEN duration_sec <= 180 THEN 'SHORT' ELSE 'LONG' END WHERE video_kind IS NULL")
+
     conn.commit()
     conn.close()
+
+
+def _add_columns(cur: sqlite3.Cursor, table: str, cols: dict) -> None:
+    have = {r[1] for r in cur.execute(f"PRAGMA table_info({table})")}
+    for name, typ in cols.items():
+        if name not in have:
+            cur.execute(f"ALTER TABLE {table} ADD COLUMN {name} {typ}")
 
 
 if __name__ == "__main__":

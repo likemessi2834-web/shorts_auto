@@ -1,15 +1,16 @@
 """
 로컬 CLIPY — 레퍼런스 영상·채널 탐색 화면 (T-052). 읽기 전용, 배포 안 함.
 실행: $env:PYTHONPATH='src'; python -m streamlit run src/clipy.py --server.port 8502
-DB(data/shorts_db.sqlite)는 읽기 전용으로만 연다. 새로 수집하는 기능은 없다.
+DB(data/shorts_db.sqlite)는 읽기 전용으로만 연다. 새로 수집하는 기능은 없다(수집: python src/collector.py --run-all).
 """
 
-import re
 import sqlite3
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import streamlit as st
+
+from collector import classify_c05  # 쇼핑 판정(C-05) 정본은 collector.py 하나
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "shorts_db.sqlite"
@@ -41,7 +42,7 @@ def load_data():
         ch = [dict(r) for r in conn.execute("SELECT * FROM channels")]
         vd = [dict(r) for r in conn.execute(
             "SELECT video_id, channel_id, title, view_count, like_count, comment_count, duration_sec, "
-            "published_at, category_type, outlier_ratio, created_at, description, pinned_comment FROM reference_shorts")]
+            "published_at, category_type, outlier_ratio, created_at, description, pinned_comment, video_kind FROM reference_shorts")]
         try:  # T-052c 일일 스냅숏 (없으면 빈 값)
             ds = [tuple(r) for r in conn.execute("SELECT video_id, date_kst, views FROM daily_stats ORDER BY date_kst")]
             cd = [tuple(r) for r in conn.execute("SELECT channel_id, date_kst, subscribers FROM channel_daily ORDER BY date_kst")]
@@ -101,34 +102,6 @@ def kst(d):
     return d + timedelta(hours=9) if d else None
 
 
-# 쇼핑 판정: learning/criteria.md C-05. 설명란 또는 고정댓글 칸에 쇼핑 링크·구매 안내·수수료 고지 문구가 있으면 SHOP.
-# 키워드는 learning/samples/_measure 40개와 대조해 40/40 일치하도록 맞춤. src/collector.py의 저장 분류(category_type)와는 다르다.
-C05_WORDS = ["링크", "스티커", "쿠팡", "제휴", "수수료", "파트너스", "좌측이미지", "이미지 클릭", "이미지클릭",
-             "구매 가능", "구매가능", "구매하", "구매 링크"]
-SOCIAL = ["youtube.com", "youtu.be", "instagram.com", "tiktok.com", "facebook.com", "twitter.com", "x.com",
-          "threads.net", "discord.gg", "chzzk", "soop", "twitch", "cafe.naver.com"]
-
-
-def _evidence(text):
-    hits = [w for w in C05_WORDS if w in text]
-    if any(not any(s in u.lower() for s in SOCIAL) for u in re.findall(r"https?://[^\s)\]>\"']+", text)):
-        hits.append("쇼핑 링크 주소")
-    return hits
-
-
-def classify_c05(desc, pinned):
-    """(SHOP/GENERAL, 근거 문장). 고정댓글 칸에는 일반 상위 댓글이 섞여 있을 수 있다(OQ-10)."""
-    d, p = _evidence(desc or ""), _evidence(pinned or "")
-    if not d and not p:
-        return "GENERAL", "설명란·고정댓글 칸에 링크·구매 안내 문구 없음"
-    parts = []
-    if d:
-        parts.append("설명란: " + ", ".join(d))
-    if p:
-        parts.append("고정댓글 칸: " + ", ".join(p) + " (일반 댓글 섞임 가능)")
-    return "SHOP", " / ".join(parts)
-
-
 if not DB_PATH.exists():
     st.error("데이터 파일(data/shorts_db.sqlite)이 없습니다.")
     st.stop()
@@ -157,7 +130,7 @@ st.caption(
 st.caption(
     f"일일 수치 마지막 수집(한국 시간): {snap_at[:16].replace('T', ' ') if snap_at else '없음'} · 쌓인 날짜 {snap_days}일 · "
     + ("하루 증가량 표시 중" if snap_days >= 2 else "하루 증가량은 내일부터 계산")
-    + " · 수집 명령: python src/collector.py --daily"
+    + " · 수집 명령: python src/collector.py --run-all"
 )
 
 tab_v, tab_c = st.tabs(["🎞️ 영상 보기", "📺 채널 보기"])
@@ -169,7 +142,7 @@ with tab_v:
                      help="학습 분류 규칙 C-05: 설명란/고정댓글에 쇼핑 링크·구매 안내·수수료 고지가 있으면 쇼핑. 카드의 쇼핑/일반 배지에 마우스를 올리면 근거가 보임.")
     view_rng = top[1].selectbox("조회수", ["전체", "~10만", "10~50만", "50~100만", "100만+"])
     mut_opt = top[2].selectbox("돌연변이 배수(채널 평균 대비)", ["전체", "2x 이상", "3x 이상", "5x 이상", "10x 이상", "직접 입력"],
-                              help="수집 때 계산해 저장한 값(outlier_ratio) = 영상 조회수 ÷ 수집 당시 그 채널의 평균 조회수(120초 이하 영상 전체 평균). 이후 조회수·평균이 바뀌어 지금 계산값과 다를 수 있음.")
+                              help="수집 때 계산해 저장한 값(outlier_ratio) = 영상 조회수 ÷ 수집 당시 그 채널의 평균 조회수(같은 종류, 쇼츠는 180초 이하·롱폼은 그 초과 영상 평균). 이후 조회수·평균이 바뀌어 지금 계산값과 다를 수 있음.")
     sort = top[3].selectbox("정렬", ["조회수 높은 순", "배수 높은 순", "최신순", "하루 증가량 높은 순"],
                         help="하루 증가량은 매일 수집한 조회수 스냅숏이 2일 이상 있어야 계산됨. 없는 영상은 맨 뒤.")
     row2 = st.columns([1, 1, 1, 1])
@@ -179,7 +152,7 @@ with tab_v:
         mut_max = row2[0].number_input("최대 배수", 0.0, 9999.0, 9999.0, 0.5)
     elif mut_opt != "전체":
         mut_min = float(mut_opt.split("x")[0])
-    length = row2[1].selectbox("영상 길이", ["전체", "숏폼 (60초 이하)", "롱폼 (60초 초과)"])
+    vkind = row2[1].selectbox("영상 종류", ["전체", "쇼츠 (180초 이하)", "롱폼 (180초 초과)"])
     sub_opts = {"전체": (0, 10**12), "1만 미만": (0, 10000), "1~5만": (10000, 50000), "5~10만": (50000, 100000),
                 "10~50만": (100000, 500000), "50~100만": (500000, 1000000), "100만+": (1000000, 10**12)}
     sub_sel = row2[2].multiselect("채널 구독자 구간(중복 선택)", list(sub_opts)[1:])
@@ -201,10 +174,9 @@ with tab_v:
         r = v["outlier_ratio"] or 0
         if not (mut_min <= r <= mut_max):
             return False
-        d = v["duration_sec"] or 0
-        if length.startswith("숏폼") and d > 60:
+        if vkind.startswith("쇼츠") and v["video_kind"] != "SHORT":
             return False
-        if length.startswith("롱폼") and d <= 60:
+        if vkind.startswith("롱폼") and v["video_kind"] != "LONG":
             return False
         if sub_sel and not any(sub_opts[s][0] <= v["subs"] < sub_opts[s][1] for s in sub_sel):
             return False
@@ -240,24 +212,38 @@ with tab_v:
                     f'<span class="badge {cls}">🔥 {r:.1f}x</span> <span class="badge" title="판정 근거(C-05) {why}">{kind_txt}</span> <span style="font-size:11px;color:#64748B">{why[:26]}</span>{lbadge}'
                     f'<div class="vtitle">{(v["title"] or "").replace("<", "&lt;")}</div>'
                     f'<div class="meta">{v["ch_title"]} (구독자 {fmt_n(v["subs"])})<br>'
-                    f'👁 {fmt_n(v["view_count"])} · 👍 {fmt_n(v["like_count"])} · {int(v["duration_sec"] or 0)}초<br>'
+                    f'👁 {fmt_n(v["view_count"])} · 👍 {fmt_n(v["like_count"])} · {"쇼츠" if v["video_kind"] == "SHORT" else "롱폼"} {int(v["duration_sec"] or 0)}초<br>'
                     f'📈 하루 {fmt_gain(v["gain"])}' + (f' (현재 {fmt_n(v["cur_views"])})' if v["cur_views"] is not None else '') + '<br>'
                     f'{kst(v["dt"]).strftime("%Y-%m-%d") if v["dt"] else "날짜 없음"}</div>',
                     unsafe_allow_html=True,
                 )
-                st.link_button("유튜브에서 보기", f"https://www.youtube.com/shorts/{vid}", use_container_width=True)
+                st.link_button("유튜브에서 보기", f"https://www.youtube.com/{'shorts/' if v['video_kind'] == 'SHORT' else 'watch?v='}{vid}", use_container_width=True)
 
 # ---------------------------------------------------------------- 채널 보기
 with tab_c:
     st.caption("하루 증가는 매일 수집한 스냅숏 2일치 이상이 있어야 계산됩니다. 1일뿐이면 '내일부터 계산'. 영상 하루 증가 = 수집된 영상들의 하루 조회수 증가 합.")
+    cc1, cc2 = st.columns(2)
+    ckind = cc1.selectbox("영상 종류(채널 안에서 센 영상)", ["전체", "쇼츠", "롱폼"], key="ckind")
+    via_opts = {"seed": "시드(처음 6개+직접 지정)", "link": "링크로 직접 추가", "unknown": "이전 자동 확장"}
+    cvia = cc2.selectbox("발굴 경로", ["전체", "시드", "링크 직접 추가", "키워드 검색", "이전 자동 확장"], key="cvia")
+    by_ch = {}
+    for v in videos:
+        if ckind == "전체" or (ckind == "쇼츠") == (v["video_kind"] == "SHORT"):
+            by_ch.setdefault(v["channel_id"], []).append(v)
     rows = []
     for c in channels:
-        vs = [v for v in videos if v["channel_id"] == c["channel_id"]]
+        via = c.get("added_via") or "unknown"
+        via_txt = "키워드 검색: " + via[8:] if via.startswith("keyword:") else {"seed": "시드", "link": "링크 직접 추가"}.get(via, "이전 자동 확장")
+        if cvia != "전체" and not via_txt.startswith(cvia):
+            continue
+        vs = by_ch.get(c["channel_id"], [])
         shop = sum(1 for v in vs if v["cls"] == "SHOP")
         cat = "쇼핑" if vs and shop * 2 >= len(vs) else ("일반" if vs else "없음")
         recent = [v for v in vs if v["dt"] and v["dt"] >= now - timedelta(days=90)]
         rows.append({
             "채널": c["title"], "핸들": c["handle"], "분류": cat,
+            "발굴일": kst(parse_dt(c.get("added_at"))).strftime("%Y-%m-%d") if parse_dt(c.get("added_at")) else "없음",
+            "발굴 경로": via_txt,
             "구독자": c["subscriber_count"] or 0, "평균 조회수(DB 저장값)": c["avg_views"] or 0,
             "수집된 영상 수": len(vs),
             "최근 90일 영상 수": len(recent),
