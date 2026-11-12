@@ -1,0 +1,255 @@
+{
+  "prod_id": "20261113_002_GEN_빵_회사가_몰래_만든_겨울_빵",
+  "account_code": "ch1_story",
+  "ref_video_id": "smsRGsz7sq8",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-13T06:46:30.866828",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "빵 회사가 몰래 만든 겨울 빵",
+      "description": "빵 회사가 1년 넘게 몰래 만든 것\n#호빵 #겨울간식 #발명비하인드 #탄생비화 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 아이디어는 1968년 말 일본 제품 시장 조사에서 얻었고, 개발은 1970년 12월에 끝났대요(전자신문 2017).\n- 가게용 찜통은 1972년 1월 1일부터 만들어 나눠 줬어요. 알루미늄 원통형이라 통을 들어 올려야 호빵을 꺼낼 수 있었대요(전자신문 2017).\n- 첫 판매 시즌(1971년 10월 중순~이듬해 2월) 호빵 판매액이 회사 전체 매출의 15%였고, 12월부터 석 달은 절반에 가까웠대요(전자신문 2017).\n- 당시 다른 빵보다 비쌌는데도 인기가 많았다고 해요(뉴시스 2023).\n\n🎬 영상 출처(유튜브): 미래뉴스 by MBC(엠팩토리), MBCNEWS, 상미당스튜디오, 옛날뉴우스(추억의 CF), TravelSushi, 크랩 KLAB, 머니투데이(2분경제)"
+    },
+    "instagram_reels": "빵 회사가 1년 넘게 몰래 만든 것\n#호빵 #겨울간식 #발명비하인드 #탄생비화 #릴스",
+    "tiktok": "빵 회사가 1년 넘게 몰래 만든 것\n#호빵 #겨울간식 #발명비하인드 #탄생비화",
+    "threads": "빵 회사가 1년 넘게 몰래 만든 것",
+    "naver_clip": "빵 회사가 1년 넘게 몰래 만든 것\n#호빵 #겨울간식 #발명비하인드 #탄생비화"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Inj7KU7Yyy4",
+      "start_sec": 0.0,
+      "end_sec": 0.8
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 49.5,
+      "end_sec": 50.45,
+      "replaced_from": "1MjWIrFIFCk (시크릿팟 일러스트) — 같은 소재 경쟁 영상 편집물이라 오케스트레이터 결정으로 교체"
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 76.05,
+      "end_sec": 76.85
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=0RJ-xORH7hM",
+      "start_sec": 0.0,
+      "end_sec": 1.22
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=0RJ-xORH7hM",
+      "start_sec": 5.8,
+      "end_sec": 6.58
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=0RJ-xORH7hM",
+      "start_sec": 7.0,
+      "end_sec": 8.08
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=0RJ-xORH7hM",
+      "start_sec": 62.6,
+      "end_sec": 63.25
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Vp6MeURSjfY",
+      "start_sec": 24.0,
+      "end_sec": 25.12
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Inj7KU7Yyy4",
+      "start_sec": 26.0,
+      "end_sec": 26.96
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 42.8,
+      "end_sec": 43.35
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 39.55,
+      "end_sec": 40.65
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=DWKRl-4z5Xw",
+      "start_sec": 49.2,
+      "end_sec": 50.05
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=DWKRl-4z5Xw",
+      "start_sec": 17.3,
+      "end_sec": 19.25,
+      "replaced_from": "1MjWIrFIFCk (시크릿팟 일러스트) — 같은 소재 경쟁 영상 편집물이라 오케스트레이터 결정으로 교체"
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=DWKRl-4z5Xw",
+      "start_sec": 17.3,
+      "end_sec": 19.25,
+      "replaced_from": "1MjWIrFIFCk (시크릿팟 일러스트) — 같은 소재 경쟁 영상 편집물이라 오케스트레이터 결정으로 교체"
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 20.0,
+      "end_sec": 22.16
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 20.0,
+      "end_sec": 22.16
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=jXIrp8VvNo8",
+      "start_sec": 51.4,
+      "end_sec": 52.45
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 79.0,
+      "end_sec": 81.25
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 79.0,
+      "end_sec": 81.25
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=DWKRl-4z5Xw",
+      "start_sec": 10.3,
+      "end_sec": 11.18
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Inj7KU7Yyy4",
+      "start_sec": 67.0,
+      "end_sec": 67.92
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Vp6MeURSjfY",
+      "start_sec": 54.0,
+      "end_sec": 55.5
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Inj7KU7Yyy4",
+      "start_sec": 70.8,
+      "end_sec": 71.86
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 83.6,
+      "end_sec": 84.62
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 85.0,
+      "end_sec": 85.88
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sOE2x4KkxCI",
+      "start_sec": 10.0,
+      "end_sec": 11.03
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=DWKRl-4z5Xw",
+      "start_sec": 39.5,
+      "end_sec": 41.15
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 99.15,
+      "end_sec": 100.9
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ce2SfVguIKw",
+      "start_sec": 99.15,
+      "end_sec": 100.9
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=jXIrp8VvNo8",
+      "start_sec": 45.9,
+      "end_sec": 46.8
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sOE2x4KkxCI",
+      "start_sec": 133.35,
+      "end_sec": 135.2
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sOE2x4KkxCI",
+      "start_sec": 133.35,
+      "end_sec": 135.2
+    }
+  ]
+}

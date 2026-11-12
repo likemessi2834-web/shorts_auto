@@ -1,0 +1,493 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 30.61,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "겨울만 되면",
+      "highlight_word": "겨울만",
+      "start_sec": 0.0,
+      "end_sec": 0.73,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "빵이 안 팔리던",
+      "highlight_word": "안",
+      "start_sec": 0.73,
+      "end_sec": 1.61,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "회사가 있음",
+      "highlight_word": "회사가",
+      "start_sec": 1.61,
+      "end_sec": 2.35,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "사장이 일본 시장을",
+      "highlight_word": "일본",
+      "start_sec": 2.35,
+      "end_sec": 3.49,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "둘러보다가",
+      "highlight_word": "둘러보다가",
+      "start_sec": 3.49,
+      "end_sec": 4.2,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "길거리 찐빵에서",
+      "highlight_word": "찐빵에서",
+      "start_sec": 4.2,
+      "end_sec": 5.2,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "답을 찾음",
+      "highlight_word": "답을",
+      "start_sec": 5.2,
+      "end_sec": 5.78,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그렇게 1년 넘게",
+      "highlight_word": "1년",
+      "start_sec": 5.78,
+      "end_sec": 6.8,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "몰래 연구해서",
+      "highlight_word": "몰래",
+      "start_sec": 6.8,
+      "end_sec": 7.68,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "1971년 10월에",
+      "highlight_word": "1971년",
+      "start_sec": 7.68,
+      "end_sec": 8.99,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "내놓은 게 호빵임",
+      "highlight_word": "호빵임",
+      "start_sec": 8.99,
+      "end_sec": 10.01,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 처음엔",
+      "highlight_word": "처음엔",
+      "start_sec": 10.01,
+      "end_sec": 10.78,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "가게에 데워 팔",
+      "highlight_word": "데워",
+      "start_sec": 10.78,
+      "end_sec": 11.7,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "찜통이 없었음",
+      "highlight_word": "없었음",
+      "start_sec": 11.7,
+      "end_sec": 12.63,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "그래서 회사가 찜통을",
+      "highlight_word": "찜통을",
+      "start_sec": 12.63,
+      "end_sec": 13.88,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "직접 만들어서",
+      "highlight_word": "직접",
+      "start_sec": 13.88,
+      "end_sec": 14.71,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "가게마다 나눠 줌",
+      "highlight_word": "가게마다",
+      "start_sec": 14.71,
+      "end_sec": 15.68,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "가게 앞에 놓인 찜통이",
+      "highlight_word": "찜통이",
+      "start_sec": 15.68,
+      "end_sec": 16.91,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "지나가던 사람들",
+      "highlight_word": "사람들",
+      "start_sec": 16.91,
+      "end_sec": 17.87,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "입맛을 당겼음",
+      "highlight_word": "입맛을",
+      "start_sec": 17.87,
+      "end_sec": 18.69,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "첫 겨울 석 달은",
+      "highlight_word": "석 달은",
+      "start_sec": 18.69,
+      "end_sec": 19.54,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "회사 매출 절반 가까이가",
+      "highlight_word": "절반",
+      "start_sec": 19.54,
+      "end_sec": 20.96,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "호빵이었다고 함",
+      "highlight_word": "호빵이었다고",
+      "start_sec": 20.96,
+      "end_sec": 21.96,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "호빵이란 이름도",
+      "highlight_word": "이름도",
+      "start_sec": 21.96,
+      "end_sec": 22.92,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "호호 불어 먹는",
+      "highlight_word": "호호",
+      "start_sec": 22.92,
+      "end_sec": 23.74,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "빵이라서 붙었음",
+      "highlight_word": "붙었음",
+      "start_sec": 23.74,
+      "end_sec": 24.71,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "맛은 단팥 하나로 시작했고",
+      "highlight_word": "단팥",
+      "start_sec": 24.71,
+      "end_sec": 26.28,
+      "duration_sec": 1.57
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "야채호빵은",
+      "highlight_word": "야채호빵은",
+      "start_sec": 26.28,
+      "end_sec": 27.0,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그다음에 나왔음",
+      "highlight_word": "그다음에",
+      "start_sec": 27.0,
+      "end_sec": 28.0,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "찜통 앞에 서면",
+      "highlight_word": "찜통",
+      "start_sec": 28.0,
+      "end_sec": 28.82,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "단팥부터 집음",
+      "highlight_word": "단팥부터",
+      "start_sec": 28.82,
+      "end_sec": 29.64,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "야채부터 집음?",
+      "highlight_word": "야채부터",
+      "start_sec": 29.64,
+      "end_sec": 30.61,
+      "duration_sec": 0.97
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.73,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('회사가 있음')"
+    },
+    {
+      "time_sec": 2.35,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('사장이 일본 시장을')"
+    },
+    {
+      "time_sec": 3.49,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('둘러보다가')"
+    },
+    {
+      "time_sec": 4.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('길거리 찐빵에서')"
+    },
+    {
+      "time_sec": 5.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('답을 찾음')"
+    },
+    {
+      "time_sec": 5.74,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('그렇게 1년 넘게') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그렇게 1년 넘게')"
+    },
+    {
+      "time_sec": 6.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('몰래 연구해서')"
+    },
+    {
+      "time_sec": 7.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1971년 10월에')"
+    },
+    {
+      "time_sec": 8.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('내놓은 게 호빵임')"
+    },
+    {
+      "time_sec": 10.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 처음엔')"
+    },
+    {
+      "time_sec": 10.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가게에 데워 팔')"
+    },
+    {
+      "time_sec": 11.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('찜통이 없었음')"
+    },
+    {
+      "time_sec": 12.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 회사가 찜통')"
+    },
+    {
+      "time_sec": 13.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직접 만들어서')"
+    },
+    {
+      "time_sec": 14.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가게마다 나눠 줌')"
+    },
+    {
+      "time_sec": 15.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가게 앞에 놓인 찜')"
+    },
+    {
+      "time_sec": 16.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지나가던 사람들')"
+    },
+    {
+      "time_sec": 17.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('입맛을 당겼음')"
+    },
+    {
+      "time_sec": 18.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('첫 겨울 석 달은')"
+    },
+    {
+      "time_sec": 19.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('회사 매출 절반 가')"
+    },
+    {
+      "time_sec": 20.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('호빵이었다고 함')"
+    },
+    {
+      "time_sec": 21.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('호빵이란 이름도')"
+    },
+    {
+      "time_sec": 22.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('호호 불어 먹는')"
+    },
+    {
+      "time_sec": 23.74,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('빵이라서 붙었음')"
+    },
+    {
+      "time_sec": 24.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('맛은 단팥 하나로 ')"
+    },
+    {
+      "time_sec": 26.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('야채호빵은')"
+    },
+    {
+      "time_sec": 27.0,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그다음에 나왔음')"
+    },
+    {
+      "time_sec": 28.0,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('찜통 앞에 서면')"
+    },
+    {
+      "time_sec": 28.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('단팥부터 집음')"
+    },
+    {
+      "time_sec": 29.64,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('야채부터 집음?')"
+    }
+  ]
+}
