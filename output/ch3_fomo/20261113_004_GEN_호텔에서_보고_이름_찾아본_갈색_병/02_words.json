@@ -1,0 +1,478 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 30.76,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "호텔 화장실에서",
+      "highlight_word": "화장실",
+      "start_sec": 0.0,
+      "end_sec": 1.16,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "한 번쯤 본",
+      "highlight_word": "한 번쯤",
+      "start_sec": 1.16,
+      "end_sec": 1.82,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 갈색 병",
+      "highlight_word": "갈색 병",
+      "start_sec": 1.82,
+      "end_sec": 2.49,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "원래는 호주 멜버른의",
+      "highlight_word": "멜버른",
+      "start_sec": 2.49,
+      "end_sec": 3.71,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "한 미용실에서",
+      "highlight_word": "미용실",
+      "start_sec": 3.71,
+      "end_sec": 4.53,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "시작된 브랜드임",
+      "highlight_word": "브랜드",
+      "start_sec": 4.53,
+      "end_sec": 5.48,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이 미용실 브랜드를",
+      "highlight_word": "근데",
+      "start_sec": 5.48,
+      "end_sec": 6.87,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "2023년에 로레알이",
+      "highlight_word": "로레알",
+      "start_sec": 6.87,
+      "end_sec": 8.39,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "조 단위에 사 감",
+      "highlight_word": "조 단위",
+      "start_sec": 8.39,
+      "end_sec": 9.22,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "당시엔 로레알 역사상",
+      "highlight_word": "역사상",
+      "start_sec": 9.22,
+      "end_sec": 10.6,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "가장 큰 인수였음",
+      "highlight_word": "가장 큰",
+      "start_sec": 10.6,
+      "end_sec": 11.68,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "시작은 1987년",
+      "highlight_word": "1987년",
+      "start_sec": 11.68,
+      "end_sec": 13.11,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "미용사가 머리 제품에",
+      "highlight_word": "머리 제품",
+      "start_sec": 13.11,
+      "end_sec": 14.4,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "에센셜 오일을",
+      "highlight_word": "에센셜 오일",
+      "start_sec": 14.4,
+      "end_sec": 15.26,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "섞어 쓰던 거였음",
+      "highlight_word": "섞어",
+      "start_sec": 15.26,
+      "end_sec": 16.25,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "갈색 유리병을 써 온 것도",
+      "highlight_word": "갈색 유리병",
+      "start_sec": 16.25,
+      "end_sec": 17.63,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "멋이 아니라",
+      "highlight_word": "멋",
+      "start_sec": 17.63,
+      "end_sec": 18.32,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "빛을 막아서",
+      "highlight_word": "빛",
+      "start_sec": 18.32,
+      "end_sec": 19.01,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "식물 성분을",
+      "highlight_word": "식물",
+      "start_sec": 19.01,
+      "end_sec": 19.7,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "지키려는 거라고 함",
+      "highlight_word": "지키려는",
+      "start_sec": 19.7,
+      "end_sec": 20.79,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "매장도 그 동네에",
+      "highlight_word": "매장",
+      "start_sec": 20.79,
+      "end_sec": 21.74,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "맞춰 지어서",
+      "highlight_word": "맞춰",
+      "start_sec": 21.74,
+      "end_sec": 22.42,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "똑같이 생긴 곳이",
+      "highlight_word": "똑같이",
+      "start_sec": 22.42,
+      "end_sec": 23.37,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "하나도 없음",
+      "highlight_word": "하나도",
+      "start_sec": 23.37,
+      "end_sec": 24.03,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그리고 새 손님을",
+      "highlight_word": "새 손님",
+      "start_sec": 24.03,
+      "end_sec": 25.0,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "가장 많이 데려오는",
+      "highlight_word": "가장 많이",
+      "start_sec": 25.0,
+      "end_sec": 26.11,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "1등 제품이",
+      "highlight_word": "1등",
+      "start_sec": 26.11,
+      "end_sec": 26.8,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "바로 이 핸드워시임",
+      "highlight_word": "핸드워시",
+      "start_sec": 26.8,
+      "end_sec": 27.9,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "이 갈색 병의 이름은",
+      "highlight_word": "이름",
+      "start_sec": 27.9,
+      "end_sec": 29.1,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "이솝 우화에서 따온",
+      "highlight_word": "이솝 우화",
+      "start_sec": 29.1,
+      "end_sec": 30.3,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "이솝임",
+      "highlight_word": "이솝",
+      "start_sec": 30.3,
+      "end_sec": 30.76,
+      "duration_sec": 0.46
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.16,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 갈색 병')"
+    },
+    {
+      "time_sec": 2.49,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('원래는 호주 멜버른')"
+    },
+    {
+      "time_sec": 3.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한 미용실에서')"
+    },
+    {
+      "time_sec": 4.53,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('시작된 브랜드임')"
+    },
+    {
+      "time_sec": 5.44,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이 미용실 브') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이 미용실 브')"
+    },
+    {
+      "time_sec": 6.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('2023년에 로레알')"
+    },
+    {
+      "time_sec": 8.39,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('조 단위에 사 감')"
+    },
+    {
+      "time_sec": 9.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('당시엔 로레알 역사')"
+    },
+    {
+      "time_sec": 10.6,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가장 큰 인수였음')"
+    },
+    {
+      "time_sec": 11.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('시작은 1987년')"
+    },
+    {
+      "time_sec": 13.11,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('미용사가 머리 제품')"
+    },
+    {
+      "time_sec": 14.4,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('에센셜 오일을')"
+    },
+    {
+      "time_sec": 15.26,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('섞어 쓰던 거였음')"
+    },
+    {
+      "time_sec": 16.25,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('갈색 유리병을 써 ')"
+    },
+    {
+      "time_sec": 17.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('멋이 아니라')"
+    },
+    {
+      "time_sec": 18.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('빛을 막아서')"
+    },
+    {
+      "time_sec": 19.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('식물 성분을')"
+    },
+    {
+      "time_sec": 19.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지키려는 거라고 함')"
+    },
+    {
+      "time_sec": 20.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('매장도 그 동네에')"
+    },
+    {
+      "time_sec": 21.74,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('맞춰 지어서')"
+    },
+    {
+      "time_sec": 22.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('똑같이 생긴 곳이')"
+    },
+    {
+      "time_sec": 23.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하나도 없음')"
+    },
+    {
+      "time_sec": 24.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그리고 새 손님을')"
+    },
+    {
+      "time_sec": 25.0,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가장 많이 데려오는')"
+    },
+    {
+      "time_sec": 26.11,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1등 제품이')"
+    },
+    {
+      "time_sec": 26.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바로 이 핸드워시임')"
+    },
+    {
+      "time_sec": 27.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 갈색 병의 이름')"
+    },
+    {
+      "time_sec": 29.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이솝 우화에서 따온')"
+    },
+    {
+      "time_sec": 30.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이솝임')"
+    }
+  ]
+}
