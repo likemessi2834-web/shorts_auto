@@ -2,7 +2,7 @@
 Step 3 - Module D: Layout & Motion Renderer (PIL overlays + FFmpeg compositor, no Remotion)
 Renders `final.mp4` and `thumbnail.jpg` deterministically:
    - Layouts defined ONLY in `config/layouts.json` (A white card / B dark+yellow / C celebrity wide); channel->layout map is there too.
-   - Safe Zone protection (YouTube deadzones: top 0..130, right icons, bottom shopping sticker)
+   - Safe Zone protection (Shorts+Reels common deadzones, T-060: top 0..288, bottom 1248.., sides, right icons)
    - Audio mixing: TTS Voice + BGM auto-ducking + Hook/Transition SFX (sfx_engine.py)
 """
 
@@ -231,7 +231,8 @@ def create_overlay_png_for_caption(
 ) -> Tuple[int, int, int, int, Optional[Tuple[int, int]]]:
     """
     Generates a 1080x1920 RGBA overlay from the layout spec in config/layouts.json (single source of truth).
-    Text never enters the YouTube deadzones: top 0..130, right icons X 880..1080 (Y 850..1650), bottom Y 1400..1920.
+    Text never enters the deadzones (T-060 Shorts+Reels common): top 0..288, bottom Y 1248..1920, sides X<65 / X>=1015,
+    right icons X 880..1080 (Y 850..1650). Positions come from layouts.json; qa_check.py verifies them.
     Dynamic caption: one line per row (never wrapped); stack2 layouts stack at most 2 rows.
     T-024: if `caption_png` is given and the caption spec has "anim": "pop", the new caption line is drawn on its own
     cropped transparent PNG (animated later in FFmpeg) instead of the overlay; the 5th return value is then
