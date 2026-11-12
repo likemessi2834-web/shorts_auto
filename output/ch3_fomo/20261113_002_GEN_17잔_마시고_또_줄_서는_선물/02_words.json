@@ -1,0 +1,418 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 30.33,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "17잔 채웠는데",
+      "highlight_word": "17잔",
+      "start_sec": 0.0,
+      "end_sec": 1.11,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "예약 마감 뜬 사람?",
+      "highlight_word": "예약 마감",
+      "start_sec": 1.11,
+      "end_sec": 2.23,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "스타벅스 겨울 프리퀀시는",
+      "highlight_word": "겨울 프리퀀시",
+      "start_sec": 2.23,
+      "end_sec": 3.79,
+      "duration_sec": 1.56
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "미션 음료 3잔 포함",
+      "highlight_word": "미션 음료",
+      "start_sec": 3.79,
+      "end_sec": 4.92,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "17잔을 채워야",
+      "highlight_word": "17잔",
+      "start_sec": 4.92,
+      "end_sec": 6.05,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "증정품 예약이 됨",
+      "highlight_word": "증정품",
+      "start_sec": 6.05,
+      "end_sec": 7.05,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이번엔",
+      "highlight_word": "근데",
+      "start_sec": 7.05,
+      "end_sec": 7.77,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "마감이 떠도 끝이 아님",
+      "highlight_word": "끝이 아님",
+      "start_sec": 7.77,
+      "end_sec": 9.06,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "올해 처음으로",
+      "highlight_word": "처음으로",
+      "start_sec": 9.06,
+      "end_sec": 9.87,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "예약 취소 대기가 생겼음",
+      "highlight_word": "취소 대기",
+      "start_sec": 9.87,
+      "end_sec": 11.23,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "대기를 걸어 두면",
+      "highlight_word": "대기",
+      "start_sec": 11.23,
+      "end_sec": 12.21,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "누가 취소한 물량을",
+      "highlight_word": "취소한 물량",
+      "start_sec": 12.21,
+      "end_sec": 13.33,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "신청 순서대로 넘겨받음",
+      "highlight_word": "순서대로",
+      "start_sec": 13.33,
+      "end_sec": 14.73,
+      "duration_sec": 1.4
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "아침 7시부터 대기를 받고",
+      "highlight_word": "7시",
+      "start_sec": 14.73,
+      "end_sec": 16.46,
+      "duration_sec": 1.73
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "취소 물량이 나오면",
+      "highlight_word": "취소 물량",
+      "start_sec": 16.46,
+      "end_sec": 17.62,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "오후 3시에 알림이 옴",
+      "highlight_word": "3시",
+      "start_sec": 17.62,
+      "end_sec": 18.92,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "대기를 걸 때",
+      "highlight_word": "대기",
+      "start_sec": 18.92,
+      "end_sec": 19.59,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "스티커가 먼저 빠지는데",
+      "highlight_word": "먼저 빠지는데",
+      "start_sec": 19.59,
+      "end_sec": 20.92,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그날 안 되면",
+      "highlight_word": "안 되면",
+      "start_sec": 20.92,
+      "end_sec": 21.59,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "자동으로 돌려줌",
+      "highlight_word": "돌려줌",
+      "start_sec": 21.59,
+      "end_sec": 22.52,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "이달 초엔 벌써",
+      "highlight_word": "벌써",
+      "start_sec": 22.52,
+      "end_sec": 23.38,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "제일 인기인 렉슨 스피커랑",
+      "highlight_word": "렉슨 스피커",
+      "start_sec": 23.38,
+      "end_sec": 24.96,
+      "duration_sec": 1.58
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "캔버스 토트백이",
+      "highlight_word": "캔버스 토트백",
+      "start_sec": 24.96,
+      "end_sec": 25.97,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "대기 대상에 올랐음",
+      "highlight_word": "대기 대상",
+      "start_sec": 25.97,
+      "end_sec": 27.12,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "음료 17잔 마시고",
+      "highlight_word": "17잔",
+      "start_sec": 27.12,
+      "end_sec": 28.5,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "또 줄까지 서야",
+      "highlight_word": "줄까지",
+      "start_sec": 28.5,
+      "end_sec": 29.42,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "받는 선물인 셈",
+      "highlight_word": "선물",
+      "start_sec": 29.42,
+      "end_sec": 30.33,
+      "duration_sec": 0.91
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.11,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.23,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('스타벅스 겨울 프리')"
+    },
+    {
+      "time_sec": 3.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('미션 음료 3잔 포')"
+    },
+    {
+      "time_sec": 4.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('17잔을 채워야')"
+    },
+    {
+      "time_sec": 6.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('증정품 예약이 됨')"
+    },
+    {
+      "time_sec": 7.01,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이번엔') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 7.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이번엔')"
+    },
+    {
+      "time_sec": 7.77,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마감이 떠도 끝이 ')"
+    },
+    {
+      "time_sec": 9.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('올해 처음으로')"
+    },
+    {
+      "time_sec": 9.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('예약 취소 대기가 ')"
+    },
+    {
+      "time_sec": 11.23,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대기를 걸어 두면')"
+    },
+    {
+      "time_sec": 12.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('누가 취소한 물량을')"
+    },
+    {
+      "time_sec": 13.33,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신청 순서대로 넘겨')"
+    },
+    {
+      "time_sec": 14.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아침 7시부터 대기')"
+    },
+    {
+      "time_sec": 16.46,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('취소 물량이 나오면')"
+    },
+    {
+      "time_sec": 17.62,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('오후 3시에 알림이')"
+    },
+    {
+      "time_sec": 18.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대기를 걸 때')"
+    },
+    {
+      "time_sec": 19.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('스티커가 먼저 빠지')"
+    },
+    {
+      "time_sec": 20.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그날 안 되면')"
+    },
+    {
+      "time_sec": 21.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('자동으로 돌려줌')"
+    },
+    {
+      "time_sec": 22.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이달 초엔 벌써')"
+    },
+    {
+      "time_sec": 23.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('제일 인기인 렉슨 ')"
+    },
+    {
+      "time_sec": 24.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('캔버스 토트백이')"
+    },
+    {
+      "time_sec": 25.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대기 대상에 올랐음')"
+    },
+    {
+      "time_sec": 27.12,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('음료 17잔 마시고')"
+    },
+    {
+      "time_sec": 28.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('또 줄까지 서야')"
+    },
+    {
+      "time_sec": 29.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('받는 선물인 셈')"
+    }
+  ]
+}

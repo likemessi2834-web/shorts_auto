@@ -1,0 +1,497 @@
+{
+  "account_code": "ch3_fomo",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "product_name": "스타벅스 2026 겨울 e-프리퀀시 증정품(렉슨 포터블 스피커·코듀로이 백팩·캔버스 토트백·몰스킨 플래너)",
+  "upload_short_title": "17잔 마시고 또 줄 서는 선물",
+  "selected_banner_title": "음료 17잔 마시고\n또 줄 서는 선물",
+  "banner_highlight_word": "또 줄 서는",
+  "selected_formula": "① 상식 파괴/역설 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. 17잔을 다 채운 뒤에도 '줄'(예약 취소 대기)을 서야 한다는 역설이 올해 처음 생긴 제도(사실 #3)와 바로 이어진다. 바로 앞 ch3 영상(수능 샤프)은 ④ 이유형이라 공식이 다르다.",
+  "title_candidates": [
+    {
+      "title": "17잔 마시고 또 줄 서는 선물",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "(추천) 17잔(#1) + 올해 처음 생긴 예약 취소 대기(#3·#4). 답이 영상 안에 있다."
+    },
+    {
+      "title": "프리퀀시 모으는 사람 꼭 알아야 할 것",
+      "formula": "③ 감정 / 타겟 직격 공식",
+      "rationale": "대기 규칙(7시·3시·스티커 반환, #5~#7)이 실용 정보라 대상 직격이 맞음. 다만 스벅 이용자로 대상이 좁고 브랜드 행사 이름이 들어감(R-11)."
+    },
+    {
+      "title": "마감돼도 받는 방법 따로 있음",
+      "formula": "② 비밀 누설 / 내부자 공식",
+      "rationale": "취소 대기(#4). 공식 공지된 제도라 '비밀'이라 부르면 과장."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "text": "17잔 채웠는데 / 예약 마감 뜬 사람? / 스타벅스 겨울 프리퀀시는 / 미션 음료 3잔 포함 / 17잔을 채워야 / 증정품 예약이 됨 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "text": "근데 이번엔 / 마감이 떠도 끝이 아님 / 올해 처음으로 / 예약 취소 대기가 생겼음 / 대기를 걸어 두면 / 누가 취소한 물량을 / 신청 순서대로 넘겨받음 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "text": "아침 7시부터 대기를 받고 / 취소 물량이 나오면 / 오후 3시에 알림이 옴 / 대기를 걸 때 / 스티커가 먼저 빠지는데 / 그날 안 되면 / 자동으로 돌려줌 / 이달 초엔 벌써 / 제일 인기인 렉슨 스피커랑 / 캔버스 토트백이 / 대기 대상에 올랐음 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "text": "음료 17잔 마시고 / 또 줄까지 서야 / 받는 선물인 셈 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "열일곱 잔 채웠는데 예약 마감 뜬 사람?",
+      "display_text": "17잔 채웠는데",
+      "tts_text": "열일곱 잔 채웠는데",
+      "highlight_word": "17잔",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "drink 17 cups title card"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "열일곱 잔 채웠는데 예약 마감 뜬 사람?",
+      "display_text": "예약 마감 뜬 사람?",
+      "tts_text": "예약 마감 뜬 사람?",
+      "highlight_word": "예약 마감",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "limited quantity notice"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "스타벅스 겨울 프리퀀시는 미션 음료 세 잔 포함 열일곱 잔을 채워야 증정품 예약이 됨",
+      "display_text": "스타벅스 겨울 프리퀀시는",
+      "tts_text": "스타벅스 겨울 프리퀀시는",
+      "highlight_word": "겨울 프리퀀시",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "winter e-frequency gifts on table"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "스타벅스 겨울 프리퀀시는 미션 음료 세 잔 포함 열일곱 잔을 채워야 증정품 예약이 됨",
+      "display_text": "미션 음료 3잔 포함",
+      "tts_text": "미션 음료 세 잔 포함",
+      "highlight_word": "미션 음료",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "card: mission 3 + 17 cups"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "스타벅스 겨울 프리퀀시는 미션 음료 세 잔 포함 열일곱 잔을 채워야 증정품 예약이 됨",
+      "display_text": "17잔을 채워야",
+      "tts_text": "열일곱 잔을 채워야",
+      "highlight_word": "17잔",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "card: mission 3 + 17 cups"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 17잔 채웠는데 예약 마감 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "스타벅스 겨울 프리퀀시는 미션 음료 세 잔 포함 열일곱 잔을 채워야 증정품 예약이 됨",
+      "display_text": "증정품 예약이 됨",
+      "tts_text": "증정품 예약이 됨",
+      "highlight_word": "증정품",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 17잔 채웠는데 마감",
+      "visual_query": "gift lineup: speaker, bags, planner"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이번엔 마감이 떠도 끝이 아님",
+      "display_text": "근데 이번엔",
+      "tts_text": "근데 이번엔",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "pivot"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이번엔 마감이 떠도 끝이 아님",
+      "display_text": "마감이 떠도 끝이 아님",
+      "tts_text": "마감이 떠도 끝이 아님",
+      "highlight_word": "끝이 아님",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "pivot"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "올해 처음으로 예약 취소 대기가 생겼음",
+      "display_text": "올해 처음으로",
+      "tts_text": "올해 처음으로",
+      "highlight_word": "처음으로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "card: new this year"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "올해 처음으로 예약 취소 대기가 생겼음",
+      "display_text": "예약 취소 대기가 생겼음",
+      "tts_text": "예약 취소 대기가 생겼음",
+      "highlight_word": "취소 대기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "card: reservation cancel waitlist"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "대기를 걸어 두면 누가 취소한 물량을 신청 순서대로 넘겨받음",
+      "display_text": "대기를 걸어 두면",
+      "tts_text": "대기를 걸어 두면",
+      "highlight_word": "대기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "card: sold out -> waitlist"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "대기를 걸어 두면 누가 취소한 물량을 신청 순서대로 넘겨받음",
+      "display_text": "누가 취소한 물량을",
+      "tts_text": "누가 취소한 물량을",
+      "highlight_word": "취소한 물량",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "card: sold out -> waitlist"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 올해 처음 생긴 예약 취소 대기 (15~40%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "대기를 걸어 두면 누가 취소한 물량을 신청 순서대로 넘겨받음",
+      "display_text": "신청 순서대로 넘겨받음",
+      "tts_text": "신청 순서대로 넘겨받음",
+      "highlight_word": "순서대로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 올해 처음 생긴 취소 대기",
+      "visual_query": "phone app"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아침 일곱 시부터 대기를 받고 취소 물량이 나오면 오후 세 시에 알림이 옴",
+      "display_text": "아침 7시부터 대기를 받고",
+      "tts_text": "아침 일곱 시부터 대기를 받고",
+      "highlight_word": "7시",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "app reservation"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아침 일곱 시부터 대기를 받고 취소 물량이 나오면 오후 세 시에 알림이 옴",
+      "display_text": "취소 물량이 나오면",
+      "tts_text": "취소 물량이 나오면",
+      "highlight_word": "취소 물량",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "gift close-up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아침 일곱 시부터 대기를 받고 취소 물량이 나오면 오후 세 시에 알림이 옴",
+      "display_text": "오후 3시에 알림이 옴",
+      "tts_text": "오후 세 시에 알림이 옴",
+      "highlight_word": "3시",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "phone notification"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "대기를 걸 때 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌",
+      "display_text": "대기를 걸 때",
+      "tts_text": "대기를 걸 때",
+      "highlight_word": "대기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "app"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "대기를 걸 때 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌",
+      "display_text": "스티커가 먼저 빠지는데",
+      "tts_text": "스티커가 먼저 빠지는데",
+      "highlight_word": "먼저 빠지는데",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "stickers"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "대기를 걸 때 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌",
+      "display_text": "그날 안 되면",
+      "tts_text": "그날 안 되면",
+      "highlight_word": "안 되면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "gift"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "대기를 걸 때 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌",
+      "display_text": "자동으로 돌려줌",
+      "tts_text": "자동으로 돌려줌",
+      "highlight_word": "돌려줌",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "gift"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이달 초엔 벌써 제일 인기인 렉슨 스피커랑 캔버스 토트백이 대기 대상에 올랐음",
+      "display_text": "이달 초엔 벌써",
+      "tts_text": "이달 초엔 벌써",
+      "highlight_word": "벌써",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "popular gift"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이달 초엔 벌써 제일 인기인 렉슨 스피커랑 캔버스 토트백이 대기 대상에 올랐음",
+      "display_text": "제일 인기인 렉슨 스피커랑",
+      "tts_text": "제일 인기인 렉슨 스피커랑",
+      "highlight_word": "렉슨 스피커",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "LEXON speaker green pink"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이달 초엔 벌써 제일 인기인 렉슨 스피커랑 캔버스 토트백이 대기 대상에 올랐음",
+      "display_text": "캔버스 토트백이",
+      "tts_text": "캔버스 토트백이",
+      "highlight_word": "캔버스 토트백",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "canvas tote"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 대기 규칙(7시·3시·스티커 반환) + 인기 품목 대기 (40~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이달 초엔 벌써 제일 인기인 렉슨 스피커랑 캔버스 토트백이 대기 대상에 올랐음",
+      "display_text": "대기 대상에 올랐음",
+      "tts_text": "대기 대상에 올랐음",
+      "highlight_word": "대기 대상",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 대기 규칙 + 인기 품목",
+      "visual_query": "card: waitlist for some items"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "음료 열일곱 잔 마시고 또 줄까지 서야 받는 선물인 셈",
+      "display_text": "음료 17잔 마시고",
+      "tts_text": "음료 열일곱 잔 마시고",
+      "highlight_word": "17잔",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 17잔 + 줄까지",
+      "visual_query": "17 cups numbers card"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "음료 열일곱 잔 마시고 또 줄까지 서야 받는 선물인 셈",
+      "display_text": "또 줄까지 서야",
+      "tts_text": "또 줄까지 서야",
+      "highlight_word": "줄까지",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 17잔 + 줄까지",
+      "visual_query": "gifts"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①) + 훅 회수 (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "음료 열일곱 잔 마시고 또 줄까지 서야 받는 선물인 셈",
+      "display_text": "받는 선물인 셈",
+      "tts_text": "받는 선물인 셈",
+      "highlight_word": "선물",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏁 4단계: 17잔 + 줄까지",
+      "visual_query": "all gifts on table, snow"
+    }
+  ],
+  "clean_tts_text": "17잔 채웠는데 예약 마감 뜬 사람? 스타벅스 겨울 프리퀀시는 미션 음료 3잔 포함 17잔을 채워야 증정품 예약이 됨. 근데 이번엔 마감이 떠도 끝이 아님. 올해 처음으로 예약 취소 대기가 생겼음. 대기를 걸어 두면 누가 취소한 물량을 신청 순서대로 넘겨받음. 아침 7시부터 대기를 받고 취소 물량이 나오면 오후 3시에 알림이 옴. 대기를 걸 때 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌. 이달 초엔 벌써 제일 인기인 렉슨 스피커랑 캔버스 토트백이 대기 대상에 올랐음. 음료 17잔 마시고 또 줄까지 서야 받는 선물인 셈.",
+  "opening_strip_text": "",
+  "pinned_comment_tmi": "📌 영상 속 이야기: 스타벅스 '2026 겨울 e-프리퀀시' (10월 22일~12월 31일)\n(파는 물건이 아니라 구매 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 증정품은 렉슨 포터블 스피커(그린·핑크), 코듀로이 백팩·캔버스 토트백, 몰스킨 플래너예요.\n- 17개를 채운 뒤 5잔을 더 마시면 미니 노트 키링, 10잔을 더 마시면 북 커버(11월 19일부터)를 예약할 수 있대요.\n- 예약은 계정 하나당 7일 동안 최대 5개, 예약 취소는 수령일 3일 전까지만 된대요.\n- 증정품이 다 떨어지면 톨 사이즈 음료 쿠폰 3장으로 바꿔 줄 수 있는데, 자동으로 주지 않아 앱에서 직접 바꿔야 한대요.\n- 알림을 받은 날 예약을 끝내지 않으면 자동으로 취소돼요. 대기는 신청한 그날 자정까지만 유효해요. 대기가 열린 품목·날짜는 앱에서 바뀔 수 있어요.\n\n🎬 영상 출처: 727스튜디오, ANDS MAG, 오만가지상식, 보고놀랩, 이번주N 어디가지?\n📰 내용 출처: 세계일보·비즈워치(2026년 10월 15일), 콕스뉴스(10월 21일), 신세계그룹 뉴스룸(11월 5일), 이투데이",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "근데 이번엔 마감이 떠도 끝이 아님 / 올해 처음으로 예약 취소 대기가 생겼음",
+      "matched_trigger_words": [
+        "근데",
+        "처음으로"
+      ],
+      "explanation": "17잔 채웠는데 마감 = 끝이라는 통념을 올해 처음 생긴 취소 대기(사실 #3·#4)로 뒤집음."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "아침 7시부터 대기를 받고 취소 물량이 나오면 오후 3시에 알림이 옴 / 스티커가 먼저 빠지는데 그날 안 되면 자동으로 돌려줌",
+      "matched_trigger_words": [
+        "7시",
+        "3시",
+        "스티커"
+      ],
+      "explanation": "대기 방식(취소 물량을 신청 순서대로)과 구체 규칙. 기사·공식 뉴스룸 근거(#5~#8)."
+    },
+    "O_Ownership": {
+      "label": "Ownership (내 것)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "아침 7시부터 대기를 받고 취소 물량이 나오면 오후 3시에 알림이 옴",
+      "matched_trigger_words": [
+        "7시",
+        "3시"
+      ],
+      "explanation": "스벅 프리퀀시를 모으는 사람에겐 바로 쓰는 정보. 안 모으는 사람에겐 '나도 당장'은 약함."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "17잔 채웠는데 예약 마감 뜬 사람?",
+      "matched_trigger_words": [
+        "17잔",
+        "예약 마감"
+      ],
+      "explanation": "해마다 프리퀀시 예약 전쟁을 겪은 사람의 공통 짜증."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (여운)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "음료 17잔 마시고 또 줄까지 서야 받는 선물인 셈",
+      "matched_trigger_words": [
+        "17잔",
+        "줄까지"
+      ],
+      "explanation": "① 한 줄 평 + 훅 회수(17잔·마감). 인기 품목이 벌써 대기 대상(#8)이라 서두르고 싶게 남김. 고정댓글 비하인드."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "스타벅스 겨울 프리퀀시",
+      "프리퀀시 예약 취소 대기",
+      "스타벅스 렉슨 스피커",
+      "스타벅스 캔버스 토트백"
+    ],
+    "en": [
+      "Starbucks Korea winter e-frequency 2026",
+      "Starbucks LEXON Mino T speaker",
+      "Starbucks Korea reward gifts unboxing"
+    ],
+    "zh": [
+      "韩国星巴克 冬季 集点 赠品",
+      "星巴克 赠品 开箱"
+    ]
+  },
+  "hashtags": [
+    "스타벅스",
+    "프리퀀시",
+    "겨울프리퀀시",
+    "예약취소대기",
+    "품절대란",
+    "쇼츠"
+  ],
+  "bgm_mood": "playful",
+  "angle_diff_note": "형식 근거는 살림토끼 2uzWMkPIKWg(올리브영 산리오 콜라보, 한정 굿즈 FOMO). 같은 소재 롱폼(727스튜디오·보고놀랩·이번주N·ANDS MAG·오만가지상식)은 증정품 언박싱·비교·적립 방법 안내다. 이번 대본은 '17잔 채웠는데 마감'이라는 짜증에서 시작해 → 올해 처음 생긴 예약 취소 대기로 뒤집고 → 대기 규칙(7시·3시·스티커 반환) → 인기 품목이 벌써 대기 대상 → '17잔 + 줄까지'로 닫았다. 가격·중고 거래가·여름 행사 취소 배경(논란)은 쓰지 않았다.",
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 10/22~12/31, 미션 음료 3잔 포함 제조 음료 17잔 → 증정품 예약",
+      "source": "https://www.segye.com/newsView/20261015508152",
+      "quote": "오는 22일부터 12월 31일까지 '2026 겨울 e-프리퀀시'를 진행한다. / 미션 음료 3잔을 포함해 제조 음료 17잔을 구매하고 전자 스티커를 모으면 증정품을 예약할 수 있다."
+    },
+    {
+      "claim": "#2 증정품: 렉슨 포터블 스피커(그린·핑크), 코듀로이 백팩, 캔버스 토트백, 몰스킨 플래너",
+      "source": "https://www.segye.com/newsView/20261015508152",
+      "quote": "'미노 티(Mino T)'로, 그린과 핑크 두 가지 색상으로 출시된다. / 아이보리 스몰, 그린 미디움 두 가지 크기로 나온다. / 2027년 데일리 플래너와 … 언데이티드 플래너 두 종류다."
+    },
+    {
+      "claim": "#3 예약 취소 대기 서비스는 이번에 처음 도입",
+      "source": "https://news.bizwatch.co.kr/article/consumer/2026/10/15/0004",
+      "quote": "이번에 처음 도입한 '예약 취소 대기 서비스'는 예약이 마감된 일부 증정품과 수령일을 대상으로 한다."
+    },
+    {
+      "claim": "#4 대기를 걸면 다른 고객이 취소한 물량을 신청 순서대로 넘겨받음",
+      "source": "https://www.coxnews.co.kr/news/articleView.html?idxno=6471",
+      "quote": "대기를 걸어두면 다른 고객이 취소한 물량을 신청 순서대로 넘겨받는다."
+    },
+    {
+      "claim": "#5 오전 7시부터 대기 신청, 취소 물량이 나오면 오후 3시에 알림",
+      "source": "https://news.bizwatch.co.kr/article/consumer/2026/10/15/0004",
+      "quote": "오전 7시부터 대기 신청을 받고 취소 물량이 나오면 오후 3시에 알림 메시지를 발송해준다."
+    },
+    {
+      "claim": "#6 대기 신청 때 e-스티커 먼저 차감, 그날 안 되면 자동 반환",
+      "source": "https://www.coxnews.co.kr/news/articleView.html?idxno=6471",
+      "quote": "대기를 신청할 때 e-스티커가 먼저 차감되지만, 그날 예약이 성사되지 않으면 스티커는 자동으로 돌려준다."
+    },
+    {
+      "claim": "#7 알림 받은 날 예약을 끝내지 않으면 자동 취소",
+      "source": "https://www.coxnews.co.kr/news/articleView.html?idxno=6471",
+      "quote": "알림을 받은 날 예약을 끝내지 않으면 자동으로 취소된다."
+    },
+    {
+      "claim": "#8 (11/5 공식) 가장 인기는 렉슨 포터블 스피커, 스피커·캔버스 토트백 예약 취소 대기 가능",
+      "source": "https://www.shinsegaegroupnewsroom.com/the-winter-e-frequency-stickers-are-doubled/",
+      "quote": "가장 인기 있는 증정품은 프랑스 디자인 브랜드 '렉슨(LEXON)'과 협업한 포터블 스피커다. / 현재 인기 증정품인 포터블 스피커와 캔버스 토트백에 대한 예약 취소 대기도 가능하며 / 예약 취소 대기는 예약이 마감된 일부 증정품과 수령일에 한해 가능"
+    },
+    {
+      "claim": "#9 (고정댓글) 계정당 7일 최대 5개, 예약 취소는 수령일 3일 전까지",
+      "source": "https://www.coxnews.co.kr/news/articleView.html?idxno=6471",
+      "quote": "품목과 색상에 관계없이 계정 하나당 7일 동안 최대 5개까지 예약할 수 있다. / 예약 취소는 수령일 3일 전까지만 된다."
+    },
+    {
+      "claim": "#10 (고정댓글) 물량 소진 시 톨 무료 음료 쿠폰 3장 대체, 앱에서 직접 교환",
+      "source": "https://www.etoday.co.kr/news/view/2638448",
+      "quote": "증정품 물량이 소진될 경우 톨 사이즈 무료 음료 쿠폰 3장으로 대체 지급될 수 있다(신세계그룹 뉴스룸 같은 문장). 이투데이: 자동으로 발급되지 않아 행사 기간 안에 앱에서 교환해야 함."
+    },
+    {
+      "claim": "#11 (고정댓글) 5잔 더 → 미니 노트 키링, 10잔 더 → 북 커버(11/19부터 예약)",
+      "source": "https://www.shinsegaegroupnewsroom.com/the-winter-e-frequency-stickers-are-doubled/",
+      "quote": "e-스티커 17개 완성 후 제조 음료 5잔 추가 구매 시 … 미니 노트 키링 / 북 커버는 11월 19일부터 예약 가능하다"
+    },
+    {
+      "claim": "#12 (고정댓글) 대기 신청은 당일 자정까지만 유효",
+      "source": "https://news.bizwatch.co.kr/article/consumer/2026/10/15/0004",
+      "quote": "대기 신청은 당일 자정까지만 유효하다."
+    }
+  ]
+}
