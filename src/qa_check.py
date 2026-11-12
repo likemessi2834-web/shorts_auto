@@ -3,7 +3,7 @@ QA check for a rendered output folder (read-only: never touches the output folde
     python src/qa_check.py --out output/ch1_story/<folder> [--sheet-dir temp/qa]
 
 Checks `final.mp4` against `config/layouts.json` (via renderer) and `02_words.json`:
-1. Deadzones (CLAUDE.md 9, T-060 Shorts+Reels common): top 0..288, bottom Y1248..1920, sides X<65 / X>=1015,
+1. Deadzones (CLAUDE.md 9, T-060 Shorts+Reels common; top 0..150 since T-047c, see DEADZONES): top 0..150, bottom Y1248..1920, sides X<65 / X>=1015,
    right icons X880..1080/Y850..1650. Every row there outside the video box must be one flat color.
 2. Caption ink (stack2 layouts): dark text between divider and video must stay at X < 880.
 3. Opening (layouts with `opening_spotlight`): the brightness jump where the dim card is released must be on the
@@ -32,7 +32,10 @@ FLAT_TOL = 45  # summed |RGB| difference from the region's own corner pixel
 # T-060 (FB-020): Shorts + Reels common text safe area = Y 288..1248, X 65..1015 (official ad safe zones: Google
 # "Universal Video Ad Safe Zones" vertical top 288 / bottom 672 / left 48 / right 192, Meta Reels ads 14% / 35% / 6%),
 # plus the right icon column X 880.. in Y 850..1650. The video box may cover these zones (FB-020); text may not.
-DEADZONES = {"top": (0, 0, 1080, 288), "bottom": (0, 1248, 1080, 1920), "left": (0, 288, 65, 1248),
+# T-047c (FB-022): top lowered 288 -> 150 so the (1) channel badge may sit above the ad safe line like the fixed-frame
+# references (channel bar ink 120~252: 짤한줌 TR5XMJORBAI, 방구석 8iEhEniPpjE·ILIiqCJAOSI, 선물가게 band 0~240).
+# (2) banner / (4) captions stay at Y>=288 by layout design (layouts.json _doc_T047c); the ch1 opening big title may start ~175.
+DEADZONES = {"top": (0, 0, 1080, 150), "bottom": (0, 1248, 1080, 1920), "left": (0, 288, 65, 1248),
              "right": (1015, 288, 1080, 850), "right_icons": (880, 850, 1080, 1650)}
 
 
