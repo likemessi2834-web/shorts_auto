@@ -1,0 +1,516 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "챕스틱(ChapStick) 립밤 — 찰스 브라운 플리트(약사, 미국 린치버그, 1800년대) 발명, 1912년 존 모턴이 헐값에 권리 구입, 모턴 부인이 놋쇠 통 포장",
+  "upload_short_title": "헐값에 넘어간 립밤 제조법",
+  "selected_banner_title": "헐값에 넘어간 립밤 제조법",
+  "banner_highlight_word": "헐값에",
+  "selected_formula": "② 비밀 누설 공식",
+  "selection_reason": "만든 사람이 팔지 못한 립밤 '제조법'이 헐값에 남에게 넘어갔다는 확인된 사실(공식 블로그·버지니아 과학관)로 '그 제조법에 무슨 비밀이 있었나'를 묻게 한다(② '결국 영업비밀 유출된 ~'형). 답은 제조법이 아니라 포장이었다는 반전이라 끝까지 궁금하게 한다. 같은 계정 앞 영상 제목은 ①·①·④·②·③·①(귀마개~보온병)이라 바로 앞(①)과 다르고 오케스트레이터 권고(②)와 맞는다. 대본 첫 문장(립밤을 만들고도 못 판 약사가 있음)과 다른 말이라 배너와 자막이 겹치지 않는다. 금액은 숫자 대신 '헐값에'.",
+  "title_candidates": [
+    {
+      "title": "헐값에 넘어간 립밤 제조법",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "(추천·선택) '제조법이 헐값에 넘어갔다'는 확인된 사실로 비밀을 암시하고, 답(포장)은 영상 끝에 둔다. 금액 숫자 없음."
+    },
+    {
+      "title": "약사가 립밤을 헐값에 넘긴 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "이유는 '안 팔려서'라 답이 금방 나와 끝까지 끌 힘이 약하고, ④는 ch1에서 이미 두 번(핫팩·딤채) → 버림."
+    },
+    {
+      "title": "만든 약사는 못 팔고 친구가 대박 낸 립밤",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "결말(대박)을 제목에서 다 말해 버리고 21자로 길며, 바로 앞 ch1 영상(보온병)이 ① → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "text": "립밤을 만들고도 / 못 판 약사가 있음 / 1800년대 미국에서 / 직접 립밤을 만들었는데 / 심지 없는 양초처럼 생겨서 / 은박지에 싸서 팔았음 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "text": "근데 동네에서도 / 잘 안 팔렸음 / 결국 1912년에 / 친구한테 제조법이랑 / 권리를 헐값에 / 넘겨 버림 / 하지만 이 친구 부부는 / 전혀 다른 데서 / 답을 찾았음 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "text": "아내가 부엌에서 / 재료를 녹이고 식혀서 / 막대로 자른 다음 / 놋쇠 통에 넣은 거임 / 주머니에 쏙 들어가는 / 이 립밤은 / 불티나게 팔렸고 / 부부는 그 돈으로 / 회사까지 세움 / 그 립밤이 / 지금도 파는 / 챕스틱임 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "text": "알고 보니 안 팔린 건 / 립밤 탓이 아니라 / 포장 탓이었던 거임 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "립밤을 만들고도 못 판 약사가 있음",
+      "display_text": "립밤을 만들고도",
+      "tts_text": "립밤을 만들고도",
+      "highlight_word": "립밤을",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "1940s pharmacist in white coat at dark shelves (archival)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "립밤을 만들고도 못 판 약사가 있음",
+      "display_text": "못 판 약사가 있음",
+      "tts_text": "못 판 약사가 있음",
+      "highlight_word": "못 판",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "pharmacist close-up, old drugstore (archival)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1800년대 미국에서 직접 립밤을 만들었는데 심지 없는 양초처럼 생겨서 은박지에 싸서 팔았음",
+      "display_text": "1800년대 미국에서",
+      "tts_text": "1800년대 미국에서",
+      "highlight_word": "1800년대",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "old American drugstore (archival)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1800년대 미국에서 직접 립밤을 만들었는데 심지 없는 양초처럼 생겨서 은박지에 싸서 팔았음",
+      "display_text": "직접 립밤을 만들었는데",
+      "tts_text": "직접 립밤을 만들었는데",
+      "highlight_word": "직접",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "pharmacist mixing at a bench (archival)"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1800년대 미국에서 직접 립밤을 만들었는데 심지 없는 양초처럼 생겨서 은박지에 싸서 팔았음",
+      "display_text": "심지 없는 양초처럼 생겨서",
+      "tts_text": "심지 없는 양초처럼 생겨서",
+      "highlight_word": "양초처럼",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "plain wax sticks / candles"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(립밤을 만들고도 못 판 약사) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "1800년대 미국에서 직접 립밤을 만들었는데 심지 없는 양초처럼 생겨서 은박지에 싸서 팔았음",
+      "display_text": "은박지에 싸서 팔았음",
+      "tts_text": "은박지에 싸서 팔았음",
+      "highlight_word": "은박지에",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "hands wrapping a small package at a pharmacy counter (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 동네에서도 잘 안 팔렸음",
+      "display_text": "근데 동네에서도",
+      "tts_text": "근데 동네에서도",
+      "highlight_word": "동네에서도",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "old drugstore counter, customer (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 동네에서도 잘 안 팔렸음",
+      "display_text": "잘 안 팔렸음",
+      "tts_text": "잘 안 팔렸음",
+      "highlight_word": "안 팔렸음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "pharmacist alone at counter (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림",
+      "display_text": "결국 1912년에",
+      "tts_text": "결국 1912년에",
+      "highlight_word": "1912년에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "old street scene (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림",
+      "display_text": "친구한테 제조법이랑",
+      "tts_text": "친구한테 제조법이랑",
+      "highlight_word": "제조법이랑",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "two men at a pharmacy counter (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림",
+      "display_text": "권리를 헐값에",
+      "tts_text": "권리를 헐값에",
+      "highlight_word": "헐값에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "handing over a paper (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림",
+      "display_text": "넘겨 버림",
+      "tts_text": "넘겨 버림",
+      "highlight_word": "넘겨",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "pharmacist turns away (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 이 친구 부부는 전혀 다른 데서 답을 찾았음",
+      "display_text": "하지만 이 친구 부부는",
+      "tts_text": "하지만 이 친구 부부는",
+      "highlight_word": "부부는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "1930s woman working with cosmetics (archival)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 이 친구 부부는 전혀 다른 데서 답을 찾았음",
+      "display_text": "전혀 다른 데서",
+      "tts_text": "전혀 다른 데서",
+      "highlight_word": "다른 데서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "kitchen stove with pot"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 동네에서도 안 팔림 → 1912년 친구에게 헐값에 넘김 → '하지만' 친구 부부는 다른 데서 답을 찾음 (20~50%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 이 친구 부부는 전혀 다른 데서 답을 찾았음",
+      "display_text": "답을 찾았음",
+      "tts_text": "답을 찾았음",
+      "highlight_word": "답을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "lip balm tubes standing in a row"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임",
+      "display_text": "아내가 부엌에서",
+      "tts_text": "아내가 부엌에서",
+      "highlight_word": "부엌에서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "woman melting wax in a home kitchen"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임",
+      "display_text": "재료를 녹이고 식혀서",
+      "tts_text": "재료를 녹이고 식혀서",
+      "highlight_word": "녹이고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "melted wax in double boiler"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임",
+      "display_text": "막대로 자른 다음",
+      "tts_text": "막대로 자른 다음",
+      "highlight_word": "막대로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "wax sticks in a mould (archival)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임",
+      "display_text": "놋쇠 통에 넣은 거임",
+      "tts_text": "놋쇠 통에 넣은 거임",
+      "highlight_word": "놋쇠 통에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "inserting sticks into metal tubes (archival)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움",
+      "display_text": "주머니에 쏙 들어가는",
+      "tts_text": "주머니에 쏙 들어가는",
+      "highlight_word": "주머니에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "ChapStick tube in hand (vintage TV ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움",
+      "display_text": "이 립밤은",
+      "tts_text": "이 립밤은",
+      "highlight_word": "립밤은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "ChapStick held up (vintage TV ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움",
+      "display_text": "불티나게 팔렸고",
+      "tts_text": "불티나게 팔렸고",
+      "highlight_word": "불티나게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "shop counter display, customers grab (vintage TV ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움",
+      "display_text": "부부는 그 돈으로",
+      "tts_text": "부부는 그 돈으로",
+      "highlight_word": "그 돈으로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "cosmetics factory hall (archival)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움",
+      "display_text": "회사까지 세움",
+      "tts_text": "회사까지 세움",
+      "highlight_word": "회사까지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "factory production line (archival)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그 립밤이 지금도 파는 챕스틱임",
+      "display_text": "그 립밤이",
+      "tts_text": "그 립밤이",
+      "highlight_word": "립밤이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "applying ChapStick (vintage TV ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그 립밤이 지금도 파는 챕스틱임",
+      "display_text": "지금도 파는",
+      "tts_text": "지금도 파는",
+      "highlight_word": "지금도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "ChapStick tubes (vintage TV ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 부엌에서 녹여 막대로 잘라 놋쇠 통에 넣음 → 주머니에 쏙, 불티나게 팔려 회사 세움 → 지금도 파는 챕스틱 (50~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그 립밤이 지금도 파는 챕스틱임",
+      "display_text": "챕스틱임",
+      "tts_text": "챕스틱임",
+      "highlight_word": "챕스틱임",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
+      "visual_query": "ChapStick logo (vintage TV ad)"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+      "display_text": "알고 보니 안 팔린 건",
+      "tts_text": "알고 보니 안 팔린 건",
+      "highlight_word": "안 팔린 건",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 착지 장면",
+      "visual_query": "pile of lip balm tubes (archival factory)"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+      "display_text": "립밤 탓이 아니라",
+      "tts_text": "립밤 탓이 아니라",
+      "highlight_word": "립밤 탓이",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 착지 장면",
+      "visual_query": "lip balm tubes"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 안 팔린 건 포장 탓) + 훅 회수(못 판 약사)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+      "display_text": "포장 탓이었던 거임",
+      "tts_text": "포장 탓이었던 거임",
+      "highlight_word": "포장",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 착지 장면",
+      "visual_query": "lip balm tubes filled in a tray"
+    }
+  ],
+  "clean_tts_text": "립밤을 만들고도 못 판 약사가 있음. 1800년대 미국에서 직접 립밤을 만들었는데 심지 없는 양초처럼 생겨서 은박지에 싸서 팔았음. 근데 동네에서도 잘 안 팔렸음. 결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림. 하지만 이 친구 부부는 전혀 다른 데서 답을 찾았음. 아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임. 주머니에 쏙 들어가는 이 립밤은 불티나게 팔렸고 부부는 그 돈으로 회사까지 세움. 그 립밤이 지금도 파는 챕스틱임. 알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "하지만 이 친구 부부는 전혀 다른 데서 답을 찾았음 / 알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+      "matched_trigger_words": [
+        "하지만",
+        "알고 보니",
+        "헐값에"
+      ],
+      "explanation": "만든 사람도 못 판 립밤을 헐값에 산 친구 부부가 제조법이 아니라 모양·포장(막대 + 놋쇠 통)을 바꿔 성공시킨 반전."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "결국 1912년에 친구한테 제조법이랑 권리를 헐값에 넘겨 버림 / 아내가 부엌에서 재료를 녹이고 식혀서 막대로 자른 다음 놋쇠 통에 넣은 거임",
+      "matched_trigger_words": [
+        "1912년",
+        "제조법",
+        "권리",
+        "놋쇠 통"
+      ],
+      "explanation": "연도·거래·제작 과정 모두 챕스틱 공식 블로그, 버지니아 과학관(smv.org), Wikipedia 원문 확인. 금액은 숫자로 쓰지 않음."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "주머니에 쏙 들어가는 이 립밤은 / 그 립밤이 지금도 파는 챕스틱임",
+      "matched_trigger_words": [
+        "주머니에",
+        "지금도"
+      ],
+      "explanation": "누구나 주머니에 넣고 다니는 립밤이 주인공. 다만 정보형 썰이라 '나도 당장 해 볼 것'은 없음."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "립밤을 만들고도 못 판 약사가 있음 / 근데 동네에서도 잘 안 팔렸음",
+      "matched_trigger_words": [
+        "못 판",
+        "안 팔렸음"
+      ],
+      "explanation": "잘 만들어 놓고도 안 팔리는 답답함. 겨울 입술 트는 계절 소재지만 효능 문구는 쓰지 않음."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "알고 보니 안 팔린 건 립밤 탓이 아니라 포장 탓이었던 거임",
+      "matched_trigger_words": [
+        "알고 보니",
+        "포장 탓"
+      ],
+      "explanation": "펀치라인(②)으로 첫 문장 '못 판 약사'를 회수하며, 주머니 속 립밤을 다시 보게 만든다. 고정댓글에 로고·이후 이야기."
+    }
+  },
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 주인공 약사는 미국 버지니아주 린치버그의 찰스 브라운 플리트(Charles Browne Fleet)예요. 립밤을 만든 해는 자료마다 달라서(1880년대 초 / 1890년대) 영상엔 '1800년대'라고만 했어요.\n- 처음 모양은 '심지 없는 작은 양초를 은박지에 싼 것' 같았대요(챕스틱 공식 블로그·Wikipedia).\n- 1912년에 권리를 산 친구는 존 모턴(John Morton). 모턴 부인이 재료를 녹여 식힌 뒤 막대로 잘라 놋쇠 통에 넣었고, 그 수익으로 모턴 제조 회사가 세워졌대요.\n- 챕스틱 로고는 1930년대에 같은 동네 화가 프랭크 라이트 주니어가 그렸어요(연도는 자료마다 1935/1936).\n- 1963년엔 제약회사 A.H. 로빈스가 챕스틱을 사들였어요.\n\n🎬 영상 출처(유튜브): OVR | Old Videos Restored, British Pathé, The Homesteading RD, The Global Commercial Preservation Consortium, Danny Sigelman, gorngreen",
+  "search_keywords": {
+    "ko": [
+      "챕스틱 역사",
+      "립밤 발명",
+      "챕스틱 유래",
+      "립밤 탄생",
+      "립밤 만드는 과정"
+    ],
+    "en": [
+      "ChapStick history",
+      "ChapStick Charles Fleet John Morton",
+      "how lip balm is made"
+    ],
+    "zh": [
+      "润唇膏 发明",
+      "润唇膏 历史",
+      "润唇膏 制作过程"
+    ]
+  },
+  "hashtags": [
+    "립밤",
+    "챕스틱",
+    "발명비하인드",
+    "탄생비화"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "같은 소재 한국어 영상(픽미잇업 5AgmamKwcuo '5달러에 팔린 챕스틱의 비밀', 노랑돋보기 GBHX20OHsXc 립밤 역사)은 금액(5달러)과 '바를수록 마른다' 효능 논쟁을 앞세운다. 우리는 금액 숫자와 효능 말을 빼고, 만든 약사도 못 판 립밤 → 헐값에 넘김 → 산 부부가 제조법이 아니라 모양·포장(막대+놋쇠 통)을 바꿔 성공 → '안 팔린 건 포장 탓' 펀치라인으로 푼다. 같은 주제 경쟁 채널 화면은 쓰지 않는다(L-VIS-026). 형식 근거: 방구석 omQdAxK_Y6c(생초보가 만든 세계 1등 파스타면), 선물가게 yf_OrRKPkLI.",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 미국 린치버그의 약사 찰스 브라운 플리트가 1800년대에 립밤(챕스틱)을 만듦 (연도 1880년대 초/1890년대 출처 차이 → '1800년대'만)",
+      "source": "https://smv.org/learn/blog/virginias-one-stop-lip-hydration-station/ ; https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick ; https://en.wikipedia.org/wiki/ChapStick",
+      "quote": "In the 1800s, Dr. Charles Browne Fleet was a pharmacist in Lynchburg, Virginia (SMV) / Sometime in the 1890s Dr. Fleet created what we now call ChapStick (공식) / In the early 1880s, Charles Browne Fleet ... invented ChapStick (Wikipedia)"
+    },
+    {
+      "claim": "#2 처음 모양은 심지 없는 작은 양초 같았고 은박지에 싸서 팔았음",
+      "source": "https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick ; https://en.wikipedia.org/wiki/ChapStick",
+      "quote": "Dr. Fleet's original iteration resembled a small candle without a wick, wrapped in foil. (공식) / resembled a wickless candle wrapped in tin foil (Wikipedia)"
+    },
+    {
+      "claim": "#3 동네에서 팔았지만 잘 안 팔림",
+      "source": "https://en.wikipedia.org/wiki/ChapStick ; https://smv.org/learn/blog/virginias-one-stop-lip-hydration-station/",
+      "quote": "The product was sold locally with little success (Wikipedia, 요지) / Dr. Fleet developed the balm, but the product didn't gain success until a fellow Lynchburgian made a critical packaging improvement. (SMV)"
+    },
+    {
+      "claim": "#4 1912년 친구 존 모턴이 제조법과 권리를 헐값(5달러, 숫자는 대본에 안 씀)에 삼",
+      "source": "https://smv.org/learn/blog/virginias-one-stop-lip-hydration-station/ ; https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick",
+      "quote": "In 1912, Dr. Fleet's friend John Morton bought the formula and rights to the product for $5. (SMV) / Morton agreed, paying just $5 for the product. (공식)"
+    },
+    {
+      "claim": "#5 모턴 부인이 부엌에서 재료를 녹이고 식혀 막대로 잘라 놋쇠 통에 넣음",
+      "source": "https://en.wikipedia.org/wiki/ChapStick ; https://smv.org/learn/blog/virginias-one-stop-lip-hydration-station/ ; https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick",
+      "quote": "Mrs. Morton melted the pink ChapStick mixture in their kitchen, cooled it, and cut it into sticks. (Wikipedia) / The cooled sticks were placed in adjustable brass tubes (SMV) / From their home kitchen the Mortons launched an empire (공식)"
+    },
+    {
+      "claim": "#6 주머니에 쏙 들어가는 챕스틱이 크게 성공했고 그 수익으로 모턴 제조 회사를 세움",
+      "source": "https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick ; https://en.wikipedia.org/wiki/ChapStick",
+      "quote": "the Morton Manufacturing Company was founded on the profits of the easy-to-pocket, wildly successful ChapStick (공식)"
+    },
+    {
+      "claim": "#7 그 립밤이 지금도 파는 챕스틱 (2026-11-13 공식 사이트 chapstick.com 운영 확인, 2024년 Suave Brands가 인수)",
+      "source": "https://chapstick.com/ ; https://en.wikipedia.org/wiki/ChapStick",
+      "quote": "2024: Suave Brands Co. agreed to buy the brand from Haleon (Wikipedia)"
+    },
+    {
+      "claim": "#8 성공은 포장 개선 뒤에 왔다(펀치라인 근거)",
+      "source": "https://smv.org/learn/blog/virginias-one-stop-lip-hydration-station/ ; https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick",
+      "quote": "the product didn't gain success until a fellow Lynchburgian made a critical packaging improvement (SMV) / Perhaps this design was part of why he had a hard time selling it (공식)"
+    },
+    {
+      "claim": "#9 (고정댓글) 로고는 동네 화가 프랭크 라이트 주니어 1935/1936, 1963년 A.H. 로빈스 인수",
+      "source": "https://en.wikipedia.org/wiki/ChapStick ; https://chapstick.com/blogs/news-nook/when-was-chapstick-invented-the-history-of-chapstick",
+      "quote": "Frank Wright, Jr. was commissioned to design the logo (Wikipedia, 1935) / Morton asked a local commercial artist, Frank Wright, Jr., to design the ChapStick logo (공식, 1936) / The A.H. Robins Company acquired ChapStick from Morton Manufacturing Corporation (1963)"
+    }
+  ]
+}
