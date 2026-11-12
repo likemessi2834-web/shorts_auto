@@ -68,6 +68,11 @@ def load_env() -> Dict[str, str]:
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 env[k.strip()] = v.strip()
+    # 클라우드 예약(DEC-040)에는 .env가 없으므로 환경 변수로 받은 키를 쓴다.
+    import os
+    for k in ("YOUTUBE_API_KEY",):
+        if not env.get(k) and os.environ.get(k):
+            env[k] = os.environ[k]
     return env
 
 
