@@ -1,0 +1,478 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 29.83,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "display_text": "미쓰라가",
+      "highlight_word": "미쓰라가",
+      "start_sec": 0.0,
+      "end_sec": 0.54,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "display_text": "신발 건조기 산",
+      "highlight_word": "신발 건조기",
+      "start_sec": 0.54,
+      "end_sec": 1.35,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "display_text": "진짜 이유?",
+      "highlight_word": "진짜",
+      "start_sec": 1.35,
+      "end_sec": 2.03,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "display_text": "6개월 동안",
+      "highlight_word": "6개월",
+      "start_sec": 2.03,
+      "end_sec": 2.77,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "display_text": "찾다가 산 물건이라고 함",
+      "highlight_word": "찾다가",
+      "start_sec": 2.77,
+      "end_sec": 4.25,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_0",
+      "display_text": "흠뻑쇼 같은 공연 끝나면",
+      "highlight_word": "흠뻑쇼",
+      "start_sec": 4.25,
+      "end_sec": 5.7,
+      "duration_sec": 1.45
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_0",
+      "display_text": "신발에 물이 꽉 차는데",
+      "highlight_word": "물이 꽉",
+      "start_sec": 5.7,
+      "end_sec": 7.01,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_0",
+      "display_text": "밤엔 말릴 수가",
+      "highlight_word": "밤엔",
+      "start_sec": 7.01,
+      "end_sec": 7.88,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_0",
+      "display_text": "없었다고 함",
+      "highlight_word": "없었다고",
+      "start_sec": 7.88,
+      "end_sec": 8.61,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 드라이기로",
+      "highlight_word": "드라이기로",
+      "start_sec": 8.61,
+      "end_sec": 9.59,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_1",
+      "display_text": "위에서 말리면",
+      "highlight_word": "위에서",
+      "start_sec": 9.59,
+      "end_sec": 10.43,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_1",
+      "display_text": "신발 속은 안 마름",
+      "highlight_word": "신발 속은",
+      "start_sec": 10.43,
+      "end_sec": 11.4,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_2",
+      "display_text": "그래서 이건",
+      "highlight_word": "이건",
+      "start_sec": 11.4,
+      "end_sec": 12.13,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_2",
+      "display_text": "신발 안에 꽂아서",
+      "highlight_word": "꽂아서",
+      "start_sec": 12.13,
+      "end_sec": 13.15,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
+      "sentence_group_id": "2단계_2",
+      "display_text": "속까지 말림",
+      "highlight_word": "속까지",
+      "start_sec": 13.15,
+      "end_sec": 13.88,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "바람은 약한 편인데",
+      "highlight_word": "약한 편인데",
+      "start_sec": 13.88,
+      "end_sec": 14.98,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "세게 말릴 필요 없이",
+      "highlight_word": "필요 없이",
+      "start_sec": 14.98,
+      "end_sec": 16.08,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "켜 두고 자면",
+      "highlight_word": "자면",
+      "start_sec": 16.08,
+      "end_sec": 16.77,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "된다고 함",
+      "highlight_word": "된다고",
+      "start_sec": 16.77,
+      "end_sec": 17.31,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "근데 제일 큰 이유는",
+      "highlight_word": "제일 큰",
+      "start_sec": 17.31,
+      "end_sec": 18.5,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "따로 있었음",
+      "highlight_word": "따로",
+      "start_sec": 18.5,
+      "end_sec": 19.24,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "복싱 글러브 속에",
+      "highlight_word": "복싱 글러브",
+      "start_sec": 19.24,
+      "end_sec": 20.22,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "땀이 엄청 차는데",
+      "highlight_word": "땀이",
+      "start_sec": 20.22,
+      "end_sec": 21.2,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "사실 이것 때문에",
+      "highlight_word": "이것 때문에",
+      "start_sec": 21.2,
+      "end_sec": 22.18,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "산 게 제일 크다고 함",
+      "highlight_word": "제일 크다고",
+      "start_sec": 22.18,
+      "end_sec": 23.28,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "냄새 맡아 본 멤버는",
+      "highlight_word": "냄새",
+      "start_sec": 23.28,
+      "end_sec": 24.46,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "좀 난다고 했지만",
+      "highlight_word": "좀 난다고",
+      "start_sec": 24.46,
+      "end_sec": 25.5,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "본인은 매일 말린다고 함",
+      "highlight_word": "매일",
+      "start_sec": 25.5,
+      "end_sec": 26.98,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "알고 보니",
+      "highlight_word": "알고 보니",
+      "start_sec": 26.98,
+      "end_sec": 27.52,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "신발 건조기 말고",
+      "highlight_word": "신발 건조기",
+      "start_sec": 27.52,
+      "end_sec": 28.47,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "글러브 건조기였던 거임",
+      "highlight_word": "글러브",
+      "start_sec": 28.47,
+      "end_sec": 29.83,
+      "duration_sec": 1.36
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.54,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.35,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('진짜 이유?')"
+    },
+    {
+      "time_sec": 2.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('6개월 동안')"
+    },
+    {
+      "time_sec": 2.77,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('찾다가 산 물건이라')"
+    },
+    {
+      "time_sec": 4.21,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('흠뻑쇼 같은 공연 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.25,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('흠뻑쇼 같은 공연 ')"
+    },
+    {
+      "time_sec": 5.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신발에 물이 꽉 차')"
+    },
+    {
+      "time_sec": 7.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('밤엔 말릴 수가')"
+    },
+    {
+      "time_sec": 7.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('없었다고 함')"
+    },
+    {
+      "time_sec": 8.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 드라이기로')"
+    },
+    {
+      "time_sec": 9.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('위에서 말리면')"
+    },
+    {
+      "time_sec": 10.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신발 속은 안 마름')"
+    },
+    {
+      "time_sec": 11.4,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 이건')"
+    },
+    {
+      "time_sec": 12.13,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신발 안에 꽂아서')"
+    },
+    {
+      "time_sec": 13.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('속까지 말림')"
+    },
+    {
+      "time_sec": 13.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바람은 약한 편인데')"
+    },
+    {
+      "time_sec": 14.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세게 말릴 필요 없')"
+    },
+    {
+      "time_sec": 16.08,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('켜 두고 자면')"
+    },
+    {
+      "time_sec": 16.77,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('된다고 함')"
+    },
+    {
+      "time_sec": 17.31,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 제일 큰 이유')"
+    },
+    {
+      "time_sec": 18.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('따로 있었음')"
+    },
+    {
+      "time_sec": 19.24,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('복싱 글러브 속에')"
+    },
+    {
+      "time_sec": 20.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('땀이 엄청 차는데')"
+    },
+    {
+      "time_sec": 21.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('사실 이것 때문에')"
+    },
+    {
+      "time_sec": 22.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('산 게 제일 크다고')"
+    },
+    {
+      "time_sec": 23.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('냄새 맡아 본 멤버')"
+    },
+    {
+      "time_sec": 24.46,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('좀 난다고 했지만')"
+    },
+    {
+      "time_sec": 25.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('본인은 매일 말린다')"
+    },
+    {
+      "time_sec": 26.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('알고 보니')"
+    },
+    {
+      "time_sec": 27.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('신발 건조기 말고')"
+    },
+    {
+      "time_sec": 28.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('글러브 건조기였던 ')"
+    }
+  ]
+}
