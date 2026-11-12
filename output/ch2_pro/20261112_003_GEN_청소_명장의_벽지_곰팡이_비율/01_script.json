@@ -1,0 +1,531 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "벽지 곰팡이 락스 희석 닦기 (청소 명장 박보성 시연, 집터뷰)",
+  "upload_short_title": "청소 명장의 벽지 곰팡이 비율",
+  "selected_banner_title": "청소 명장이\n벽지 곰팡이에 쓰는 것",
+  "banner_highlight_word": "곰팡이에",
+  "selected_formula": "② 비밀 누설 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. ch2 컨셉(프로가 쓰는 것)과 원본 제목('청소 업체는 이걸로')이 같은 축이고, 바로 앞 ch2 영상(④ 이유형)과 공식이 다름. 시안 A는 내부자 비밀 훅을 2단계에서 '락스'로 바로 갚고, 본인 시연·박힌 자막이 증거로 이어짐. 마무리 ③(환기 전언)은 앞 영상 ④ 저장 CTA와 다름.",
+  "title_candidates": [
+    {
+      "title": "청소 명장이 벽지 곰팡이에 쓰는 것",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "사실 #1·#2 (이름 카드 '20년 경력 청소 명장', 14:40 '요거 하나면 됩니다'), ch2 컨셉 직결"
+    },
+    {
+      "title": "벽지 곰팡이에 도배부터 알아본 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "사실 #4 (13:47 '벽지를 다 뜯어내고 다시 하는 수밖에 없는데 그렇게는 할 수 없고')"
+    },
+    {
+      "title": "곰팡이 락스는 찬물에 타야 함",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "사실 #7 (15:07 '찬물에다 하셔야 돼'). 제품 종류(락스)가 제목에 드러나 R-11과 부딪힘"
+    }
+  ],
+  "pinned_comment_tmi": "📌 영상 속 방법 (청소 명장 박보성 시연 기준)\n· 먼저 물 묻힌 걸레로 벽지 겉의 때부터 닦기\n· 물 10 : 락스 1, 꼭 찬물에 (뜨거운 물은 반응이 빨리 일어난다고 함)\n· 걸레는 살짝 짜서 벽이 약간 젖을 정도로만\n· 10~15분 뒤 확인, 작업 뒤엔 문 열어 두기\n⚠ 락스는 다른 세제와 섞어 쓰지 말 것 — 염소가스가 올라온다고 본인이 강조\n⚠ 무늬·색 있는 벽지는 락스에 탈색될 수 있어요. 안 보이는 곳에 먼저 시험해 보세요.\n\n🎬 영상에 못 담은 비하인드\n· 곰팡이는 물기 있는 곳에 뿌리를 내리고 벽까지 타고 들어가서, 원래는 벽지를 뜯고 다시 하는 게 맞다고 함\n· 푸르스름한 곰팡이는 생긴 지 얼마 안 된 것, 까만 건 오래된 것이라고 함\n· 다 닦고도 남은 누런 자국은 밖에서 스며든 색소·철 성분이 자리 잡은 거라고 함\n· 화장실 편에서는 \"락스는 빨리 하고 나가는 게 건강 지키는 법\"이라며 창문을 열고 작업\n\n📹 클립 출처: 집터뷰 「\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다」 (2025-08-01)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "원래는 벽지를 / 다 뜯어야 한다고 함 / 근데 그럴 순 없으니 / 겉에 있는 균만 / 락스로 잡는다는 거",
+      "matched_trigger_words": [
+        "근데"
+      ],
+      "explanation": "'곰팡이 벽지는 뜯어야 한다'를 꺼냈다가 겉 균만 잡는 방법으로 꺾음. 3단계에 '근데 이건 꼭 지켜야 함' 재꺾기 → 염소가스(새 사실)"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "20년 경력에 / 청소 특허만 7종인 / 박보성 명장 얘기임",
+      "matched_trigger_words": [
+        "20년",
+        "7종"
+      ],
+      "explanation": "원본 이름 카드(20년 경력·특허 7종) + 본인 시연·박힌 자막(물 10 락스 1, 찬물, 10~15분 뒤 전후 비교)"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "물 10에 락스 1을 / 꼭 찬물로 섞음",
+      "matched_trigger_words": [
+        "물 10에 락스 1"
+      ],
+      "explanation": "집에 있는 락스·걸레·찬물만으로 가능"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "원래는 벽지를 / 다 뜯어야 한다고 함",
+      "matched_trigger_words": [
+        "벽지",
+        "곰팡이"
+      ],
+      "explanation": "겨울 결로철 벽지 곰팡이를 보면 도배부터 떠올리는 흔한 고민"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "⚠️ 약하게 통과",
+      "quoted_evidence": "다 닦은 뒤엔 / 문을 열어 두고 / 락스 냄새가 싹 빠져야 / 끝이라고 함",
+      "matched_trigger_words": [
+        "끝"
+      ],
+      "explanation": "③ 정보 전언으로 바로 따라 할 마지막 단계까지 줌 + 고정댓글 방법 요약"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "벽지 곰팡이 제거",
+      "벽지 곰팡이 락스",
+      "청소 명장 박보성"
+    ],
+    "en": [
+      "how to remove mold from wallpaper bleach",
+      "wallpaper mold cleaning demo"
+    ],
+    "zh": [
+      "墙纸 霉菌 去除",
+      "墙壁 发霉 清洁 演示"
+    ]
+  },
+  "hashtags": [
+    "벽지곰팡이",
+    "곰팡이제거",
+    "청소꿀팁",
+    "결로",
+    "살림팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "원본(집터뷰 9Yvr7CJlL3I)은 화장실 청소 루틴이 본편이고 벽지 곰팡이는 마지막 2분 챕터. 우리는 그 챕터 하나만 떼어 '벽지를 안 뜯고 겉 균만 잡는다'로 꺾고, 비율(물 10:락스 1)·찬물·10여 분·혼용 금지를 박힌 자막 화면으로 증명. 레퍼런스 형식 근거 살림토끼 8Ed-7lqdznc(세제 활용)·봄집사 uoWvLVpfhEg(프로 청소 도구)는 사용법 나열형 — 우리는 훅(내부자 비밀) → 2단계 정체 공개 → 3단계 재꺾기(안전) 구조. 마무리는 바로 앞 ch2 영상(④ 저장 CTA)과 다른 ③.",
+  "fact_sources": [
+    {
+      "claim": "박보성: 20년 경력 청소 명장, 청소 관련 특허 7종 취득, 유튜브 채널 <청소명장 박보성> 운영",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=14",
+      "quote": "화면 이름 카드(00:14~00:16): '박보성 명장 - 20년 경력 청소 명장 - 청소 관련 특허 7종 취득 - 유튜브 채널 <청소명장 박보성> 운영'"
+    },
+    {
+      "claim": "벽지 곰팡이에는 락스 하나면 됨",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=878",
+      "quote": "어렵게 생각하실 필요가 없어요. 사실은요. 요거 하나면 됩니다. 하나 (14:38~14:42) / 영상 제목: 청소 업체는 '이걸'로 곰팡이 싹 없앱니다"
+    },
+    {
+      "claim": "곰팡이는 물기 있는 곳에 뿌리를 내리고 벽까지 타고 들어감",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=815",
+      "quote": "물기가 있는 곳에는 곰팡이 세균이 들어와서 안착을 합니다. 고착을 합니다. 뿌리를 내리는 거죠. 그래서 벽까지도 타고 들어가요 (13:35~13:42)"
+    },
+    {
+      "claim": "원래는 벽지를 다 뜯어야 하지만 그럴 수 없으니 겉면의 곰팡이 균을 죽인다고 생각",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=823",
+      "quote": "겉에만 해 준다고 사실은 되는 게 아니에요 원래는. 근데 벽지를 다 뜯어내고 다시 하는 수밖에 없는데 그렇게는 할 수 없고 벽이라도 얇은 1mm 2mm 돼요. 그 부분만 곰팡이균을 죽인다 (13:43~13:54)"
+    },
+    {
+      "claim": "먼저 물로 때(얼룩)를 닦아 냄",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=882",
+      "quote": "때 같은 게 얼룩이 묻어 나와요. 그래서 그것을 먼저 한번 닦아내는 게 좋습니다 … 물로 한 거예요 (14:42~14:51)"
+    },
+    {
+      "claim": "물 10 : 락스 1로 희석",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=903",
+      "quote": "여기에 10대1로 하시면 돼요. 물이 10이고 락스가 1입니다 (15:03~15:07, 박힌 자막 '물이 10이고 락스가 1입니다')"
+    },
+    {
+      "claim": "찬물에 섞음(뜨거운 물은 반응이 빨리 일어남)",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=907",
+      "quote": "찬물에 하셔야 돼요. 뜨거운 물에 하시면 반응이 빨리 일어나서 빨리 해야 됩니다 (15:07~15:12)"
+    },
+    {
+      "claim": "걸레를 살짝 짜서 약간 젖을 정도로 닦음",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=913",
+      "quote": "이렇게 해서 한번 짜줘요, 살짝. 그래서 그냥 이렇게 닦아주는 거야 … 약간 젖을 정도로 (15:13~15:19)"
+    },
+    {
+      "claim": "10~15분 뒤 곰팡이가 많이 옅어짐(전후 비교)",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=926",
+      "quote": "밖에서 한 10~15분 있다가 저희가 들어왔거든요. 많이 좋아졌죠? (15:25~15:30, 화면 '청소 전/청소 후')"
+    },
+    {
+      "claim": "락스는 다른 세제와 섞으면 바로 염소가스가 올라옴",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=855",
+      "quote": "락스는 여러분이 굉장히 조심해야 될 부분이 있는데 다른 세제하고 혼용해서 쓰면 안 돼요 … 그러면 바로 염소가스가 올라와요 (14:14~14:23, 박힌 자막)"
+    },
+    {
+      "claim": "작업 뒤 문을 열어 두고 락스 냄새가 싹 없어지면 환경이 개선된 것",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I&t=946",
+      "quote": "근데 이제는 어쨌든 간에 문 좀 열어 놓으시고 락스 냄새 싹 없어지면 환경이 개선된 거예요 (15:46~15:51, 박힌 자막)"
+    },
+    {
+      "claim": "(고정댓글) 푸르스름=최근, 까만=오래됨 / 남은 누런 자국=색소·철 성분 / 락스는 빨리 하고 나가기·창문",
+      "source": "https://www.youtube.com/watch?v=9Yvr7CJlL3I",
+      "quote": "14:07~14:12 '푸르스름한 거는 좀 시간이 덜 된 거고 시커먼 거는 시간이 오래된 거죠' / 15:31~15:36 '색소가 침착이 된 거예요 … 철 성분 밖에서 파고 들어온 거예요' / 08:47~09:05 '건강이라는 건 빨리 하고 나가는 거예요 … 창문 이것만 열면 돼요'"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "text": "청소 명장은 / 벽지 곰팡이에 / 이것만 씀 / 20년 경력에 / 청소 특허만 7종인 / 박보성 명장 얘기임 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "text": "곰팡이는 벽 속까지 / 뿌리를 내려서 / 원래는 벽지를 / 다 뜯어야 한다고 함 / 근데 그럴 순 없으니 / 겉에 있는 균만 / 락스로 잡는다는 거 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "text": "먼저 물걸레로 / 겉의 때부터 닦고 / 물 10에 락스 1을 / 꼭 찬물로 섞음 / 걸레는 살짝 짜서 / 촉촉할 정도로만 닦고 / 10여 분 뒤 와 보면 / 까맣던 곰팡이가 / 확 옅어져 있음 / 근데 이건 꼭 지켜야 함 / 락스는 다른 세제랑 / 섞으면 바로 / 염소가스가 / 올라온다고 함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "text": "다 닦은 뒤엔 / 문을 열어 두고 / 락스 냄새가 싹 빠져야 / 끝이라고 함 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청소 명장은 벽지 곰팡이에 이것만 씀",
+      "display_text": "청소 명장은",
+      "tts_text": "청소 명장은",
+      "highlight_word": "명장은",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "mold wallpaper before and after"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청소 명장은 벽지 곰팡이에 이것만 씀",
+      "display_text": "벽지 곰팡이에",
+      "tts_text": "벽지 곰팡이에",
+      "highlight_word": "곰팡이에",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "black mold on wallpaper close-up"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청소 명장은 벽지 곰팡이에 이것만 씀",
+      "display_text": "이것만 씀",
+      "tts_text": "이것만 씀",
+      "highlight_word": "이것만",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "cleaner wiping wallpaper"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "20년 경력에 청소 특허만 7종인 박보성 명장 얘기임",
+      "display_text": "20년 경력에",
+      "tts_text": "20년 경력에",
+      "highlight_word": "20년",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "name card 20 years cleaning master"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "20년 경력에 청소 특허만 7종인 박보성 명장 얘기임",
+      "display_text": "청소 특허만 7종인",
+      "tts_text": "청소 특허만 7종인",
+      "highlight_word": "7종",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "name card 7 patents"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "20년 경력에 청소 특허만 7종인 박보성 명장 얘기임",
+      "display_text": "박보성 명장 얘기임",
+      "tts_text": "박보성 명장 얘기임",
+      "highlight_word": "박보성",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "cleaning master introduces himself"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "곰팡이는 벽 속까지 뿌리를 내려서 원래는 벽지를 다 뜯어야 한다고 함",
+      "display_text": "곰팡이는 벽 속까지",
+      "tts_text": "곰팡이는 벽 속까지",
+      "highlight_word": "벽 속까지",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "mold spreading on wall"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "곰팡이는 벽 속까지 뿌리를 내려서 원래는 벽지를 다 뜯어야 한다고 함",
+      "display_text": "뿌리를 내려서",
+      "tts_text": "뿌리를 내려서",
+      "highlight_word": "뿌리를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "master pointing at mold"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "곰팡이는 벽 속까지 뿌리를 내려서 원래는 벽지를 다 뜯어야 한다고 함",
+      "display_text": "원래는 벽지를",
+      "tts_text": "원래는 벽지를",
+      "highlight_word": "원래는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "wallpaper with mold"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "곰팡이는 벽 속까지 뿌리를 내려서 원래는 벽지를 다 뜯어야 한다고 함",
+      "display_text": "다 뜯어야 한다고 함",
+      "tts_text": "다 뜯어야 한다고 함",
+      "highlight_word": "다 뜯어야",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "tear off wallpaper talk"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 그럴 순 없으니 겉에 있는 균만 락스로 잡는다는 거",
+      "display_text": "근데 그럴 순 없으니",
+      "tts_text": "근데 그럴 순 없으니",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "master explaining"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 그럴 순 없으니 겉에 있는 균만 락스로 잡는다는 거",
+      "display_text": "겉에 있는 균만",
+      "tts_text": "겉에 있는 균만",
+      "highlight_word": "겉에 있는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "thin surface layer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 그럴 순 없으니 겉에 있는 균만 락스로 잡는다는 거",
+      "display_text": "락스로 잡는다는 거",
+      "tts_text": "락스로 잡는다는 거",
+      "highlight_word": "락스로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "holding bleach bottle"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "먼저 물걸레로 겉의 때부터 닦고 물 10에 락스 1을 꼭 찬물로 섞음",
+      "display_text": "먼저 물걸레로",
+      "tts_text": "먼저 물걸레로",
+      "highlight_word": "물걸레로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "wiping wall with wet cloth"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "먼저 물걸레로 겉의 때부터 닦고 물 10에 락스 1을 꼭 찬물로 섞음",
+      "display_text": "겉의 때부터 닦고",
+      "tts_text": "겉의 때부터 닦고",
+      "highlight_word": "때부터",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "dirt on cloth"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "먼저 물걸레로 겉의 때부터 닦고 물 10에 락스 1을 꼭 찬물로 섞음",
+      "display_text": "물 10에 락스 1을",
+      "tts_text": "물 10에 락스 1을",
+      "highlight_word": "10에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "ratio 10 to 1"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "먼저 물걸레로 겉의 때부터 닦고 물 10에 락스 1을 꼭 찬물로 섞음",
+      "display_text": "꼭 찬물로 섞음",
+      "tts_text": "꼭 찬물로 섞음",
+      "highlight_word": "찬물로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "mixing bleach in cold water"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음",
+      "display_text": "걸레는 살짝 짜서",
+      "tts_text": "걸레는 살짝 짜서",
+      "highlight_word": "살짝 짜서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "wringing cloth"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음",
+      "display_text": "촉촉할 정도로만 닦고",
+      "tts_text": "촉촉할 정도로만 닦고",
+      "highlight_word": "촉촉할",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "wiping wallpaper lightly"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음",
+      "display_text": "10여 분 뒤 와 보면",
+      "tts_text": "10여 분 뒤 와 보면",
+      "highlight_word": "10여 분",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "coming back after 10 minutes"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음",
+      "display_text": "까맣던 곰팡이가",
+      "tts_text": "까맣던 곰팡이가",
+      "highlight_word": "까맣던",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "before after mold"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음",
+      "display_text": "확 옅어져 있음",
+      "tts_text": "확 옅어져 있음",
+      "highlight_word": "옅어져",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "mold faded"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "근데 이건 꼭 지켜야 함",
+      "display_text": "근데 이건 꼭 지켜야 함",
+      "tts_text": "근데 이건 꼭 지켜야 함",
+      "highlight_word": "꼭 지켜야",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "warning"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "락스는 다른 세제랑 섞으면 바로 염소가스가 올라온다고 함",
+      "display_text": "락스는 다른 세제랑",
+      "tts_text": "락스는 다른 세제랑",
+      "highlight_word": "다른 세제랑",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "bleach do not mix warning"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "락스는 다른 세제랑 섞으면 바로 염소가스가 올라온다고 함",
+      "display_text": "섞으면 바로",
+      "tts_text": "섞으면 바로",
+      "highlight_word": "섞으면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "bleach bottle"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "락스는 다른 세제랑 섞으면 바로 염소가스가 올라온다고 함",
+      "display_text": "염소가스가",
+      "tts_text": "염소가스가",
+      "highlight_word": "염소가스가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "chlorine gas warning caption"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "락스는 다른 세제랑 섞으면 바로 염소가스가 올라온다고 함",
+      "display_text": "올라온다고 함",
+      "tts_text": "올라온다고 함",
+      "highlight_word": "올라온다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "bleach reacts"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다 닦은 뒤엔 문을 열어 두고 락스 냄새가 싹 빠져야 끝이라고 함",
+      "display_text": "다 닦은 뒤엔",
+      "tts_text": "다 닦은 뒤엔",
+      "highlight_word": "닦은 뒤엔",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "clean wall after"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다 닦은 뒤엔 문을 열어 두고 락스 냄새가 싹 빠져야 끝이라고 함",
+      "display_text": "문을 열어 두고",
+      "tts_text": "문을 열어 두고",
+      "highlight_word": "열어 두고",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "open the door ventilation"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다 닦은 뒤엔 문을 열어 두고 락스 냄새가 싹 빠져야 끝이라고 함",
+      "display_text": "락스 냄새가 싹 빠져야",
+      "tts_text": "락스 냄새가 싹 빠져야",
+      "highlight_word": "싹 빠져야",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "master talking about smell"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다 닦은 뒤엔 문을 열어 두고 락스 냄새가 싹 빠져야 끝이라고 함",
+      "display_text": "끝이라고 함",
+      "tts_text": "끝이라고 함",
+      "highlight_word": "끝이라고",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "master final words"
+    }
+  ],
+  "clean_tts_text": "청소 명장은 벽지 곰팡이에 이것만 씀. 20년 경력에 청소 특허만 7종인 박보성 명장 얘기임. 곰팡이는 벽 속까지 뿌리를 내려서 원래는 벽지를 다 뜯어야 한다고 함. 근데 그럴 순 없으니 겉에 있는 균만 락스로 잡는다는 거. 먼저 물걸레로 겉의 때부터 닦고 물 10에 락스 1을 꼭 찬물로 섞음. 걸레는 살짝 짜서 촉촉할 정도로만 닦고 10여 분 뒤 와 보면 까맣던 곰팡이가 확 옅어져 있음. 근데 이건 꼭 지켜야 함. 락스는 다른 세제랑 섞으면 바로 염소가스가 올라온다고 함. 다 닦은 뒤엔 문을 열어 두고 락스 냄새가 싹 빠져야 끝이라고 함."
+}
