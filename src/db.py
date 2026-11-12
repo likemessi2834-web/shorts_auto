@@ -99,6 +99,28 @@ def init_db() -> None:
     )
     """)
 
+    # 5. 일일 스냅숏 (T-052c): 하루 1행, 같은 날 재실행하면 덮어씀. 기존 테이블 값은 건드리지 않는다.
+    cur.execute("""
+    CREATE TABLE IF NOT EXISTS daily_stats (
+        video_id TEXT NOT NULL,
+        date_kst TEXT NOT NULL,
+        views INTEGER,
+        likes INTEGER,
+        comments INTEGER,
+        collected_at TEXT,
+        PRIMARY KEY (video_id, date_kst)
+    )
+    """)
+    cur.execute("""
+    CREATE TABLE IF NOT EXISTS channel_daily (
+        channel_id TEXT NOT NULL,
+        date_kst TEXT NOT NULL,
+        subscribers INTEGER,
+        collected_at TEXT,
+        PRIMARY KEY (channel_id, date_kst)
+    )
+    """)
+
     conn.commit()
     conn.close()
 

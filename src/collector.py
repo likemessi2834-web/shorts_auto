@@ -447,5 +447,80 @@ def run_step1_collection():
         )
 
 
+def run_daily_snapshot() -> Dict[str, int]:
+    """
+    T-052c: 등록된 채널·영상의 현재 수치를 daily_stats / channel_daily에 하루 1행으로 쌓는다.
+    - 비용: channels.list 50개당 1유닛 + videos.list 50개당 1유닛 (검색 API 사용 안 함).
+    - reference_shorts / channels의 기존 값(view_count, avg_views, outlier_ratio)은 갱신하지 않는다
+      (학습 기록과 어긋나지 않게 고정). 현재값은 스냅숏 테이블에서 읽는다.
+    - 같은 날 다시 실행하면 그 날 행을 덮어쓴다.
+    """
+    from datetime import timedelta, timezone
+
+    init_db()
+    api_key = load_env().get("YOUTUBE_API_KEY", "")
+    if not api_key:
+        raise RuntimeError("YOUTUBE_API_KEY is missing in .env")
+
+    now_kst = datetime.now(timezone(timedelta(hours=9)))
+    date_kst = now_kst.strftime("%Y-%m-%d")
+    stamp = now_kst.isoformat(timespec="seconds")
+    units = 0
+    errors = 0
+
+    conn = get_connection()
+    ch_ids = [r["channel_id"] for r in conn.execute("SELECT channel_id FROM channels")]
+    vid_ids = [r["video_id"] for r in conn.execute("SELECT video_id FROM reference_shorts")]
+
+    ch_saved = 0
+    for i in range(0, len(ch_ids), 50):
+        batch = ch_ids[i : i + 50]
+        data = yt_api_get("channels", {"part": "statistics", "id": ",".join(batch)}, api_key)
+        units += 1
+        if not data:
+            errors += 1
+            continue
+        for it in data.get("items", []):
+            st = it.get("statistics", {})
+            subs = None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0))
+            conn.execute(
+                "INSERT OR REPLACE INTO channel_daily (channel_id, date_kst, subscribers, collected_at) VALUES (?,?,?,?)",
+                (it["id"], date_kst, subs, stamp),
+            )
+            ch_saved += 1
+
+    v_saved = 0
+    for i in range(0, len(vid_ids), 50):
+        batch = vid_ids[i : i + 50]
+        data = yt_api_get("videos", {"part": "statistics", "id": ",".join(batch)}, api_key)
+        units += 1
+        if not data:
+            errors += 1
+            continue
+        for it in data.get("items", []):
+            st = it.get("statistics", {})
+            conn.execute(
+                "INSERT OR REPLACE INTO daily_stats (video_id, date_kst, views, likes, comments, collected_at) VALUES (?,?,?,?,?,?)",
+                (it["id"], date_kst, int(st.get("viewCount", 0)),
+                 int(st["likeCount"]) if "likeCount" in st else None,
+                 int(st["commentCount"]) if "commentCount" in st else None, stamp),
+            )
+            v_saved += 1
+    conn.commit()
+    conn.close()
+
+    missing_v = len(vid_ids) - v_saved
+    missing_c = len(ch_ids) - ch_saved
+    print(f"[DAILY {date_kst}] 영상 {v_saved}/{len(vid_ids)} · 채널 {ch_saved}/{len(ch_ids)} 저장 | "
+          f"응답 없음(삭제·비공개 가능) 영상 {missing_v}, 채널 {missing_c} | 오류 {errors} | API 사용 {units}유닛")
+    return {"videos": v_saved, "channels": ch_saved, "units": units, "errors": errors,
+            "missing_videos": missing_v, "missing_channels": missing_c}
+
+
 if __name__ == "__main__":
-    run_step1_collection()
+    import sys
+
+    if "--daily" in sys.argv:
+        run_daily_snapshot()
+    else:
+        run_step1_collection()

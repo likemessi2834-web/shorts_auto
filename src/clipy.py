@@ -42,9 +42,38 @@ def load_data():
         vd = [dict(r) for r in conn.execute(
             "SELECT video_id, channel_id, title, view_count, like_count, comment_count, duration_sec, "
             "published_at, category_type, outlier_ratio, created_at, description, pinned_comment FROM reference_shorts")]
+        try:  # T-052c 일일 스냅숏 (없으면 빈 값)
+            ds = [tuple(r) for r in conn.execute("SELECT video_id, date_kst, views FROM daily_stats ORDER BY date_kst")]
+            cd = [tuple(r) for r in conn.execute("SELECT channel_id, date_kst, subscribers FROM channel_daily ORDER BY date_kst")]
+            snap_at = conn.execute("SELECT MAX(collected_at) FROM daily_stats").fetchone()[0]
+        except sqlite3.Error:
+            ds, cd, snap_at = [], [], None
     finally:
         conn.close()
-    return ch, vd
+    return ch, vd, ds, cd, snap_at
+
+
+def daily_gain(rows):
+    """rows: (id, date, value) 날짜 오름차순 → {id: (하루 증가량, 현재값)}. 스냅숏 2일 미만이면 증가량 None.
+    마지막 두 스냅숏의 차이를 날짜 간격으로 나눈 값(수집을 며칠 거르면 평균)."""
+    by = {}
+    for i, d, x in rows:
+        if x is not None:
+            by.setdefault(i, []).append((d, x))
+    out = {}
+    for i, s in by.items():
+        if len(s) >= 2:
+            gap = (datetime.fromisoformat(s[-1][0]) - datetime.fromisoformat(s[-2][0])).days or 1
+            out[i] = ((s[-1][1] - s[-2][1]) / gap, s[-1][1])
+        else:
+            out[i] = (None, s[-1][1])
+    return out
+
+
+def fmt_gain(g):
+    if g is None:
+        return "내일부터 계산"
+    return f"{'+' if g >= 0 else ''}{fmt_n(int(round(g)))}/일"
 
 
 def fmt_n(n):
@@ -104,7 +133,10 @@ if not DB_PATH.exists():
     st.error("데이터 파일(data/shorts_db.sqlite)이 없습니다.")
     st.stop()
 
-channels, videos = load_data()
+channels, videos, daily_rows, ch_daily_rows, snap_at = load_data()
+v_gain = daily_gain(daily_rows)
+c_gain = daily_gain(ch_daily_rows)
+snap_days = len({r[1] for r in daily_rows})
 ch_by_id = {c["channel_id"]: c for c in channels}
 learned = {p.stem for p in SAMPLES.glob("*.md")} if SAMPLES.exists() else set()
 for v in videos:
@@ -113,6 +145,7 @@ for v in videos:
     v["ch_title"] = c.get("title", "?")
     v["subs"] = c.get("subscriber_count") or 0
     v["cls"], v["why"] = classify_c05(v["description"], v["pinned_comment"])
+    v["gain"], v["cur_views"] = v_gain.get(v["video_id"], (None, None))
 now = datetime.utcnow()
 
 last_collect = max([parse_dt(v["created_at"]) for v in videos if v["created_at"]] or [None], default=None)
@@ -120,6 +153,11 @@ st.title("🔎 로컬 CLIPY")
 st.caption(
     f"레퍼런스 영상 {len(videos)}개 · 채널 {len(channels)}개 · 마지막 수집일(한국 시간) "
     f"{kst(last_collect).strftime('%Y-%m-%d') if last_collect else '확인 안 됨'} (이 화면은 수집하지 않고 저장된 데이터만 보여 줍니다)"
+)
+st.caption(
+    f"일일 수치 마지막 수집(한국 시간): {snap_at[:16].replace('T', ' ') if snap_at else '없음'} · 쌓인 날짜 {snap_days}일 · "
+    + ("하루 증가량 표시 중" if snap_days >= 2 else "하루 증가량은 내일부터 계산")
+    + " · 수집 명령: python src/collector.py --daily"
 )
 
 tab_v, tab_c = st.tabs(["🎞️ 영상 보기", "📺 채널 보기"])
@@ -132,7 +170,8 @@ with tab_v:
     view_rng = top[1].selectbox("조회수", ["전체", "~10만", "10~50만", "50~100만", "100만+"])
     mut_opt = top[2].selectbox("돌연변이 배수(채널 평균 대비)", ["전체", "2x 이상", "3x 이상", "5x 이상", "10x 이상", "직접 입력"],
                               help="수집 때 계산해 저장한 값(outlier_ratio) = 영상 조회수 ÷ 수집 당시 그 채널의 평균 조회수(120초 이하 영상 전체 평균). 이후 조회수·평균이 바뀌어 지금 계산값과 다를 수 있음.")
-    sort = top[3].selectbox("정렬", ["조회수 높은 순", "배수 높은 순", "최신순"])
+    sort = top[3].selectbox("정렬", ["조회수 높은 순", "배수 높은 순", "최신순", "하루 증가량 높은 순"],
+                        help="하루 증가량은 매일 수집한 조회수 스냅숏이 2일 이상 있어야 계산됨. 없는 영상은 맨 뒤.")
     row2 = st.columns([1, 1, 1, 1])
     mut_min, mut_max = 0.0, 9999.0
     if mut_opt == "직접 입력":
@@ -178,7 +217,8 @@ with tab_v:
     res = [v for v in videos if keep(v)]
     key = {"조회수 높은 순": lambda v: -(v["view_count"] or 0),
            "배수 높은 순": lambda v: -(v["outlier_ratio"] or 0),
-           "최신순": lambda v: -(v["dt"].timestamp() if v["dt"] else 0)}[sort]
+           "최신순": lambda v: -(v["dt"].timestamp() if v["dt"] else 0),
+           "하루 증가량 높은 순": lambda v: (v["gain"] is None, -(v["gain"] or 0))}[sort]
     res.sort(key=key)
 
     pages = max(1, -(-len(res) // PAGE_SIZE))
@@ -201,6 +241,7 @@ with tab_v:
                     f'<div class="vtitle">{(v["title"] or "").replace("<", "&lt;")}</div>'
                     f'<div class="meta">{v["ch_title"]} (구독자 {fmt_n(v["subs"])})<br>'
                     f'👁 {fmt_n(v["view_count"])} · 👍 {fmt_n(v["like_count"])} · {int(v["duration_sec"] or 0)}초<br>'
+                    f'📈 하루 {fmt_gain(v["gain"])}' + (f' (현재 {fmt_n(v["cur_views"])})' if v["cur_views"] is not None else '') + '<br>'
                     f'{kst(v["dt"]).strftime("%Y-%m-%d") if v["dt"] else "날짜 없음"}</div>',
                     unsafe_allow_html=True,
                 )
@@ -208,7 +249,7 @@ with tab_v:
 
 # ---------------------------------------------------------------- 채널 보기
 with tab_c:
-    st.caption("일일 조회수 증가 등 '매일 수집해야 알 수 있는 값'은 DB에 없어 표시하지 않습니다(없음).")
+    st.caption("하루 증가는 매일 수집한 스냅숏 2일치 이상이 있어야 계산됩니다. 1일뿐이면 '내일부터 계산'. 영상 하루 증가 = 수집된 영상들의 하루 조회수 증가 합.")
     rows = []
     for c in channels:
         vs = [v for v in videos if v["channel_id"] == c["channel_id"]]
@@ -223,11 +264,15 @@ with tab_c:
             "최근 90일 평균 조회수": int(sum(v["view_count"] for v in recent) / len(recent)) if recent else None,
             "최고 배수": max([v["outlier_ratio"] or 0 for v in vs], default=None),
             "마지막 수집": (c["last_scanned_at"] or "")[:10] or "없음",
-            "일일 증가": "없음",
+            "구독자 하루 증가": fmt_gain(c_gain.get(c["channel_id"], (None, 0))[0]),
+            "영상 조회수 하루 증가 합": fmt_gain(sum(g for g in (v["gain"] for v in vs) if g is not None) if any(v["gain"] is not None for v in vs) else None),
+            "_sg": c_gain.get(c["channel_id"], (None, 0))[0],
+            "_vg": sum(v["gain"] or 0 for v in vs) if any(v["gain"] is not None for v in vs) else None,
         })
     c1, c2 = st.columns(2)
     ck = c1.radio("종류", ["전체", "쇼핑", "일반"], horizontal=True, key="ck")
-    sk = c2.selectbox("정렬", ["구독자", "평균 조회수(DB 저장값)", "최근 90일 평균 조회수", "최고 배수"], key="cs")
+    sk = c2.selectbox("정렬", ["구독자", "평균 조회수(DB 저장값)", "최근 90일 평균 조회수", "최고 배수", "구독자 하루 증가", "영상 조회수 하루 증가 합"], key="cs")
     rows = [r for r in rows if ck == "전체" or r["분류"] == ck]
-    rows.sort(key=lambda r: -(r[sk] or 0))
-    st.dataframe(rows, use_container_width=True, hide_index=True)
+    skey = {"구독자 하루 증가": "_sg", "영상 조회수 하루 증가 합": "_vg"}.get(sk, sk)
+    rows.sort(key=lambda r: (r[skey] is None, -(r[skey] or 0)))
+    st.dataframe([{k: x for k, x in r.items() if not k.startswith("_")} for r in rows], use_container_width=True, hide_index=True)
