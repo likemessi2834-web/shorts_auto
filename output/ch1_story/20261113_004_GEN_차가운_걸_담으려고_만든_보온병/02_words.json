@@ -1,0 +1,433 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 29.7,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "남 좋은 일만 한",
+      "highlight_word": "좋은 일만",
+      "start_sec": 0.0,
+      "end_sec": 0.93,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "과학자가 있음",
+      "highlight_word": "과학자가",
+      "start_sec": 0.93,
+      "end_sec": 1.85,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1892년 런던의",
+      "highlight_word": "1892년",
+      "start_sec": 1.85,
+      "end_sec": 2.96,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "한 연구소에서",
+      "highlight_word": "연구소에서",
+      "start_sec": 2.96,
+      "end_sec": 3.79,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "아주 차가운 액체 가스를",
+      "highlight_word": "차가운",
+      "start_sec": 3.79,
+      "end_sec": 5.18,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "보관하려고 병을 만들었음",
+      "highlight_word": "병을",
+      "start_sec": 5.18,
+      "end_sec": 6.72,
+      "duration_sec": 1.54
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "유리병 두 겹 사이",
+      "highlight_word": "두 겹",
+      "start_sec": 6.72,
+      "end_sec": 7.7,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "공기를 빼서",
+      "highlight_word": "공기를",
+      "start_sec": 7.7,
+      "end_sec": 8.4,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "열이 잘 안 드나들게 함",
+      "highlight_word": "드나들게",
+      "start_sec": 8.4,
+      "end_sec": 9.66,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "display_text": "근데 이 과학자는",
+      "highlight_word": "근데",
+      "start_sec": 9.66,
+      "end_sec": 10.76,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "display_text": "특허를 안 냈음",
+      "highlight_word": "안 냈음",
+      "start_sec": 10.76,
+      "end_sec": 11.71,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "그러다 독일",
+      "highlight_word": "독일",
+      "start_sec": 11.71,
+      "end_sec": 12.42,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "유리 기술자 두 명이",
+      "highlight_word": "두 명이",
+      "start_sec": 12.42,
+      "end_sec": 13.56,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "뜨거운 것도",
+      "highlight_word": "뜨거운",
+      "start_sec": 13.56,
+      "end_sec": 14.27,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "지켜 준다는 걸 알아챔",
+      "highlight_word": "알아챔",
+      "start_sec": 14.27,
+      "end_sec": 15.56,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_5",
+      "display_text": "그래서 1904년에",
+      "highlight_word": "1904년에",
+      "start_sec": 15.56,
+      "end_sec": 16.75,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_5",
+      "display_text": "특허를 내고",
+      "highlight_word": "특허를",
+      "start_sec": 16.75,
+      "end_sec": 17.41,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
+      "sentence_group_id": "2단계_5",
+      "display_text": "써모스라는 이름을 붙임",
+      "highlight_word": "써모스라는",
+      "start_sec": 17.41,
+      "end_sec": 18.74,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "과학자가 소송을",
+      "highlight_word": "소송을",
+      "start_sec": 18.74,
+      "end_sec": 19.71,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "걸었지만 지고 말았음",
+      "highlight_word": "지고",
+      "start_sec": 19.71,
+      "end_sec": 20.95,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "display_text": "근데 그 이름도",
+      "highlight_word": "그 이름도",
+      "start_sec": 20.95,
+      "end_sec": 21.87,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "display_text": "끝까지 못 지켰음",
+      "highlight_word": "못 지켰음",
+      "start_sec": 21.87,
+      "end_sec": 22.94,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "1962년 미국 법원이",
+      "highlight_word": "1962년",
+      "start_sec": 22.94,
+      "end_sec": 24.37,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "써모스는 누구나 쓰는",
+      "highlight_word": "누구나",
+      "start_sec": 24.37,
+      "end_sec": 25.66,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "보통 단어라고 판결함",
+      "highlight_word": "보통 단어라고",
+      "start_sec": 25.66,
+      "end_sec": 26.94,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "결국 그 이름은",
+      "highlight_word": "그 이름은",
+      "start_sec": 26.94,
+      "end_sec": 27.81,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "누구 것도 아닌",
+      "highlight_word": "누구",
+      "start_sec": 27.81,
+      "end_sec": 28.68,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "모두의 것이 된 셈",
+      "highlight_word": "모두의",
+      "start_sec": 28.68,
+      "end_sec": 29.7,
+      "duration_sec": 1.02
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.93,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1892년 런던의')"
+    },
+    {
+      "time_sec": 2.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한 연구소에서')"
+    },
+    {
+      "time_sec": 3.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아주 차가운 액체 ')"
+    },
+    {
+      "time_sec": 5.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('보관하려고 병을 만')"
+    },
+    {
+      "time_sec": 6.68,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('유리병 두 겹 사이') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 6.72,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('유리병 두 겹 사이')"
+    },
+    {
+      "time_sec": 7.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공기를 빼서')"
+    },
+    {
+      "time_sec": 8.4,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('열이 잘 안 드나들')"
+    },
+    {
+      "time_sec": 9.66,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이 과학자는')"
+    },
+    {
+      "time_sec": 10.76,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('특허를 안 냈음')"
+    },
+    {
+      "time_sec": 11.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그러다 독일')"
+    },
+    {
+      "time_sec": 12.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('유리 기술자 두 명')"
+    },
+    {
+      "time_sec": 13.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뜨거운 것도')"
+    },
+    {
+      "time_sec": 14.27,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지켜 준다는 걸 알')"
+    },
+    {
+      "time_sec": 15.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 1904년에')"
+    },
+    {
+      "time_sec": 16.75,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('특허를 내고')"
+    },
+    {
+      "time_sec": 17.41,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('써모스라는 이름을 ')"
+    },
+    {
+      "time_sec": 18.74,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('과학자가 소송을')"
+    },
+    {
+      "time_sec": 19.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('걸었지만 지고 말았')"
+    },
+    {
+      "time_sec": 20.95,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 그 이름도')"
+    },
+    {
+      "time_sec": 21.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('끝까지 못 지켰음')"
+    },
+    {
+      "time_sec": 22.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1962년 미국 법')"
+    },
+    {
+      "time_sec": 24.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('써모스는 누구나 쓰')"
+    },
+    {
+      "time_sec": 25.66,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('보통 단어라고 판결')"
+    },
+    {
+      "time_sec": 26.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('결국 그 이름은')"
+    },
+    {
+      "time_sec": 27.81,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('누구 것도 아닌')"
+    },
+    {
+      "time_sec": 28.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('모두의 것이 된 셈')"
+    }
+  ]
+}
