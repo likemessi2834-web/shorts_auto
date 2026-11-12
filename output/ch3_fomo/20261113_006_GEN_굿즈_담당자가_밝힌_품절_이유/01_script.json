@@ -1,0 +1,522 @@
+{
+ "account_code": "ch3_fomo",
+ "category_type": "GENERAL",
+ "has_affiliate": false,
+ "product_name": "국립박물관문화재단 '뮷즈(MU:DS)' 국새 키캡 키링 세트 (2026 뮷즈 공모 선정작, 2026년 7월 출시)",
+ "upload_short_title": "굿즈 담당자가 밝힌 품절 이유",
+ "selected_banner_title": "박물관 굿즈 담당자가\n밝힌 품절 이유",
+ "banner_highlight_word": "품절 이유",
+ "selected_formula": "② 비밀 누설 / 내부자 공식",
+ "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1(② 비밀 누설/내부자) + 시안 A. 뮷즈를 기획하는 국립박물관문화재단 상품기획팀장이 직접 밝힌 품절 이유(사실 #8·#9)가 있어 내부자 공식을 출처 있게 쓸 수 있다. 바로 앞 ch3 영상(꼬깔콘)이 ④ 이유형이라 지시대로 ④를 피했다.",
+ "title_candidates": [
+  {
+   "title": "박물관 굿즈 담당자가\n밝힌 품절 이유",
+   "formula": "② 비밀 누설 / 내부자 공식",
+   "rationale": "(추천) 재단 상품기획팀장 발언(#8·#9)이 답. 브랜드명·제품명 없음. 바로 앞 영상(④)과 다른 공식."
+  },
+  {
+   "title": "박물관 기념품이\n매번 품절되는 이유",
+   "formula": "④ 이유형 공식",
+   "rationale": "같은 답(#8·#9)으로 갈 수 있지만 바로 앞 영상(꼬깔콘)과 같은 ④ 공식이라 제외."
+  },
+  {
+   "title": "키보드에 끼우는\n조선 국새",
+   "formula": "① 상식 파괴/역설 공식",
+   "rationale": "국새를 키캡으로 만든 의외성(#4). 다만 '품절' 이야기가 제목에 없어 ch3 컨셉(품절 대란)이 약하고, 정체를 제목에서 다 말해 버림."
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "text": "재입고 2천 개가 / 한 시간 만에 동난 키링 / 판매 시작 직후엔 / 접속 대기만 한때 / 1,500명이 넘었음 /"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "text": "근데 이건 / 아이돌 굿즈가 아니라 / 박물관 기념품임 / 조선 왕실 국새를 / 손가락 두 마디 크기로 / 줄여서 실제 키보드에 / 끼울 수 있게 만든 거임 /"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "text": "국립박물관 굿즈 뮷즈는 / 지난해에만 / 413억 원어치가 팔렸음 / 그럼 많이 만들면 / 될 것 같지만 / 뮷즈 담당 팀장 말로는 / 공모로 뽑힌 상품 상당수가 / 소상공인이나 / 1인 기업 제품임 / 게다가 대부분 / 국내에서 만들다 보니 / 빨리 공급하기 어렵다고 함 /"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+   "text": "다음 뮷즈 후보를 뽑는 / 하반기 공모 결과는 / 11월 18일에 / 나온다고 함 /"
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "재입고 이천 개가 한 시간 만에 동난 키링",
+   "display_text": "재입고 2천 개가",
+   "tts_text": "재입고 이천 개가",
+   "highlight_word": "2천 개",
+   "visual_stage_tag": "hook_impact",
+   "visual_stage_label": "⚡ 1단계: 1시간 만에 동난 키링",
+   "visual_query": "people queueing outside museum"
+  },
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "재입고 이천 개가 한 시간 만에 동난 키링",
+   "display_text": "한 시간 만에 동난 키링",
+   "tts_text": "한 시간 만에 동난 키링",
+   "highlight_word": "한 시간",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 1시간 만에 동난 키링",
+   "visual_query": "sold out notice on shop website"
+  },
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "판매 시작 직후엔 접속 대기만 한때 천오백 명이 넘었음",
+   "display_text": "판매 시작 직후엔",
+   "tts_text": "판매 시작 직후엔",
+   "highlight_word": "직후",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 1시간 만에 동난 키링",
+   "visual_query": "online shop page"
+  },
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "판매 시작 직후엔 접속 대기만 한때 천오백 명이 넘었음",
+   "display_text": "접속 대기만 한때",
+   "tts_text": "접속 대기만 한때",
+   "highlight_word": "접속 대기",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 1시간 만에 동난 키링",
+   "visual_query": "waiting queue screen"
+  },
+  {
+   "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "판매 시작 직후엔 접속 대기만 한때 천오백 명이 넘었음",
+   "display_text": "1,500명이 넘었음",
+   "tts_text": "천오백 명이 넘었음",
+   "highlight_word": "1,500명",
+   "visual_stage_tag": "hook_problem",
+   "visual_stage_label": "⚡ 1단계: 1시간 만에 동난 키링",
+   "visual_query": "waiting count on screen"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "근데 이건 아이돌 굿즈가 아니라 박물관 기념품임",
+   "display_text": "근데 이건",
+   "tts_text": "근데 이건",
+   "highlight_word": "근데",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "crowd in museum shop"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "근데 이건 아이돌 굿즈가 아니라 박물관 기념품임",
+   "display_text": "아이돌 굿즈가 아니라",
+   "tts_text": "아이돌 굿즈가 아니라",
+   "highlight_word": "아이돌 굿즈",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "shoppers browsing goods"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "근데 이건 아이돌 굿즈가 아니라 박물관 기념품임",
+   "display_text": "박물관 기념품임",
+   "tts_text": "박물관 기념품임",
+   "highlight_word": "박물관",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "museum shop sign"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "조선 왕실 국새를 손가락 두 마디 크기로 줄여서 실제 키보드에 끼울 수 있게 만든 거임",
+   "display_text": "조선 왕실 국새를",
+   "tts_text": "조선 왕실 국새를",
+   "highlight_word": "국새",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "royal seal relic"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "조선 왕실 국새를 손가락 두 마디 크기로 줄여서 실제 키보드에 끼울 수 있게 만든 거임",
+   "display_text": "손가락 두 마디 크기로",
+   "tts_text": "손가락 두 마디 크기로",
+   "highlight_word": "두 마디",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "tiny seal next to finger"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "조선 왕실 국새를 손가락 두 마디 크기로 줄여서 실제 키보드에 끼울 수 있게 만든 거임",
+   "display_text": "줄여서 실제 키보드에",
+   "tts_text": "줄여서 실제 키보드에",
+   "highlight_word": "키보드",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "seal keycap on keyboard"
+  },
+  {
+   "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "조선 왕실 국새를 손가락 두 마디 크기로 줄여서 실제 키보드에 끼울 수 있게 만든 거임",
+   "display_text": "끼울 수 있게 만든 거임",
+   "tts_text": "끼울 수 있게 만든 거임",
+   "highlight_word": "끼울 수",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_stage_label": "🔄 2단계: 박물관 기념품",
+   "visual_query": "pressing keycap"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "국립박물관 굿즈 뮷즈는 지난해에만 사백십삼억 원어치가 팔렸음",
+   "display_text": "국립박물관 굿즈 뮷즈는",
+   "tts_text": "국립박물관 굿즈 뮷즈는",
+   "highlight_word": "뮷즈",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "museum goods display"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "국립박물관 굿즈 뮷즈는 지난해에만 사백십삼억 원어치가 팔렸음",
+   "display_text": "지난해에만",
+   "tts_text": "지난해에만",
+   "highlight_word": "지난해",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "shop counter"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "국립박물관 굿즈 뮷즈는 지난해에만 사백십삼억 원어치가 팔렸음",
+   "display_text": "413억 원어치가 팔렸음",
+   "tts_text": "사백십삼억 원어치가 팔렸음",
+   "highlight_word": "413억",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "busy shop"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "그럼 많이 만들면 될 것 같지만",
+   "display_text": "그럼 많이 만들면",
+   "tts_text": "그럼 많이 만들면",
+   "highlight_word": "많이",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "empty display sold out"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "그럼 많이 만들면 될 것 같지만",
+   "display_text": "될 것 같지만",
+   "tts_text": "될 것 같지만",
+   "highlight_word": "같지만",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "sold out sign"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 일인 기업 제품임",
+   "display_text": "뮷즈 담당 팀장 말로는",
+   "tts_text": "뮷즈 담당 팀장 말로는",
+   "highlight_word": "팀장",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "foundation manager interview"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 일인 기업 제품임",
+   "display_text": "공모로 뽑힌 상품 상당수가",
+   "tts_text": "공모로 뽑힌 상품 상당수가",
+   "highlight_word": "상당수",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "new contest goods"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 일인 기업 제품임",
+   "display_text": "소상공인이나",
+   "tts_text": "소상공인이나",
+   "highlight_word": "소상공인",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "small workshop"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 일인 기업 제품임",
+   "display_text": "1인 기업 제품임",
+   "tts_text": "일인 기업 제품임",
+   "highlight_word": "1인 기업",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "designer at desk"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "게다가 대부분 국내에서 만들다 보니 빨리 공급하기 어렵다고 함",
+   "display_text": "게다가 대부분",
+   "tts_text": "게다가 대부분",
+   "highlight_word": "대부분",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "domestic workshop making"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "게다가 대부분 국내에서 만들다 보니 빨리 공급하기 어렵다고 함",
+   "display_text": "국내에서 만들다 보니",
+   "tts_text": "국내에서 만들다 보니",
+   "highlight_word": "국내",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "hands crafting"
+  },
+  {
+   "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "게다가 대부분 국내에서 만들다 보니 빨리 공급하기 어렵다고 함",
+   "display_text": "빨리 공급하기 어렵다고 함",
+   "tts_text": "빨리 공급하기 어렵다고 함",
+   "highlight_word": "공급",
+   "visual_stage_tag": "proof_closeup",
+   "visual_stage_label": "🔍 3단계: 품절 이유",
+   "visual_query": "factory hands"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "다음 뮷즈 후보를 뽑는 하반기 공모 결과는 십일월 십팔일에 나온다고 함",
+   "display_text": "다음 뮷즈 후보를 뽑는",
+   "tts_text": "다음 뮷즈 후보를 뽑는",
+   "highlight_word": "후보",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 다음 공모",
+   "visual_query": "museum goods lineup"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "다음 뮷즈 후보를 뽑는 하반기 공모 결과는 십일월 십팔일에 나온다고 함",
+   "display_text": "하반기 공모 결과는",
+   "tts_text": "하반기 공모 결과는",
+   "highlight_word": "공모 결과",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 다음 공모",
+   "visual_query": "contest goods"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "다음 뮷즈 후보를 뽑는 하반기 공모 결과는 십일월 십팔일에 나온다고 함",
+   "display_text": "11월 18일에",
+   "tts_text": "십일월 십팔일에",
+   "highlight_word": "11월 18일",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 다음 공모",
+   "visual_query": "keyring close up"
+  },
+  {
+   "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "다음 뮷즈 후보를 뽑는 하반기 공모 결과는 십일월 십팔일에 나온다고 함",
+   "display_text": "나온다고 함",
+   "tts_text": "나온다고 함",
+   "highlight_word": "나온다고",
+   "visual_stage_tag": "landing_use",
+   "visual_stage_label": "🎯 4단계: 다음 공모",
+   "visual_query": "shop shelves"
+  }
+ ],
+ "clean_tts_text": "재입고 2천 개가 한 시간 만에 동난 키링. 판매 시작 직후엔 접속 대기만 한때 1,500명이 넘었음. 근데 이건 아이돌 굿즈가 아니라 박물관 기념품임. 조선 왕실 국새를 손가락 두 마디 크기로 줄여서 실제 키보드에 끼울 수 있게 만든 거임. 국립박물관 굿즈 뮷즈는 지난해에만 413억 원어치가 팔렸음. 그럼 많이 만들면 될 것 같지만. 뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 1인 기업 제품임. 게다가 대부분 국내에서 만들다 보니 빨리 공급하기 어렵다고 함. 다음 뮷즈 후보를 뽑는 하반기 공모 결과는 11월 18일에 나온다고 함.",
+ "opening_strip_text": "",
+ "pinned_comment_tmi": "📌 영상 속 키링: 국립박물관 문화상품 '뮷즈'의 '국새 키캡 키링 세트'(2026 뮷즈 공모 선정작)\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 키링은 보물 '제고지보'와 '단종 복위시호 금보'를 작게 재현한 거예요.\n- 처음 풀린 물량과 8월 6일 1차 재입고 물량도 모두 팔렸어요. 2,000개가 약 한 시간 만에 팔린 건 8월 20일 2차 재입고 때예요.\n- 뮷즈는 올해 상반기에만 218억 원어치가 팔렸어요(지난해 같은 기간보다 약 90% 증가). 외국인 관람객 구매액도 상반기 약 10억 원이에요.\n- 반가사유상 미니어처는 2020년 10월부터 누적 6만 1천 개가 넘게 팔렸어요. RM이 가진 게 알려지며 유명해졌죠.\n- 하반기 공모는 경주·공주·광주·나주·익산·진주 국립박물관 유물로 만드는 상품이 대상이에요. 뽑힌 상품이 언제 나오는지는 확인하지 못했어요.\n\n🎬 영상 출처: MBN News, 크랩 KLAB, KBS News, 뮷즈 MU:DS(국립박물관상품) (YouTube)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise (반전)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "근데 이건 아이돌 굿즈가 아니라 박물관 기념품임",
+   "matched_trigger_words": [
+    "근데",
+    "아니라",
+    "박물관 기념품"
+   ],
+   "explanation": "접속 대기 1,500명·1시간 완판(#1·#2)이라는 아이돌 굿즈 같은 장면을 박물관 기념품으로 뒤집음. 3단계 재꺾기('그럼 많이 만들면 될 것 같지만')로 팀장 발언(#8·#9)을 새 사실로 꺼냄."
+  },
+  "T_Trust": {
+   "label": "Trust (신뢰)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "뮷즈 담당 팀장 말로는 공모로 뽑힌 상품 상당수가 소상공인이나 1인 기업 제품임",
+   "matched_trigger_words": [
+    "팀장",
+    "413억",
+    "1,500명"
+   ],
+   "explanation": "숫자는 보도 원문(#1·#2·#6), 품절 이유는 재단 상품기획팀장 본인 발언(#8·#9)."
+  },
+  "O_Ownership": {
+   "label": "Ownership (내 것)",
+   "passed": true,
+   "status_badge": "🟡 약하게 통과",
+   "quoted_evidence": "줄여서 실제 키보드에 끼울 수 있게 만든 거임",
+   "matched_trigger_words": [
+    "키보드",
+    "끼울 수"
+   ],
+   "explanation": "누구나 쓰는 키보드에 끼우는 물건이라 내 책상을 떠올리게 됨. 다만 지금 살 수 있는지는 확인 안 됨."
+  },
+  "R_Relatability": {
+   "label": "Relatability (공감)",
+   "passed": true,
+   "status_badge": "🟡 약하게 통과",
+   "quoted_evidence": "판매 시작 직후엔 접속 대기만 한때 1,500명이 넘었음",
+   "matched_trigger_words": [
+    "접속 대기"
+   ],
+   "explanation": "티켓팅·한정판 접속 대기를 겪어 본 사람이 많음. 직접적인 생활 불편은 아님."
+  },
+  "Y_Yearning": {
+   "label": "Yearning (여운)",
+   "passed": true,
+   "status_badge": "🟢 통과",
+   "quoted_evidence": "다음 뮷즈 후보를 뽑는 하반기 공모 결과는 11월 18일에 나온다고 함",
+   "matched_trigger_words": [
+    "다음",
+    "11월 18일"
+   ],
+   "explanation": "③ 정보로 끝냄: 다음 품절템이 나올 일정(#10)을 남겨 '다음엔 뭐가 나올까'를 남김 + 고정댓글에 키링 유래·매출·반가사유상 비하인드."
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "국새 키캡 키링",
+   "뮷즈 품절",
+   "국립중앙박물관 굿즈",
+   "국중박 굿즈 재입고"
+  ],
+  "en": [
+   "National Museum of Korea royal seal keycap keyring",
+   "MU:DS museum goods sold out",
+   "Korean museum merch keycap"
+  ],
+  "zh": [
+   "韩国 国立中央博物馆 文创 键帽",
+   "国玺 键帽 钥匙扣 开箱"
+  ]
+ },
+ "hashtags": [
+  "뮷즈",
+  "국새키링",
+  "국립중앙박물관",
+  "품절대란",
+  "쇼츠"
+ ],
+ "bgm_mood": "playful",
+ "angle_diff_note": "형식 근거는 살림토끼 2uzWMkPIKWg(한정 콜라보 FOMO, 4.4배). 같은 소재 롱폼(경제 참견소 yBs8BdIjdMQ '1시간 만에 2,000개 품절', 14F 등)은 매출 성장·외국인 인기·유료화 등 큰 흐름 설명이 중심이다. 이번 대본은 '재입고 2천 개 1시간 완판' 결과로 열고 → 아이돌 굿즈가 아니라 박물관 기념품이라는 반전 → 국새를 키캡으로 줄인 물건 → 매출 413억 → '많이 만들면 되지 않나'를 재단 상품기획팀장 발언(소상공인·1인 기업, 국내 생산이라 빠른 공급 어려움)으로 답하고 → 다음 공모 결과일(11/18)로 닫았다. 가격, 입장료 유료화(확정 안 됨), RM 이야기(고정댓글로)는 대본에서 뺐다.",
+ "all_checklist_passed": true,
+ "failed_reasons": [],
+ "fact_sources": [
+  {
+   "claim": "#1 2차 재입고 물량 2,000개가 약 한 시간 만에 모두 팔림(2026-08-20)",
+   "source": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "quote": "어제(20일) 2차 재입고 물량 판매가 시작됐는데, 약 한 시간 만에 준비된 물량 2,000개가 모두 팔렸습니다 (MBN 2026-08-21)"
+  },
+  {
+   "claim": "#2 판매 시작 직후 누리집 접속 대기 인원이 한때 1,500명을 넘음",
+   "source": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "quote": "판매가 시작된 직후 구매자가 한꺼번에 몰리면서 누리집 접속 대기 인원이 한때 1,500명을 넘어서기도 했습니다"
+  },
+  {
+   "claim": "#3 출시 직후 물량 소진, 1차 재입고(8월 6일) 물량도 모두 판매",
+   "source": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "quote": "지난달 말 출시된 직후 준비된 물량이 모두 동났고요. 이달 6일 진행된 1차 재입고 물량 역시 모두 판매됐습니다"
+  },
+  {
+   "claim": "#4 국새 키캡 키링: 조선시대 국새를 본떠 거북·용 모양 손잡이를 축소, 실제 키보드에 끼울 수 있음",
+   "source": "https://www.youtube.com/watch?v=u1N_i6NGhy0",
+   "quote": "조선시대 국새를 본뜬 '국새 키캡 키링'입니다. 국새의 거북과 용 모양 손잡이를 축소해, 실제 키보드에도 끼울 수 있게 만들었는데요 (KBS 2026-07-30)"
+  },
+  {
+   "claim": "#5 손가락 두 마디 크기",
+   "source": "https://www.youtube.com/watch?v=HVe9wqGPei4",
+   "quote": "손가락 두 마디 크기의 국새 키캡 키링은 보물 제고지보와 단종 복위 시호 금보를 본떠 (크랩 2026-08-28) / MBN: 손가락 한두 마디 정도 작은 크기"
+  },
+  {
+   "claim": "#6 국립박물관 문화상품 '뮷즈' 2025년 연간 매출 413억 3,700만 원(역대 최대)",
+   "source": "https://www.etoday.co.kr/news/view/2610489",
+   "quote": "2020년 37억6100만원이었던 연간 매출은 지난해 413억3700만원으로 5년 만에 약 11배로 늘었는데요 (이투데이 2026-08-03) / KBS: 뮷즈의 지난해 매출은 413억 원으로 역대 최대"
+  },
+  {
+   "claim": "#7 국새 키캡 키링 세트는 2026 뮷즈 공모 선정작",
+   "source": "https://www.etoday.co.kr/news/view/2610489",
+   "quote": "2026 뮷즈 공모 선정작: 국새 키캡 키링 세트 … / 올해 공모 선정작은 지난달 16일 출시된 뒤 벌써 다수가 품절됐습니다"
+  },
+  {
+   "claim": "#8 국립박물관문화재단 최임자 상품기획팀장: 공모 당선 상품 상당수가 영세한 소상공인·1인 기업 제품",
+   "source": "https://www.youtube.com/watch?v=HVe9wqGPei4",
+   "quote": "(자막 '최임자 국립박물관문화재단 상품기획팀장') 저희 공모에 당선되는 그 상품들이 대부분 영세한 소상공인이나 1인 기업들 제품이 상당히 많이 있습니다 (크랩 04:12~04:20)"
+  },
+  {
+   "claim": "#9 같은 팀장: 대부분 국내 생산이라 빠른 공급이 어려움",
+   "source": "https://www.youtube.com/watch?v=HVe9wqGPei4",
+   "quote": "대부분 이제 국내에서 생산을 하다 보니 이제 산업 환경 전반적으로 그 저변이 약하다 보니 빠른 공급을 하기에는 무리가 있는데요 (크랩 04:32~04:41)"
+  },
+  {
+   "claim": "#10 2026 뮷즈 하반기 정기공모 최종심사 결과 발표 2026-11-18(수)",
+   "source": "https://thinkyou.co.kr/contest/65445/",
+   "quote": "최종심사 결과발표: 2026년 11월 18일(수) / 이투데이 2026-08-03 '하반기 공모 … 최종 결과 11월 18일'"
+  },
+  {
+   "claim": "#11 (고정댓글) 국새 키캡 키링은 보물 '제고지보'와 '단종 복위시호 금보'를 재현",
+   "source": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "quote": "보물 '제고지보'와 '단종 복위시호 금보'를 재현한 국립중앙박물관 굿즈, 국새 키캡 키링 세트인데요"
+  },
+  {
+   "claim": "#12 (고정댓글) 2026년 상반기 뮷즈 매출 218억 원, 전년 같은 기간보다 약 90% 증가",
+   "source": "https://www.etoday.co.kr/news/view/2610489",
+   "quote": "올해 상반기에도 218억원의 매출을 올리며 지난해 같은 기간보다 약 90% 성장했습니다"
+  },
+  {
+   "claim": "#13 (고정댓글) 외국인 관람객 뮷즈 구매액 2026년 상반기 약 10억 원(전년 동기 대비 약 2배)",
+   "source": "https://www.etoday.co.kr/news/view/2610489",
+   "quote": "약 10억원: 국립중앙박물관 외국인 관람객 뮷즈 구매액 (2026년 상반기·전년 동기 대비 약 2배)"
+  },
+  {
+   "claim": "#14 (고정댓글) 반가사유상 미니어처 누적 6만 1천 개, RM 소장으로 관심",
+   "source": "https://www.huffingtonpost.kr/article/259130",
+   "quote": "이 상품은 방탄소년단(BTS) 리더 알엠(RM·김남준)이 소장한 사실이 알려지며 대중적인 관심을 받았다 / 이투데이: 누적 판매량 6만1000개(2020년 10월~2026년 6월)"
+  },
+  {
+   "claim": "#15 (고정댓글) 하반기 공모 대상: 경주·공주·광주·나주·익산·진주 국립박물관 소장 유물",
+   "source": "https://thinkyou.co.kr/contest/65445/",
+   "quote": "하반기 여섯 곳의 국립박물관(경주, 공주, 광주, 나주, 익산, 진주) 소장유물을 활용하는 상품"
+  }
+ ]
+}
