@@ -238,8 +238,9 @@
   "youtube": {
     "video_id": "8cri3VljX4U",
     "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
-    "publish_at": "2026-11-14T21:00:00+09:00",
+    "publish_at": "2026-11-14T16:00:00+09:00",
     "url": "https://youtube.com/shorts/8cri3VljX4U",
-    "schedule_check": "도구 확인 단계가 예약을 못 읽음(public으로 잘못 기록). 외부 oembed 403 = 아직 비공개. Studio에서 예약 시각 확인 필요"
+    "schedule_readback": "2026. 11. 14. 오후 4:00",
+    "pinned_comment": "미작성(공개 뒤 일괄)"
   }
 }

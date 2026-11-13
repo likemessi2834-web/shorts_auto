@@ -3,7 +3,7 @@
   "account_code": "ch4_mix",
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "uploaded",
   "created_at": "2026-11-13T15:45:19.295182",
   "osmu_captions": {
     "youtube_shorts": {
@@ -227,5 +227,13 @@
       "start_sec": 109.5,
       "end_sec": 110.89
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "mEZ506kGDbk",
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-15T14:00:00+09:00",
+    "url": "https://youtube.com/shorts/mEZ506kGDbk",
+    "schedule_readback": "2026. 11. 15. 오후 2:00",
+    "pinned_comment": "미작성(공개 뒤 일괄)"
+  }
 }
