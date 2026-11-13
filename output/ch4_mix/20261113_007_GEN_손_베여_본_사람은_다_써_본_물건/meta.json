@@ -1,10 +1,10 @@
 {
   "prod_id": "20261113_007_GEN_손_베여_본_사람은_다_써_본_물건",
-  "account_code": "ch1_story",
+  "account_code": "ch4_mix",
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T09:19:14.123864",
+  "created_at": "2026-11-13T13:07:33.013907",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "손 베여 본 사람은 다 써 본 물건",
@@ -17,7 +17,7 @@
     "naver_clip": "손 베여 본 사람은 다 써 본 물건\n#밴드 #발명비하인드 #탄생비화 #밴드에이드"
   },
   "applied_rules": [
-    "RULE-CH1_STORY-001",
+    "RULE-CH4_MIX-001",
     "DISC-01",
     "DISC-02",
     "DISC-03",

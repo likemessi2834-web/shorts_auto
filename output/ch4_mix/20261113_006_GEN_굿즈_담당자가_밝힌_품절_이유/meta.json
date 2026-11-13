@@ -1,10 +1,10 @@
 {
   "prod_id": "20261113_006_GEN_굿즈_담당자가_밝힌_품절_이유",
-  "account_code": "ch3_fomo",
+  "account_code": "ch4_mix",
   "ref_video_id": "2uzWMkPIKWg",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T08:40:21.333027",
+  "created_at": "2026-11-13T13:04:58.275015",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "굿즈 담당자가 밝힌 품절 이유",
@@ -17,7 +17,7 @@
     "naver_clip": "박물관 굿즈 담당자가 밝힌 품절 이유\n#뮷즈 #국새키링 #국립중앙박물관 #품절대란 #쇼츠"
   },
   "applied_rules": [
-    "RULE-CH3_FOMO-001",
+    "RULE-CH4_MIX-001",
     "DISC-01",
     "DISC-02",
     "DISC-03",

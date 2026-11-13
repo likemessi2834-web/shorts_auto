@@ -9,7 +9,9 @@
   "channel_layouts": {
     "ch1_story": {"layout_id": "LayoutA_GiftShopWhite", "channel_badge": "발견상점"},
     "ch2_pro": {"layout_id": "LayoutC_CelebrityRecipe", "channel_badge": "프로의비밀템"},
-    "ch3_fomo": {"layout_id": "LayoutD_DarkNewsFomo", "channel_badge": "품절대란템"}
+    "ch3_fomo": {"layout_id": "LayoutD_DarkNewsFomo", "channel_badge": "품절대란템"},
+    "ch4_mix": {"layout_id": "LayoutA_GiftShopWhite_ch4", "channel_badge": "속사정상점",
+                "_doc": "T-067 종합 채널. 영상마다 소재의 원래 계정 레이아웃을 03_timeline.json layout_id로 지정한다(ch1형 → LayoutA_GiftShopWhite_ch4, ch2형 → LayoutC_CelebrityRecipe, ch3형 → LayoutD_DarkNewsFomo). 여기 layout_id는 지정이 없을 때의 기본값."}
   },
   "layouts": {
     "LayoutA_GiftShopWhite": {
@@ -17,6 +19,23 @@
       "bg": [255, 255, 255],
       "badge": {"mode": "band", "band_h": 270, "fill": [166, 215, 121], "text_color": [15, 15, 15], "font": 80, "text_y": 170,
                 "avatar": {"path": "assets/channels/ch1_story/profile.png", "size": 80, "cy": 200, "gap": 18, "ring": [255, 255, 255], "ring_w": 4}},
+      "banner": {"zone": [300, 400], "max_width": 920, "font": 64, "colors": [[17, 17, 17], [17, 17, 17]], "highlight_color": null, "stroke": 0, "shadow": null, "max_single_line_chars": 22},
+      "divider": {"y": 470, "x": [66, 1014], "color": [40, 40, 40], "width": 3},
+      "caption": {"mode": "stack2", "y_single": 666, "y_stack": [666, 744], "single_font_bonus": 0, "font": 50, "center_x": 540, "max_width": 680, "color": [17, 17, 17], "highlight_color": [17, 17, 17], "highlight_bg": [255, 212, 0], "stroke": 0, "shadow": null,
+                  "anim": "pop", "pop_scale": 1.18, "pop_sec": 0.1, "tick_sfx": true},
+      "video": [60, 832, 960, 720],
+      "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
+      "video_frame": null,
+      "opening_spotlight": {"sec": 1.55, "end_at": "first_sentence_end", "min_sec": 1.2, "max_sec": 3.0,"band_fill": [71, 88, 48], "dim_alpha": 128, "cover_to": 464, "divider_color": [80, 82, 82],
+                            "window": [638, 812], "window_fade": 26, "video_saturation": 0.5,
+                            "banner": {"zone": [172, 364], "max_width": 940, "font": 100, "max_single_line_chars": 8},
+                            "banner_colors": [[255, 255, 255], [118, 250, 55]], "stroke": 7, "shadow": null}
+    },
+    "LayoutA_GiftShopWhite_ch4": {
+      "label": "화이트 카드형 ch4용 (LayoutA_GiftShopWhite에서 ① 원형 프로필(avatar)만 뺌, T-067)",
+      "_doc": "LayoutA_GiftShopWhite 복사본. 차이는 badge.avatar 없음(ch1 발견상점 프로필을 ch4에 쓰지 않음, 레퍼런스 badge_profile 20개 모두 none). LayoutA를 고치면 이 키도 같이 고친다.",
+      "bg": [255, 255, 255],
+      "badge": {"mode": "band", "band_h": 270, "fill": [166, 215, 121], "text_color": [15, 15, 15], "font": 80, "text_y": 170},
       "banner": {"zone": [300, 400], "max_width": 920, "font": 64, "colors": [[17, 17, 17], [17, 17, 17]], "highlight_color": null, "stroke": 0, "shadow": null, "max_single_line_chars": 22},
       "divider": {"y": 470, "x": [66, 1014], "color": [40, 40, 40], "width": 3},
       "caption": {"mode": "stack2", "y_single": 666, "y_stack": [666, 744], "single_font_bonus": 0, "font": 50, "center_x": 540, "max_width": 680, "color": [17, 17, 17], "highlight_color": [17, 17, 17], "highlight_bg": [255, 212, 0], "stroke": 0, "shadow": null,
