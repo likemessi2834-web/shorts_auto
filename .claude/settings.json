@@ -17,5 +17,18 @@
       "Running the project's own tools is allowed: Python scripts under src\\ (pipeline, collector, clipy, qa_check, comment_capture, renderer, etc.) with the project's Python, ffmpeg/ffprobe/yt-dlp from the project bin\\ folder for downloading and processing reference or clip videos, starting and stopping a local Streamlit server for the project, Playwright screenshots of localhost, and YouTube Data API calls made by the project's collector (user approval 2026-11-12).",
       "Installing packages or programs (pip, winget, npm, etc.), editing files outside the project folder, and editing .env still require asking the user."
     ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "git pull --ff-only --quiet origin main || echo \"[SessionStart] git pull 실패: 수동으로 확인 필요\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
   }
 }

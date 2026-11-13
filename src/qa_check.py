@@ -73,6 +73,10 @@ def scan_video(video: Path, spec: Dict[str, Any], open_secs: float) -> Dict[str,
     vx, vy, vw, vh = spec["video"]
     # video box widened by EDGE px: yuv420 chroma subsampling bleeds the video edge 1-2px outward
     rects = {k: _subtract(z, (vx - EDGE, vy - EDGE, vx + vw + EDGE, vy + vh + EDGE)) for k, z in DEADZONES.items()}
+    sl = spec.get("source_line")
+    if sl:  # DEC-051: the source line under the video may sit in the bottom deadzone (refs do)
+        band = (0, sl["y"] - 10, 1080, sl["y"] + sl["font"] + 16)
+        rects = {k: [r for rr in rs for r in _subtract(rr, band)] for k, rs in rects.items()}
     cap_rows = None
     if spec["caption"]["mode"] == "stack2" and spec.get("divider"):
         cap_rows = (spec["divider"]["y"] + 4, vy)
