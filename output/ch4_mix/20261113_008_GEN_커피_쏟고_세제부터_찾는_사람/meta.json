@@ -3,7 +3,7 @@
   "account_code": "ch4_mix",
   "ref_video_id": "itYwQVyuCcc",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "uploaded",
   "created_at": "2026-11-13T13:19:31.097863",
   "osmu_captions": {
     "youtube_shorts": {
@@ -227,5 +227,12 @@
       "start_sec": 335.0,
       "end_sec": 336.95
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "clyyifvEsg8",
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-14T19:00:00+09:00",
+    "url": "https://youtube.com/shorts/clyyifvEsg8",
+    "schedule_check": "도구 확인 단계가 예약을 못 읽음(public으로 잘못 기록). 외부 oembed 403 = 아직 비공개. Studio에서 예약 시각 확인 필요"
+  }
 }
