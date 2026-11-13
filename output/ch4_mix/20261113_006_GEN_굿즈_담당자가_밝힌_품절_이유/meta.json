@@ -4,7 +4,7 @@
   "ref_video_id": "2uzWMkPIKWg",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T13:18:30.708314",
+  "created_at": "2026-11-13T09:19:27.998381",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "굿즈 담당자가 밝힌 품절 이유",
@@ -99,14 +99,14 @@
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=ANqK2Wezb28",
       "start_sec": 37.45,
-      "end_sec": 38.58
+      "end_sec": 38.78
     },
     {
       "slot": 11,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=HVe9wqGPei4",
       "start_sec": 41.35,
-      "end_sec": 42.45
+      "end_sec": 42.69
     },
     {
       "slot": 12,

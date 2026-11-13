@@ -79,7 +79,7 @@ def build_osmu_captions(script_data: Dict[str, Any], timeline_data: Optional[Dic
 
     def minimal(extra_tag: str = "") -> str:
         parts = [banner or title]
-        line = " ".join(x for x in (tag_line, extra_tag) if x)
+        line = " ".join(x for x in (tag_line, extra_tag if extra_tag not in tags else "") if x)  # no duplicate #쇼츠
         if line:
             parts.append(line)
         return "\n".join(parts)
