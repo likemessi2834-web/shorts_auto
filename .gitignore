@@ -21,3 +21,9 @@ output/**/*.wav
 output/**/*.jpg
 output/**/*.png
 # T-068의 ch4 완성본 추적 예외는 DEC-048 ⑦로 끝냄. 이미 추적 중인 3개는 업로드 확인 뒤 지운다.
+
+# 업로드 PC 전용(T-070): 가상환경, 업로드용 Chrome 프로필(로그인 정보), 업로드 대기 파일, 임시 도구
+.venv/
+.browser/
+upload/
+tools/
