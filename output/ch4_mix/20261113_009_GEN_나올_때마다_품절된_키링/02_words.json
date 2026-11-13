@@ -1,0 +1,448 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 31.04,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 이유 질문 / 나올 때마다 품절 (0~18%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 키링은 왜",
+      "highlight_word": "키링",
+      "start_sec": 0.0,
+      "end_sec": 0.74,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 이유 질문 / 나올 때마다 품절 (0~18%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "나올 때마다",
+      "highlight_word": "나올 때마다",
+      "start_sec": 0.74,
+      "end_sec": 1.48,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 이유 질문 / 나올 때마다 품절 (0~18%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "품절됐을까?",
+      "highlight_word": "품절",
+      "start_sec": 1.48,
+      "end_sec": 2.21,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "판매 시작 직후엔",
+      "highlight_word": "직후",
+      "start_sec": 2.21,
+      "end_sec": 3.29,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "접속 대기만 한때",
+      "highlight_word": "접속 대기",
+      "start_sec": 3.29,
+      "end_sec": 4.37,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 정체 은폐(짧은 변형) / 결과 먼저: 재입고 2천 개 1시간 (0~18%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1,500명이 넘었음",
+      "highlight_word": "1,500명",
+      "start_sec": 4.37,
+      "end_sec": 5.59,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이건",
+      "highlight_word": "근데",
+      "start_sec": 5.59,
+      "end_sec": 6.18,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "아이돌 굿즈가 아니라",
+      "highlight_word": "아이돌 굿즈",
+      "start_sec": 6.18,
+      "end_sec": 7.51,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "박물관 기념품임",
+      "highlight_word": "박물관",
+      "start_sec": 7.51,
+      "end_sec": 8.54,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "조선 왕실 국새를",
+      "highlight_word": "국새",
+      "start_sec": 8.54,
+      "end_sec": 9.5,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "손가락 두 마디 크기로",
+      "highlight_word": "두 마디",
+      "start_sec": 9.5,
+      "end_sec": 10.73,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "줄여서 실제 키보드에",
+      "highlight_word": "키보드",
+      "start_sec": 10.73,
+      "end_sec": 11.96,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 아이돌 굿즈가 아니라 박물관 기념품 (18~42%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "끼울 수 있게 만든 거임",
+      "highlight_word": "끼울 수",
+      "start_sec": 11.96,
+      "end_sec": 13.2,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "국립박물관 굿즈 뮷즈는",
+      "highlight_word": "뮷즈",
+      "start_sec": 13.2,
+      "end_sec": 14.63,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "지난해에만",
+      "highlight_word": "지난해",
+      "start_sec": 14.63,
+      "end_sec": 15.34,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "413억 원어치가 팔렸음",
+      "highlight_word": "413억",
+      "start_sec": 15.34,
+      "end_sec": 17.06,
+      "duration_sec": 1.72
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그럼 많이 만들면",
+      "highlight_word": "많이",
+      "start_sec": 17.06,
+      "end_sec": 18.1,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "될 것 같지만",
+      "highlight_word": "같지만",
+      "start_sec": 18.1,
+      "end_sec": 18.85,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "뮷즈 담당 팀장 말로는",
+      "highlight_word": "팀장",
+      "start_sec": 18.85,
+      "end_sec": 20.13,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "공모로 뽑힌 상품 상당수가",
+      "highlight_word": "상당수",
+      "start_sec": 20.13,
+      "end_sec": 21.69,
+      "duration_sec": 1.56
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "소상공인이나",
+      "highlight_word": "소상공인",
+      "start_sec": 21.69,
+      "end_sec": 22.54,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "1인 기업 제품임",
+      "highlight_word": "1인 기업",
+      "start_sec": 22.54,
+      "end_sec": 23.54,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "게다가 대부분",
+      "highlight_word": "대부분",
+      "start_sec": 23.54,
+      "end_sec": 24.38,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "국내에서 만들다 보니",
+      "highlight_word": "국내",
+      "start_sec": 24.38,
+      "end_sec": 25.63,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 매출 413억 + 재꺾기: 담당 팀장이 밝힌 품절 이유 (42~85%)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "빨리 공급하기 어렵다고 함",
+      "highlight_word": "공급",
+      "start_sec": 25.63,
+      "end_sec": 27.16,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "다음 뮷즈 후보를 뽑는",
+      "highlight_word": "후보",
+      "start_sec": 27.16,
+      "end_sec": 28.36,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "하반기 공모 결과는",
+      "highlight_word": "공모 결과",
+      "start_sec": 28.36,
+      "end_sec": 29.43,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "11월 18일에",
+      "highlight_word": "11월 18일",
+      "start_sec": 29.43,
+      "end_sec": 30.37,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③) / 다음 공모 결과 날짜 (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "나온다고 함",
+      "highlight_word": "나온다고",
+      "start_sec": 30.37,
+      "end_sec": 31.04,
+      "duration_sec": 0.67
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.74,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('품절됐을까?')"
+    },
+    {
+      "time_sec": 2.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('판매 시작 직후엔')"
+    },
+    {
+      "time_sec": 3.29,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('접속 대기만 한때')"
+    },
+    {
+      "time_sec": 4.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1,500명이 넘었')"
+    },
+    {
+      "time_sec": 5.55,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이건') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이건')"
+    },
+    {
+      "time_sec": 6.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아이돌 굿즈가 아니')"
+    },
+    {
+      "time_sec": 7.51,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('박물관 기념품임')"
+    },
+    {
+      "time_sec": 8.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('조선 왕실 국새를')"
+    },
+    {
+      "time_sec": 9.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('손가락 두 마디 크')"
+    },
+    {
+      "time_sec": 10.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('줄여서 실제 키보드')"
+    },
+    {
+      "time_sec": 11.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('끼울 수 있게 만든')"
+    },
+    {
+      "time_sec": 13.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('국립박물관 굿즈 뮷')"
+    },
+    {
+      "time_sec": 14.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지난해에만')"
+    },
+    {
+      "time_sec": 15.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('413억 원어치가 ')"
+    },
+    {
+      "time_sec": 17.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그럼 많이 만들면')"
+    },
+    {
+      "time_sec": 18.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('될 것 같지만')"
+    },
+    {
+      "time_sec": 18.85,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뮷즈 담당 팀장 말')"
+    },
+    {
+      "time_sec": 20.13,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공모로 뽑힌 상품 ')"
+    },
+    {
+      "time_sec": 21.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('소상공인이나')"
+    },
+    {
+      "time_sec": 22.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1인 기업 제품임')"
+    },
+    {
+      "time_sec": 23.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('게다가 대부분')"
+    },
+    {
+      "time_sec": 24.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('국내에서 만들다 보')"
+    },
+    {
+      "time_sec": 25.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('빨리 공급하기 어렵')"
+    },
+    {
+      "time_sec": 27.16,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다음 뮷즈 후보를 ')"
+    },
+    {
+      "time_sec": 28.36,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하반기 공모 결과는')"
+    },
+    {
+      "time_sec": 29.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('11월 18일에')"
+    },
+    {
+      "time_sec": 30.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('나온다고 함')"
+    }
+  ]
+}

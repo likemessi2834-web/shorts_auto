@@ -23,7 +23,7 @@ from typing import Any, Dict, List, Tuple
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from renderer import BIN_DIR, ROOT_DIR, get_channel_layout, get_layout_spec
+from renderer import BIN_DIR, ROOT_DIR, get_channel_layout, get_korean_font, get_layout_spec
 
 FFMPEG = str(BIN_DIR / "ffmpeg.exe")
 W, H, FPS = 1080, 1920, 30
@@ -122,7 +122,7 @@ def make_sheet(video: Path, times: List[float], out: Path) -> None:
     rows = (len(times) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * cw, rows * (ch + 20)), (50, 50, 50))
     d = ImageDraw.Draw(sheet)
-    font = ImageFont.truetype("C:/Windows/Fonts/malgun.ttf", 14)
+    font = get_korean_font(14, bold=False)
     for i, t in enumerate(times):
         r = subprocess.run([FFMPEG, "-v", "error", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1",
                             "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)

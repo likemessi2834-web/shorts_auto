@@ -25,6 +25,8 @@ def get_korean_font(size: int, bold: bool = True) -> ImageFont.FreeTypeFont:
         Path("C:/Windows/Fonts/malgunbd.ttf") if bold else Path("C:/Windows/Fonts/malgun.ttf"),
         Path("C:/Windows/Fonts/NanumGothicBold.ttf"),
         Path("C:/Windows/Fonts/gulim.ttc"),
+        # non-Windows (cloud/Mac renders, DEC-048): free font in the repo (OFL)
+        ROOT_DIR / "assets" / "fonts" / ("Pretendard-Bold.otf" if bold else "Pretendard-Regular.otf"),
     ]
     for fp in candidates:
         if fp.exists():
