@@ -1,0 +1,554 @@
+"""YouTube channel setup / publish / pinned comment / metrics for one account (T-070, DEC-049).
+
+Runs on the PC that uploads (its own logged-in Chrome profile). Account values come only from
+config/accounts.json -> accounts[].youtube (no channel ids or paths in code, AG-37).
+One Chrome window, one tab, reused for every step; each command runs start to finish without asking.
+
+  python src/yt_publisher.py setup   --account ch4_mix
+  python src/yt_publisher.py publish --account ch4_mix --a <output dir A> --b <output dir B> [--date 2026-11-14] [--file-a x.mp4 --file-b y.mp4] [--wait-comment]
+  python src/yt_publisher.py comment --account ch4_mix --dir <output dir>
+  python src/yt_publisher.py collect --account ch4_mix [--dir <output dir>]
+
+Every run appends steps to <output dir>/upload_log.json (or temp/yt_publisher/<account>.json for setup).
+Pitfalls handled (found 2026-11-13, T-069): schedule date defaults to tomorrow -> set and read back;
+scrolling on a Shorts page jumps to the next video -> comments only through the comment panel;
+a hidden window stops painting -> keep the display awake (macOS caffeinate); pinning needs the one-time
+Studio "advanced features" verification -> stop and tell the user.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import platform
+import sqlite3
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+KST = dt.timezone(dt.timedelta(hours=9))
+DEFAULT_CHROME = {
+    "Darwin": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "Windows": r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+}
+
+
+class NeedsUser(Exception):
+    """A step only the account owner can do (login, verification). Stop and tell them."""
+
+
+# ---------------------------------------------------------------- config / logging
+def load_account(code: str) -> dict:
+    data = json.loads((ROOT / "config/accounts.json").read_text(encoding="utf-8"))
+    for a in data["accounts"]:
+        if a["account_code"] == code:
+            yt = a.get("youtube")
+            if not yt:
+                sys.exit(f"config/accounts.json: {code}에 youtube 설정이 없습니다(T-070).")
+            return {**a, "youtube": yt}
+    sys.exit(f"config/accounts.json에 계정 {code}가 없습니다.")
+
+
+class Log:
+    def __init__(self, path: Path):
+        self.path = path
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self.data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"runs": []}
+        self.run = {"started": dt.datetime.now(KST).isoformat(timespec="seconds"), "steps": []}
+        self.data["runs"].append(self.run)
+
+    def __call__(self, msg: str, **kw):
+        self.run["steps"].append({"t": dt.datetime.now(KST).strftime("%H:%M:%S"), "msg": msg, **kw})
+        tmp = self.path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(self.data, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(self.path)  # atomic write (CLAUDE.md 3-1)
+        print(msg, kw if kw else "", flush=True)
+
+
+def write_json_atomic(path: Path, obj) -> None:
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(path)
+
+
+# ---------------------------------------------------------------- browser
+def keep_awake(minutes: int = 180):
+    if platform.system() == "Darwin":
+        subprocess.Popen(["caffeinate", "-dimsu", "-t", str(minutes * 60)],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def cdp_up(port: int) -> bool:
+    import urllib.request
+    for host in ("[::1]", "127.0.0.1"):
+        try:
+            urllib.request.urlopen(f"http://{host}:{port}/json/version", timeout=2)
+            return True
+        except Exception:
+            pass
+    return False
+
+
+def open_browser(yt: dict):
+    """Attach to the account's upload Chrome (start it if needed). Returns (playwright, page)."""
+    from playwright.sync_api import sync_playwright
+    port = int(yt.get("cdp_port", 9222))
+    profile = Path(os.path.expanduser(yt["chrome_profile_dir"]))
+    if not cdp_up(port):
+        chrome = yt.get("chrome_path") or DEFAULT_CHROME.get(platform.system())
+        profile.mkdir(parents=True, exist_ok=True)
+        subprocess.Popen([chrome, f"--user-data-dir={profile}", f"--remote-debugging-port={port}",
+                          "--no-first-run", "--no-default-browser-check", "https://studio.youtube.com"],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(30):
+            if cdp_up(port):
+                break
+            time.sleep(1)
+    p = sync_playwright().start()
+    host = "[::1]" if cdp_up(port) else "127.0.0.1"
+    try:
+        b = p.chromium.connect_over_cdp(f"http://{host}:{port}")
+    except Exception:
+        b = p.chromium.connect_over_cdp(f"http://127.0.0.1:{port}")
+    ctx = b.contexts[0]
+    # one tab: reuse the first YouTube/Studio tab, never open more
+    page = next((pg for pg in ctx.pages if "youtube.com" in pg.url), None) or ctx.new_page()
+    page.set_default_timeout(30000)
+    page.on("dialog", lambda d: d.accept())
+    page.goto("https://studio.youtube.com")
+    page.wait_for_timeout(6000)
+    if "accounts.google.com" in page.url or "signin" in page.url:
+        raise NeedsUser("업로드용 Chrome 창에서 이 계정으로 로그인해 주세요(로그인은 사용자가 직접).")
+    return p, page
+
+
+def type_lines(page, text: str):
+    for i, line in enumerate(text.split("\n")):
+        if i:
+            page.keyboard.press("Shift+Enter")
+        if line:
+            page.keyboard.insert_text(line)
+
+
+def set_box(page, box, text: str):
+    box.click()
+    page.keyboard.press("Meta+A" if platform.system() == "Darwin" else "Control+A")
+    page.keyboard.press("Backspace")
+    type_lines(page, text)
+
+
+def toast(page) -> list:
+    return [t.strip() for t in page.locator("ytcp-toast, tp-yt-paper-toast").all_inner_texts() if t.strip()]
+
+
+# ---------------------------------------------------------------- video metadata
+def video_meta(out_dir: Path) -> dict:
+    meta = json.loads((out_dir / "meta.json").read_text(encoding="utf-8"))
+    y = meta["osmu_captions"]["youtube_shorts"]
+    return {"title": y["title"], "description": y["description"], "pinned": y["pinned_comment"], "meta": meta}
+
+
+def pin_mark(pinned: str) -> str:
+    """Plain-text fragment of the comment used to find it again (emoji are dropped by the page)."""
+    first = pinned.split("\n")[0]
+    return "".join(ch for ch in first if ord(ch) < 0x2000 or "\uac00" <= ch <= "\ud7a3").strip()[:24]
+
+
+# ---------------------------------------------------------------- setup
+def cmd_setup(acc: dict, page, log: Log):
+    yt, ch = acc["youtube"], acc["youtube"]["channel_id"]
+    s = yt.get("setup", {})
+    # 1) profile tab: picture, banner, description, links
+    page.goto(f"https://studio.youtube.com/channel/{ch}/editing/profile")
+    page.wait_for_timeout(9000)
+    inputs = page.locator("input[type=file]")  # order on this page: banner, picture, watermark
+    changed = False
+    for idx, k in ((1, "profile_image"), (0, "banner_image")):
+        if s.get(k):
+            inputs.nth(idx).set_input_files(str(ROOT / s[k]))
+            done = page.get_by_role("button", name="완료")
+            done.last.wait_for(state="visible", timeout=30000)
+            page.wait_for_timeout(1500)
+            done.last.click()
+            page.wait_for_timeout(3000)
+            changed = True
+            log(f"{k} set")
+    if s.get("description"):
+        d = page.get_by_role("textbox").nth(2)
+        if d.inner_text().strip() != s["description"].strip():
+            set_box(page, d, s["description"])
+            changed = True
+            log("description set")
+    links = s.get("links") or []
+    for ln in links:
+        if ln["url"] in page.locator("body").inner_text():
+            continue
+        page.get_by_role("button", name="링크 추가").first.click()
+        page.wait_for_timeout(1500)
+        boxes = page.locator("input:visible")
+        boxes.nth(boxes.count() - 2).fill(ln["title"])
+        boxes.nth(boxes.count() - 1).fill(ln["url"])
+        changed = True
+        log("link added", title=ln["title"])
+    if changed:
+        page.get_by_role("button", name="게시").first.click()
+        page.wait_for_timeout(8000)
+        log("profile published", toast=toast(page))
+    # 2) settings dialog: country, keywords, audience, upload defaults
+    page.goto(f"https://studio.youtube.com/channel/{ch}")
+    page.wait_for_timeout(7000)
+    page.locator("#settings-item").first.click()
+    page.wait_for_timeout(5000)
+    dlg = page.locator("ytcp-settings-dialog, ytcp-dialog").filter(has_text="업로드 기본 설정").first
+    dlg.get_by_text("채널", exact=True).first.click()
+    page.wait_for_timeout(3000)
+    if s.get("country") and s["country"] not in dlg.inner_text():
+        dlg.get_by_text("선택", exact=True).first.click()
+        page.wait_for_timeout(1500)
+        page.get_by_role("option", name=s["country"]).first.click()
+        log("country set", country=s["country"])
+    have = dlg.inner_text()
+    kws = [k for k in s.get("keywords", []) if k not in have]
+    if kws:
+        dlg.get_by_role("textbox").first.click()
+        for k in kws:
+            page.keyboard.type(k)
+            page.keyboard.press("Enter")
+        log("keywords added", keywords=kws)
+    dlg.get_by_text("고급 설정", exact=True).first.click()
+    page.wait_for_timeout(3000)
+    dlg.get_by_text("아니요, 이 채널을 아동용으로 설정하지 않겠습니다", exact=False).first.click()
+    save = dlg.get_by_role("button", name="저장").last
+    if save.is_enabled():
+        save.click()
+        page.wait_for_timeout(5000)
+        log("channel settings saved", toast=toast(page))
+    page.locator("#settings-item").first.click()
+    page.wait_for_timeout(5000)
+    dlg = page.locator("ytcp-settings-dialog, ytcp-dialog").filter(has_text="업로드 기본 설정").first
+    dlg.get_by_text("업로드 기본 설정", exact=True).first.click()
+    page.wait_for_timeout(2500)
+    dlg.get_by_text("고급 설정", exact=True).first.click()
+    page.wait_for_timeout(2500)
+    trig = page.locator("ytcp-dropdown-trigger:visible")
+    for label, val in (("카테고리", s.get("category")), ("동영상 언어", s.get("language")),
+                       ("제목 및 설명 언어", s.get("language"))):
+        if not val:
+            continue
+        t = trig.filter(has_text=label).first
+        if val in t.inner_text():
+            continue
+        t.click()
+        page.wait_for_timeout(1500)
+        page.locator("tp-yt-paper-listbox:visible").get_by_text(val, exact=True).first.click()
+        page.wait_for_timeout(1000)
+    save = page.get_by_role("button", name="저장").last
+    if save.is_enabled():
+        save.click()
+        page.wait_for_timeout(5000)
+        log("upload defaults saved", toast=toast(page))
+    else:
+        page.get_by_role("button", name="닫기").last.click()
+    log("setup done")
+
+
+# ---------------------------------------------------------------- publish
+def ampm(hhmm: str) -> str:
+    h, m = map(int, hhmm.split(":"))
+    return f"{'오전' if h < 12 else '오후'} {h % 12 or 12}:{m:02d}"
+
+
+def kr_date(d: dt.date) -> str:
+    return f"{d.year}. {d.month}. {d.day}."
+
+
+def upload_one(page, ch: str, file: Path, v: dict, when: dt.datetime, log: Log) -> str:
+    page.goto(f"https://studio.youtube.com/channel/{ch}/videos/upload?d=ud")
+    page.wait_for_timeout(8000)
+    page.locator("input[type=file]").first.set_input_files(str(file))
+    root = page.locator("ytcp-uploads-dialog")
+    link = root.locator("a[href*='youtube.com/shorts/'], a[href*='youtu.be/']").first
+    link.wait_for(timeout=90000)
+    href = link.get_attribute("href")
+    vid = href.rstrip("/").split("/")[-1]
+    log("uploaded", video_id=vid, is_short="/shorts/" in href)
+    if "/shorts/" not in href:
+        log("WARNING: not classified as a Short (needs vertical, <= 3 min)")
+    set_box(page, root.locator("#title-textarea #textbox").first, v["title"])
+    set_box(page, root.locator("#description-textarea #textbox").first, v["description"])
+    kids = root.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")
+    if kids.count():
+        kids.first.click()
+    for _ in range(3):
+        root.locator("#next-button").click()
+        page.wait_for_timeout(2500)
+    if when <= dt.datetime.now(KST) + dt.timedelta(minutes=5):
+        root.locator("tp-yt-paper-radio-button[name='PUBLIC']").click()
+    else:
+        root.locator("#second-container-expand-button").click()
+        page.wait_for_timeout(2000)
+        set_schedule(page, when)
+    page.wait_for_timeout(1500)
+    root.locator("#done-button").click()
+    page.wait_for_timeout(10000)
+    close = page.locator("ytcp-video-share-dialog #close-button")
+    if close.count() and close.first.is_visible():
+        close.first.click()
+    return vid
+
+
+def set_schedule(page, when: dt.datetime):
+    page.locator("#datepicker-trigger:visible").first.click(force=True)
+    page.wait_for_timeout(1500)
+    ins = page.locator("input:visible")
+    date_in = [ins.nth(i) for i in range(ins.count()) if str(when.year) in (ins.nth(i).input_value() or "")]
+    date_in[0].click()
+    page.keyboard.press("Meta+A" if platform.system() == "Darwin" else "Control+A")
+    page.keyboard.insert_text(kr_date(when.date()))
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(1500)
+    ti = page.locator("#time-of-day-container input:visible").first
+    ti.click()
+    page.keyboard.press("Meta+A" if platform.system() == "Darwin" else "Control+A")
+    page.keyboard.insert_text(ampm(when.strftime("%H:%M")))
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(1500)
+
+
+def read_back_schedule(page, vid: str) -> str:
+    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+    page.wait_for_timeout(9000)
+    if not page.get_by_text("예약됨", exact=True).count():
+        return "public"
+    page.get_by_text("예약됨", exact=True).first.click()
+    page.wait_for_timeout(3000)
+    d = page.locator("#datepicker-trigger").first.inner_text().strip()
+    t = [page.locator("#time-of-day-container input").nth(i).input_value()
+         for i in range(page.locator("#time-of-day-container input").count())]
+    page.keyboard.press("Escape")
+    return f"{d} {' '.join(t)}".strip()
+
+
+def fix_schedule(page, vid: str, when: dt.datetime):
+    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+    page.wait_for_timeout(9000)
+    page.get_by_text("예약됨", exact=True).first.click()
+    page.wait_for_timeout(3000)
+    set_schedule(page, when)
+    page.get_by_role("button", name="완료").last.click()
+    page.wait_for_timeout(2000)
+    page.get_by_role("button", name="저장").first.click()
+    page.wait_for_timeout(6000)
+
+
+def cmd_publish(acc: dict, page, args, log: Log):
+    yt, ch = acc["youtube"], acc["youtube"]["channel_id"]
+    day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(KST).date()
+    t1, t2 = yt.get("publish_times", ["19:00", "21:00"])
+    dirs = [Path(args.a), Path(args.b)]
+    files = [Path(args.file_a) if args.file_a else dirs[0] / "final.mp4",
+             Path(args.file_b) if args.file_b else dirs[1] / "final.mp4"]
+    order = [0, 1] if day.toordinal() % 2 == 0 else [1, 0]  # alternate which variant goes first
+    slots = {order[0]: t1, order[1]: t2}
+    plan = []
+    for i in (0, 1):
+        hh, mm = map(int, slots[i].split(":"))
+        when = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=KST)
+        plan.append((i, when))
+    log("plan", day=str(day), first=("A", "B")[order[0]], times={("A", "B")[i]: w.strftime("%H:%M") for i, w in plan})
+    for i, when in plan:
+        d, f = dirs[i], files[i]
+        if not f.is_file():
+            raise SystemExit(f"영상 파일 없음: {f}")
+        v = video_meta(d)
+        if v["meta"].get("youtube", {}).get("video_id"):
+            log("skip (already uploaded)", dir=d.name, video_id=v["meta"]["youtube"]["video_id"])
+            continue
+        vid = upload_one(page, ch, f, v, when, log)
+        got = read_back_schedule(page, vid)
+        want = f"{kr_date(when.date())} {ampm(when.strftime('%H:%M'))}"
+        if got != "public" and got != want:
+            log("schedule mismatch -> fixing", got=got, want=want)
+            fix_schedule(page, vid, when)
+            got = read_back_schedule(page, vid)
+        log("scheduled" if got != "public" else "published", dir=d.name, video_id=vid, schedule=got)
+        meta = v["meta"]
+        meta["youtube"] = {"video_id": vid, "channel_id": ch, "publish_at": when.isoformat(),
+                           "url": f"https://youtube.com/shorts/{vid}"}
+        meta["status"] = "uploaded"
+        write_json_atomic(d / "meta.json", meta)
+    if args.wait_comment:
+        for i, when in sorted(plan, key=lambda x: x[1]):
+            wait = (when + dt.timedelta(minutes=6) - dt.datetime.now(KST)).total_seconds()
+            if wait > 0:
+                log("waiting for publish to post comment", dir=dirs[i].name, minutes=round(wait / 60))
+                time.sleep(wait)
+            comment_one(page, dirs[i], log)
+
+
+# ---------------------------------------------------------------- comment
+def comment_one(page, out_dir: Path, log: Log):
+    v = video_meta(out_dir)
+    vid = v["meta"].get("youtube", {}).get("video_id")
+    if not vid:
+        raise SystemExit(f"{out_dir.name}: meta.json에 youtube.video_id가 없습니다(먼저 publish).")
+    mark = pin_mark(v["pinned"])
+    page.goto(f"https://www.youtube.com/shorts/{vid}")
+    page.wait_for_timeout(8000)
+    page.keyboard.press("k")  # pause; never scroll on a Shorts page (jumps to the next video)
+    page.locator("button[aria-label*='댓글']:visible").first.click()
+    page.wait_for_timeout(6000)
+    mine = page.locator("ytd-comment-view-model").filter(has_text=mark)
+    if not mine.count():
+        page.locator("#simplebox-placeholder:visible").first.click()
+        page.wait_for_timeout(1500)
+        page.locator("#contenteditable-root:visible").first.click()
+        type_lines(page, v["pinned"])
+        page.wait_for_timeout(1000)
+        page.locator("#submit-button:visible").first.click()
+        page.wait_for_timeout(6000)
+        log("comment posted", video_id=vid)
+    for _ in range(5):
+        if mine.count():
+            break
+        page.wait_for_timeout(3000)
+    c = mine.first
+    if "고정" in c.inner_text()[:80]:
+        log("already pinned", video_id=vid)
+        return
+    c.hover()
+    page.wait_for_timeout(800)
+    c.locator("button[aria-label*='작업'], #action-menu button").first.click()
+    page.wait_for_timeout(1500)
+    page.locator("ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, "
+                 "yt-list-item-view-model:visible").filter(has_text="고정").first.click()
+    page.wait_for_timeout(2000)
+    if page.get_by_text("고급 기능 이용하기").count():
+        page.get_by_role("button", name="취소").last.click()
+        raise NeedsUser("댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. "
+                        "Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요.")
+    cf = page.locator("#confirm-button:visible").first
+    if cf.count():
+        cf.click()
+    page.wait_for_timeout(4000)
+    log("comment pinned", video_id=vid)
+
+
+# ---------------------------------------------------------------- collect
+WINDOWS = [("24h", 24), ("72h", 72), ("7d", 168)]
+
+
+def ensure_metric_columns(con):
+    have = {r[1] for r in con.execute("PRAGMA table_info(performance_metrics)")}
+    for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT")):
+        if col not in have:
+            con.execute(f"ALTER TABLE performance_metrics ADD COLUMN {col} {typ}")
+
+
+def num(text: str, label: str):
+    import re
+    i = text.find(label)
+    if i < 0:
+        return None
+    m = re.search(r"([\d,.]+)\s*(%|천|만)?", text[i + len(label): i + len(label) + 40])
+    if not m:
+        return None
+    v = float(m.group(1).replace(",", ""))
+    return v * {"천": 1e3, "만": 1e4}.get(m.group(2), 1)
+
+
+def studio_metrics(page, vid: str) -> dict:
+    page.goto(f"https://studio.youtube.com/video/{vid}/analytics/tab-overview/period-default")
+    page.wait_for_timeout(10000)
+    t = page.locator("body").inner_text()
+    return {"views": num(t, "조회수"), "viewed_pct": num(t, "본 시청자"),
+            "avg_view_duration_pct": num(t, "평균 조회율"), "subs_gained": num(t, "구독자"),
+            "likes": num(t, "좋아요"), "raw": t[:4000]}
+
+
+def cmd_collect(acc: dict, page, args, log: Log):
+    yt = acc["youtube"]
+    if yt.get("metrics_source") == "api":
+        log("metrics_source=api 는 아직 연결 전 -> Studio 화면으로 수집(T-070)")
+    base = ROOT / "output" / acc["account_code"]
+    dirs = [Path(args.dir)] if args.dir else sorted(p for p in base.iterdir() if (p / "meta.json").is_file())
+    con = sqlite3.connect(ROOT / "data/shorts_db.sqlite")
+    ensure_metric_columns(con)
+    now = dt.datetime.now(KST)
+    for d in dirs:
+        m = json.loads((d / "meta.json").read_text(encoding="utf-8"))
+        y = m.get("youtube") or {}
+        if not y.get("video_id") or not y.get("publish_at"):
+            continue
+        age_h = (now - dt.datetime.fromisoformat(y["publish_at"])).total_seconds() / 3600
+        due = [w for w, h in WINDOWS if age_h >= h and not con.execute(
+            "SELECT 1 FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w)).fetchone()]
+        if not due:
+            continue
+        r = studio_metrics(page, y["video_id"])
+        with con:  # one transaction, upsert-like: delete then insert for this window (idempotent)
+            for w in due:
+                con.execute("DELETE FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w))
+                con.execute("INSERT INTO performance_metrics (prod_id, check_window, views, likes, avg_view_duration_pct,"
+                            " viewed_pct, subs_gained, source, raw, checked_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                            (d.name, w, r["views"], r["likes"], r["avg_view_duration_pct"], r["viewed_pct"],
+                             r["subs_gained"], "studio", r["raw"], now.isoformat(timespec="seconds")))
+        log("metrics saved", dir=d.name, windows=due, views=r["views"], viewed_pct=r["viewed_pct"])
+    con.close()
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser(description="YouTube setup/publish/comment/collect (T-070)")
+    ap.add_argument("command", choices=["setup", "publish", "comment", "collect"])
+    ap.add_argument("--account", required=True)
+    ap.add_argument("--a")
+    ap.add_argument("--b")
+    ap.add_argument("--file-a")
+    ap.add_argument("--file-b")
+    ap.add_argument("--date")
+    ap.add_argument("--dir")
+    ap.add_argument("--wait-comment", action="store_true")
+    args = ap.parse_args()
+    acc = load_account(args.account)
+    if args.command == "publish" and not (args.a and args.b):
+        sys.exit("publish에는 --a와 --b(A/B 두 output 폴더)가 필요합니다.")
+    if args.command == "comment" and not args.dir:
+        sys.exit("comment에는 --dir가 필요합니다.")
+    log_path = (Path(args.dir or args.a) / "upload_log.json") if (args.dir or args.a) else \
+        ROOT / "temp/yt_publisher" / f"{args.account}.json"
+    log = Log(log_path)
+    keep_awake()
+    p = None
+    try:
+        p, page = open_browser(acc["youtube"])
+        if args.command == "setup":
+            cmd_setup(acc, page, log)
+        elif args.command == "publish":
+            cmd_publish(acc, page, args, log)
+        elif args.command == "comment":
+            comment_one(page, Path(args.dir), log)
+        else:
+            cmd_collect(acc, page, args, log)
+        log("done")
+    except NeedsUser as e:
+        log("NEEDS USER", reason=str(e))
+        sys.exit(2)
+    except Exception as e:
+        try:
+            shot = log_path.parent / "yt_publisher_fail.png"
+            page.screenshot(path=str(shot))
+        except Exception:
+            shot = None
+        log("FAILED", error=str(e)[:500], shot=str(shot) if shot else None)
+        sys.exit(1)
+    finally:
+        if p:
+            p.stop()
+
+
+if __name__ == "__main__":
+    main()
