@@ -230,6 +230,7 @@ def create_overlay_png_for_caption(
     prev_stacked_caption: str = "",
     caption_png: Optional[Path] = None,
     prev_stacked_highlight: str = "",
+    source_text: str = "",
 ) -> Tuple[int, int, int, int, Optional[Tuple[int, int]]]:
     """
     Generates a 1080x1920 RGBA overlay from the layout spec in config/layouts.json (single source of truth).
@@ -279,6 +280,15 @@ def create_overlay_png_for_caption(
     # (2) banner
     ban = spec["banner"]
     _draw_banner(draw, ban, banner_title, banner_highlight_word, ban["colors"], ban["stroke"], ban["shadow"])
+
+    # (6b) source line under the video (AG-38/DEC-051, refs 셀러박스·다이어트·안나픽): "출처 <channel>" per scene.
+    # Allowed in the bottom deadzone (qa_check exempts this band).
+    sl = spec.get("source_line")
+    if sl and source_text:
+        f_src = get_korean_font(sl["font"], bold=sl.get("bold", True))
+        t = f"{sl.get('prefix', '출처')} {source_text}"
+        bb = draw.textbbox((0, 0), t, font=f_src)
+        draw.text(((1080 - (bb[2] - bb[0])) // 2 - bb[0], sl["y"] - bb[1]), t, font=f_src, fill=_rgb(sl["color"]) + (255,))
 
     # (3) divider
     dv = spec.get("divider")
@@ -511,6 +521,7 @@ def render_final_short(
             prev_stacked_caption=stacked_prev,
             caption_png=caption_png,
             prev_stacked_highlight=stacked_prev_hl,
+            source_text=(scenes[idx % len(scenes)].get("source_channel") or "") if scenes else "",
         )
 
         # Pick corresponding scene clip

@@ -693,7 +693,7 @@ def _get_stream_url(url: str) -> Optional[str]:
 def cut_hires_clips(timeline_slots: List[Dict[str, Any]], temp_job_dir: Path, workers: int = 4) -> Dict[str, Any]:
     """
     Downloads ONLY the needed windows (primary + alternatives) at <=720p directly from the stream URL
-    (ffmpeg input seek, re-encoded 1080x1080 like before) and fills clip_path/thumb_path in place.
+    (ffmpeg input seek, re-encoded at height 1080 keeping the source aspect, DEC-051) and fills clip_path/thumb_path in place.
     If a primary clip fails, the next alternative that succeeded is promoted and the change is recorded
     in the slot (`selection_note`) and logged.
     """
@@ -729,7 +729,7 @@ def cut_hires_clips(timeline_slots: List[Dict[str, Any]], temp_job_dir: Path, wo
                 r = subprocess.run(
                     [
                         str(FFMPEG_EXE), "-y", "-ss", str(w["source_start_sec"]), "-i", stream, "-t", str(dur),
-                        "-vf", "scale=1080:1080:force_original_aspect_ratio=increase,crop=1080:1080",
+                        "-vf", "scale=-2:1080",  # DEC-051: keep the source aspect; the renderer crops to the slot
                         "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "23", "-pix_fmt", "yuv420p",
                         str(out),
                     ],
@@ -790,6 +790,48 @@ def _promote(slot: Dict[str, Any], cand: Dict[str, Any], note: str) -> None:
         slot[k] = cand.get(k)
     slot["selected_rank"] = cand.get("rank")
     slot["selection_note"] = note
+
+
+def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]:
+    """DEC-051 (T-071): re-cut every selected scene of an existing video at the source aspect (height 1080, no square
+    crop, no shrink+blur 'fit'), from the same source_url and the same start/end recorded in 03_timeline.json, then
+    point selected_clip_path at the new files. Comment captures and other non-URL scenes are left as they are.
+    Idempotent: existing files are reused; 03_timeline.json is written atomically. Returns {"ok": n, "failed": [...]}."""
+    tl_path = output_dir / "03_timeline.json"
+    tl = json.loads(tl_path.read_text(encoding="utf-8"))
+    clips_dir = temp_job_dir / "clips_src"
+    clips_dir.mkdir(parents=True, exist_ok=True)
+    streams: Dict[str, Optional[str]] = {}
+    ok, failed = 0, []
+    for sc in tl.get("timeline_scenes", []):
+        url = sc.get("source_url") or ""
+        if sc.get("source_type") == "comment_capture" or "youtube.com" not in url and "youtu.be" not in url:
+            continue
+        s, e = float(sc["source_start_sec"]), float(sc["source_end_sec"])
+        vid = re.sub(r"[^\w-]", "", url.split("v=")[-1].split("/")[-1])[:20]
+        out = clips_dir / f"{vid}_{s:.2f}-{e:.2f}_src.mp4"
+        if not (out.exists() and out.stat().st_size > 5_000):
+            if url not in streams:
+                streams[url] = _get_stream_url(url)
+            if not streams[url]:
+                failed.append(sc.get("slot_index"))
+                continue
+            subprocess.run([str(FFMPEG_EXE), "-y", "-ss", str(s), "-i", streams[url], "-t", str(round(e - s, 2)),
+                            "-vf", "scale=-2:1080", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                            "-pix_fmt", "yuv420p", str(out)], capture_output=True, timeout=180)
+        if out.exists() and out.stat().st_size > 5_000:
+            sc["selected_clip_path"] = str(out)
+            sc["selected_scene_id"] = out.stem
+            if "[DEC-051" not in (sc.get("selection_note") or ""):
+                sc["selection_note"] = (sc.get("selection_note") or "") + " [DEC-051 원본 비율로 다시 자름]"
+            ok += 1
+        else:
+            failed.append(sc.get("slot_index"))
+    tmp = tl_path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(tl, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(tl_path)
+    _log("클립", f"{output_dir.name}: 원본 비율 재절단 {ok}개, 실패 {failed}")
+    return {"ok": ok, "failed": failed}
 
 
 def apply_review_override(timeline_path: Path, slot_index: int, scene_id: str, reason: str) -> None:
