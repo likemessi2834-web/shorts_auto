@@ -1,10 +1,10 @@
 {
   "prod_id": "20261113_006_GEN_커피_쏟고_세제부터_찾는_사람",
-  "account_code": "ch2_pro",
+  "account_code": "ch4_mix",
   "ref_video_id": "itYwQVyuCcc",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T08:31:32.894910",
+  "created_at": "2026-11-13T13:06:33.402541",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "커피 쏟고 세제부터 찾는 사람",
@@ -17,7 +17,7 @@
     "naver_clip": "러그에 커피 쏟고 세제부터 찾는 사람\n#러그얼룩 #카펫청소 #커피얼룩 #과산화수소 #한고은 #살림팁"
   },
   "applied_rules": [
-    "RULE-CH2_PRO-001",
+    "RULE-CH4_MIX-001",
     "DISC-01",
     "DISC-02",
     "DISC-03",
