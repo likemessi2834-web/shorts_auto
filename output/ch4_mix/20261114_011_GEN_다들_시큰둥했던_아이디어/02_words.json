@@ -1,6 +1,6 @@
 {
   "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 29.84,
+  "total_duration_sec": 29.42,
   "aligned_captions": [
     {
       "index": 0,
@@ -219,18 +219,18 @@
       "display_text": "사람들이 쓰는 법을",
       "highlight_word": "쓰는 법을",
       "start_sec": 21.4,
-      "end_sec": 22.58,
-      "duration_sec": 1.18
+      "end_sec": 22.59,
+      "duration_sec": 1.19
     },
     {
       "index": 22,
       "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
       "sentence_group_id": "3단계_2",
-      "display_text": "잘 몰랐기 때문임",
-      "highlight_word": "몰랐기",
-      "start_sec": 22.58,
-      "end_sec": 23.61,
-      "duration_sec": 1.03
+      "display_text": "잘 몰랐음",
+      "highlight_word": "몰랐음",
+      "start_sec": 22.59,
+      "end_sec": 23.19,
+      "duration_sec": 0.6
     },
     {
       "index": 23,
@@ -238,8 +238,8 @@
       "sentence_group_id": "3단계_3",
       "display_text": "결국 보이스카우트에",
       "highlight_word": "보이스카우트에",
-      "start_sec": 23.61,
-      "end_sec": 24.82,
+      "start_sec": 23.19,
+      "end_sec": 24.4,
       "duration_sec": 1.21
     },
     {
@@ -248,8 +248,8 @@
       "sentence_group_id": "3단계_3",
       "display_text": "공짜로 나눠 주고",
       "highlight_word": "공짜로",
-      "start_sec": 24.82,
-      "end_sec": 25.76,
+      "start_sec": 24.4,
+      "end_sec": 25.34,
       "duration_sec": 0.94
     },
     {
@@ -258,8 +258,8 @@
       "sentence_group_id": "3단계_3",
       "display_text": "1924년부턴",
       "highlight_word": "1924년부턴",
-      "start_sec": 25.76,
-      "end_sec": 26.97,
+      "start_sec": 25.34,
+      "end_sec": 26.55,
       "duration_sec": 1.21
     },
     {
@@ -268,8 +268,8 @@
       "sentence_group_id": "3단계_3",
       "display_text": "기계로 찍어 냄",
       "highlight_word": "기계로",
-      "start_sec": 26.97,
-      "end_sec": 27.77,
+      "start_sec": 26.55,
+      "end_sec": 27.35,
       "duration_sec": 0.8
     },
     {
@@ -278,8 +278,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "딕슨은 나중에",
       "highlight_word": "딕슨은",
-      "start_sec": 27.77,
-      "end_sec": 28.55,
+      "start_sec": 27.35,
+      "end_sec": 28.13,
       "duration_sec": 0.78
     },
     {
@@ -288,8 +288,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "부사장까지 올랐다고 함",
       "highlight_word": "부사장까지",
-      "start_sec": 28.55,
-      "end_sec": 29.84,
+      "start_sec": 28.13,
+      "end_sec": 29.42,
       "duration_sec": 1.29
     }
   ],
@@ -410,37 +410,37 @@
       "context_reason": "자막/컷 전환 틱 ('사람들이 쓰는 법을')"
     },
     {
-      "time_sec": 22.58,
+      "time_sec": 22.59,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('잘 몰랐기 때문임')"
+      "context_reason": "자막/컷 전환 틱 ('잘 몰랐음')"
     },
     {
-      "time_sec": 23.61,
+      "time_sec": 23.19,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('결국 보이스카우트에')"
     },
     {
-      "time_sec": 24.82,
+      "time_sec": 24.4,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('공짜로 나눠 주고')"
     },
     {
-      "time_sec": 25.76,
+      "time_sec": 25.34,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('1924년부턴')"
     },
     {
-      "time_sec": 26.97,
+      "time_sec": 26.55,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('기계로 찍어 냄')"
     },
     {
-      "time_sec": 27.77,
+      "time_sec": 27.35,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('딕슨은 나중에')"
     },
     {
-      "time_sec": 28.55,
+      "time_sec": 28.13,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('부사장까지 올랐다고')"
     }
