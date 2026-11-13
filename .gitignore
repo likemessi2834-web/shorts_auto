@@ -20,3 +20,6 @@ output/**/*.mp4
 output/**/*.wav
 output/**/*.jpg
 output/**/*.png
+# 예외: ch4_mix는 다른 PC에서 업로드하므로 완성본 영상·썸네일만 추적(T-068)
+!output/ch4_mix/**/final.mp4
+!output/ch4_mix/**/thumbnail.jpg

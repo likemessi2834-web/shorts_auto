@@ -11,7 +11,7 @@
     "ch2_pro": {"layout_id": "LayoutC_CelebrityRecipe", "channel_badge": "프로의비밀템"},
     "ch3_fomo": {"layout_id": "LayoutD_DarkNewsFomo", "channel_badge": "품절대란템"},
     "ch4_mix": {"layout_id": "LayoutA_GiftShopWhite_ch4", "channel_badge": "속사정상점",
-                "_doc": "T-067 종합 채널. 영상마다 소재의 원래 계정 레이아웃을 03_timeline.json layout_id로 지정한다(ch1형 → LayoutA_GiftShopWhite_ch4, ch2형 → LayoutC_CelebrityRecipe, ch3형 → LayoutD_DarkNewsFomo). 여기 layout_id는 지정이 없을 때의 기본값."}
+                "_doc": "T-067 종합 채널. 영상마다 소재의 원래 계정 레이아웃을 03_timeline.json layout_id로 지정한다(ch1형 → LayoutA_GiftShopWhite_ch4, ch2형 → LayoutC_CelebrityRecipe_ch4, ch3형 → LayoutD_DarkNewsFomo_ch4; _ch4 키는 원본과 같고 ① 배지 옆 ch4 프로필만 추가, T-068). 여기 layout_id는 지정이 없을 때의 기본값."}
   },
   "layouts": {
     "LayoutA_GiftShopWhite": {
@@ -32,10 +32,11 @@
                             "banner_colors": [[255, 255, 255], [118, 250, 55]], "stroke": 7, "shadow": null}
     },
     "LayoutA_GiftShopWhite_ch4": {
-      "label": "화이트 카드형 ch4용 (LayoutA_GiftShopWhite에서 ① 원형 프로필(avatar)만 뺌, T-067)",
-      "_doc": "LayoutA_GiftShopWhite 복사본. 차이는 badge.avatar 없음(ch1 발견상점 프로필을 ch4에 쓰지 않음, 레퍼런스 badge_profile 20개 모두 none). LayoutA를 고치면 이 키도 같이 고친다.",
+      "label": "화이트 카드형 ch4용 (LayoutA_GiftShopWhite에서 ① 원형 프로필(avatar)만 ch4 속사정상점 것으로 바꿈, T-067·T-068)",
+      "_doc": "LayoutA_GiftShopWhite 복사본. 차이는 badge.avatar 경로뿐(T-067에는 ch1 발견상점 프로필을 빼고 아바타 없음, T-068 사용자 지시 '아이콘 만들어줘'로 ch4 전용 프로필 assets/channels/ch4_mix/profile.png를 같은 자리·크기로 넣음). LayoutA를 고치면 이 키도 같이 고친다.",
       "bg": [255, 255, 255],
-      "badge": {"mode": "band", "band_h": 270, "fill": [166, 215, 121], "text_color": [15, 15, 15], "font": 80, "text_y": 170},
+      "badge": {"mode": "band", "band_h": 270, "fill": [166, 215, 121], "text_color": [15, 15, 15], "font": 80, "text_y": 170,
+                "avatar": {"path": "assets/channels/ch4_mix/profile.png", "size": 80, "cy": 200, "gap": 18, "ring": [255, 255, 255], "ring_w": 4}},
       "banner": {"zone": [300, 400], "max_width": 920, "font": 64, "colors": [[17, 17, 17], [17, 17, 17]], "highlight_color": null, "stroke": 0, "shadow": null, "max_single_line_chars": 22},
       "divider": {"y": 470, "x": [66, 1014], "color": [40, 40, 40], "width": 3},
       "caption": {"mode": "stack2", "y_single": 666, "y_stack": [666, 744], "single_font_bonus": 0, "font": 50, "center_x": 540, "max_width": 680, "color": [17, 17, 17], "highlight_color": [17, 17, 17], "highlight_bg": [255, 212, 0], "stroke": 0, "shadow": null,
@@ -87,6 +88,37 @@
       "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
       "video_frame": null,
       "opening_spotlight": null
+    },
+    "LayoutC_CelebrityRecipe_ch4": {
+      "label": "LayoutC_CelebrityRecipe ch4용 (① 배지 옆에 ch4 속사정상점 원형 프로필만 추가, T-068)",
+      "_doc": "LayoutC_CelebrityRecipe 복사본. 차이는 badge.avatar 하나(배지 글자 32px에 맞춘 48px 아바타, 잉크 가운데 Y310 ≈ 원래 배지 잉크 300~322의 가운데, 아바타+링 Y284~336으로 배너 잉크 위끝 약 350 위, ⑨ 위 데드존 Y150 아래). ch4_mix의 ch2형 영상이 03_timeline.json layout_id로 쓴다. LayoutC를 고치면 이 키도 같이 고친다.",
+      "bg": [0, 0, 0],
+      "badge": {"mode": "text", "text_color": [205, 185, 255], "font": 32, "text_y": 300,
+                "avatar": {"path": "assets/channels/ch4_mix/profile.png", "size": 48, "cy": 310, "gap": 12, "ring": [255, 255, 255], "ring_w": 2}},
+      "banner": {"zone": [346, 547], "max_width": 940, "font": 92, "colors": [[255, 255, 255], [205, 185, 255]], "highlight_color": [100, 220, 255], "stroke": 3, "shadow": [3, 3], "max_single_line_chars": 15},
+      "divider": null,
+      "caption": {"mode": "single", "y": 770, "font": 72, "center_x": 540, "max_width": 672, "color": [255, 255, 255], "highlight_color": [255, 230, 0], "stroke": 5, "shadow": [3, 3], "stroke_fill": [45, 15, 70], "shadow_color": [150, 80, 255, 170],
+                  "anim": "pop", "pop_scale": 1.15, "pop_sec": 0.1, "tick_sfx": true},
+      "video": [0, 882, 1080, 608],
+      "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
+      "video_frame": null,
+      "opening_spotlight": null
+    },
+    "LayoutD_DarkNewsFomo_ch4": {
+      "label": "LayoutD_DarkNewsFomo ch4용 (① 배지 옆에 ch4 속사정상점 원형 프로필만 추가, T-068)",
+      "_doc": "LayoutD_DarkNewsFomo 복사본. 차이는 badge.avatar 하나(배지 글자 34px에 맞춘 48px 아바타, 잉크 가운데 Y310, 아바타+링 Y284~336으로 배너 잉크 위끝 약 350 위, ⑨ 위 데드존 Y150 아래). ch4_mix의 ch3형 영상이 03_timeline.json layout_id로 쓴다. LayoutD를 고치면 이 키도 같이 고친다.",
+      "bg": [0, 0, 0],
+      "badge": {"mode": "text", "text_color": [190, 190, 190], "font": 34, "text_y": 300,
+                "avatar": {"path": "assets/channels/ch4_mix/profile.png", "size": 48, "cy": 310, "gap": 12, "ring": [255, 255, 255], "ring_w": 2}},
+      "banner": {"zone": [346, 556], "max_width": 940, "font": 96, "colors": [[255, 255, 255], [255, 230, 0]], "highlight_color": null, "stroke": 7, "shadow": null, "max_single_line_chars": 11},
+      "divider": null,
+      "caption": {"mode": "single", "y": 784, "font": 60, "center_x": 540, "max_width": 676, "color": [255, 255, 255], "highlight_color": [255, 230, 0], "stroke": 6, "shadow": null,
+                  "anim": "pop", "pop_scale": 1.15, "pop_sec": 0.1, "tick_sfx": true},
+      "video": [0, 882, 1080, 608],
+      "video_motion": {"push_in_per_sec": 0.05, "continuous_push_in_per_sec": 0.015},
+      "video_frame": null,
+      "opening_spotlight": {"mode": "strip", "sec": 1.55, "end_at": "first_sentence_end", "min_sec": 1.2, "max_sec": 3.0,
+                            "dim_alpha": 150, "video_saturation": 0.5, "strip": null, "window": [772, 852]}
     }
   }
 }
