@@ -1,0 +1,267 @@
+{
+ "prod_id": "20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션",
+ "account_code": "ch4_mix",
+ "ref_video_id": null,
+ "category_type": "GENERAL",
+ "status": "rendered",
+ "created_at": "2026-11-14T16:47:09",
+ "ab_variant": "A",
+ "ab_condition": "말투 A/B(R-30b, DEC-054): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B",
+ "osmu_captions": {
+  "youtube_shorts": {
+   "title": "톱스타 메이크업 원장의 광 쿠션",
+   "description": "다이소 정샘물 글로시업 쿠션 쓰는 법\n#다이소 #정샘물 #줌바이정샘물 #글로시업쿠션 #다이소화장품 #메이크업팁 #쇼츠",
+   "pinned_comment": "📌 영상 속 쿠션: 줌 바이 정샘물 글로시업 쿠션 (다이소 전용 브랜드, 2026년 1월 5일 출시)\n· 다이소가 메이크업 아티스트 정샘물과 협업한 브랜드로, 라인업은 13종 (SBS Biz·시대, 2026.1)\n· 1월 10일 오전 기준 글로시업쿠션·광프렙부스터·메이크업픽서·스킨패드 등 8개 제품 판매 수량 소진 (SBS Biz)\n· 출시 11일 뒤 다이소몰 13개 품목 중 11개가 일시 품절 (디지털데일리, 2026.1.16)\n\n🎬 영상에 못 담은 비하인드\n· 정샘물 브랜드가 기획에 직접 참여해 고가 라인 노하우로 성분·발색을 조율했고, 용량·패키지는 줄였지만 내용물 핵심 기술은 유지한 게 흥행 이유로 꼽힘 (뉴스와, 2026.9.6)\n· 업계에선 '제2의 리들샷'이 될 수 있다는 반응도 나왔음 (시대)\n· 다이소 화장품 매출은 2023년 약 85%, 2024년 약 144% 늘었음 (SBS Biz)\n· 영상 속 쓰는 법(베이스 뒤 광대·콧대에 소량)은 뉴스와 기사 내용이에요. 브랜드 공식 사용법은 제품 안내를 확인하세요.\n\n📹 클립 출처: JUNGSAEMMOOL 공식 채널 · 채널A 뉴스 「‘5천 원’ 짜리 초저가 화장품 전쟁」 (2025.4, 대형마트 매장 화면) · MBC 「전지적 참견 시점」 (엠뚜루마뚜루) · 다이소몰 상품 사진 (줌 바이 정샘물 글로시업 쿠션)"
+  },
+  "instagram_reels": "톱스타 화장 맡던 사람의 광 내는 쿠션\n#다이소 #정샘물 #줌바이정샘물 #글로시업쿠션 #다이소화장품 #메이크업팁 #릴스",
+  "tiktok": "톱스타 화장 맡던 사람의 광 내는 쿠션\n#다이소 #정샘물 #줌바이정샘물 #글로시업쿠션 #다이소화장품 #메이크업팁",
+  "threads": "톱스타 화장 맡던 사람의 광 내는 쿠션",
+  "naver_clip": "톱스타 화장 맡던 사람의 광 내는 쿠션\n#다이소 #정샘물 #줌바이정샘물 #글로시업쿠션 #다이소화장품 #메이크업팁"
+ },
+ "applied_rules": [
+  "RULE-CH4_MIX-001",
+  "DEC-051",
+  "DEC-054",
+  "FB-010",
+  "L-SCR-004",
+  "L-SCR-007"
+ ],
+ "scene_lineage": [
+  {
+   "slot": 0,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 52.15,
+   "end_sec": 53.2
+  },
+  {
+   "slot": 1,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=jXMMSGy8zUM",
+   "source_channel": "채널A 뉴스",
+   "start_sec": 15.3,
+   "end_sec": 16.5
+  },
+  {
+   "slot": 2,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 464.0,
+   "end_sec": 465.45
+  },
+  {
+   "slot": 3,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=7b4RAqkC7UI",
+   "source_channel": "엠뚜루마뚜루 (MBC)",
+   "start_sec": 10.1,
+   "end_sec": 11.05
+  },
+  {
+   "slot": 4,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=IvieA0ou5Dw",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 21.0,
+   "end_sec": 22.1
+  },
+  {
+   "slot": 5,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=7b4RAqkC7UI",
+   "source_channel": "엠뚜루마뚜루 (MBC)",
+   "start_sec": 70.5,
+   "end_sec": 72.1
+  },
+  {
+   "slot": 6,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=jXMMSGy8zUM",
+   "source_channel": "채널A 뉴스",
+   "start_sec": 12.5,
+   "end_sec": 13.7
+  },
+  {
+   "slot": 7,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=jXMMSGy8zUM",
+   "source_channel": "채널A 뉴스",
+   "start_sec": 26.25,
+   "end_sec": 26.8
+  },
+  {
+   "slot": 8,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=jXMMSGy8zUM",
+   "source_channel": "채널A 뉴스",
+   "start_sec": 36.8,
+   "end_sec": 37.6
+  },
+  {
+   "slot": 9,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=jXMMSGy8zUM",
+   "source_channel": "채널A 뉴스",
+   "start_sec": 92.75,
+   "end_sec": 93.95
+  },
+  {
+   "slot": 10,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 455.55,
+   "end_sec": 456.2
+  },
+  {
+   "slot": 11,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 562.95,
+   "end_sec": 564.2
+  },
+  {
+   "slot": 12,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 581.4,
+   "end_sec": 582.4
+  },
+  {
+   "slot": 13,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 90.86,
+   "end_sec": 92.06
+  },
+  {
+   "slot": 14,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 83.0,
+   "end_sec": 84.4
+  },
+  {
+   "slot": 15,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=IvieA0ou5Dw",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 40.0,
+   "end_sec": 40.97
+  },
+  {
+   "slot": 16,
+   "source_badge": "🖼 공식 상품 사진",
+   "source_url": "https://www.daisomall.co.kr",
+   "source_channel": "다이소몰",
+   "start_sec": null,
+   "end_sec": null,
+   "product_no": "1072799",
+   "image_file": "temp/T-072/daiso/3YvHZ8nywzzpPubkGFCe1072799_00_023YvHZ8nywzzpPubkGFCe.jpg"
+  },
+  {
+   "slot": 17,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 210.7,
+   "end_sec": 211.3
+  },
+  {
+   "slot": 18,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 404.75,
+   "end_sec": 405.85
+  },
+  {
+   "slot": 19,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 408.95,
+   "end_sec": 409.65
+  },
+  {
+   "slot": 20,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 228.25,
+   "end_sec": 229.2
+  },
+  {
+   "slot": 21,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=IvieA0ou5Dw",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 95.95,
+   "end_sec": 96.65
+  },
+  {
+   "slot": 22,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 195.1,
+   "end_sec": 196.05
+  },
+  {
+   "slot": 23,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 317.6,
+   "end_sec": 318.75
+  },
+  {
+   "slot": 24,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=whaF7eHcAS0",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 85.2,
+   "end_sec": 85.95
+  },
+  {
+   "slot": 25,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 348.6,
+   "end_sec": 350.1
+  },
+  {
+   "slot": 26,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=BIl5VXZpsMc",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 169.0,
+   "end_sec": 170.4
+  },
+  {
+   "slot": 27,
+   "source_badge": "🎥 신규클립",
+   "source_url": "https://www.youtube.com/watch?v=IvieA0ou5Dw",
+   "source_channel": "JUNGSAEMMOOL",
+   "start_sec": 183.05,
+   "end_sec": 184.3
+  },
+  {
+   "slot": 28,
+   "source_badge": "🖼 공식 상품 사진",
+   "source_url": "https://www.daisomall.co.kr",
+   "source_channel": "다이소몰",
+   "start_sec": null,
+   "end_sec": null,
+   "product_no": "1072799",
+   "image_file": "temp/T-072/daiso/XKtPIn2jT4fxiXhQ1efJ1072799_00_00XKtPIn2jT4fxiXhQ1efJ.jpg"
+  }
+ ]
+}
