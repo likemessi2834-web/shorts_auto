@@ -1,0 +1,558 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "product_name": "라네즈 워터 슬리핑 마스크 — 아모레퍼시픽 라네즈, 2002년 출시(2021 뉴스룸 기준), 2025년 8월 리뉴얼. 바르고 자는 '슬리핑 뷰티' 카테고리",
+  "upload_short_title": "바르고 그냥 자는 팩이 생긴 이유",
+  "selected_banner_title": "바르고 그냥 자는 팩이 생긴 이유",
+  "banner_highlight_word": "그냥 자는",
+  "selected_formula": "④ 이유형 공식",
+  "selection_reason": "사용자 선택(2026-11-14): set2_laneige.md 제목 #1 + 시안 1, 마무리만 다듬음. 원래 마지막 문장 '이름은 슬리핑인데 그 실험이 숙면 효과를 뜻하는 건 아니라고 각주에 못 박아 둔 팩'이 어렵고 반응이 약하다는 지적 → ① 한 줄 평 '이름은 슬리핑인데 잠 못 잔 피부로 실험한 팩'(L4·L5)으로 바꾸고, 3번 문장의 '오히려'를 빼 311자 → 286자(R-22). ③ 정보형은 ch4 바로 앞 3편(009·010·011)이 모두 ③이라 피함. 효과·숙면을 주장하지 않고 실험 설계만 말함(각주 원문은 ⑧). 맥락 A1(탄생 썰) → 반말 고정(R-30b). 레이아웃: LayoutA_GiftShopWhite_ch4(ch1형 탄생 썰, config/rules_ch4_mix.md; ② 1줄 22자 이내 — 18자, 오프닝 대형 2줄 자동 분할 9/8자).",
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "공식·방송 영상만(LANEIGE Korea·adAmorepacific·AMOREPACIFIC 공식, 아모레퍼시픽 뉴스룸 캡처). 리뷰 유튜버 영상 금지(사용자 2026-11-14)",
+  "title_candidates": [
+    {
+      "title": "바르고 그냥 자는 팩이 생긴 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "(추천·선택) 시안 1 첫 문장과 같음(H-2). ch1형 탄생 썰, R-13 ch1 → ④"
+    },
+    {
+      "title": "잠 못 잔 피부로 실험한 수면팩",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "수면팩인데 실험은 잠 못 잔 피부(L4·L5). 시안 2용 → 버림"
+    },
+    {
+      "title": "수면팩 각주에 적힌 한 줄",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "공식 자료 각주(L5)가 숨은 정보. 버림"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "text": "바르고 그냥 자는 / 팩이 생긴 이유 / 2002년에 나온 / 라네즈 워터 / 슬리핑 마스크인데 / 회사는 이걸로 / '슬리핑 뷰티'라는 / 새 카테고리를 내세웠다고 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "text": "자는 동안 피부는 / 쉬는 줄 알지만 / 회사 설명으로는 / 피지는 제일 적게 나오고 / 수분은 많이 잃는 / 시간이라는 거 / 그래서 '간편하게 바르고 / 자는 마스크'를 만들어서 / 보습이랑 진정까지 / 챙기게 하려 했다고 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "text": "재밌는 건 / 회사 실험 방식 / 2015년 출시 땐 / 잠을 안 잔 피부, / 작년 리뉴얼 땐 / 잠이 4시간 모자란 피부에 / 이걸 바르고 / 8시간 푹 잔 피부랑 / 비교함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름은 슬리핑인데 잠 못 잔 피부로 실험)",
+      "text": "이름은 슬리핑인데 / 잠 못 잔 피부로 / 실험한 팩 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "바르고 그냥 자는 팩이 생긴 이유",
+      "display_text": "바르고 그냥 자는",
+      "tts_text": "바르고 그냥 자는",
+      "highlight_word": "그냥",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "applying gel sleeping mask at night then lying down on pillow, dark bedroom, LANEIGE official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "바르고 그냥 자는 팩이 생긴 이유",
+      "display_text": "팩이 생긴 이유",
+      "tts_text": "팩이 생긴 이유",
+      "highlight_word": "이유",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "LANEIGE water sleeping mask jar on nightstand in dim light, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "2002년에 나온",
+      "tts_text": "이천이 년에 나온",
+      "highlight_word": "2002년에",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "early 2000s LANEIGE water sleeping pack TV commercial, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "라네즈 워터",
+      "tts_text": "라네즈 워터",
+      "highlight_word": "라네즈",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "LANEIGE water sleeping mask product close-up, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "슬리핑 마스크인데",
+      "tts_text": "슬리핑 마스크인데",
+      "highlight_word": "슬리핑",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "blue LANEIGE sleeping mask jar opened, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "회사는 이걸로",
+      "tts_text": "회사는 이걸로",
+      "highlight_word": "이걸로",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "AMOREPACIFIC LANEIGE brand film, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "'슬리핑 뷰티'라는",
+      "tts_text": "슬리핑 뷰티라는",
+      "highlight_word": "뷰티",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "LANEIGE sleeping beauty night skincare campaign, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유형(바르고 그냥 자는 팩)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고",
+      "display_text": "새 카테고리를 내세웠다고",
+      "tts_text": "새 카테고리를 내세웠다고",
+      "highlight_word": "카테고리를",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "LANEIGE sleeping mask product lineup, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "자는 동안 피부는",
+      "tts_text": "자는 동안 피부는",
+      "highlight_word": "자는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "person sleeping peacefully in bed at night, LANEIGE official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "쉬는 줄 알지만",
+      "tts_text": "쉬는 줄 알지만",
+      "highlight_word": "쉬는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "sleeping face close-up, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "회사 설명으로는",
+      "tts_text": "회사 설명으로는",
+      "highlight_word": "회사",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "AMOREPACIFIC research lab scientists, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "피지는 제일 적게 나오고",
+      "tts_text": "피지는 제일 적게 나오고",
+      "highlight_word": "피지는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "skin surface close-up, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "수분은 많이 잃는",
+      "tts_text": "수분은 많이 잃는",
+      "highlight_word": "수분은",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "dry skin close-up, moisture loss, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거",
+      "display_text": "시간이라는 거",
+      "tts_text": "시간이라는 거",
+      "highlight_word": "시간이라는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "clock at night in bedroom, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 간편하게 바르고 자는 마스크를 만들어서 보습이랑 진정까지 챙기게 하려 했다고",
+      "display_text": "그래서 '간편하게 바르고",
+      "tts_text": "그래서 간편하게 바르고",
+      "highlight_word": "간편하게",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "hand scooping gel mask from jar, LANEIGE official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 간편하게 바르고 자는 마스크를 만들어서 보습이랑 진정까지 챙기게 하려 했다고",
+      "display_text": "자는 마스크'를 만들어서",
+      "tts_text": "자는 마스크를 만들어서",
+      "highlight_word": "만들어서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "applying sleeping mask on face before bed, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 간편하게 바르고 자는 마스크를 만들어서 보습이랑 진정까지 챙기게 하려 했다고",
+      "display_text": "보습이랑 진정까지",
+      "tts_text": "보습이랑 진정까지",
+      "highlight_word": "보습이랑",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "jelly texture close-up, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 자는 동안 피부는 쉬지 않는다(예상 반론 먼저)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 간편하게 바르고 자는 마스크를 만들어서 보습이랑 진정까지 챙기게 하려 했다고",
+      "display_text": "챙기게 하려 했다고",
+      "tts_text": "챙기게 하려 했다고",
+      "highlight_word": "챙기게",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "spreading mask with fingertips, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재밌는 건 회사 실험 방식",
+      "display_text": "재밌는 건",
+      "tts_text": "재밌는 건",
+      "highlight_word": "재밌는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "AMOREPACIFIC laboratory skin test researcher, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재밌는 건 회사 실험 방식",
+      "display_text": "회사 실험 방식",
+      "tts_text": "회사 실험 방식",
+      "highlight_word": "실험",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "skin measurement device on face in lab, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "2015년 출시 땐",
+      "tts_text": "이천십오 년 출시 땐",
+      "highlight_word": "2015년",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 근거·수치 (모션 스틸컷/클로즈업)",
+      "visual_query": "AMOREPACIFIC newsroom 2015 water sleeping mask article page"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "잠을 안 잔 피부,",
+      "tts_text": "잠을 안 잔 피부,",
+      "highlight_word": "안 잔",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "person awake late at night, sleepless, LANEIGE official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "작년 리뉴얼 땐",
+      "tts_text": "작년 리뉴얼 땐",
+      "highlight_word": "리뉴얼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "2025 renewed LANEIGE water sleeping mask new package, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "잠이 4시간 모자란 피부에",
+      "tts_text": "잠이 네 시간 모자란 피부에",
+      "highlight_word": "4시간",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 근거·수치 (모션 스틸컷/클로즈업)",
+      "visual_query": "newsroom footnote 8 hours sleep vs 4 hours sleep deprivation text"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "이걸 바르고",
+      "tts_text": "이걸 바르고",
+      "highlight_word": "바르고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "applying sleeping mask on face, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "8시간 푹 잔 피부랑",
+      "tts_text": "여덟 시간 푹 잔 피부랑",
+      "highlight_word": "8시간",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 근거·수치 (모션 스틸컷/클로즈업)",
+      "visual_query": "newsroom footnote 8 hours sleep text zoom"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 재꺾기: 회사 실험 방식(잠 안 잔 피부·4시간 모자란 피부)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함",
+      "display_text": "비교함",
+      "tts_text": "비교함",
+      "highlight_word": "비교함",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "fresh skin in the morning after waking up, LANEIGE official"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름은 슬리핑인데 잠 못 잔 피부로 실험)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이름은 슬리핑인데 잠 못 잔 피부로 실험한 팩",
+      "display_text": "이름은 슬리핑인데",
+      "tts_text": "이름은 슬리핑인데",
+      "highlight_word": "슬리핑인데",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "LANEIGE water sleeping mask label close-up, official"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름은 슬리핑인데 잠 못 잔 피부로 실험)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이름은 슬리핑인데 잠 못 잔 피부로 실험한 팩",
+      "display_text": "잠 못 잔 피부로",
+      "tts_text": "잠 못 잔 피부로",
+      "highlight_word": "못 잔",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "tired face late at night, official"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름은 슬리핑인데 잠 못 잔 피부로 실험)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이름은 슬리핑인데 잠 못 잔 피부로 실험한 팩",
+      "display_text": "실험한 팩",
+      "tts_text": "실험한 팩",
+      "highlight_word": "팩",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "LANEIGE water sleeping mask product final shot, official"
+    }
+  ],
+  "clean_tts_text": "바르고 그냥 자는 팩이 생긴 이유. 이천이 년에 나온 라네즈 워터 슬리핑 마스크인데 회사는 이걸로 슬리핑 뷰티라는 새 카테고리를 내세웠다고. 자는 동안 피부는 쉬는 줄 알지만 회사 설명으로는 피지는 제일 적게 나오고 수분은 많이 잃는 시간이라는 거. 그래서 간편하게 바르고 자는 마스크를 만들어서 보습이랑 진정까지 챙기게 하려 했다고. 재밌는 건 회사 실험 방식. 이천십오 년 출시 땐 잠을 안 잔 피부, 작년 리뉴얼 땐 잠이 네 시간 모자란 피부에 이걸 바르고 여덟 시간 푹 잔 피부랑 비교함. 이름은 슬리핑인데 잠 못 잔 피부로 실험한 팩",
+  "pinned_comment_tmi": "📌 영상 속 제품: 라네즈 워터 슬리핑 마스크 (2002년 첫 출시, 2025년 8월 리뉴얼)\n· 라네즈는 2002년 이 제품으로 '슬리핑 뷰티'라는 새 카테고리를 내세웠어요 (아모레퍼시픽 뉴스룸, 2021.7.6)\n· 2015년에 나온 '워터 슬리핑 마스크'는 기존 '워터 슬리핑 팩_EX'를 5년간 연구해 업그레이드한 제품이라고 소개됐어요 (뉴스룸, 2015.3.23)\n· 누적 5,830만 개는 2007년 7월~2024년 11월 국내·해외 라네즈 슬리핑 마스크 누계 판매 수량(회사 집계)이에요 (뉴스룸, 2025.8.4)\n\n🎬 영상에 못 담은 비하인드\n· 2015년 자료의 실험: 25~35세 여성 24명, 2014년 10월 7~14일. 잠을 자지 않은 채 제품을 바른 피부와, 바르지 않고 8시간 잔 피부를 비교 (뉴스룸, 2015)\n· 2025년 자료의 각주: \"8시간 숙면 피부 대비 4시간 수면 부족 상태에서 … 비교한 인체적용시험 결과이며, 숙면 유도효과를 의미하는 것이 아님\" (뉴스룸, 2025.8.4)\n· 2021년 라네즈 연구소 심포지엄에선 \"부족한 수면 시간은 모공, 안색 등 피부에 다양한 문제가 된다\"는 발표가 나왔어요 (아모레퍼시픽 상해 연구원)\n· 아모레퍼시픽은 2000년대 초반부터 밤사이 피부 케어 연구를 바탕으로 슬리핑 마스크를 내 왔다고 밝혔어요 (파이낸셜뉴스, 2022.11.6)\n· 이름이 비슷한 '립 슬리핑 마스크'는 다른 제품이에요. 2022년 7월 아마존 프라임데이 때 뷰티·퍼스널 케어 부문 최다 판매(당시)로 집계됐어요 (파이낸셜뉴스)\n\n📹 클립 출처: [렌더 뒤 03_timeline.json source_url과 대조해 채움 — 업로드 전 확정, L-SCR-004]",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "자는 동안 피부는 / 쉬는 줄 알지만 / 회사 설명으로는 / 피지는 제일 적게 나오고 / 수분은 많이 잃는 / 시간이라는 거",
+      "matched_trigger_words": [
+        "알지만",
+        "재밌는 건"
+      ],
+      "explanation": "쉬는 시간이라는 통념을 회사 설명(L2)으로 뒤집고, 3단계에서 실험 방식(L4·L5)으로 한 번 더 꺾음"
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "2015년 출시 땐 / 잠을 안 잔 피부, / 작년 리뉴얼 땐 / 잠이 4시간 모자란 피부에 / 이걸 바르고 / 8시간 푹 잔 피부랑 / 비교함",
+      "matched_trigger_words": [
+        "2015년",
+        "4시간",
+        "8시간"
+      ],
+      "explanation": "원리(L2) + 공식 자료의 실험 설계(L4·L5). 효능 결과는 쓰지 않음"
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "그래서 '간편하게 바르고 / 자는 마스크'를 만들어서",
+      "matched_trigger_words": [
+        "간편하게"
+      ],
+      "explanation": "바르고 자기만 하면 된다는 간편함. 사용을 직접 권하지는 않음"
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "바르고 그냥 자는 / 팩이 생긴 이유",
+      "matched_trigger_words": [
+        "그냥 자는"
+      ],
+      "explanation": "누구나 아는 밤 루틴. 불편을 짚지는 않음"
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "이름은 슬리핑인데 / 잠 못 잔 피부로 / 실험한 팩",
+      "matched_trigger_words": [
+        "슬리핑인데",
+        "못 잔"
+      ],
+      "explanation": "① 한 줄 평: 이름(슬리핑)과 실험(잠 못 잔 피부)의 엇갈림에 반응하며 닫고, ⑧(실험 조건·각주 원문·이름 변천)로 더 알고 싶게 함"
+    }
+  },
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "라네즈 워터 슬리핑 마스크",
+      "라네즈 슬리핑 마스크 광고",
+      "수면팩",
+      "라네즈 슬리핑 뷰티"
+    ],
+    "en": [
+      "LANEIGE water sleeping mask",
+      "LANEIGE sleeping mask commercial",
+      "Amorepacific skincare research lab"
+    ],
+    "zh": [
+      "兰芝 睡眠面膜",
+      "睡眠面膜 广告",
+      "免洗 睡眠面膜 涂抹 演示"
+    ]
+  },
+  "hashtags": [
+    "라네즈",
+    "워터슬리핑마스크",
+    "슬리핑마스크",
+    "수면팩",
+    "겨울보습",
+    "탄생비화"
+  ],
+  "upload_description": "바르고 그냥 자는 수면팩이 생긴 이유\n#라네즈 #워터슬리핑마스크 #슬리핑마스크 #수면팩 #겨울보습 #탄생비화 #쇼츠",
+  "bgm_mood": "curious",
+  "angle_diff_note": "이 소재 쇼츠 레퍼런스 카드는 없음. LANEIGE Korea 공식 vNcQFlENRmg는 해외 인플루언서 '굿모닝 피부' 인터뷰(제품 칭찬 각도). 우리는 칭찬 대신 '만든 이유(자는 동안 피부) + 회사 실험 설계의 반전'으로 감. 효능 결과·숙면 효과는 말하지 않음. 마무리 ① 한 줄 평은 ch4 바로 앞 011·010·009(모두 ③, '~다고 함')와 다르고, 같은 날 세트 1(④ CTA)과도 다름.",
+  "fact_sources": [
+    {
+      "claim": "#L1 2002년 '워터 슬리핑 마스크' 출시, '슬리핑 뷰티' 새 카테고리 제시",
+      "source": "https://www.apgroup.com/int/ko/news/2021-07-06.html",
+      "quote": "라네즈는 2002년 ‘워터 슬리핑 마스크’를 출시하며 ‘슬리핑 뷰티’라는 새로운 카테고리를 제시한 바 있다.",
+      "source_file": "temp/T-072/articles/a04.txt",
+      "used_in": "s02 / ⑧"
+    },
+    {
+      "claim": "#L2 수면 중 피부는 피지 분비가 가장 적고 수분 손실량은 높음(아모레퍼시픽 관계자)",
+      "source": "https://www.fnnews.com/news/202211061831179280",
+      "quote": "아모레퍼시픽 관계자는 \"수면 중의 피부는 피지 분비가 가장 적은 반면, 수분 손실량은 높다\"며 \"복잡하고 귀찮은 과정 없이 '간편하게 바르고 자는 마스크'를 통해 잠자는 시간 동안 피부 컨디션을 회복시키고 보습, 정화, 진정 기능을 통해 재생의 시간을 갖도록 돕고자 했다\"고 설명했다.",
+      "source_file": "temp/T-072/articles/a10.txt",
+      "used_in": "s03"
+    },
+    {
+      "claim": "#L3 '간편하게 바르고 자는 마스크'로 보습·정화·진정을 돕고자 함(관계자 발언, s04 직접 인용 R-40)",
+      "source": "https://www.fnnews.com/news/202211061831179280",
+      "quote": "아모레퍼시픽 관계자는 \"수면 중의 피부는 피지 분비가 가장 적은 반면, 수분 손실량은 높다\"며 \"복잡하고 귀찮은 과정 없이 '간편하게 바르고 자는 마스크'를 통해 잠자는 시간 동안 피부 컨디션을 회복시키고 보습, 정화, 진정 기능을 통해 재생의 시간을 갖도록 돕고자 했다\"고 설명했다.",
+      "source_file": "temp/T-072/articles/a10.txt",
+      "used_in": "s01 바르고 그냥 자는 팩 / s04"
+    },
+    {
+      "claim": "#L4 2015년 자료: 잠을 자지 않고 제품을 쓴 임상, 바르지 않고 8시간 숙면한 피부와 비교",
+      "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
+      "quote": "이러한 효능은 수면을 하지 않고 워터 슬리핑 마스크를 사용한 임상 실험 결과로도 입증되었다. / 제품을 도포하지 않은 상태로 8시간 숙면한 피부보다 비수면 상태라도 제품을 도포한 피부는 수분, 각질량, 윤기, 칙칙함 등이 개선된다는 결과를 얻었다.",
+      "source_file": "temp/T-072/articles/a06.txt",
+      "used_in": "s06 2015년 출시 땐 잠을 안 잔 피부 … 8시간 푹 잔 피부랑 비교함 / s07"
+    },
+    {
+      "claim": "#L5 2025년 자료 각주: 8시간 숙면 피부 대비 4시간 수면 부족 상태 비교 시험, 숙면 유도효과를 의미하지 않음",
+      "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
+      "quote": "8시간 숙면 피부 대비 4시간 수면 부족 상태에서 제품 사용 후 피부 수분량, 탄력, 밝기, 윤기를 비교한 인체적용시험 결과이며, 숙면 유도효과를 의미하는 것이 아님.",
+      "source_file": "temp/T-072/articles/a05.txt",
+      "used_in": "s06 작년 리뉴얼 땐 잠이 4시간 모자란 피부 / s07 / ⑧"
+    },
+    {
+      "claim": "#L7 2025년 8월 '슬리핑 마스크' 2종 리뉴얼 출시(대본 '작년 리뉴얼' = 2025년, 오늘 2026-11-14 기준)",
+      "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
+      "quote": "글로벌 뷰티 브랜드 라네즈가 더욱 새로워진 '슬리핑 마스크' 2종을 리뉴얼 출시했다.",
+      "source_file": "temp/T-072/articles/a05.txt",
+      "used_in": "s06"
+    },
+    {
+      "claim": "#L6 라네즈 슬리핑 마스크 누적 판매 5,830만 개(2007.07~2024.11 국내·해외 누계)",
+      "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
+      "quote": "라네즈 슬리핑 마스크는 누적 판매 5,830만 개 / 2007.07~2024.11 국내 및 해외 누계 판매 수량",
+      "source_file": "temp/T-072/articles/a05.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#L8 2015년 '워터 슬리핑 마스크'는 '워터 슬리핑 팩_EX'를 5년간 연구해 업그레이드한 제품",
+      "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
+      "quote": "라네즈 워터 슬리핑 마스크는 라네즈 글로벌 베스트 셀러, 워터 슬리핑 팩_EX가 5년간의 연구를 통해 업그레이드 된 제품으로, 수면 상태의 피부에 최적화되어 밤 사이 피부 컨디션을 활성화시키고 수분을 보충해주어 푹 잔 듯한 숙면 피부로 만들어 주는 슬리핑 전용 마스크이다.",
+      "source_file": "temp/T-072/articles/a06.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#L9 2015년 임상 조건(엘리드, 25-35세 여성 24명, 2014.10.07~10.14)",
+      "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
+      "quote": "(*연구기관 : ㈜ 엘리드, *연구대상 : 25-35세 여성 24명, *연구기간 : 2014년 10월 07일~2014년 10월 14일)",
+      "source_file": "temp/T-072/articles/a06.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#L10 2021년 심포지엄: 부족한 수면 시간은 모공·안색 등 피부 문제",
+      "source": "https://www.apgroup.com/int/ko/news/2021-07-06.html",
+      "quote": "루첸펑 연구원은 “최근 스마트폰 사용으로 인해 수면의 질이 나빠지는 경우가 많다. / 부족한 수면 시간은 모공, 안색 등 피부에 다양한 문제가 된다”라고 설명했다.",
+      "source_file": "temp/T-072/articles/a04.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#L11 2000년대 초반부터 밤사이 피부 케어 연구 바탕으로 슬리핑 마스크 등 출시",
+      "source": "https://www.fnnews.com/news/202211061831179280",
+      "quote": "6일 업계에 따르면 아모레퍼시픽은 지난 2000년대 초반부터 밤사이 수면의 정화 작용을 도우면서 피부를 케어하는 연구를 바탕으로 '슬리핑 마스크'나 '립 슬리핑 마스크' 등을 선보여왔다.",
+      "source_file": "temp/T-072/articles/a10.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#L12 (다른 제품) 립 슬리핑 마스크 베리향, 2022년 7월 아마존 프라임데이 뷰티·퍼스널 케어 최다 판매",
+      "source": "https://www.fnnews.com/news/202211061831179280",
+      "quote": "아마존이 지난 7월 진행한 '아마존프라임 데이' 행사에서 라네즈의 '립 슬리핑 마스크 베리향'은 아마존 뷰티·퍼스널 케어 부문에서 가장 많이 판매한 제품으로 집계됐다.",
+      "source_file": "temp/T-072/articles/a10.txt",
+      "used_in": "⑧"
+    }
+  ],
+  "ab_variant": "B",
+  "ab_pair_a": "20261114_014_GEN_바르고_그냥_자는_팩이_생긴_이유",
+  "ab_condition": "설명란 A/B(FB-031): upload_description 첫 줄만 다름 — A 제품명형('라네즈 워터 슬리핑 마스크, 바르고 그냥 자는 팩이 생긴 이유') / B 일반어형('바르고 그냥 자는 수면팩이 생긴 이유', 브랜드명은 해시태그 줄에만). 대본·제목(②⑦)·화면·⑧·해시태그 줄은 같음. 성과 비교는 트래픽 소스 '유튜브 검색' 유입을 함께 봄[가설]. 짝: A 20261114_014_GEN_바르고_그냥_자는_팩이_생긴_이유 / B 20261114_015_GEN_바르고_그냥_자는_팩이_생긴_이유_B"
+}
