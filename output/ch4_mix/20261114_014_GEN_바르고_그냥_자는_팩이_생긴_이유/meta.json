@@ -1,0 +1,238 @@
+{
+  "prod_id": "20261114_014_GEN_바르고_그냥_자는_팩이_생긴_이유",
+  "account_code": "ch4_mix",
+  "ref_video_id": "yf_OrRKPkLI",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-14T17:00:13.778827",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "바르고 그냥 자는 팩이 생긴 이유",
+      "description": "라네즈 워터 슬리핑 마스크, 바르고 그냥 자는 팩이 생긴 이유\n#라네즈 #워터슬리핑마스크 #슬리핑마스크 #수면팩 #겨울보습 #탄생비화 #쇼츠",
+      "pinned_comment": "📌 영상 속 제품: 라네즈 워터 슬리핑 마스크 (2002년 첫 출시, 2025년 8월 리뉴얼)\n· 라네즈는 2002년 이 제품으로 '슬리핑 뷰티'라는 새 카테고리를 내세웠어요 (아모레퍼시픽 뉴스룸, 2021.7.6)\n· 2015년에 나온 '워터 슬리핑 마스크'는 기존 '워터 슬리핑 팩_EX'를 5년간 연구해 업그레이드한 제품이라고 소개됐어요 (뉴스룸, 2015.3.23)\n· 누적 5,830만 개는 2007년 7월~2024년 11월 국내·해외 라네즈 슬리핑 마스크 누계 판매 수량(회사 집계)이에요 (뉴스룸, 2025.8.4)\n\n🎬 영상에 못 담은 비하인드\n· 2015년 자료의 실험: 25~35세 여성 24명, 2014년 10월 7~14일. 잠을 자지 않은 채 제품을 바른 피부와, 바르지 않고 8시간 잔 피부를 비교 (뉴스룸, 2015)\n· 2025년 자료의 각주: \"8시간 숙면 피부 대비 4시간 수면 부족 상태에서 … 비교한 인체적용시험 결과이며, 숙면 유도효과를 의미하는 것이 아님\" (뉴스룸, 2025.8.4)\n· 2021년 라네즈 연구소 심포지엄에선 \"부족한 수면 시간은 모공, 안색 등 피부에 다양한 문제가 된다\"는 발표가 나왔어요 (아모레퍼시픽 상해 연구원)\n· 아모레퍼시픽은 2000년대 초반부터 밤사이 피부 케어 연구를 바탕으로 슬리핑 마스크를 내 왔다고 밝혔어요 (파이낸셜뉴스, 2022.11.6)\n· 이름이 비슷한 '립 슬리핑 마스크'는 다른 제품이에요. 2022년 7월 아마존 프라임데이 때 뷰티·퍼스널 케어 부문 최다 판매(당시)로 집계됐어요 (파이낸셜뉴스)\n\n📹 클립 출처(유튜브 공식 채널): LANEIGE Korea, adAmorepacific, AMOREPACIFIC 아모레퍼시픽, LANEIGE US"
+    },
+    "instagram_reels": "바르고 그냥 자는 팩이 생긴 이유\n#라네즈 #워터슬리핑마스크 #슬리핑마스크 #수면팩 #겨울보습 #탄생비화 #릴스",
+    "tiktok": "바르고 그냥 자는 팩이 생긴 이유\n#라네즈 #워터슬리핑마스크 #슬리핑마스크 #수면팩 #겨울보습 #탄생비화",
+    "threads": "바르고 그냥 자는 팩이 생긴 이유",
+    "naver_clip": "바르고 그냥 자는 팩이 생긴 이유\n#라네즈 #워터슬리핑마스크 #슬리핑마스크 #수면팩 #겨울보습 #탄생비화"
+  },
+  "applied_rules": [
+    "RULE-CH4_MIX-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=MaGLYFT0D-0",
+      "start_sec": 1.42,
+      "end_sec": 2.44
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=MaGLYFT0D-0",
+      "start_sec": 3.3,
+      "end_sec": 4.2
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PTFSTWmMNCg",
+      "start_sec": 16.0,
+      "end_sec": 16.92
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vNcQFlENRmg",
+      "start_sec": 116.6,
+      "end_sec": 117.24
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vNcQFlENRmg",
+      "start_sec": 117.24,
+      "end_sec": 118.27
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZTYUY_BrV_w",
+      "start_sec": 101.0,
+      "end_sec": 101.79
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 11.1,
+      "end_sec": 12.02
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=MaGLYFT0D-0",
+      "start_sec": 5.0,
+      "end_sec": 6.44
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 3.4,
+      "end_sec": 4.36
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 9.64,
+      "end_sec": 10.45
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZTYUY_BrV_w",
+      "start_sec": 0.3,
+      "end_sec": 1.26
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 11.3,
+      "end_sec": 12.66
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PTFSTWmMNCg",
+      "start_sec": 25.55,
+      "end_sec": 26.51
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 6.73,
+      "end_sec": 7.53
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 48.1,
+      "end_sec": 49.4
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PTFSTWmMNCg",
+      "start_sec": 23.0,
+      "end_sec": 24.3
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 19.36,
+      "end_sec": 20.4
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 0.75,
+      "end_sec": 1.8
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 20.83,
+      "end_sec": 21.47
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 23.55,
+      "end_sec": 24.5
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RimraKSbi9Q",
+      "start_sec": 10.2,
+      "end_sec": 11.4
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=lEyy9rxaAzU",
+      "start_sec": 3.0,
+      "end_sec": 4.05
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZTYUY_BrV_w",
+      "start_sec": 19.6,
+      "end_sec": 20.5
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 2.7,
+      "end_sec": 4.36
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RimraKSbi9Q",
+      "start_sec": 7.35,
+      "end_sec": 8.1
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RimraKSbi9Q",
+      "start_sec": 2.15,
+      "end_sec": 3.5
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=x7yi6NUXGiI",
+      "start_sec": 52.0,
+      "end_sec": 52.5
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=sR7SwM-NLfo",
+      "start_sec": 8.15,
+      "end_sec": 9.4
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vNcQFlENRmg",
+      "start_sec": 6.69,
+      "end_sec": 7.49
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=MaGLYFT0D-0",
+      "start_sec": 14.0,
+      "end_sec": 14.6
+    }
+  ]
+}
