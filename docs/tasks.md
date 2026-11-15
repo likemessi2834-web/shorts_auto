@@ -8,6 +8,7 @@
 
 | ID | 작업 | 근거 | 선행 | 상태 |
 |---|---|---|---|---|
+| T-072 | ch1~3 업로드(DEC-053): 채널 3개 개설(사용자 확인) → setup → 영상별 B버전(훅·제목만) 제작 → A/B 예약 게시·고정댓글 | 사용자 지시 2026-11-15 | T-071 끝난 뒤 | 진행 중(.venv 설치 완료) |
 | T-035 | 남은 정리: `scriptwriter.py`의 호출처 없는 보조 함수 7개, 미사용 import 몇 개 — 대본 작업 정비 때 함께 | T-033 보고 | — | 대기 |
 | T-036 | 대시보드 화면 확인(T-033 라벨·번호표 변경, 음성 재사용) — Streamlit 실행해 눈으로 확인 | T-033 보고 | — | 대기 |
 | T-071 | DEC-051 새 배치로 다시 렌더: ch1~3 기존 정본 → Windows PC 세션 시작 시 자동 우선 작업(CLAUDE.md 맨 위 + `docs/handoff/T-071_windows_새배치_재렌더.md`: 원본 비율 재절단 `recut_selected_clips` → 렌더 → qa_check). ch4 커피 A(008)·손 베임 A(007)는 B 제작 때 Mac·클라우드에서. 공유 코드 수정(renderer·qa_check·clip_matcher)에 따른 정본 qa 재통과도 이 작업에서 | FB-030, DEC-051 | Windows PC `git pull` | 대기(Windows) |

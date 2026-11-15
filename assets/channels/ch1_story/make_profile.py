@@ -1,14 +1,17 @@
 """ch1 '발견상점' 채널 프로필 이미지 (T-024). 코드로 직접 그린 원본 디자인.
 컨셉: '이 신기한 걸 보여줄게' - 돋보기 렌즈 속에서 반짝이는 발견.
-출력: assets/channels/ch1_story/profile.png (1024x1024, 원 밖 투명)
+출력:
+  assets/channels/ch1_story/profile.png              1024x1024, 원 밖 투명 (영상 속 ① 배지 아바타)
+  assets/channels/ch1_story/channel_profile_800.png  800x800, 정사각 꽉 찬 그림 (유튜브 채널 프로필 업로드용, T-072a)
 """
 import math
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "assets" / "channels" / "ch1_story" / "profile.png"
+ROOT = Path(__file__).resolve().parents[3]  # assets/channels/ch1_story/ -> project root (T-072a: parents[2] 버그 수정)
+OUT_DIR = ROOT / "assets" / "channels" / "ch1_story"
+OUT = OUT_DIR / "profile.png"
 S = 2048  # supersample, downscale to 1024
 FINAL = 1024
 
@@ -94,6 +97,9 @@ def main():
     d.polygon(star4(lx + lr * 0.52, ly - lr * 0.50, lr * 0.20, lr * 0.05), fill=(255, 255, 255, 255))
     d.polygon(star4(lx - lr * 0.50, ly + lr * 0.46, lr * 0.13, lr * 0.035), fill=(255, 255, 255, 230))
 
+    # (b) YouTube channel profile upload: full square, no rim (YouTube crops it to a circle itself)
+    sq = bg.convert("RGB").resize((800, 800), Image.LANCZOS)
+
     # 5) circular mask + thin inner rim
     d.ellipse([S * 0.012, S * 0.012, S * 0.988, S * 0.988], outline=(255, 255, 255, 60), width=int(S * 0.012))
     mask = Image.new("L", (S, S), 0)
@@ -101,9 +107,16 @@ def main():
     out = bg.convert("RGBA")
     out.putalpha(mask)
     out = out.resize((FINAL, FINAL), Image.LANCZOS)
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    out.save(OUT)
-    print(OUT, out.size)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    _atomic_save(out, OUT)
+    _atomic_save(sq, OUT_DIR / "channel_profile_800.png")
+
+
+def _atomic_save(im, path):
+    tmp = path.with_name(path.stem + ".tmp.png")
+    im.save(tmp)
+    tmp.replace(path)
+    print(path, im.size, im.mode)
 
 
 main()
