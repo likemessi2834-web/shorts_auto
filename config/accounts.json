@@ -93,9 +93,9 @@
       "threshold_videos_count": 20,
       "rules_file": "config/rules_ch2_pro.md",
       "youtube": {
-        "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유.",
-        "channel_id": null,
-        "handle": null,
+        "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유. ch2는 이 구글 계정의 기존 개인 채널(빈 채널)을 이름·핸들을 바꿔 씀(2026-11-15 사용자 지시).",
+        "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+        "handle": "@프로의비밀템",
         "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [
