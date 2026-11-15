@@ -52,8 +52,8 @@
         "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [
-          "19:00",
-          "21:00"
+          "11:00",
+          "18:00"
         ],
         "metrics_source": "studio",
         "affiliate": {
@@ -76,7 +76,8 @@
           "category": "엔터테인먼트",
           "language": "한국어",
           "links": []
-        }
+        },
+        "fixed_ab_order": true
       }
     },
     {
@@ -99,8 +100,8 @@
         "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [
-          "19:00",
-          "21:00"
+          "11:00",
+          "18:00"
         ],
         "metrics_source": "studio",
         "affiliate": {
@@ -123,7 +124,8 @@
           "category": "엔터테인먼트",
           "language": "한국어",
           "links": []
-        }
+        },
+        "fixed_ab_order": true
       }
     },
     {
@@ -146,8 +148,8 @@
         "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [
-          "19:00",
-          "21:00"
+          "11:00",
+          "18:00"
         ],
         "metrics_source": "studio",
         "affiliate": {
@@ -170,7 +172,8 @@
           "category": "엔터테인먼트",
           "language": "한국어",
           "links": []
-        }
+        },
+        "fixed_ab_order": true
       }
     },
     {
