@@ -60,7 +60,7 @@
     },
     {
       "slot_index": 2,
-      "caption_text": "배터리도 없는데",
+      "caption_text": "배터리도 없이",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "plain hand warmer pad held in a hand, no wires or battery",
@@ -82,7 +82,7 @@
     },
     {
       "slot_index": 3,
-      "caption_text": "봉지만 뜯으면 뜨끈해짐",
+      "caption_text": "봉지만 뜯으면 뜨끈해지는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "person warming hands with an opened hand warmer in cold weather",
@@ -104,7 +104,7 @@
     },
     {
       "slot_index": 4,
-      "caption_text": "근데 안에 든 건",
+      "caption_text": "정작 안에 든 건",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "hand warmer cut open, dark powder spilling out",
@@ -148,7 +148,7 @@
     },
     {
       "slot_index": 6,
-      "caption_text": "소금이랑 물 조금임",
+      "caption_text": "소금이랑 물 조금",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "salt and water added to the hand warmer mix in a factory",
@@ -214,7 +214,7 @@
     },
     {
       "slot_index": 9,
-      "caption_text": "뜨거워지는 거였음",
+      "caption_text": "뜨거워지는 거였어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "thermometer reading rising on a hand warmer",
@@ -302,7 +302,7 @@
     },
     {
       "slot_index": 13,
-      "caption_text": "팔렸다고 함",
+      "caption_text": "팔렸다고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "stacks of boxed hand warmers coming off the line",
@@ -456,7 +456,7 @@
     },
     {
       "slot_index": 20,
-      "caption_text": "속도를 확 올린 거임",
+      "caption_text": "속도를 확 올린 거야",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "animation of fast oxidation in a hand warmer",
@@ -500,7 +500,7 @@
     },
     {
       "slot_index": 22,
-      "caption_text": "왜 안 뜨겁냐면",
+      "caption_text": "왜 안 뜨거울까?",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "hand warmer packets being sealed on the packaging machine",
@@ -566,7 +566,7 @@
     },
     {
       "slot_index": 25,
-      "caption_text": "멈춰 있는 거라고 함",
+      "caption_text": "멈춰 있는 거",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "finished sealed hand warmers stacked, idle",
@@ -632,7 +632,7 @@
     },
     {
       "slot_index": 28,
-      "caption_text": "아껴 둘 수 있다고 함",
+      "caption_text": "아껴 둘 수 있다고",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "sealed ziplock bag with a hand warmer inside",

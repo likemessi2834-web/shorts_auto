@@ -27,26 +27,26 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
-      "text": "겨울만 되면 / 빵이 안 팔리던 / 회사가 있음 / 사장이 일본 시장을 / 둘러보다가 / 길거리 찐빵에서 / 답을 찾음 /"
+      "text": "겨울만 되면 / 빵이 안 팔리던 / 한 회사 / 사장이 일본 시장을 / 둘러보다가 / 길거리 찐빵에서 / 답을 찾았어 /"
     },
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
-      "text": "그렇게 1년 넘게 / 몰래 연구해서 / 1971년 10월에 / 내놓은 게 호빵임 / 근데 처음엔 / 가게에 데워 팔 / 찜통이 없었음 / 그래서 회사가 찜통을 / 직접 만들어서 / 가게마다 나눠 줌 /"
+      "text": "그렇게 1년 넘게 / 몰래 연구해서 / 1971년 10월에 / 내놓은 게 호빵 / 근데 처음엔 / 가게에 데워 팔 / 찜통이 없었는데 / 그래서 회사가 찜통을 / 직접 만들어서 / 가게마다 나눠 줬어 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
-      "text": "가게 앞에 놓인 찜통이 / 지나가던 사람들 / 입맛을 당겼음 / 첫 겨울 석 달은 / 회사 매출 절반 가까이가 / 호빵이었다고 함 / 호빵이란 이름도 / 호호 불어 먹는 / 빵이라서 붙었음 / 맛은 단팥 하나로 시작했고 / 야채호빵은 / 그다음에 나왔음 /"
+      "text": "가게 앞에 놓인 찜통이 / 지나가던 사람들 / 입맛을 당겼음 / 첫 겨울 석 달은 / 회사 매출 절반 가까이가 / 호빵이었다고 / 호빵이란 이름도 / 호호 불어 먹는 / 빵이라서 붙은 거 / 맛은 단팥 하나로 시작했고 / 야채호빵은 / 그다음에 나왔음 /"
     },
     {
       "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
-      "text": "찜통 앞에 서면 / 단팥부터 집음 / 야채부터 집음? /"
+      "text": "찜통 앞에 서면 / 단팥부터 집어 / 야채부터 집어? /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 한 회사",
       "display_text": "겨울만 되면",
       "tts_text": "겨울만 되면",
       "highlight_word": "겨울만",
@@ -57,7 +57,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 한 회사",
       "display_text": "빵이 안 팔리던",
       "tts_text": "빵이 안 팔리던",
       "highlight_word": "안",
@@ -68,10 +68,10 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 회사가 있음",
-      "display_text": "회사가 있음",
-      "tts_text": "회사가 있음",
-      "highlight_word": "회사가",
+      "full_sentence_tts": "겨울만 되면 빵이 안 팔리던 한 회사",
+      "display_text": "한 회사",
+      "tts_text": "한 회사",
+      "highlight_word": "회사",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "Samlip company logo (archive ad)"
@@ -79,7 +79,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾았어",
       "display_text": "사장이 일본 시장을",
       "tts_text": "사장이 일본 시장을",
       "highlight_word": "일본",
@@ -90,7 +90,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾았어",
       "display_text": "둘러보다가",
       "tts_text": "둘러보다가",
       "highlight_word": "둘러보다가",
@@ -101,7 +101,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾았어",
       "display_text": "길거리 찐빵에서",
       "tts_text": "길거리 찐빵에서",
       "highlight_word": "찐빵에서",
@@ -112,9 +112,9 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(겨울 비수기 회사 + 일본 길거리 찐빵) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음",
-      "display_text": "답을 찾음",
-      "tts_text": "답을 찾음",
+      "full_sentence_tts": "사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾았어",
+      "display_text": "답을 찾았어",
+      "tts_text": "답을 찾았어",
       "highlight_word": "답을",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
@@ -123,7 +123,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵",
       "display_text": "그렇게 1년 넘게",
       "tts_text": "그렇게 1년 넘게",
       "highlight_word": "1년",
@@ -134,7 +134,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵",
       "display_text": "몰래 연구해서",
       "tts_text": "몰래 연구해서",
       "highlight_word": "몰래",
@@ -145,7 +145,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵",
       "display_text": "1971년 10월에",
       "tts_text": "1971년 10월에",
       "highlight_word": "1971년",
@@ -156,10 +156,10 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임",
-      "display_text": "내놓은 게 호빵임",
-      "tts_text": "내놓은 게 호빵임",
-      "highlight_word": "호빵임",
+      "full_sentence_tts": "그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵",
+      "display_text": "내놓은 게 호빵",
+      "tts_text": "내놓은 게 호빵",
+      "highlight_word": "호빵",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "1970s hoppang ad, people eating in snow"
@@ -167,7 +167,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었는데",
       "display_text": "근데 처음엔",
       "tts_text": "근데 처음엔",
       "highlight_word": "처음엔",
@@ -178,7 +178,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었는데",
       "display_text": "가게에 데워 팔",
       "tts_text": "가게에 데워 팔",
       "highlight_word": "데워",
@@ -189,10 +189,10 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었음",
-      "display_text": "찜통이 없었음",
-      "tts_text": "찜통이 없었음",
-      "highlight_word": "없었음",
+      "full_sentence_tts": "근데 처음엔 가게에 데워 팔 찜통이 없었는데",
+      "display_text": "찜통이 없었는데",
+      "tts_text": "찜통이 없었는데",
+      "highlight_word": "없었는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "empty store shelf / no steamer"
@@ -200,7 +200,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줬어",
       "display_text": "그래서 회사가 찜통을",
       "tts_text": "그래서 회사가 찜통을",
       "highlight_word": "찜통을",
@@ -211,7 +211,7 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줬어",
       "display_text": "직접 만들어서",
       "tts_text": "직접 만들어서",
       "highlight_word": "직접",
@@ -222,9 +222,9 @@
     {
       "stage": "2단계: 전환/반전 - 몰래 개발 → '근데' 처음엔 가게 찜통이 없었음 (15~50%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
-      "display_text": "가게마다 나눠 줌",
-      "tts_text": "가게마다 나눠 줌",
+      "full_sentence_tts": "그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줬어",
+      "display_text": "가게마다 나눠 줬어",
+      "tts_text": "가게마다 나눠 줬어",
       "highlight_word": "가게마다",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
@@ -266,7 +266,7 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고",
       "display_text": "첫 겨울 석 달은",
       "tts_text": "첫 겨울 석 달은",
       "highlight_word": "석 달은",
@@ -277,7 +277,7 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고",
       "display_text": "회사 매출 절반 가까이가",
       "tts_text": "회사 매출 절반 가까이가",
       "highlight_word": "절반",
@@ -288,9 +288,9 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
-      "display_text": "호빵이었다고 함",
-      "tts_text": "호빵이었다고 함",
+      "full_sentence_tts": "첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고",
+      "display_text": "호빵이었다고",
+      "tts_text": "호빵이었다고",
       "highlight_word": "호빵이었다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
@@ -299,7 +299,7 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙은 거",
       "display_text": "호빵이란 이름도",
       "tts_text": "호빵이란 이름도",
       "highlight_word": "이름도",
@@ -310,7 +310,7 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙은 거",
       "display_text": "호호 불어 먹는",
       "tts_text": "호호 불어 먹는",
       "highlight_word": "호호",
@@ -321,10 +321,10 @@
     {
       "stage": "3단계: 핵심 정보 - 가게 앞 찜통 + 첫 겨울 매출 + 이름·맛 순서 (50~92%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음",
-      "display_text": "빵이라서 붙었음",
-      "tts_text": "빵이라서 붙었음",
-      "highlight_word": "붙었음",
+      "full_sentence_tts": "호빵이란 이름도 호호 불어 먹는 빵이라서 붙은 거",
+      "display_text": "빵이라서 붙은 거",
+      "tts_text": "빵이라서 붙은 거",
+      "highlight_word": "빵이라서",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "bun with steam"
@@ -365,7 +365,7 @@
     {
       "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
       "display_text": "찜통 앞에 서면",
       "tts_text": "찜통 앞에 서면",
       "highlight_word": "찜통",
@@ -376,9 +376,9 @@
     {
       "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
-      "display_text": "단팥부터 집음",
-      "tts_text": "단팥부터 집음",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
+      "display_text": "단팥부터 집어",
+      "tts_text": "단팥부터 집어",
       "highlight_word": "단팥부터",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
@@ -387,23 +387,23 @@
     {
       "stage": "4단계: 감정 착지 - 질문(⑦ 공감 찬반) (92~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
-      "display_text": "야채부터 집음?",
-      "tts_text": "야채부터 집음?",
+      "full_sentence_tts": "찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
+      "display_text": "야채부터 집어?",
+      "tts_text": "야채부터 집어?",
       "highlight_word": "야채부터",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "red bean vs vegetable buns side by side"
     }
   ],
-  "clean_tts_text": "겨울만 되면 빵이 안 팔리던 회사가 있음. 사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾음. 그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵임. 근데 처음엔 가게에 데워 팔 찜통이 없었음. 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌. 가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음. 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함. 호빵이란 이름도 호호 불어 먹는 빵이라서 붙었음. 맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음. 찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+  "clean_tts_text": "겨울만 되면 빵이 안 팔리던 한 회사. 사장이 일본 시장을 둘러보다가 길거리 찐빵에서 답을 찾았어. 그렇게 1년 넘게 몰래 연구해서 1971년 10월에 내놓은 게 호빵. 근데 처음엔 가게에 데워 팔 찜통이 없었는데. 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줬어. 가게 앞에 놓인 찜통이 지나가던 사람들 입맛을 당겼음. 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고. 호빵이란 이름도 호호 불어 먹는 빵이라서 붙은 거. 맛은 단팥 하나로 시작했고 야채호빵은 그다음에 나왔음. 찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
   "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 아이디어는 1968년 말 일본 제품 시장 조사에서 얻었고, 개발은 1970년 12월에 끝났대요(전자신문 2017).\n- 가게용 찜통은 1972년 1월 1일부터 만들어 나눠 줬어요. 알루미늄 원통형이라 통을 들어 올려야 호빵을 꺼낼 수 있었대요(전자신문 2017).\n- 첫 판매 시즌(1971년 10월 중순~이듬해 2월) 호빵 판매액이 회사 전체 매출의 15%였고, 12월부터 석 달은 절반에 가까웠대요(전자신문 2017).\n- 당시 다른 빵보다 비쌌는데도 인기가 많았다고 해요(뉴시스 2023).\n\n🎬 영상 출처(유튜브): 미래뉴스 by MBC(엠팩토리), MBCNEWS, 상미당스튜디오, 옛날뉴우스(추억의 CF), TravelSushi, 크랩 KLAB, 머니투데이(2분경제)",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "근데 처음엔 가게에 데워 팔 찜통이 없었음 / 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줌",
+      "quoted_evidence": "근데 처음엔 가게에 데워 팔 찜통이 없었는데 / 그래서 회사가 찜통을 직접 만들어서 가게마다 나눠 줬어",
       "matched_trigger_words": [
         "근데",
         "몰래",
@@ -415,7 +415,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "1971년 10월에 내놓은 게 호빵임 / 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고 함",
+      "quoted_evidence": "1971년 10월에 내놓은 게 호빵 / 첫 겨울 석 달은 회사 매출 절반 가까이가 호빵이었다고",
       "matched_trigger_words": [
         "1971년",
         "1년",
@@ -427,7 +427,7 @@
       "label": "Ownership (접근성)",
       "passed": true,
       "status_badge": "🟡 약하게 통과",
-      "quoted_evidence": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "quoted_evidence": "찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
       "matched_trigger_words": [
         "찜통",
         "단팥",
@@ -439,7 +439,7 @@
       "label": "Relatability (공감)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "호호 불어 먹는 빵이라서 붙었음",
+      "quoted_evidence": "호호 불어 먹는 빵이라서 붙은 거",
       "matched_trigger_words": [
         "호호",
         "찜통"
@@ -450,7 +450,7 @@
       "label": "Yearning (욕구)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "찜통 앞에 서면 단팥부터 집음 야채부터 집음?",
+      "quoted_evidence": "찜통 앞에 서면 단팥부터 집어 야채부터 집어?",
       "matched_trigger_words": [
         "단팥",
         "야채"

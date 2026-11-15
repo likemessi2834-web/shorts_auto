@@ -1,0 +1,237 @@
+{
+  "prod_id": "20261115_004_GEN_에어컨_직원들의_김치_숙제",
+  "account_code": "ch1_story",
+  "ref_video_id": "MUPk8KnmOz4",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T20:46:10.724898",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "에어컨 직원들의 김치 숙제",
+      "description": "에어컨 직원들한테 떨어진 김치 숙제\n#김치냉장고 #딤채 #김장 #발명비하인드 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- '딤채'는 김치의 옛 이름에서 따온 이름이에요. 사내 공모로 정했대요(아주경제 2020).\n- 처음엔 차량용·가정용 에어컨을 만들던 만도기계 가전 부문에서 시작했어요. 와인 냉장고, 일본의 생선 냉장고처럼 '한국 전통 냉장고'를 만들자는 게 대리점 사장의 제안이었대요.\n- 땅에 묻은 김장독은 속 온도가 0도에서 영하 1도 사이로 유지된다고 해요. 찬 바람을 돌리는 보통 냉장고는 안쪽 온도 차이가 10도 넘게 날 수 있어서 국물 많은 김치엔 안 맞았대요(아주경제 2020).\n- 출시 첫해엔 약 4천 대, 이듬해엔 약 2만 대가 팔렸대요(뉴데일리 2015). 주부 모니터를 모아 먼저 써 보게 하는 방식으로 입소문을 냈다고 해요.\n\n🎬 영상 출처(유튜브): IBK기업은행 팩토리 유니버스, MBC강원영동 옛날티브이, 위니아 딤채 광고(Winia Story), 한국산업단지공단, 주당한병, 더함 thehaam"
+    },
+    "instagram_reels": "에어컨 직원들한테 떨어진 김치 숙제\n#김치냉장고 #딤채 #김장 #발명비하인드 #릴스",
+    "tiktok": "에어컨 직원들한테 떨어진 김치 숙제\n#김치냉장고 #딤채 #김장 #발명비하인드",
+    "threads": "에어컨 직원들한테 떨어진 김치 숙제",
+    "naver_clip": "에어컨 직원들한테 떨어진 김치 숙제\n#김치냉장고 #딤채 #김장 #발명비하인드"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 275.0,
+      "end_sec": 275.96
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 98.6,
+      "end_sec": 99.99
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 0.5,
+      "end_sec": 1.46
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ffl-tMgPerE",
+      "start_sec": 10.9,
+      "end_sec": 12.56
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 23.2,
+      "end_sec": 24.39
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 126.0,
+      "end_sec": 127.66
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 166.0,
+      "end_sec": 167.04
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 162.1,
+      "end_sec": 163.14
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 364.0,
+      "end_sec": 364.91
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 151.6,
+      "end_sec": 152.77
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=rosWyuL7Ig8",
+      "start_sec": 112.0,
+      "end_sec": 112.78
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=rosWyuL7Ig8",
+      "start_sec": 109.0,
+      "end_sec": 109.91
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=rosWyuL7Ig8",
+      "start_sec": 162.0,
+      "end_sec": 162.89
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=v55eB5aXMwc",
+      "start_sec": 34.0,
+      "end_sec": 34.64
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=v55eB5aXMwc",
+      "start_sec": 227.5,
+      "end_sec": 228.79
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ffl-tMgPerE",
+      "start_sec": 13.2,
+      "end_sec": 14.49
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 150.0,
+      "end_sec": 150.9
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 29.0,
+      "end_sec": 30.35
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 49.0,
+      "end_sec": 50.51
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 11.05,
+      "end_sec": 11.79
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=n-umuEVUCaQ",
+      "start_sec": 81.0,
+      "end_sec": 82.21
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=n-umuEVUCaQ",
+      "start_sec": 84.4,
+      "end_sec": 85.92
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=iOF1Smd042w",
+      "start_sec": 78.0,
+      "end_sec": 79.52
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fp3WmE5KjEs",
+      "start_sec": 5.84,
+      "end_sec": 7.08
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fp3WmE5KjEs",
+      "start_sec": 1.2,
+      "end_sec": 2.56
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fp3WmE5KjEs",
+      "start_sec": 11.25,
+      "end_sec": 12.57
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=oy1BEfKs_Aw",
+      "start_sec": 271.0,
+      "end_sec": 272.45
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ffl-tMgPerE",
+      "start_sec": 4.0,
+      "end_sec": 5.01
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ffl-tMgPerE",
+      "start_sec": 50.75,
+      "end_sec": 51.6
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261113_001_GEN_에어컨_공장이_김치_담근_이유",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

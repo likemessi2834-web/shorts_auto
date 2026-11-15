@@ -27,26 +27,26 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
-      "text": "벽지로 팔려다 / 쫄딱 망한 물건이 있음 / 1957년 미국 / 발명가 두 명이 / 샤워커튼 두 장을 붙였더니 / 사이에 공기 방울이 갇힘 /"
+      "text": "벽지로 팔려다 / 쫄딱 망한 물건? / 1957년 미국 / 발명가 두 명이 / 샤워커튼 두 장을 붙였더니 / 사이에 공기 방울이 갇혔어 /"
     },
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
-      "text": "이걸 입체 벽지로 / 내놨지만 안 팔렸고 / 온실 단열재로 바꿔 봐도 / 마찬가지였음 / 근데 IBM이 / 새 컴퓨터를 실어 보낼 때 / 이걸로 감싸면서 / 첫 손님이 됨 / 그렇게 살아난 게 / 택배 상자 속 / 이 뽁뽁이임 /"
+      "text": "이걸 입체 벽지로 / 내놨지만 안 팔렸고 / 온실 단열재로 바꿔 봐도 / 마찬가지였음 / 근데 IBM이 / 새 컴퓨터를 실어 보낼 때 / 이걸로 감싸면서 / 첫 손님이 됐는데 / 그렇게 살아난 게 / 택배 상자 속 / 이 뽁뽁이 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
-      "text": "뽁뽁이 방울마다 / 공기가 갇혀 있는데 / 공기는 유리보다 / 열을 잘 못 옮김 / 그래서 겨울에 / 창문에 붙이면 / 집 안 열이 / 덜 빠져나가는 거임 /"
+      "text": "뽁뽁이 방울마다 / 공기가 갇혀 있는데 / 공기는 유리보다 / 열을 잘 못 옮기거든 / 그래서 겨울에 / 창문에 붙이면 / 집 안 열이 / 덜 빠져나가는 거 /"
     },
     {
       "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
-      "text": "벽에 붙이려다 / 망한 물건이 / 돌고 돌아 / 결국 창문에 붙은 거임 /"
+      "text": "벽에 붙이려다 / 망한 물건이 / 돌고 돌아 / 결국 창문에 붙었네 /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건이 있음",
+      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건?",
       "display_text": "벽지로 팔려다",
       "tts_text": "벽지로 팔려다",
       "highlight_word": "벽지로",
@@ -57,9 +57,9 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건이 있음",
-      "display_text": "쫄딱 망한 물건이 있음",
-      "tts_text": "쫄딱 망한 물건이 있음",
+      "full_sentence_tts": "벽지로 팔려다 쫄딱 망한 물건?",
+      "display_text": "쫄딱 망한 물건?",
+      "tts_text": "쫄딱 망한 물건?",
       "highlight_word": "망한",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
@@ -68,7 +68,7 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇혔어",
       "display_text": "1957년 미국",
       "tts_text": "1957년 미국",
       "highlight_word": "1957년",
@@ -79,7 +79,7 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇혔어",
       "display_text": "발명가 두 명이",
       "tts_text": "발명가 두 명이",
       "highlight_word": "발명가",
@@ -90,7 +90,7 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇혔어",
       "display_text": "샤워커튼 두 장을 붙였더니",
       "tts_text": "샤워커튼 두 장을 붙였더니",
       "highlight_word": "샤워커튼",
@@ -101,9 +101,9 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(말로만) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘",
-      "display_text": "사이에 공기 방울이 갇힘",
-      "tts_text": "사이에 공기 방울이 갇힘",
+      "full_sentence_tts": "1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇혔어",
+      "display_text": "사이에 공기 방울이 갇혔어",
+      "tts_text": "사이에 공기 방울이 갇혔어",
       "highlight_word": "공기",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
@@ -156,7 +156,7 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데",
       "display_text": "근데 IBM이",
       "tts_text": "근데 IBM이",
       "highlight_word": "근데",
@@ -167,7 +167,7 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데",
       "display_text": "새 컴퓨터를 실어 보낼 때",
       "tts_text": "새 컴퓨터를 실어 보낼 때",
       "highlight_word": "컴퓨터를",
@@ -178,7 +178,7 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데",
       "display_text": "이걸로 감싸면서",
       "tts_text": "이걸로 감싸면서",
       "highlight_word": "감싸면서",
@@ -189,9 +189,9 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
-      "display_text": "첫 손님이 됨",
-      "tts_text": "첫 손님이 됨",
+      "full_sentence_tts": "근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데",
+      "display_text": "첫 손님이 됐는데",
+      "tts_text": "첫 손님이 됐는데",
       "highlight_word": "첫",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
@@ -200,7 +200,7 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이",
       "display_text": "그렇게 살아난 게",
       "tts_text": "그렇게 살아난 게",
       "highlight_word": "살아난",
@@ -211,7 +211,7 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이",
       "display_text": "택배 상자 속",
       "tts_text": "택배 상자 속",
       "highlight_word": "택배",
@@ -222,10 +222,10 @@
     {
       "stage": "2단계: 전환/반전 - 실패 두 번 → '근데' IBM + 정체 공개 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이임",
-      "display_text": "이 뽁뽁이임",
-      "tts_text": "이 뽁뽁이임",
-      "highlight_word": "뽁뽁이임",
+      "full_sentence_tts": "그렇게 살아난 게 택배 상자 속 이 뽁뽁이",
+      "display_text": "이 뽁뽁이",
+      "tts_text": "이 뽁뽁이",
+      "highlight_word": "뽁뽁이",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "hands squeezing bubble wrap close-up"
@@ -233,7 +233,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮기거든",
       "display_text": "뽁뽁이 방울마다",
       "tts_text": "뽁뽁이 방울마다",
       "highlight_word": "방울마다",
@@ -244,7 +244,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮기거든",
       "display_text": "공기가 갇혀 있는데",
       "tts_text": "공기가 갇혀 있는데",
       "highlight_word": "공기가",
@@ -255,7 +255,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮기거든",
       "display_text": "공기는 유리보다",
       "tts_text": "공기는 유리보다",
       "highlight_word": "유리보다",
@@ -266,9 +266,9 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김",
-      "display_text": "열을 잘 못 옮김",
-      "tts_text": "열을 잘 못 옮김",
+      "full_sentence_tts": "뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮기거든",
+      "display_text": "열을 잘 못 옮기거든",
+      "tts_text": "열을 잘 못 옮기거든",
       "highlight_word": "못",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
@@ -277,7 +277,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거",
       "display_text": "그래서 겨울에",
       "tts_text": "그래서 겨울에",
       "highlight_word": "겨울에",
@@ -288,7 +288,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거",
       "display_text": "창문에 붙이면",
       "tts_text": "창문에 붙이면",
       "highlight_word": "창문에",
@@ -299,7 +299,7 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거",
       "display_text": "집 안 열이",
       "tts_text": "집 안 열이",
       "highlight_word": "열이",
@@ -310,9 +310,9 @@
     {
       "stage": "3단계: 핵심 정보 - 공기층 단열 원리 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
-      "display_text": "덜 빠져나가는 거임",
-      "tts_text": "덜 빠져나가는 거임",
+      "full_sentence_tts": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거",
+      "display_text": "덜 빠져나가는 거",
+      "tts_text": "덜 빠져나가는 거",
       "highlight_word": "덜",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
@@ -321,7 +321,7 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네",
       "display_text": "벽에 붙이려다",
       "tts_text": "벽에 붙이려다",
       "highlight_word": "벽에",
@@ -332,7 +332,7 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네",
       "display_text": "망한 물건이",
       "tts_text": "망한 물건이",
       "highlight_word": "망한",
@@ -343,7 +343,7 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네",
       "display_text": "돌고 돌아",
       "tts_text": "돌고 돌아",
       "highlight_word": "돌고",
@@ -354,23 +354,23 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인 + 훅 회수(②) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
-      "display_text": "결국 창문에 붙은 거임",
-      "tts_text": "결국 창문에 붙은 거임",
+      "full_sentence_tts": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네",
+      "display_text": "결국 창문에 붙었네",
+      "tts_text": "결국 창문에 붙었네",
       "highlight_word": "창문에",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "hand smoothing bubble wrap on a window"
     }
   ],
-  "clean_tts_text": "벽지로 팔려다 쫄딱 망한 물건이 있음. 1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇힘. 이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음. 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨. 그렇게 살아난 게 택배 상자 속 이 뽁뽁이임. 뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮김. 그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임. 벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임.",
+  "clean_tts_text": "벽지로 팔려다 쫄딱 망한 물건? 1957년 미국 발명가 두 명이 샤워커튼 두 장을 붙였더니 사이에 공기 방울이 갇혔어. 이걸 입체 벽지로 내놨지만 안 팔렸고 온실 단열재로 바꿔 봐도 마찬가지였음. 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데. 그렇게 살아난 게 택배 상자 속 이 뽁뽁이. 뽁뽁이 방울마다 공기가 갇혀 있는데 공기는 유리보다 열을 잘 못 옮기거든. 그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거. 벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네.",
   "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 처음 만든 두 사람은 엔지니어 알프레드 필딩과 스위스 출신 발명가 마크 샤반이에요. 회사 이름 '실드에어(Sealed Air)'는 말 그대로 '가둔 공기'라는 뜻이에요.\n- 회사를 세운 해는 자료마다 1959년·1960년으로 달라요.\n- 2015년엔 이 회사가 '안 터지는 뽁뽁이(아이버블랩)'를 내놨어요. 방울을 길게 이어 붙여서 웬만큼 눌러도 안 터지고, 바람 넣기 전 부피가 기존의 약 50분의 1이라 배송이 쉽대요(Engadget 2015). 원래 터지는 뽁뽁이도 계속 판다고 했어요.\n- 창문에 붙일 땐 올록볼록한 면이 유리에 닿게 붙이라고 해요(MBC 뉴스투데이 2020, 강쌤철물).\n\n🎬 영상 출처(유튜브): YTN 사이언스, EBS Awesome Factory, TAEBBULI, CuriousMarc, Grow Paradise, 강쌤철물",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "온실 단열재로 바꿔 봐도 마찬가지였음 / 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됨",
+      "quoted_evidence": "온실 단열재로 바꿔 봐도 마찬가지였음 / 근데 IBM이 새 컴퓨터를 실어 보낼 때 이걸로 감싸면서 첫 손님이 됐는데",
       "matched_trigger_words": [
         "근데",
         "망한",
@@ -382,7 +382,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "공기는 유리보다 열을 잘 못 옮김 / 1957년 미국 발명가 두 명이",
+      "quoted_evidence": "공기는 유리보다 열을 잘 못 옮기거든 / 1957년 미국 발명가 두 명이",
       "matched_trigger_words": [
         "1957년",
         "IBM",
@@ -395,7 +395,7 @@
       "label": "Ownership (접근성)",
       "passed": true,
       "status_badge": "🟡 약하게 통과",
-      "quoted_evidence": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거임",
+      "quoted_evidence": "그래서 겨울에 창문에 붙이면 집 안 열이 덜 빠져나가는 거",
       "matched_trigger_words": [
         "택배 상자 속",
         "창문에 붙이면"
@@ -406,7 +406,7 @@
       "label": "Relatability (공감)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "택배 상자 속 이 뽁뽁이임",
+      "quoted_evidence": "택배 상자 속 이 뽁뽁이",
       "matched_trigger_words": [
         "택배",
         "뽁뽁이"
@@ -417,7 +417,7 @@
       "label": "Yearning (욕구)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙은 거임",
+      "quoted_evidence": "벽에 붙이려다 망한 물건이 돌고 돌아 결국 창문에 붙었네",
       "matched_trigger_words": [
         "돌고 돌아",
         "결국 창문에"

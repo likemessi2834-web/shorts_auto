@@ -1,0 +1,237 @@
+{
+  "prod_id": "20261115_002_GEN_핫팩_달고_사는_사람이_몰랐던_것",
+  "account_code": "ch1_story",
+  "ref_video_id": "48PbLQ5az6k",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T20:37:30.434739",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "핫팩 달고 사는 사람이 몰랐던 것",
+      "description": "겨울마다 핫팩 달고 사는 사람\n#핫팩 #손난로 #과학상식 #발명비하인드 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 호카론을 만든 일본 롯데의 연구원 인터뷰(2013년 일본 주간 ASCII)에 따르면, 지금 기본형은 뜯고 20분 안에 40℃를 넘고 53~64℃ 사이로 20시간쯤 간다고 해요.\n- 같은 연구원은 철가루를 녹슬게 해서 열을 내는 방식의 뿌리를 굳이 꼽자면 1950년쯤 한국전쟁 때 미군이 쓰던 수통 손난로라고 했어요.\n- 지퍼백 보관은 '잠깐' 멈추는 방법이에요. 오래 두는 방법은 아니래요.\n- 누르면 '똑딱' 하고 굳는 손난로는 원리가 달라요. 철이 아니라 액체가 결정으로 굳으면서 열을 내요(LG사이언스랜드).\n\n🎬 영상 출처(유튜브): 깨알, LG사이언스랜드, 소탐대실(Sotam), 채널26, 롯데 공식 채널(ホカロン CM), HOTTIME, opentech, Factory Monster, Average Insanity"
+    },
+    "instagram_reels": "겨울마다 핫팩 달고 사는 사람\n#핫팩 #손난로 #과학상식 #발명비하인드 #릴스",
+    "tiktok": "겨울마다 핫팩 달고 사는 사람\n#핫팩 #손난로 #과학상식 #발명비하인드",
+    "threads": "겨울마다 핫팩 달고 사는 사람",
+    "naver_clip": "겨울마다 핫팩 달고 사는 사람\n#핫팩 #손난로 #과학상식 #발명비하인드"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 5.8,
+      "end_sec": 8.2
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 4.0,
+      "end_sec": 5.7
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 0.0,
+      "end_sec": 2.0
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 18.6,
+      "end_sec": 20.6
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 9.5,
+      "end_sec": 11.5
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 20.5,
+      "end_sec": 21.9
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 21.95,
+      "end_sec": 23.55
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
+      "start_sec": 11.0,
+      "end_sec": 13.0
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=br-YE0GQtSE",
+      "start_sec": 106.5,
+      "end_sec": 109.5
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=VzNbKcCsZgY",
+      "start_sec": 47.0,
+      "end_sec": 50.0
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L00xuDtlk1c",
+      "start_sec": 10.6,
+      "end_sec": 13.6
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L00xuDtlk1c",
+      "start_sec": 49.9,
+      "end_sec": 52.5
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=F311eKSVlhI",
+      "start_sec": 87.5,
+      "end_sec": 90.5
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=F311eKSVlhI",
+      "start_sec": 127.5,
+      "end_sec": 130.5
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 16.0,
+      "end_sec": 19.5
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 21.5,
+      "end_sec": 24.5
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 33.0,
+      "end_sec": 36.0
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=0bsvtXdMWV4",
+      "start_sec": 105.0,
+      "end_sec": 108.0
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6-spcGwJvv0",
+      "start_sec": 22.0,
+      "end_sec": 25.0
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=KIuZgOgozxk",
+      "start_sec": 66.3,
+      "end_sec": 69.3
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 40.0,
+      "end_sec": 43.5
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 44.0,
+      "end_sec": 47.0
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 60.0,
+      "end_sec": 63.5
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=F311eKSVlhI",
+      "start_sec": 109.0,
+      "end_sec": 112.0
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "start_sec": 48.0,
+      "end_sec": 51.0
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=F311eKSVlhI",
+      "start_sec": 120.0,
+      "end_sec": 123.0
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=VzNbKcCsZgY",
+      "start_sec": 35.0,
+      "end_sec": 36.6
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=VzNbKcCsZgY",
+      "start_sec": 59.0,
+      "end_sec": 62.0
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=VzNbKcCsZgY",
+      "start_sec": 30.0,
+      "end_sec": 32.0
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261112_001_GEN_녹이_슬어야_뜨거워지는_핫팩",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "SHOP",
+  "product_name": "루프 귀마개 (Loop Experience 계열)",
+  "upload_short_title": "귀 울림 때문에 생긴 귀마개",
+  "selected_banner_title": "공연 뒤 귀가 울리는 사람의 귀마개",
+  "banner_highlight_word": "귀마개",
+  "selected_formula": "① 반전/발명 비하인드 공식",
+  "selection_reason": "ch1_story 컨셉(발명 비하인드·반전)에 맞춰 '귀마개는 소리를 막는 물건'이라는 상식을 뒤집는 ① 공식을 골랐다. 레퍼런스는 ④ 이유형(업계 1황인 이유)+ADHD 후기로 갔으므로 각도를 겹치지 않게 했다.",
+  "title_candidates": [
+    {
+      "title": "소리를 막지 않는 귀마개의 정체",
+      "formula": "① 반전/발명 비하인드 공식",
+      "rationale": "제품명 미노출. '귀마개=차단'이라는 상식을 뒤집는다. 원리(필터)는 공식 페이지로 확인함."
+    },
+    {
+      "title": "두 친구가 회사까지 그만두고 만든 귀마개",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "창업 비하인드를 내부 이야기처럼 푼다. 퇴사 사실은 공식 창업 스토리로 확인함."
+    },
+    {
+      "title": "공연 다음 날 귀 울려본 사람 필독",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "공연 후 귀 울림 경험자를 직접 겨냥한다. 효과를 약속하는 표현은 넣지 않았다."
+    },
+    {
+      "title": "소리를 안 막는데 귀마개라고 부르는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "'왜?'를 던져 원리 설명까지 보게 만든다."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "text": "콘서트 끝나고 / 귀가 계속 울려 본 사람? / 공연만 다녀오면 / 귀가 며칠씩 울리던 / 두 친구가 있었는데 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "text": "시중 귀마개는 다 껴봤지만 / 대부분 못생기거나 / 불편했다고 / 그래서 회사까지 / 그만두고 직접 만들었어 / 하지만 둘이 찾은 답은 / 소리를 막는 게 아니라 / 걸러내는 거 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "text": "안에 소리 통로랑 / 필터를 넣어서 / 저음 중음 고음을 / 고르게 줄여줌 / 실제로 써본 사람도 / 불편한 소리만 막아주고 / 대화는 잘 통한다고 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "text": "학창시절 같은 아이디어를 / 냈다가 누가 귀마개를 / 소리 듣게 쓰냐고 / 퇴짜 맞았다는 댓글도 있네 / 다음 공연 갈 땐 / 나도 이거부터 챙겨야겠다 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "콘서트 끝나고 귀가 계속 울려 본 사람?",
+      "display_text": "콘서트 끝나고",
+      "tts_text": "콘서트 끝나고",
+      "highlight_word": "콘서트",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
+      "visual_query": "extreme close-up of a glossy ring-shaped earplug held between two fingertips"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "콘서트 끝나고 귀가 계속 울려 본 사람?",
+      "display_text": "귀가 계속 울려 본 사람?",
+      "tts_text": "귀가 계속 울려 본 사람?",
+      "highlight_word": "울려",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
+      "visual_query": "a ring-shaped earplug being pressed into an ear in slow motion"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "공연만 다녀오면 귀가 며칠씩 울리던 두 친구가 있었는데",
+      "display_text": "공연만 다녀오면",
+      "tts_text": "공연만 다녀오면",
+      "highlight_word": "공연만",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "crowd jumping at a loud concert with bright stage lights and big speakers"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "공연만 다녀오면 귀가 며칠씩 울리던 두 친구가 있었는데",
+      "display_text": "귀가 며칠씩 울리던",
+      "tts_text": "귀가 며칠씩 울리던",
+      "highlight_word": "며칠씩",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "a young man wincing and covering his ear after a loud night out"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "공연만 다녀오면 귀가 며칠씩 울리던 두 친구가 있었는데",
+      "display_text": "두 친구가 있었는데",
+      "tts_text": "두 친구가 있었는데",
+      "highlight_word": "두 친구가",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "two male friends walking out of a music venue at night"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "시중 귀마개는 다 껴봤지만 대부분 못생기거나 불편했다고",
+      "display_text": "시중 귀마개는 다 껴봤지만",
+      "tts_text": "시중 귀마개는 다 껴봤지만",
+      "highlight_word": "다",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "a pile of cheap orange foam earplugs spread on a table"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "시중 귀마개는 다 껴봤지만 대부분 못생기거나 불편했다고",
+      "display_text": "대부분 못생기거나",
+      "tts_text": "대부분 못생기거나",
+      "highlight_word": "못생기거나",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "close-up of a bulky foam earplug sticking out of someone's ear"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "시중 귀마개는 다 껴봤지만 대부분 못생기거나 불편했다고",
+      "display_text": "불편했다고",
+      "tts_text": "불편했다고",
+      "highlight_word": "불편했다고",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
+      "visual_query": "person pulling an uncomfortable foam earplug out of their ear with a frown"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 회사까지 그만두고 직접 만들었어",
+      "display_text": "그래서 회사까지",
+      "tts_text": "그래서 회사까지",
+      "highlight_word": "회사까지",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
+      "visual_query": "a man packing up his office desk and walking out"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 회사까지 그만두고 직접 만들었어",
+      "display_text": "그만두고 직접 만들었어",
+      "tts_text": "그만두고 직접 만들었어",
+      "highlight_word": "직접",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
+      "visual_query": "hands assembling a small earplug prototype on a workbench"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 둘이 찾은 답은 소리를 막는 게 아니라 걸러내는 거",
+      "display_text": "하지만 둘이 찾은 답은",
+      "tts_text": "하지만 둘이 찾은 답은",
+      "highlight_word": "하지만",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
+      "visual_query": "reveal shot of a colorful ring-shaped earplug rotating on a clean background"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 둘이 찾은 답은 소리를 막는 게 아니라 걸러내는 거",
+      "display_text": "소리를 막는 게 아니라",
+      "tts_text": "소리를 막는 게 아니라",
+      "highlight_word": "막는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
+      "visual_query": "side by side comparison of a foam earplug and a ring-shaped earplug"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "하지만 둘이 찾은 답은 소리를 막는 게 아니라 걸러내는 거",
+      "display_text": "걸러내는 거",
+      "tts_text": "걸러내는 거",
+      "highlight_word": "걸러내는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
+      "visual_query": "sound waves passing through a fine mesh filter, simple animation"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌",
+      "display_text": "안에 소리 통로랑",
+      "tts_text": "안에 소리 통로랑",
+      "highlight_word": "통로랑",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
+      "visual_query": "exploded view of an earplug showing the inner acoustic channel and filter layers"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌",
+      "display_text": "필터를 넣어서",
+      "tts_text": "필터를 넣어서",
+      "highlight_word": "필터를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
+      "visual_query": "macro shot of a tiny mesh filter inside an earplug"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌",
+      "display_text": "저음 중음 고음을",
+      "tts_text": "저음 중음 고음을",
+      "highlight_word": "저음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
+      "visual_query": "audio equalizer bars for bass, mid and treble on a screen"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌",
+      "display_text": "고르게 줄여줌",
+      "tts_text": "고르게 줄여줌",
+      "highlight_word": "고르게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
+      "visual_query": "all equalizer bars dropping down evenly at the same time"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 써본 사람도 불편한 소리만 막아주고 대화는 잘 통한다고",
+      "display_text": "실제로 써본 사람도",
+      "tts_text": "실제로 써본 사람도",
+      "highlight_word": "실제로",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 근거·수치 (모션 스틸컷/클로즈업)",
+      "visual_query": "comment_capture: 날카로운 소리에 예민해서 샀는데 불편한 소리만 막아주고 대화는 잘 통함"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 써본 사람도 불편한 소리만 막아주고 대화는 잘 통한다고",
+      "display_text": "불편한 소리만 막아주고",
+      "tts_text": "불편한 소리만 막아주고",
+      "highlight_word": "불편한",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_stage_label": "📊 3단계: 근거·수치 (모션 스틸컷/클로즈업)",
+      "visual_query": "comment_capture: 날카로운 소리에 예민해서 샀는데 불편한 소리만 막아주고 대화는 잘 통함"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "실제로 써본 사람도 불편한 소리만 막아주고 대화는 잘 통한다고",
+      "display_text": "대화는 잘 통한다고",
+      "tts_text": "대화는 잘 통한다고",
+      "highlight_word": "대화는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
+      "visual_query": "two friends chatting and laughing in a loud bar while wearing ring-shaped earplugs"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "학창시절 같은 아이디어를 냈다가 누가 귀마개를 소리 듣게 쓰냐고 퇴짜 맞았다는 댓글도 있네",
+      "display_text": "학창시절 같은 아이디어를",
+      "tts_text": "학창시절 같은 아이디어를",
+      "highlight_word": "아이디어를",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "comment_capture: 학창시절 이 아이디어를 선생님께 가져갔다가 누가 이어플러그를 소리 듣게 쓰냐고 빠꾸당해 포기함"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "학창시절 같은 아이디어를 냈다가 누가 귀마개를 소리 듣게 쓰냐고 퇴짜 맞았다는 댓글도 있네",
+      "display_text": "냈다가 누가 귀마개를",
+      "tts_text": "냈다가 누가 귀마개를",
+      "highlight_word": "귀마개를",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "comment_capture: 학창시절 이 아이디어를 선생님께 가져갔다가 누가 이어플러그를 소리 듣게 쓰냐고 빠꾸당해 포기함"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "학창시절 같은 아이디어를 냈다가 누가 귀마개를 소리 듣게 쓰냐고 퇴짜 맞았다는 댓글도 있네",
+      "display_text": "소리 듣게 쓰냐고",
+      "tts_text": "소리 듣게 쓰냐고",
+      "highlight_word": "듣게",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "slow zoom on a single ring earplug resting in an open palm"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "학창시절 같은 아이디어를 냈다가 누가 귀마개를 소리 듣게 쓰냐고 퇴짜 맞았다는 댓글도 있네",
+      "display_text": "퇴짜 맞았다는 댓글도 있네",
+      "tts_text": "퇴짜 맞았다는 댓글도 있네",
+      "highlight_word": "퇴짜",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "comment_capture: 하.. 그때 포기하지 말걸"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "다음 공연 갈 땐 나도 이거부터 챙겨야겠다",
+      "display_text": "다음 공연 갈 땐",
+      "tts_text": "다음 공연 갈 땐",
+      "highlight_word": "공연",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "person putting earplugs into a small case before heading out to a concert"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "다음 공연 갈 땐 나도 이거부터 챙겨야겠다",
+      "display_text": "나도 이거부터 챙겨야겠다",
+      "tts_text": "나도 이거부터 챙겨야겠다",
+      "highlight_word": "이거부터",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
+      "visual_query": "close-up of a ring-shaped earplug in its carry case held in a hand"
+    }
+  ],
+  "clean_tts_text": "콘서트 끝나고 귀가 계속 울려 본 사람? 공연만 다녀오면 귀가 며칠씩 울리던 두 친구가 있었는데. 시중 귀마개는 다 껴봤지만 대부분 못생기거나 불편했다고. 그래서 회사까지 그만두고 직접 만들었어. 하지만 둘이 찾은 답은 소리를 막는 게 아니라 걸러내는 거. 안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌. 실제로 써본 사람도 불편한 소리만 막아주고 대화는 잘 통한다고. 학창시절 같은 아이디어를 냈다가 누가 귀마개를 소리 듣게 쓰냐고 퇴짜 맞았다는 댓글도 있네. 다음 공연 갈 땐 나도 이거부터 챙겨야겠다.",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 이 귀마개는 벨기에 앤트워프에 본사를 둔 Loop라는 회사 제품이에요. 고등학교 때부터 친구였던 두 사람이 2016년에 시작했어요.\n- 처음엔 두 창업자가 각자 약 4만 달러씩 들여서 시작했고, 시제품은 이쑤시개에 꽂아서 테스트했다고 해요.\n- 동그란 링 모양은 일부러 장신구처럼 보이게 디자인한 거래요.\n- 미국 CNBC 보도로는 2022년 매출이 약 4,410만 달러였다고 해요.\n- 원래는 공연·페스티벌 가는 사람들을 위해 만들었는데, 지금은 소음에 예민한 사람들도 많이 찾는대요.\n- 더 조용하게 쓰고 싶을 땐 구멍을 막는 별도 마개(Mute)를 끼우면 5dB 정도 더 줄어든다고 해요.\n\n(쇼핑 제휴 승인 전이라 구매 링크 안내는 아직 넣지 않았어요 — DEC-018)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "콘서트 끝나고 귀가 계속 울려 본 사람? / 하지만 둘이 찾은 답은 소리를 막는 게 아니라 걸러내는 거",
+      "matched_trigger_words": [
+        "하지만",
+        "막는 게 아니라"
+      ],
+      "explanation": "'귀마개=차단' 상식을 첫 문장에서 뒤집고, '하지만'으로 발상 전환(차단→걸러냄)을 보여준다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "안에 소리 통로랑 필터를 넣어서 저음 중음 고음을 고르게 줄여줌 / 실제로 써본 사람도 불편한 소리만 막아주고 대화는 잘 통한다고",
+      "matched_trigger_words": [
+        "통로",
+        "필터",
+        "저음 중음 고음",
+        "실제로 써본"
+      ],
+      "explanation": "작동 원리는 Loop 공식 페이지, 후기는 레퍼런스 영상의 실제 댓글(댓글 ID 기록)로 확인한 내용만 썼다. 후기 '수치'(몇 명 등)는 넣지 않았다."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "대화는 잘 통한다고 / 다음 공연 갈 땐",
+      "matched_trigger_words": [
+        "대화",
+        "공연"
+      ],
+      "explanation": "대화·공연이라는 일상 상황으로 체감시킨다. 가격은 확인 시점·지역마다 달라 하드코딩하지 않았다(FB-004)."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "공연만 다녀오면 귀가 며칠씩 울리던 / 대부분 못생기거나 불편했다고",
+      "matched_trigger_words": [
+        "귀가 며칠씩 울리던",
+        "못생기거나",
+        "불편했다고"
+      ],
+      "explanation": "공연 후 귀 울림, 못생기고 불편한 기존 귀마개라는 겪어본 불편을 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "다음 공연 갈 땐 나도 이거부터 챙겨야겠다",
+      "matched_trigger_words": [
+        "나도",
+        "챙겨야겠다"
+      ],
+      "explanation": "'퇴짜 맞았다는 댓글' 일화로 댓글 참여를 유도하고 1인칭 다짐으로 끝내며, 고정댓글에 비하인드 TMI를 둔다(쇼핑 링크는 제휴 승인 후)."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "루프 귀마개",
+      "루프 이어플러그",
+      "Loop 이어플러그 착용",
+      "콘서트 귀마개"
+    ],
+    "en": [
+      "Loop Experience earplugs",
+      "Loop earplugs review",
+      "Loop earplugs concert",
+      "Loop earplugs how it works",
+      "Loop earplugs founders Maarten Bodewes Dimitri O",
+      "foam earplugs vs high fidelity earplugs"
+    ],
+    "zh": [
+      "Loop耳塞",
+      "Loop 耳塞 演唱会",
+      "Loop 降噪耳塞 测评"
+    ]
+  },
+  "bgm_mood": "curious",
+  "angle_diff_note": "레퍼런스 yf_OrRKPkLI는 '업계 1황인 이유'(④)+ADHD 후기로 마무리. 이번 대본은 '소리를 막지 않는 귀마개'라는 상식 반전(①)과 창업 비하인드(공연 후 귀 울림, 퇴사, 필터 원리)와 '같은 아이디어로 퇴짜 맞았다'는 실제 댓글 일화로 각도를 바꿨다. ADHD 후기는 쓰지 않았다.",
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "두 창업자가 공연 후 며칠씩 가는 귀 울림을 겪음",
+      "source": "https://www.cnbc.com/2023/10/10/loop-earplugs-how-childhood-friends-startup-brings-in-millions.html",
+      "quote": "they noticed a ringing in their ears after loud concerts that could last for days"
+    },
+    {
+      "claim": "시중 귀마개를 다 써봤고, 대부분 못생기거나 효과 없거나 불편했음",
+      "source": "https://loopearplugs.com/blogs/blog/the-founders-story ; CNBC(위 링크)",
+      "quote": "They tried every earplug on the market in search of a solution / Most products on the market were ugly, ineffective or uncomfortable."
+    },
+    {
+      "claim": "회사(커리어)를 그만두고 Loop를 시작함, 2016년",
+      "source": "https://loopearplugs.com/blogs/blog/the-founders-story",
+      "quote": "they left their careers behind to embark on a new adventure / started Loop back in 2016"
+    },
+    {
+      "claim": "차단 대신 음향 통로와 메시로 걸러내고, 저·중·고음을 고르게 줄여 음악과 말소리가 또렷함",
+      "source": "https://us.loopearplugs.com/pages/high-fidelity-earplugs",
+      "quote": "made with a patented acoustic channel and mesh to filter them instead / reducing the bass, midrange and treble frequencies proportionally / music and speech remain clear and natural"
+    },
+    {
+      "claim": "(고정댓글) 장신구처럼 보이게 한 동그란 디자인",
+      "source": "CNBC(위 링크)",
+      "quote": "designed to look like jewelry, have a distinctive circle design"
+    },
+    {
+      "claim": "(고정댓글) 2022년 매출 약 4,410만 달러",
+      "source": "CNBC(위 링크)",
+      "quote": "roughly $44.1 million in U.S. dollars in 2022, a 350% year-over-year increase"
+    },
+    {
+      "claim": "(고정댓글) 앤트워프 본사, 각자 약 4만 달러 투자, 이쑤시개 시제품",
+      "source": "CNBC(위 링크)",
+      "quote": "headquarters in Antwerp / Each co-founder spent roughly $40,000 / on little toothpicks"
+    },
+    {
+      "claim": "(고정댓글) Mute 마개로 5dB 추가 감소",
+      "source": "https://us.loopearplugs.com/pages/high-fidelity-earplugs",
+      "quote": "(or an extra 5 dB with the Loop Experience Plus)"
+    },
+    {
+      "claim": "(고정댓글) 처음엔 공연·페스티벌 관객이 주 대상",
+      "source": "https://loopearplugs.com/blogs/blog/the-founders-story",
+      "quote": "In the beginning, Loop's biggest focus was concert and festival-goers"
+    },
+    {
+      "claim": "(대본 3단계_1 후기) 불편한 소리만 막아주고 대화는 잘 통함",
+      "source": "https://www.youtube.com/shorts/yf_OrRKPkLI",
+      "comment_id": "Ugxzf9j7ZgDiKg3ngml4AaABAg",
+      "comment_position": "인기순(top) 3번째 루트 댓글, 좋아요 약 2,200 (2026-11-11 yt-dlp 수집)",
+      "quote": "ADHD는 아닌데(아마도) 실생활에 쓰기 너무 좋음\n날카로운 소리 예민한 편이라 샀는데 딱 불편한 소리 정도만 막아주고 대화는 잘 통함"
+    },
+    {
+      "claim": "(대본 4단계_0 댓글) 학창시절 같은 아이디어를 냈다가 퇴짜 맞음",
+      "source": "https://www.youtube.com/shorts/yf_OrRKPkLI",
+      "comment_id": "UgyZVgbNAB2Ckz95Kf14AaABAg",
+      "comment_position": "인기순(top) 9번째 루트 댓글, 좋아요 약 898 (2026-11-11 yt-dlp 수집)",
+      "quote": "나 이거 학창시절(15년전)에 발명 해볼려고 아이디어 가지고 선생님께 가져갔는데, 누가 이머플러그를 소리 듣게 쓰냐고 빠꾸당해서 포기한 아이디어임.\n하.. 그때 포기하지 말걸."
+    },
+    {
+      "claim": "레퍼런스 영상 내용(창립자 클럽 이명, 노이즈 필터링, 단계별 음압, ADHD 후기)",
+      "source": "https://www.youtube.com/shorts/yf_OrRKPkLI (자동자막 ko, 1초 프레임 확인)",
+      "quote": "참고만 함. ADHD 후기 등은 독립 확인 못 해서 대본에 쓰지 않음"
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261111_002_SHOP_소리를_막지_않는_귀마개",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목만 다름, DEC-053 ④)",
+    "source": "temp/T-073/scripts (T-073 말투 개편, T-072 B 문구)",
+    "task": "T-074"
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "voice_preset": "typecast_ch1",
+  "total_duration_sec": 28.48,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "한 낚시꾼이",
+      "highlight_word": "낚시꾼이",
+      "start_sec": 0.0,
+      "end_sec": 0.68,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "거위털을",
+      "highlight_word": "거위털을",
+      "start_sec": 0.68,
+      "end_sec": 1.14,
+      "duration_sec": 0.46
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "사 들인 이유?",
+      "highlight_word": "사 들인",
+      "start_sec": 1.14,
+      "end_sec": 1.89,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "겨울 강에서",
+      "highlight_word": "겨울",
+      "start_sec": 1.89,
+      "end_sec": 2.47,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "물고기를 잔뜩 잡고",
+      "highlight_word": "잔뜩",
+      "start_sec": 2.47,
+      "end_sec": 3.33,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "덥다고 코트를",
+      "highlight_word": "코트를",
+      "start_sec": 3.33,
+      "end_sec": 4.08,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "친구한테 맡겼어",
+      "highlight_word": "맡겼어",
+      "start_sec": 4.08,
+      "end_sec": 5.02,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "근데 물고기 45킬로를",
+      "highlight_word": "45킬로를",
+      "start_sec": 5.02,
+      "end_sec": 6.4,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "메고 절벽을 오르는데",
+      "highlight_word": "절벽을",
+      "start_sec": 6.4,
+      "end_sec": 7.79,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "땀에 젖은 셔츠가",
+      "highlight_word": "젖은",
+      "start_sec": 7.79,
+      "end_sec": 8.72,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "그대로 얼어붙음",
+      "highlight_word": "얼어붙음",
+      "start_sec": 8.72,
+      "end_sec": 9.65,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "display_text": "꼭대기에서 나무에 기대",
+      "highlight_word": "나무에",
+      "start_sec": 9.65,
+      "end_sec": 10.7,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_3",
+      "display_text": "선 채로 잠들어 버렸어",
+      "highlight_word": "잠들어",
+      "start_sec": 10.7,
+      "end_sec": 11.96,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "겨우 깨서 총을 세 번 쏴",
+      "highlight_word": "세",
+      "start_sec": 11.96,
+      "end_sec": 13.14,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
+      "sentence_group_id": "2단계_4",
+      "display_text": "친구 덕에 살았는데",
+      "highlight_word": "살았는데",
+      "start_sec": 13.14,
+      "end_sec": 14.32,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "그때 떠오른 게",
+      "highlight_word": "떠오른",
+      "start_sec": 14.32,
+      "end_sec": 15.09,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "삼촌이 해 준",
+      "highlight_word": "삼촌이",
+      "start_sec": 15.09,
+      "end_sec": 15.65,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "러시아 군인 얘기",
+      "highlight_word": "러시아",
+      "start_sec": 15.65,
+      "end_sec": 16.62,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "깃털 채운 코트로",
+      "highlight_word": "깃털",
+      "start_sec": 16.62,
+      "end_sec": 17.44,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "만주 겨울을",
+      "highlight_word": "만주",
+      "start_sec": 17.44,
+      "end_sec": 17.97,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "버텼다는 거",
+      "highlight_word": "버텼다는",
+      "start_sec": 17.97,
+      "end_sec": 18.8,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "display_text": "그래서 거위털을 사다가",
+      "highlight_word": "거위털을",
+      "start_sec": 18.8,
+      "end_sec": 19.89,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_7",
+      "display_text": "누빈 재킷을 만들었음",
+      "highlight_word": "누빈",
+      "start_sec": 19.89,
+      "end_sec": 21.22,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "털이 한쪽으로 안 쏠리게",
+      "highlight_word": "쏠리게",
+      "start_sec": 21.22,
+      "end_sec": 22.33,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "마름모로 누빈 이 옷이",
+      "highlight_word": "마름모로",
+      "start_sec": 22.33,
+      "end_sec": 23.66,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "1940년에 미국 첫",
+      "highlight_word": "1940년에",
+      "start_sec": 23.66,
+      "end_sec": 24.96,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
+      "sentence_group_id": "3단계_8",
+      "display_text": "다운재킷 특허를 받았어",
+      "highlight_word": "특허를",
+      "start_sec": 24.96,
+      "end_sec": 26.3,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "올겨울엔 이 패딩 입고",
+      "highlight_word": "패딩",
+      "start_sec": 26.3,
+      "end_sec": 27.28,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "낚시 한번",
+      "highlight_word": "낚시",
+      "start_sec": 27.28,
+      "end_sec": 27.68,
+      "duration_sec": 0.4
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
+      "sentence_group_id": "4단계_9",
+      "display_text": "가 봐야지",
+      "highlight_word": "봐야지",
+      "start_sec": 27.68,
+      "end_sec": 28.48,
+      "duration_sec": 0.8
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.68,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('사 들인 이유?')"
+    },
+    {
+      "time_sec": 1.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겨울 강에서')"
+    },
+    {
+      "time_sec": 2.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('물고기를 잔뜩 잡고')"
+    },
+    {
+      "time_sec": 3.33,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('덥다고 코트를')"
+    },
+    {
+      "time_sec": 4.08,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('친구한테 맡겼어')"
+    },
+    {
+      "time_sec": 4.98,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 물고기 45킬') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 물고기 45킬')"
+    },
+    {
+      "time_sec": 6.4,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('메고 절벽을 오르는')"
+    },
+    {
+      "time_sec": 7.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('땀에 젖은 셔츠가')"
+    },
+    {
+      "time_sec": 8.72,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그대로 얼어붙음')"
+    },
+    {
+      "time_sec": 9.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('꼭대기에서 나무에 ')"
+    },
+    {
+      "time_sec": 10.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('선 채로 잠들어 버')"
+    },
+    {
+      "time_sec": 11.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겨우 깨서 총을 세')"
+    },
+    {
+      "time_sec": 13.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('친구 덕에 살았는데')"
+    },
+    {
+      "time_sec": 14.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그때 떠오른 게')"
+    },
+    {
+      "time_sec": 15.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('삼촌이 해 준')"
+    },
+    {
+      "time_sec": 15.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('러시아 군인 얘기')"
+    },
+    {
+      "time_sec": 16.62,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('깃털 채운 코트로')"
+    },
+    {
+      "time_sec": 17.44,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('만주 겨울을')"
+    },
+    {
+      "time_sec": 17.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('버텼다는 거')"
+    },
+    {
+      "time_sec": 18.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 거위털을 사')"
+    },
+    {
+      "time_sec": 19.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('누빈 재킷을 만들었')"
+    },
+    {
+      "time_sec": 21.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('털이 한쪽으로 안 ')"
+    },
+    {
+      "time_sec": 22.33,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('마름모로 누빈 이 ')"
+    },
+    {
+      "time_sec": 23.66,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1940년에 미국 ')"
+    },
+    {
+      "time_sec": 24.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다운재킷 특허를 받')"
+    },
+    {
+      "time_sec": 26.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('올겨울엔 이 패딩 ')"
+    },
+    {
+      "time_sec": 27.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('낚시 한번')"
+    },
+    {
+      "time_sec": 27.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가 봐야지')"
+    }
+  ]
+}

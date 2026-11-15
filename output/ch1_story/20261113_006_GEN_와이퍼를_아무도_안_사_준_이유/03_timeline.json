@@ -37,7 +37,7 @@
     },
     {
       "slot_index": 1,
-      "caption_text": "발명한 여자가 있음",
+      "caption_text": "발명한 여자",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "1902 New York streetcar in blizzard, people waiting",
@@ -121,7 +121,7 @@
     },
     {
       "slot_index": 5,
-      "caption_text": "앞유리 눈을 닦고 있었음",
+      "caption_text": "앞유리 눈을 닦고 있었는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "snow covered windshield, poor visibility",
@@ -205,7 +205,7 @@
     },
     {
       "slot_index": 9,
-      "caption_text": "1903년에 특허를 받음",
+      "caption_text": "1903년에 특허를 받았어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "US patent 743,801 header 'PATENTED NOV. 10, 1903'",
@@ -247,7 +247,7 @@
     },
     {
       "slot_index": 11,
-      "caption_text": "사 주지 않았음",
+      "caption_text": "사 주지 않았다",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "1900s street scene (archival)",
@@ -260,8 +260,8 @@
       "source_title": "Automobile parade",
       "source_start_sec": 45.6,
       "source_end_sec": 46.39,
-      "selected_scene_id": "qYMFJTkjV74_45.60-46.39_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\qYMFJTkjV74_45.60-46.39_src.mp4",
+      "selected_scene_id": "qYMFJTkjV74_45.60-46.39_src_L0.94",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\qYMFJTkjV74_45.60-46.39_src_L0.94.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "같은 필름, 다가오는 초기 자동차 [DEC-051 원본 비율로 다시 자름]"
@@ -323,8 +323,8 @@
       "source_title": "Old Typewriters (1950)",
       "source_start_sec": 22.6,
       "source_end_sec": 23.14,
-      "selected_scene_id": "2Wgu5hnrAnI_22.60-23.14_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\2Wgu5hnrAnI_22.60-23.14_src.mp4",
+      "selected_scene_id": "2Wgu5hnrAnI_22.60-23.14_src_L0.89",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\2Wgu5hnrAnI_22.60-23.14_src_L0.89.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "타자기에 걸린 종이(편지) [DEC-051 원본 비율로 다시 자름]"
@@ -373,7 +373,7 @@
     },
     {
       "slot_index": 17,
-      "caption_text": "말까지 나왔음",
+      "caption_text": "말까지 나왔어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "wiper in rain POV",
@@ -386,8 +386,8 @@
       "source_title": "POV DRIVE | PURE SOUND: Rain & Wipers on a Lancia Delta (No Music)",
       "source_start_sec": 107.0,
       "source_end_sec": 107.81,
-      "selected_scene_id": "jgO3wR4MmUE_107.00-107.81_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\jgO3wR4MmUE_107.00-107.81_src.mp4",
+      "selected_scene_id": "jgO3wR4MmUE_107.00-107.81_src_L0.91",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\jgO3wR4MmUE_107.00-107.81_src_L0.91.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "같은 영상, 와이퍼 움직임 [DEC-051 원본 비율로 다시 자름]"
@@ -428,8 +428,8 @@
       "source_title": "New York City In A Blizzard (1902 Original Black & White Film)",
       "source_start_sec": 101.2,
       "source_end_sec": 101.95,
-      "selected_scene_id": "SL4LEzEuDG4_101.20-101.95_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\SL4LEzEuDG4_101.20-101.95_src.mp4",
+      "selected_scene_id": "SL4LEzEuDG4_101.20-101.95_src_L0.89",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\SL4LEzEuDG4_101.20-101.95_src_L0.89.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "말이 끄는 마차 클로즈업 [DEC-051 원본 비율로 다시 자름]"
@@ -478,7 +478,7 @@
     },
     {
       "slot_index": 22,
-      "caption_text": "1920년에 끝나 버림",
+      "caption_text": "1920년에 끝나 버렸는데",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
       "visual_query": "1920s street traffic (archival)",
@@ -491,15 +491,15 @@
       "source_title": "Driving Around New York City   1928",
       "source_start_sec": 41.1,
       "source_end_sec": 42.64,
-      "selected_scene_id": "SA18cp_J0Ds_41.10-42.64_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\SA18cp_J0Ds_41.10-42.64_src.mp4",
+      "selected_scene_id": "SA18cp_J0Ds_41.10-42.64_src_L1.71",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\SA18cp_J0Ds_41.10-42.64_src_L1.71.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "1928 뉴욕 거리, 자동차가 가득함(분위기 — 1920년 장면 아님) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 23,
-      "caption_text": "그런데 바로 2년 뒤",
+      "caption_text": "바로 2년 뒤",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
       "visual_query": "1922 Cadillac driving",
@@ -554,8 +554,8 @@
       "source_title": "Cruising in the Country in my 1922 Cadillac Type 61 Touring",
       "source_start_sec": 7.9,
       "source_end_sec": 9.17,
-      "selected_scene_id": "mc2CZgcQSHU_7.90-9.17_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\mc2CZgcQSHU_7.90-9.17_src.mp4",
+      "selected_scene_id": "mc2CZgcQSHU_7.90-9.17_src_L1.33",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_006_GEN_와이퍼를_아무도_안_사_준_이유\\clips_src\\mc2CZgcQSHU_7.90-9.17_src_L1.33.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "1922 캐딜락 Type 61 주행 옆모습(앞유리) [DEC-051 원본 비율로 다시 자름]"
@@ -625,7 +625,7 @@
     },
     {
       "slot_index": 29,
-      "caption_text": "올랐다고 함",
+      "caption_text": "올랐어",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🎯 4단계: 감정 착지 장면",
       "visual_query": "inductees with medals on stage",

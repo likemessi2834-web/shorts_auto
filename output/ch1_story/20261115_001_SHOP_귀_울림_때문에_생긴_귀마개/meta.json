@@ -1,0 +1,273 @@
+{
+  "prod_id": "20261115_001_SHOP_귀_울림_때문에_생긴_귀마개",
+  "account_code": "ch1_story",
+  "ref_video_id": "yf_OrRKPkLI",
+  "category_type": "SHOP",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T20:27:08.091052",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "귀 울림 때문에 생긴 귀마개",
+      "description": "공연 뒤 귀가 울리는 사람의 귀마개\n#쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 이 귀마개는 벨기에 앤트워프에 본사를 둔 Loop라는 회사 제품이에요. 고등학교 때부터 친구였던 두 사람이 2016년에 시작했어요.\n- 처음엔 두 창업자가 각자 약 4만 달러씩 들여서 시작했고, 시제품은 이쑤시개에 꽂아서 테스트했다고 해요.\n- 동그란 링 모양은 일부러 장신구처럼 보이게 디자인한 거래요.\n- 미국 CNBC 보도로는 2022년 매출이 약 4,410만 달러였다고 해요.\n- 원래는 공연·페스티벌 가는 사람들을 위해 만들었는데, 지금은 소음에 예민한 사람들도 많이 찾는대요.\n- 더 조용하게 쓰고 싶을 땐 구멍을 막는 별도 마개(Mute)를 끼우면 5dB 정도 더 줄어든다고 해요.\n\n(쇼핑 제휴 승인 전이라 구매 링크 안내는 아직 넣지 않았어요 — DEC-018)"
+    },
+    "instagram_reels": "공연 뒤 귀가 울리는 사람의 귀마개\n#릴스",
+    "tiktok": "공연 뒤 귀가 울리는 사람의 귀마개",
+    "threads": "공연 뒤 귀가 울리는 사람의 귀마개",
+    "naver_clip": "공연 뒤 귀가 울리는 사람의 귀마개"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
+      "start_sec": 163.34,
+      "end_sec": 166.34
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
+      "start_sec": 424.05,
+      "end_sec": 427.05
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GFAt7v-TWIc",
+      "start_sec": 256.19,
+      "end_sec": 257.39
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Pw4qzij-ryE",
+      "start_sec": 253.71,
+      "end_sec": 256.71
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-Db-0g1FuR8",
+      "start_sec": 55.07,
+      "end_sec": 58.07
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
+      "start_sec": 26.25,
+      "end_sec": 29.25
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=TlPcRR93Ol0",
+      "start_sec": 112.4,
+      "end_sec": 115.4
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
+      "start_sec": 137.77,
+      "end_sec": 140.77
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=cISYzA36-ZY",
+      "start_sec": 77.99,
+      "end_sec": 80.58
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ys18I46hzhE",
+      "start_sec": 93.99,
+      "end_sec": 96.99
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=148SsUAUz80",
+      "start_sec": 251.22,
+      "end_sec": 254.22
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
+      "start_sec": 43.71,
+      "end_sec": 45.91
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎨 모션그래픽",
+      "source_url": "generated",
+      "start_sec": 0.0,
+      "end_sec": 3.0
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=148SsUAUz80",
+      "start_sec": 243.18,
+      "end_sec": 246.18
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ys18I46hzhE",
+      "start_sec": 88.85,
+      "end_sec": 91.85
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vRa_Zk90lDc",
+      "start_sec": 180.13,
+      "end_sec": 183.13
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=1OyfQ5Tdjr4",
+      "start_sec": 12.22,
+      "end_sec": 15.22
+    },
+    {
+      "slot": 17,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=Ugxzf9j7ZgDiKg3ngml4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:21.524618+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot17_d1.mp4",
+        "reason": "FB-013 video slot after comment removed; comment shown for reading time"
+      }
+    },
+    {
+      "slot": 18,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=Ugxzf9j7ZgDiKg3ngml4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:21.524618+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot18_d1.mp4",
+        "reason": "FB-013 clip merged into one continuous comment shot"
+      }
+    },
+    {
+      "slot": 19,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=Ugxzf9j7ZgDiKg3ngml4AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:21.524618+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot17_d1.mp4",
+        "reason": "FB-013 video slot after comment removed; comment shown for reading time"
+      }
+    },
+    {
+      "slot": 20,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=UgyZVgbNAB2Ckz95Kf14AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:40.964375+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot20_d2.mp4",
+        "reason": "FB-013 video slot after comment removed; comment shown for reading time"
+      }
+    },
+    {
+      "slot": 21,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=UgyZVgbNAB2Ckz95Kf14AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:40.964375+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot21_d2.mp4",
+        "reason": "FB-013 clip merged into one continuous comment shot"
+      }
+    },
+    {
+      "slot": 22,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=UgyZVgbNAB2Ckz95Kf14AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:40.964375+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot20_d2.mp4",
+        "reason": "FB-013 video slot after comment removed; comment shown for reading time"
+      }
+    },
+    {
+      "slot": 23,
+      "source_badge": "💬 댓글캡처",
+      "source_url": "https://www.youtube.com/watch?v=yf_OrRKPkLI&lc=UgyZVgbNAB2Ckz95Kf14AaABAg",
+      "start_sec": null,
+      "end_sec": null,
+      "captured_at": "2026-11-11T17:10:40.964375+09:00",
+      "mosaic_applied": true,
+      "replaced_from": {
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\comment_clips\\slot23_d2.mp4",
+        "reason": "FB-013 clip merged into one continuous comment shot"
+      }
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=brpK5luLQQY",
+      "start_sec": 15.64,
+      "end_sec": 18.64
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
+      "start_sec": 230.13,
+      "end_sec": 233.13,
+      "replaced_from": {
+        "selected_scene_id": "148SsUAUz80_s044",
+        "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\148SsUAUz80_s044.mp4",
+        "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\148SsUAUz80_s044.jpg",
+        "source_url": "https://www.youtube.com/watch?v=148SsUAUz80",
+        "source_start_sec": 534.06,
+        "source_end_sec": 537.06,
+        "source_title": "Concert Earplugs Buyers Guide: Save Your Hearing Without Breaking the Bank",
+        "clip_score": 0.2689,
+        "selected_rank": 2,
+        "selection_method": "claude_review",
+        "selection_note": "Claude 검토: 1순위는 envato 워터마크가 박힌 스톡 미리보기이고 귀마개가 아닌 헤드폰. 웃는 페스티벌 관객(2순위)으로 교체",
+        "caption_text": "나도 귀부터 챙겨야겠다",
+        "reason": "T-034 L-SCR-001: 마무리 멘트 \"이거부터\"가 가리키는 제품이 화면에 보이도록 교체"
+      }
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261111_002_SHOP_소리를_막지_않는_귀마개",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

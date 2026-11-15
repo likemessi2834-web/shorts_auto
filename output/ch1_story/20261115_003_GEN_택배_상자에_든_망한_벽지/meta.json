@@ -1,0 +1,237 @@
+{
+  "prod_id": "20261115_003_GEN_택배_상자에_든_망한_벽지",
+  "account_code": "ch1_story",
+  "ref_video_id": "yf_OrRKPkLI",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T20:40:37.566382",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "택배 상자에 든 망한 벽지",
+      "description": "망한 벽지가 택배 상자에 든 이유\n#뽁뽁이 #에어캡 #발명비하인드 #겨울단열 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 처음 만든 두 사람은 엔지니어 알프레드 필딩과 스위스 출신 발명가 마크 샤반이에요. 회사 이름 '실드에어(Sealed Air)'는 말 그대로 '가둔 공기'라는 뜻이에요.\n- 회사를 세운 해는 자료마다 1959년·1960년으로 달라요.\n- 2015년엔 이 회사가 '안 터지는 뽁뽁이(아이버블랩)'를 내놨어요. 방울을 길게 이어 붙여서 웬만큼 눌러도 안 터지고, 바람 넣기 전 부피가 기존의 약 50분의 1이라 배송이 쉽대요(Engadget 2015). 원래 터지는 뽁뽁이도 계속 판다고 했어요.\n- 창문에 붙일 땐 올록볼록한 면이 유리에 닿게 붙이라고 해요(MBC 뉴스투데이 2020, 강쌤철물).\n\n🎬 영상 출처(유튜브): YTN 사이언스, EBS Awesome Factory, TAEBBULI, CuriousMarc, Grow Paradise, 강쌤철물"
+    },
+    "instagram_reels": "망한 벽지가 택배 상자에 든 이유\n#뽁뽁이 #에어캡 #발명비하인드 #겨울단열 #릴스",
+    "tiktok": "망한 벽지가 택배 상자에 든 이유\n#뽁뽁이 #에어캡 #발명비하인드 #겨울단열",
+    "threads": "망한 벽지가 택배 상자에 든 이유",
+    "naver_clip": "망한 벽지가 택배 상자에 든 이유\n#뽁뽁이 #에어캡 #발명비하인드 #겨울단열"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 108.02,
+      "end_sec": 109.0
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 143.6,
+      "end_sec": 145.4
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 175.6,
+      "end_sec": 177.35
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 23.6,
+      "end_sec": 24.9
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PY6VF6UZItQ",
+      "start_sec": 166.0,
+      "end_sec": 168.2
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PY6VF6UZItQ",
+      "start_sec": 200.0,
+      "end_sec": 202.2
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 112.0,
+      "end_sec": 113.3
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 139.0,
+      "end_sec": 140.4
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=qNnI5H_35Qw",
+      "start_sec": 94.6,
+      "end_sec": 96.4
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 133.6,
+      "end_sec": 134.7
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PwftXqJu8hs",
+      "start_sec": 121.0,
+      "end_sec": 122.3
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PwftXqJu8hs",
+      "start_sec": 12.0,
+      "end_sec": 14.0
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 194.0,
+      "end_sec": 195.3
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 232.4,
+      "end_sec": 233.4
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PY6VF6UZItQ",
+      "start_sec": 320.0,
+      "end_sec": 321.5
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "start_sec": 7.6,
+      "end_sec": 8.6
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 7.0,
+      "end_sec": 8.3
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UM6uANITzNA",
+      "start_sec": 147.0,
+      "end_sec": 148.3
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "start_sec": 123.0,
+      "end_sec": 124.5
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "start_sec": 159.0,
+      "end_sec": 160.5
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "start_sec": 175.0,
+      "end_sec": 176.3
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UM6uANITzNA",
+      "start_sec": 153.0,
+      "end_sec": 154.3
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UM6uANITzNA",
+      "start_sec": 175.0,
+      "end_sec": 176.3
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=39c0Y4VN3-o",
+      "start_sec": 208.0,
+      "end_sec": 209.2
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UM6uANITzNA",
+      "start_sec": 204.0,
+      "end_sec": 205.5
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 118.0,
+      "end_sec": 119.3
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6Y_R2UbeJGw",
+      "start_sec": 156.0,
+      "end_sec": 157.1
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=PY6VF6UZItQ",
+      "start_sec": 358.2,
+      "end_sec": 359.2
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UM6uANITzNA",
+      "start_sec": 241.0,
+      "end_sec": 242.6
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261112_002_GEN_원래_벽지였던_뽁뽁이",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

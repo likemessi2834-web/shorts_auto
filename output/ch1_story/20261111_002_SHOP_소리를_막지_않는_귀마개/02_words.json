@@ -1,6 +1,6 @@
 {
-  "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 28.89,
+  "voice_preset": "typecast_ch1",
+  "total_duration_sec": 26.28,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +9,8 @@
       "display_text": "귀마개인데 소리를",
       "highlight_word": "귀마개인데",
       "start_sec": 0.0,
-      "end_sec": 1.0,
-      "duration_sec": 1.0
+      "end_sec": 0.88,
+      "duration_sec": 0.88
     },
     {
       "index": 1,
@@ -18,9 +18,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "막지 않는다면 믿겠음?",
       "highlight_word": "막지",
-      "start_sec": 1.0,
-      "end_sec": 2.25,
-      "duration_sec": 1.25
+      "start_sec": 0.88,
+      "end_sec": 2.12,
+      "duration_sec": 1.24
     },
     {
       "index": 2,
@@ -28,9 +28,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "공연만 다녀오면",
       "highlight_word": "공연만",
-      "start_sec": 2.25,
-      "end_sec": 3.26,
-      "duration_sec": 1.01
+      "start_sec": 2.12,
+      "end_sec": 2.99,
+      "duration_sec": 0.87
     },
     {
       "index": 3,
@@ -38,19 +38,19 @@
       "sentence_group_id": "1단계_1",
       "display_text": "귀가 며칠씩 울리던",
       "highlight_word": "며칠씩",
-      "start_sec": 3.26,
-      "end_sec": 4.41,
-      "duration_sec": 1.15
+      "start_sec": 2.99,
+      "end_sec": 3.86,
+      "duration_sec": 0.87
     },
     {
       "index": 4,
       "stage": "1단계: 후킹 - 공감형 불만 / 인지 파괴 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "display_text": "두 친구가 있었음",
+      "display_text": "두 친구가 있었는데",
       "highlight_word": "두 친구가",
-      "start_sec": 4.41,
-      "end_sec": 5.41,
-      "duration_sec": 1.0
+      "start_sec": 3.86,
+      "end_sec": 4.98,
+      "duration_sec": 1.12
     },
     {
       "index": 5,
@@ -58,9 +58,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "시중 귀마개는 다 껴봤지만",
       "highlight_word": "다",
-      "start_sec": 5.41,
-      "end_sec": 6.96,
-      "duration_sec": 1.55
+      "start_sec": 4.98,
+      "end_sec": 6.51,
+      "duration_sec": 1.53
     },
     {
       "index": 6,
@@ -68,19 +68,19 @@
       "sentence_group_id": "2단계_0",
       "display_text": "대부분 못생기거나",
       "highlight_word": "못생기거나",
-      "start_sec": 6.96,
-      "end_sec": 8.09,
-      "duration_sec": 1.13
+      "start_sec": 6.51,
+      "end_sec": 7.35,
+      "duration_sec": 0.84
     },
     {
       "index": 7,
       "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
       "sentence_group_id": "2단계_0",
-      "display_text": "불편했다고 함",
+      "display_text": "불편했다고",
       "highlight_word": "불편했다고",
-      "start_sec": 8.09,
-      "end_sec": 8.93,
-      "duration_sec": 0.84
+      "start_sec": 7.35,
+      "end_sec": 8.18,
+      "duration_sec": 0.83
     },
     {
       "index": 8,
@@ -88,19 +88,19 @@
       "sentence_group_id": "2단계_1",
       "display_text": "그래서 회사까지",
       "highlight_word": "회사까지",
-      "start_sec": 8.93,
-      "end_sec": 9.96,
-      "duration_sec": 1.03
+      "start_sec": 8.18,
+      "end_sec": 8.88,
+      "duration_sec": 0.7
     },
     {
       "index": 9,
       "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "display_text": "그만두고 직접 만듦",
+      "display_text": "그만두고 직접 만들었어",
       "highlight_word": "직접",
-      "start_sec": 9.96,
-      "end_sec": 11.13,
-      "duration_sec": 1.17
+      "start_sec": 8.88,
+      "end_sec": 10.17,
+      "duration_sec": 1.29
     },
     {
       "index": 10,
@@ -108,9 +108,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "하지만 둘이 찾은 답은",
       "highlight_word": "하지만",
-      "start_sec": 11.13,
-      "end_sec": 12.28,
-      "duration_sec": 1.15
+      "start_sec": 10.17,
+      "end_sec": 11.3,
+      "duration_sec": 1.13
     },
     {
       "index": 11,
@@ -118,19 +118,19 @@
       "sentence_group_id": "2단계_2",
       "display_text": "소리를 막는 게 아니라",
       "highlight_word": "막는",
-      "start_sec": 12.28,
-      "end_sec": 13.43,
-      "duration_sec": 1.15
+      "start_sec": 11.3,
+      "end_sec": 12.19,
+      "duration_sec": 0.89
     },
     {
       "index": 12,
       "stage": "2단계: 전환/반전 - '하지만' / 비하인드 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "display_text": "걸러내는 거였음",
+      "display_text": "걸러내는 거",
       "highlight_word": "걸러내는",
-      "start_sec": 13.43,
-      "end_sec": 14.32,
-      "duration_sec": 0.89
+      "start_sec": 12.19,
+      "end_sec": 13.03,
+      "duration_sec": 0.84
     },
     {
       "index": 13,
@@ -138,9 +138,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "안에 소리 통로랑",
       "highlight_word": "통로랑",
-      "start_sec": 14.32,
-      "end_sec": 15.26,
-      "duration_sec": 0.94
+      "start_sec": 13.03,
+      "end_sec": 13.82,
+      "duration_sec": 0.79
     },
     {
       "index": 14,
@@ -148,9 +148,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "필터를 넣어서",
       "highlight_word": "필터를",
-      "start_sec": 15.26,
-      "end_sec": 16.07,
-      "duration_sec": 0.81
+      "start_sec": 13.82,
+      "end_sec": 14.65,
+      "duration_sec": 0.83
     },
     {
       "index": 15,
@@ -158,9 +158,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "저음 중음 고음을",
       "highlight_word": "저음",
-      "start_sec": 16.07,
-      "end_sec": 17.01,
-      "duration_sec": 0.94
+      "start_sec": 14.65,
+      "end_sec": 15.52,
+      "duration_sec": 0.87
     },
     {
       "index": 16,
@@ -168,9 +168,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "고르게 줄여줌",
       "highlight_word": "고르게",
-      "start_sec": 17.01,
-      "end_sec": 17.81,
-      "duration_sec": 0.8
+      "start_sec": 15.52,
+      "end_sec": 16.36,
+      "duration_sec": 0.84
     },
     {
       "index": 17,
@@ -178,9 +178,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "실제로 써본 사람도",
       "highlight_word": "실제로",
-      "start_sec": 17.81,
-      "end_sec": 18.89,
-      "duration_sec": 1.08
+      "start_sec": 16.36,
+      "end_sec": 17.33,
+      "duration_sec": 0.97
     },
     {
       "index": 18,
@@ -188,19 +188,19 @@
       "sentence_group_id": "3단계_1",
       "display_text": "불편한 소리만 막아주고",
       "highlight_word": "불편한",
-      "start_sec": 18.89,
-      "end_sec": 20.25,
-      "duration_sec": 1.36
+      "start_sec": 17.33,
+      "end_sec": 18.5,
+      "duration_sec": 1.17
     },
     {
       "index": 19,
       "stage": "3단계: 핵심 정보 - 기술 원리 및 근거 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "display_text": "대화는 잘 통한다고 함",
+      "display_text": "대화는 잘 통한다고",
       "highlight_word": "대화는",
-      "start_sec": 20.25,
-      "end_sec": 21.47,
-      "duration_sec": 1.22
+      "start_sec": 18.5,
+      "end_sec": 19.73,
+      "duration_sec": 1.23
     },
     {
       "index": 20,
@@ -208,9 +208,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "학창시절 같은 아이디어를",
       "highlight_word": "아이디어를",
-      "start_sec": 21.47,
-      "end_sec": 22.93,
-      "duration_sec": 1.46
+      "start_sec": 19.73,
+      "end_sec": 20.94,
+      "duration_sec": 1.21
     },
     {
       "index": 21,
@@ -218,9 +218,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "냈다가 누가 귀마개를",
       "highlight_word": "귀마개를",
-      "start_sec": 22.93,
-      "end_sec": 24.12,
-      "duration_sec": 1.19
+      "start_sec": 20.94,
+      "end_sec": 22.1,
+      "duration_sec": 1.16
     },
     {
       "index": 22,
@@ -228,19 +228,19 @@
       "sentence_group_id": "4단계_0",
       "display_text": "소리 듣게 쓰냐고",
       "highlight_word": "듣게",
-      "start_sec": 24.12,
-      "end_sec": 25.05,
-      "duration_sec": 0.93
+      "start_sec": 22.1,
+      "end_sec": 22.77,
+      "duration_sec": 0.67
     },
     {
       "index": 23,
       "stage": "4단계: 감정 착지 - 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "display_text": "퇴짜 맞았다는 댓글도 있음",
+      "display_text": "퇴짜 맞았다는 댓글도 있네",
       "highlight_word": "퇴짜",
-      "start_sec": 25.05,
-      "end_sec": 26.51,
-      "duration_sec": 1.46
+      "start_sec": 22.77,
+      "end_sec": 24.2,
+      "duration_sec": 1.43
     },
     {
       "index": 24,
@@ -248,9 +248,9 @@
       "sentence_group_id": "4단계_1",
       "display_text": "다음 공연 갈 땐",
       "highlight_word": "공연",
-      "start_sec": 26.51,
-      "end_sec": 27.35,
-      "duration_sec": 0.84
+      "start_sec": 24.2,
+      "end_sec": 24.94,
+      "duration_sec": 0.74
     },
     {
       "index": 25,
@@ -258,9 +258,9 @@
       "sentence_group_id": "4단계_1",
       "display_text": "나도 이거부터 챙겨야겠다",
       "highlight_word": "이거부터",
-      "start_sec": 27.35,
-      "end_sec": 28.89,
-      "duration_sec": 1.54
+      "start_sec": 24.94,
+      "end_sec": 26.28,
+      "duration_sec": 1.34
     }
   ],
   "sfx_events": [
@@ -270,137 +270,137 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 1.0,
+      "time_sec": 0.88,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 2.25,
+      "time_sec": 2.12,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('공연만 다녀오면')"
     },
     {
-      "time_sec": 3.26,
+      "time_sec": 2.99,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('귀가 며칠씩 울리던')"
     },
     {
-      "time_sec": 4.41,
+      "time_sec": 3.86,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('두 친구가 있었음')"
+      "context_reason": "자막/컷 전환 틱 ('두 친구가 있었는데')"
     },
     {
-      "time_sec": 5.37,
+      "time_sec": 4.94,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('시중 귀마개는 다 ') 모멘텀 전환 후시(Whoosh)"
     },
     {
-      "time_sec": 5.41,
+      "time_sec": 4.98,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('시중 귀마개는 다 ')"
     },
     {
-      "time_sec": 6.96,
+      "time_sec": 6.51,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('대부분 못생기거나')"
     },
     {
-      "time_sec": 8.09,
+      "time_sec": 7.35,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('불편했다고 함')"
+      "context_reason": "자막/컷 전환 틱 ('불편했다고')"
     },
     {
-      "time_sec": 8.93,
+      "time_sec": 8.18,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('그래서 회사까지')"
     },
     {
-      "time_sec": 9.96,
+      "time_sec": 8.88,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그만두고 직접 만듦')"
+      "context_reason": "자막/컷 전환 틱 ('그만두고 직접 만들')"
     },
     {
-      "time_sec": 11.13,
+      "time_sec": 10.17,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('하지만 둘이 찾은 ')"
     },
     {
-      "time_sec": 12.28,
+      "time_sec": 11.3,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('소리를 막는 게 아')"
     },
     {
-      "time_sec": 13.43,
+      "time_sec": 12.19,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('걸러내는 거였음')"
+      "context_reason": "자막/컷 전환 틱 ('걸러내는 거')"
     },
     {
-      "time_sec": 14.32,
+      "time_sec": 13.03,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('안에 소리 통로랑')"
     },
     {
-      "time_sec": 15.26,
+      "time_sec": 13.82,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('필터를 넣어서')"
     },
     {
-      "time_sec": 16.07,
+      "time_sec": 14.65,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('저음 중음 고음을')"
     },
     {
-      "time_sec": 17.01,
+      "time_sec": 15.52,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('고르게 줄여줌')"
     },
     {
-      "time_sec": 17.81,
+      "time_sec": 16.36,
       "sfx_type": "proof_ding",
       "context_reason": "3단계 핵심 팩트/수치 증거 ('실제로 써본 사람도') 강조 띵(Ding)"
     },
     {
-      "time_sec": 17.81,
+      "time_sec": 16.36,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('실제로 써본 사람도')"
     },
     {
-      "time_sec": 18.89,
+      "time_sec": 17.33,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('불편한 소리만 막아')"
     },
     {
-      "time_sec": 20.25,
+      "time_sec": 18.5,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('대화는 잘 통한다고')"
     },
     {
-      "time_sec": 21.47,
+      "time_sec": 19.73,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('학창시절 같은 아이')"
     },
     {
-      "time_sec": 22.93,
+      "time_sec": 20.94,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('냈다가 누가 귀마개')"
     },
     {
-      "time_sec": 24.12,
+      "time_sec": 22.1,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('소리 듣게 쓰냐고')"
     },
     {
-      "time_sec": 25.05,
+      "time_sec": 22.77,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('퇴짜 맞았다는 댓글')"
     },
     {
-      "time_sec": 26.51,
+      "time_sec": 24.2,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('다음 공연 갈 땐')"
     },
     {
-      "time_sec": 27.35,
+      "time_sec": 24.94,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('나도 이거부터 챙겨')"
     }

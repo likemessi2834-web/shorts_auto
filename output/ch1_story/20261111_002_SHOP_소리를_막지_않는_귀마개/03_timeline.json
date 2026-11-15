@@ -586,7 +586,7 @@
     },
     {
       "slot_index": 4,
-      "caption_text": "두 친구가 있었음",
+      "caption_text": "두 친구가 있었는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "two male friends walking out of a music venue at night",
@@ -990,7 +990,7 @@
     },
     {
       "slot_index": 7,
-      "caption_text": "불편했다고 함",
+      "caption_text": "불편했다고",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "person pulling an uncomfortable foam earplug out of their ear with a frown",
@@ -1258,7 +1258,7 @@
     },
     {
       "slot_index": 9,
-      "caption_text": "그만두고 직접 만듦",
+      "caption_text": "그만두고 직접 만들었어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "hands assembling a small earplug prototype on a workbench",
@@ -1660,7 +1660,7 @@
     },
     {
       "slot_index": 12,
-      "caption_text": "걸러내는 거였음",
+      "caption_text": "걸러내는 거",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "sound waves passing through a fine mesh filter, simple animation",
@@ -2402,7 +2402,7 @@
     },
     {
       "slot_index": 19,
-      "caption_text": "대화는 잘 통한다고 함",
+      "caption_text": "대화는 잘 통한다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
       "visual_query": "two friends chatting and laughing in a loud bar while wearing ring-shaped earplugs",
@@ -2770,7 +2770,7 @@
     },
     {
       "slot_index": 23,
-      "caption_text": "퇴짜 맞았다는 댓글도 있음",
+      "caption_text": "퇴짜 맞았다는 댓글도 있네",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
       "visual_query": "comment_capture: 하.. 그때 포기하지 말걸",
