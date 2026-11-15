@@ -13,9 +13,9 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
       "visual_query": "crab stick products on a store shelf, close-up of the package",
-      "selected_scene_id": "tFeNRRBaIXo_24_0_d2_29",
+      "selected_scene_id": "tFeNRRBaIXo_24.00-26.29_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\tFeNRRBaIXo_24_0_d2_29.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\tFeNRRBaIXo_24.00-26.29_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=tFeNRRBaIXo",
       "source_title": "MBCNEWS · 증시로 간 '돈쭐'‥상폐 위기 넘긴 한성·모나미 (2026.07.12 뉴스데스크)",
@@ -24,8 +24,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함",
-      "alternatives": []
+      "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "MBCNEWS"
     },
     {
       "slot_index": 1,
@@ -33,9 +34,9 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
       "visual_query": "empty shelf or sold out notice for crab sticks",
-      "selected_scene_id": "tFeNRRBaIXo_24_0_d2_29",
+      "selected_scene_id": "tFeNRRBaIXo_24.00-26.29_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\tFeNRRBaIXo_24_0_d2_29.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\tFeNRRBaIXo_24.00-26.29_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=tFeNRRBaIXo",
       "source_title": "MBCNEWS · 증시로 간 '돈쭐'‥상폐 위기 넘긴 한성·모나미 (2026.07.12 뉴스데스크)",
@@ -44,8 +45,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함",
-      "alternatives": []
+      "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "MBCNEWS"
     },
     {
       "slot_index": 2,
@@ -53,9 +55,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "news report about a food company in crisis, company building exterior",
-      "selected_scene_id": "QI1WBEhSlbU_1_0_d1_81",
+      "selected_scene_id": "QI1WBEhSlbU_1.00-2.81_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\QI1WBEhSlbU_1_0_d1_81.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\QI1WBEhSlbU_1.00-2.81_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=QI1WBEhSlbU",
       "source_title": "Free Footage · Hand scrolling through photos on smart phone",
@@ -64,8 +66,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "'소식에' = 휴대폰으로 소식을 보는 손",
-      "alternatives": []
+      "selection_note": "'소식에' = 휴대폰으로 소식을 보는 손 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Free Footage"
     },
     {
       "slot_index": 3,
@@ -73,9 +76,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "UN war veterans at a concert hall",
-      "selected_scene_id": "bbbxlye_yGI_145_0_d1_53",
+      "selected_scene_id": "bbbxlye_yGI_145.00-146.53_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_145_0_d1_53.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_145.00-146.53_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -84,8 +87,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "음악회 객석, 묵념하는 관객(참전용사 음악회)",
-      "alternatives": []
+      "selection_note": "음악회 객석, 묵념하는 관객(참전용사 음악회) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 4,
@@ -93,9 +97,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "orchestra performing on stage for veterans",
-      "selected_scene_id": "bbbxlye_yGI_118_5_d1_53",
+      "selected_scene_id": "bbbxlye_yGI_118.50-120.03_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_118_5_d1_53.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_118.50-120.03_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -104,8 +108,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(후원해 온)",
-      "alternatives": []
+      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(후원해 온) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 5,
@@ -113,9 +118,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "company logo or factory of the food company",
-      "selected_scene_id": "DmMcluPNc9Y_1_0_d1_39",
+      "selected_scene_id": "DmMcluPNc9Y_1.00-2.39_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\DmMcluPNc9Y_1_0_d1_39.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\DmMcluPNc9Y_1.00-2.39_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=DmMcluPNc9Y",
       "source_title": "Wooyoung Lee · 한성식품 크래미 포장 자동화",
@@ -124,8 +129,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "한성식품 크래미 포장 설비(착한 기업 = 이 회사). 오프닝이 같은 영상 40초 장면을 쓰게 되어 30초에서 바꿈",
-      "alternatives": []
+      "selection_note": "한성식품 크래미 포장 설비(착한 기업 = 이 회사). 오프닝이 같은 영상 40초 장면을 쓰게 되어 30초에서 바꿈 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Wooyoung Lee"
     },
     {
       "slot_index": 6,
@@ -133,9 +139,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "people scrolling social media posts on a smartphone",
-      "selected_scene_id": "gx4AWiJDZBk_4_2_d1_10_fit0_92",
+      "selected_scene_id": "gx4AWiJDZBk_4.20-5.30_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\gx4AWiJDZBk_4_2_d1_10_fit0_92.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\gx4AWiJDZBk_4.20-5.30_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=gx4AWiJDZBk",
       "source_title": "KBS News · [잇슈#태그] 망하게 둘 순 없지…상폐 위기 기업 주식 매수한 사연 (2026.07.07)",
@@ -144,8 +150,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "한성기업 살리기 SNS 글 화면(KBS News)(글이 퍼졌음). 이전: XlpGKauLvB0 3.5초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006)",
-      "alternatives": []
+      "selection_note": "한성기업 살리기 SNS 글 화면(KBS News)(글이 퍼졌음). 이전: XlpGKauLvB0 3.5초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "KBS News"
     },
     {
       "slot_index": 7,
@@ -153,9 +160,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 돈쭐·주문 폭주",
       "visual_query": "shoppers putting crab sticks into a cart at a supermarket",
-      "selected_scene_id": "XlpGKauLvB0_5_6_d1_95",
+      "selected_scene_id": "XlpGKauLvB0_5.60-7.55_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\XlpGKauLvB0_5_6_d1_95.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\XlpGKauLvB0_5.60-7.55_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=XlpGKauLvB0",
       "source_title": "Free Footage · Social Media, Mobile Phone, Scrolling",
@@ -164,8 +171,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "SNS 반응 숫자가 계속 올라가는 휴대폰(돈쭐 내자는 사람들이 몰려). 처음 고른 3yKn1O9O4i4 16.6초(에스컬레이터)는 이 슬롯의 확대 크롭(1.16배, 위쪽 기준)에 박힌 자막 아래가 잘려 바꿈(L-VIS-006)",
-      "alternatives": []
+      "selection_note": "SNS 반응 숫자가 계속 올라가는 휴대폰(돈쭐 내자는 사람들이 몰려). 처음 고른 3yKn1O9O4i4 16.6초(에스컬레이터)는 이 슬롯의 확대 크롭(1.16배, 위쪽 기준)에 박힌 자막 아래가 잘려 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Free Footage"
     },
     {
       "slot_index": 8,
@@ -173,9 +181,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 돈쭐·주문 폭주",
       "visual_query": "online shopping order screen on a phone",
-      "selected_scene_id": "kGcMMQ4NqVs_47_0_d1_24_fit0_84",
+      "selected_scene_id": "kGcMMQ4NqVs_47.00-48.24_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_47_0_d1_24_fit0_84.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_47.00-48.24_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -184,8 +192,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "한성기업 공식 자사몰 '한성마켓' 화면(연합뉴스TV)(자사몰 주문이). 이전: QI1WBEhSlbU 7초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006)",
-      "alternatives": []
+      "selection_note": "한성기업 공식 자사몰 '한성마켓' 화면(연합뉴스TV)(자사몰 주문이). 이전: QI1WBEhSlbU 7초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 9,
@@ -193,9 +202,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 돈쭐·주문 폭주",
       "visual_query": "many delivery boxes being packed in a warehouse",
-      "selected_scene_id": "kGcMMQ4NqVs_49_0_d1_52",
+      "selected_scene_id": "kGcMMQ4NqVs_49.00-50.52_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_49_0_d1_52.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_49.00-50.52_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -204,8 +213,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "'평소 대비 수십 배 넘는 주문량' 공지 화면(연합뉴스TV)(평소 수십 배가 됐고). 이전: DmMcluPNc9Y 86초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함",
-      "alternatives": []
+      "selection_note": "'평소 대비 수십 배 넘는 주문량' 공지 화면(연합뉴스TV)(평소 수십 배가 됐고). 이전: DmMcluPNc9Y 86초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 10,
@@ -213,9 +223,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 돈쭐·주문 폭주",
       "visual_query": "crab stick packages lined up on a production line",
-      "selected_scene_id": "kGcMMQ4NqVs_52_0_d1_53",
+      "selected_scene_id": "kGcMMQ4NqVs_52.00-53.53_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_52_0_d1_53.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_52.00-53.53_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -224,8 +234,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "'소시지·크래미 등 주요 가공식품 잇따라 품절' 화면(연합뉴스TV)(크래미까지 품절됨). 이전: ZXt8vyDNbUk 448초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함",
-      "alternatives": []
+      "selection_note": "'소시지·크래미 등 주요 가공식품 잇따라 품절' 화면(연합뉴스TV)(크래미까지 품절됨). 이전: ZXt8vyDNbUk 448초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 11,
@@ -233,9 +244,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "company headquarters building exterior",
-      "selected_scene_id": "kGcMMQ4NqVs_70_0_d1_91_fit0_78",
+      "selected_scene_id": "kGcMMQ4NqVs_70.00-71.91_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_70_0_d1_91_fit0_78.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_70.00-71.91_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -244,8 +255,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "회사 감사문 화면 '공식 입장문 내고 고객들에게 감사 인사'(연합뉴스TV)(회사는 고맙다면서도). 이전: DmMcluPNc9Y 66초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006)",
-      "alternatives": []
+      "selection_note": "회사 감사문 화면 '공식 입장문 내고 고객들에게 감사 인사'(연합뉴스TV)(회사는 고맙다면서도). 이전: DmMcluPNc9Y 66초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 12,
@@ -253,9 +265,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "company website notice on a screen",
-      "selected_scene_id": "kGcMMQ4NqVs_79_0_d2_05_fit0_92",
+      "selected_scene_id": "kGcMMQ4NqVs_79.00-81.05_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_79_0_d2_05_fit0_92.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_79.00-81.05_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -264,8 +276,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006)",
-      "alternatives": []
+      "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 13,
@@ -273,9 +286,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "company website notice on a screen",
-      "selected_scene_id": "kGcMMQ4NqVs_79_0_d2_05_fit0_92",
+      "selected_scene_id": "kGcMMQ4NqVs_79.00-81.05_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\kGcMMQ4NqVs_79_0_d2_05_fit0_92.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\kGcMMQ4NqVs_79.00-81.05_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kGcMMQ4NqVs",
       "source_title": "연합뉴스TV · 애국 개미들이 살린 한성기업의 기적…주문 폭주에 주가도 쑥 [씬속뉴스]",
@@ -284,8 +297,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006)",
-      "alternatives": []
+      "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "연합뉴스TV"
     },
     {
       "slot_index": 14,
@@ -293,9 +307,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "fish surimi raw material in a seafood factory",
-      "selected_scene_id": "ZXt8vyDNbUk_56_0_d1_49",
+      "selected_scene_id": "ZXt8vyDNbUk_56.00-57.49_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\ZXt8vyDNbUk_56_0_d1_49.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\ZXt8vyDNbUk_56.00-57.49_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=ZXt8vyDNbUk",
       "source_title": "YumYum얌얌 · 게맛살 생산과정",
@@ -304,8 +318,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "포장된 냉동 연육(원료) 더미(국산 원료만 쓰는 건)",
-      "alternatives": []
+      "selection_note": "포장된 냉동 연육(원료) 더미(국산 원료만 쓰는 건) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "YumYum얌얌"
     },
     {
       "slot_index": 15,
@@ -313,9 +328,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "frozen fish blocks imported for processing",
-      "selected_scene_id": "ZXt8vyDNbUk_72_0_d1_36",
+      "selected_scene_id": "ZXt8vyDNbUk_72.00-73.36_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\ZXt8vyDNbUk_72_0_d1_36.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\ZXt8vyDNbUk_72.00-73.36_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=ZXt8vyDNbUk",
       "source_title": "YumYum얌얌 · 게맛살 생산과정",
@@ -324,8 +339,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "냉동 연육 블록을 꺼내는 장면(수입산도)",
-      "alternatives": []
+      "selection_note": "냉동 연육 블록을 꺼내는 장면(수입산도) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "YumYum얌얌"
     },
     {
       "slot_index": 16,
@@ -333,9 +349,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "crab stick production line in a factory",
-      "selected_scene_id": "ZXt8vyDNbUk_94_0_d1_36",
+      "selected_scene_id": "ZXt8vyDNbUk_94.00-95.36_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\ZXt8vyDNbUk_94_0_d1_36.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\ZXt8vyDNbUk_94.00-95.36_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=ZXt8vyDNbUk",
       "source_title": "YumYum얌얌 · 게맛살 생산과정",
@@ -344,8 +360,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "잘게 부순 연육(쓴다고 밝힌 거임)",
-      "alternatives": []
+      "selection_note": "잘게 부순 연육(쓴다고 밝힌 거임) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "YumYum얌얌"
     },
     {
       "slot_index": 17,
@@ -353,9 +370,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 이번 달 뒷이야기",
       "visual_query": "concert hall stage lights before a performance",
-      "selected_scene_id": "bbbxlye_yGI_160_6_d2_46",
+      "selected_scene_id": "bbbxlye_yGI_160.60-163.06_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_160_6_d2_46.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_160.60-163.06_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -364,8 +381,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005)",
-      "alternatives": []
+      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 18,
@@ -373,9 +391,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 이번 달 뒷이야기",
       "visual_query": "concert hall stage lights before a performance",
-      "selected_scene_id": "bbbxlye_yGI_160_6_d2_46",
+      "selected_scene_id": "bbbxlye_yGI_160.60-163.06_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_160_6_d2_46.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_160.60-163.06_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -384,8 +402,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005)",
-      "alternatives": []
+      "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 19,
@@ -393,9 +412,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "UN veterans concert orchestra performance",
-      "selected_scene_id": "bbbxlye_yGI_422_0_d1_35",
+      "selected_scene_id": "bbbxlye_yGI_422.00-423.35_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_422_0_d1_35.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_422.00-423.35_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -404,8 +423,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "음악회 무대 전경(11월 9일)",
-      "alternatives": []
+      "selection_note": "음악회 무대 전경(11월 9일) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 20,
@@ -413,9 +433,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "UN veterans concert orchestra performance",
-      "selected_scene_id": "bbbxlye_yGI_478_0_d1_75",
+      "selected_scene_id": "bbbxlye_yGI_478.00-479.75_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_478_0_d1_75.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_478.00-479.75_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -424,8 +444,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "북 공연 클로즈업(25번째 음악회) — 화면은 21회 실황",
-      "alternatives": []
+      "selection_note": "북 공연 클로즈업(25번째 음악회) — 화면은 21회 실황 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 21,
@@ -433,9 +454,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "veterans in the audience applauding",
-      "selected_scene_id": "bbbxlye_yGI_520_0_d0_94",
+      "selected_scene_id": "bbbxlye_yGI_520.00-520.94_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_520_0_d0_94.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_520.00-520.94_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -444,8 +465,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "북 공연 전경(열렸는데)",
-      "alternatives": []
+      "selection_note": "북 공연 전경(열렸는데) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 22,
@@ -453,9 +475,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "choir singing on stage for veterans",
-      "selected_scene_id": "bbbxlye_yGI_157_0_d1_35",
+      "selected_scene_id": "bbbxlye_yGI_157.00-158.35_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_157_0_d1_35.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_157.00-158.35_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -464,8 +486,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "객석 관객(회사는 1회부터)",
-      "alternatives": []
+      "selection_note": "객석 관객(회사는 1회부터) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 23,
@@ -473,9 +496,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "veterans in the audience applauding",
-      "selected_scene_id": "bbbxlye_yGI_548_0_d1_34",
+      "selected_scene_id": "bbbxlye_yGI_548.00-549.34_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\bbbxlye_yGI_548_0_d1_34.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\bbbxlye_yGI_548.00-549.34_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=bbbxlye_yGI",
       "source_title": "주식회사세진컴퍼니 · 제21회 유엔참전용사, 영웅을 위한 음악회 V3",
@@ -484,8 +507,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "공연 전경(후원해 왔다고 함)",
-      "alternatives": []
+      "selection_note": "공연 전경(후원해 왔다고 함) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "주식회사세진컴퍼니"
     },
     {
       "slot_index": 24,
@@ -597,9 +621,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 1인칭 마무리",
       "visual_query": "hand picking up a pack of crab sticks at a supermarket",
-      "selected_scene_id": "3yKn1O9O4i4_60_8_d1_19",
+      "selected_scene_id": "3yKn1O9O4i4_60.80-61.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\3yKn1O9O4i4_60_8_d1_19.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\3yKn1O9O4i4_60.80-61.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=3yKn1O9O4i4",
       "source_title": "민루루 · 30대여자 마트 장보기 브이로그 #3",
@@ -608,8 +632,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "장보기(다음에 장 볼 땐)",
-      "alternatives": []
+      "selection_note": "장보기(다음에 장 볼 땐) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "민루루"
     },
     {
       "slot_index": 29,
@@ -617,9 +642,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 1인칭 마무리",
       "visual_query": "close-up of crab stick package",
-      "selected_scene_id": "fJC8ammmJkY_19_6_d1_86",
+      "selected_scene_id": "fJC8ammmJkY_19.60-21.46_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\fJC8ammmJkY_19_6_d1_86.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\fJC8ammmJkY_19.60-21.46_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=fJC8ammmJkY",
       "source_title": "A place to find happiness in delicious food · 초간단 크래미전",
@@ -628,8 +653,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006)",
-      "alternatives": []
+      "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "A place to find happiness in delicious food"
     },
     {
       "slot_index": 30,
@@ -637,9 +663,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 1인칭 마무리",
       "visual_query": "crab stick kimbap being rolled",
-      "selected_scene_id": "fJC8ammmJkY_19_6_d1_86",
+      "selected_scene_id": "fJC8ammmJkY_19.60-21.46_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-058_ch3_fomo\\clips\\fJC8ammmJkY_19_6_d1_86.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_온_국민이_돈쭐_낸_반찬\\clips_src\\fJC8ammmJkY_19.60-21.46_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=fJC8ammmJkY",
       "source_title": "A place to find happiness in delicious food · 초간단 크래미전",
@@ -648,8 +674,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006)",
-      "alternatives": []
+      "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "A place to find happiness in delicious food"
     }
   ],
   "clip_matching": {
