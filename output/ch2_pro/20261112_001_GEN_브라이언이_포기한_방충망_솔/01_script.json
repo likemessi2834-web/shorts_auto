@@ -27,19 +27,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
-      "text": "청소광이 방충망 솔에 / 1.5점 준 이유? / 다이소 청소템을 / 점검하다가 / 처음 본 물건이었음 /"
+      "text": "청소광이 방충망 솔에 / 1.5점 준 이유? / 다이소 청소템을 / 점검하다가 / 처음 본 물건이었는데 /"
     },
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
-      "text": "솔로 문지르자 / 먼지가 연기처럼 / 집 안으로 날아듦 / 세정제를 뿌리고 / 다시 해 봐도 / 방충망엔 의미 없다고 함 / 근데 같은 날 / 방충망에 통한 건 / 욕실용 극세사 장갑이었음 /"
+      "text": "솔로 문지르자 / 먼지가 연기처럼 / 집 안으로 날아들었어 / 세정제를 뿌리고 / 다시 해 봐도 / 방충망엔 의미 없다고 / 근데 같은 날 / 방충망에 통한 건 / 욕실용 극세사 장갑 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
-      "text": "세정제로 때를 불리고 / 장갑으로 쓸어 주니 / 먼지 냄새도 안 났다고 함 / 닦고 난 물 색깔이 / 바로 구정물로 변했음 / 청소 업체들도 / 세차용품을 많이 쓰더라고 / 직접 봤다고 함 /"
+      "text": "세정제로 때를 불리고 / 장갑으로 쓸어 주니 / 먼지 냄새도 안 났다고 / 닦고 난 물 색깔이 / 바로 구정물로 변했음 / 청소 업체들도 / 세차용품을 많이 쓰더라고 / 직접 봤대 /"
     },
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
-      "text": "세게 문지르다간 / 방충망이 빠질 수 있다는 / 댓글도 있음 / 다음 방충망 청소는 / 나도 이 장갑으로 / 살살 해야겠다 /"
+      "text": "세게 문지르다간 / 방충망이 빠질 수 있다는 / 댓글도 있더라 / 다음 방충망 청소는 / 나도 이 장갑으로 / 살살 해야겠다 /"
     }
   ],
   "caption_chunks": [
@@ -68,7 +68,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었음",
+      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었는데",
       "display_text": "다이소 청소템을",
       "tts_text": "다이소 청소템을",
       "highlight_word": "청소템을",
@@ -79,7 +79,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었음",
+      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었는데",
       "display_text": "점검하다가",
       "tts_text": "점검하다가",
       "highlight_word": "점검하다가",
@@ -90,9 +90,9 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었음",
-      "display_text": "처음 본 물건이었음",
-      "tts_text": "처음 본 물건이었음",
+      "full_sentence_tts": "다이소 청소템을 점검하다가 처음 본 물건이었는데",
+      "display_text": "처음 본 물건이었는데",
+      "tts_text": "처음 본 물건이었는데",
       "highlight_word": "처음 본",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
@@ -101,7 +101,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아듦",
+      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아들었어",
       "display_text": "솔로 문지르자",
       "tts_text": "솔로 문지르자",
       "highlight_word": "솔로",
@@ -112,7 +112,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아듦",
+      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아들었어",
       "display_text": "먼지가 연기처럼",
       "tts_text": "먼지가 연기처럼",
       "highlight_word": "연기처럼",
@@ -123,9 +123,9 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아듦",
-      "display_text": "집 안으로 날아듦",
-      "tts_text": "집 안으로 날아듦",
+      "full_sentence_tts": "솔로 문지르자 먼지가 연기처럼 집 안으로 날아들었어",
+      "display_text": "집 안으로 날아들었어",
+      "tts_text": "집 안으로 날아들었어",
       "highlight_word": "집 안으로",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -134,7 +134,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고 함",
+      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고",
       "display_text": "세정제를 뿌리고",
       "tts_text": "세정제를 뿌리고",
       "highlight_word": "세정제를",
@@ -145,7 +145,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고 함",
+      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고",
       "display_text": "다시 해 봐도",
       "tts_text": "다시 해 봐도",
       "highlight_word": "다시",
@@ -156,9 +156,9 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고 함",
-      "display_text": "방충망엔 의미 없다고 함",
-      "tts_text": "방충망엔 의미 없다고 함",
+      "full_sentence_tts": "세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고",
+      "display_text": "방충망엔 의미 없다고",
+      "tts_text": "방충망엔 의미 없다고",
       "highlight_word": "의미 없다고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -167,7 +167,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑이었음",
+      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑",
       "display_text": "근데 같은 날",
       "tts_text": "근데 같은 날",
       "highlight_word": "같은 날",
@@ -178,7 +178,7 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑이었음",
+      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑",
       "display_text": "방충망에 통한 건",
       "tts_text": "방충망에 통한 건",
       "highlight_word": "통한 건",
@@ -189,9 +189,9 @@
     {
       "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑이었음",
-      "display_text": "욕실용 극세사 장갑이었음",
-      "tts_text": "욕실용 극세사 장갑이었음",
+      "full_sentence_tts": "근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑",
+      "display_text": "욕실용 극세사 장갑",
+      "tts_text": "욕실용 극세사 장갑",
       "highlight_word": "극세사 장갑",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -200,7 +200,7 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고 함",
+      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고",
       "display_text": "세정제로 때를 불리고",
       "tts_text": "세정제로 때를 불리고",
       "highlight_word": "때를 불리고",
@@ -211,7 +211,7 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고 함",
+      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고",
       "display_text": "장갑으로 쓸어 주니",
       "tts_text": "장갑으로 쓸어 주니",
       "highlight_word": "장갑으로",
@@ -222,9 +222,9 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고 함",
-      "display_text": "먼지 냄새도 안 났다고 함",
-      "tts_text": "먼지 냄새도 안 났다고 함",
+      "full_sentence_tts": "세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고",
+      "display_text": "먼지 냄새도 안 났다고",
+      "tts_text": "먼지 냄새도 안 났다고",
       "highlight_word": "먼지 냄새도",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -255,7 +255,7 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤다고 함",
+      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤대",
       "display_text": "청소 업체들도",
       "tts_text": "청소 업체들도",
       "highlight_word": "청소 업체들도",
@@ -266,7 +266,7 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤다고 함",
+      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤대",
       "display_text": "세차용품을 많이 쓰더라고",
       "tts_text": "세차용품을 많이 쓰더라고",
       "highlight_word": "세차용품을",
@@ -277,9 +277,9 @@
     {
       "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤다고 함",
-      "display_text": "직접 봤다고 함",
-      "tts_text": "직접 봤다고 함",
+      "full_sentence_tts": "청소 업체들도 세차용품을 많이 쓰더라고 직접 봤대",
+      "display_text": "직접 봤대",
+      "tts_text": "직접 봤대",
       "highlight_word": "직접",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -288,7 +288,7 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있음",
+      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있더라",
       "display_text": "세게 문지르다간",
       "tts_text": "세게 문지르다간",
       "highlight_word": "세게",
@@ -299,7 +299,7 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있음",
+      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있더라",
       "display_text": "방충망이 빠질 수 있다는",
       "tts_text": "방충망이 빠질 수 있다는",
       "highlight_word": "빠질 수",
@@ -310,9 +310,9 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있음",
-      "display_text": "댓글도 있음",
-      "tts_text": "댓글도 있음",
+      "full_sentence_tts": "세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있더라",
+      "display_text": "댓글도 있더라",
+      "tts_text": "댓글도 있더라",
       "highlight_word": "댓글도",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
@@ -352,14 +352,14 @@
       "visual_query": "gentle wipe of the window screen"
     }
   ],
-  "clean_tts_text": "청소광이 방충망 솔에 1.5점 준 이유? 다이소 청소템을 점검하다가 처음 본 물건이었음. 솔로 문지르자 먼지가 연기처럼 집 안으로 날아듦. 세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고 함. 근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑이었음. 세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고 함. 닦고 난 물 색깔이 바로 구정물로 변했음. 청소 업체들도 세차용품을 많이 쓰더라고 직접 봤다고 함. 세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있음. 다음 방충망 청소는 나도 이 장갑으로 살살 해야겠다.",
+  "clean_tts_text": "청소광이 방충망 솔에 1.5점 준 이유? 다이소 청소템을 점검하다가 처음 본 물건이었는데. 솔로 문지르자 먼지가 연기처럼 집 안으로 날아들었어. 세정제를 뿌리고 다시 해 봐도 방충망엔 의미 없다고. 근데 같은 날 방충망에 통한 건 욕실용 극세사 장갑. 세정제로 때를 불리고 장갑으로 쓸어 주니 먼지 냄새도 안 났다고. 닦고 난 물 색깔이 바로 구정물로 변했음. 청소 업체들도 세차용품을 많이 쓰더라고 직접 봤대. 세게 문지르다간 방충망이 빠질 수 있다는 댓글도 있더라. 다음 방충망 청소는 나도 이 장갑으로 살살 해야겠다.",
   "pinned_comment_tmi": "📌 영상 속 물건 (청소광 브라이언 본인 별점 기준)\n· 극세사 청소 장갑 ★3 (방충망엔 전용 솔보다 나았다고 함)\n· 방충망 청소솔 ★1.5 (스퀴지 부분은 유리창에 잘 됐다고 함)\n· 같은 날 5점: 모던 유리창 닦이, 고강도 틈새 브러쉬\n※ 이름은 영상 속 표기 기준이라 매장 상품명과 다를 수 있어요.\n\n🎬 영상에 못 담은 비하인드\n· 브라이언도 방충망 청소는 거의 안 해 봤다고 함\n· 방충망은 결국 \"업체 부르거나 에어건이 훨씬 낫다\"가 본인 결론\n· 그날 TOP3는 거울 닦는 스펀지, 물 빨아들이는 워터 블럭, 천장까지 닿는 먼지청소 신축봉\n· 정작 5점 준 유리창 닦이·틈새 브러쉬는 TOP3에 없음\n· 신축봉을 고른 이유: \"청소기 써도 사다리를 맨날 꺼냈었다\"\n· 거울 스펀지는 2.5점이었다가 물을 충분히 적시니 3.5점으로 올라감\n\n📹 클립 출처: 더브라이언 The Brian 「국민가게 다이소 실태🔥 청소광 브라이언의 청소템 긴급 점검 (가성비템, 돈낭비템)」 (2026-05-05)\n💬 댓글 출처: Spring_butler 쇼츠 「'이 장갑' 하나면 끝! 물 안 튀고 깨끗해지는 역대급 방충망 청소법」 댓글",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "근데 같은 날 / 방충망에 통한 건 / 욕실용 극세사 장갑이었음",
+      "quoted_evidence": "근데 같은 날 / 방충망에 통한 건 / 욕실용 극세사 장갑",
       "matched_trigger_words": [
         "근데"
       ],
@@ -389,7 +389,7 @@
       "label": "Relatability",
       "passed": true,
       "status_badge": "🟡",
-      "quoted_evidence": "먼지가 연기처럼 / 집 안으로 날아듦",
+      "quoted_evidence": "먼지가 연기처럼 / 집 안으로 날아들었어",
       "matched_trigger_words": [
         "먼지"
       ],
