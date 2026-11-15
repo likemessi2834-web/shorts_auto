@@ -30,7 +30,9 @@
       "selection_method": "claude_review",
       "selection_note": "솔로 방충망 문지르는 브라이언 [촘촘한 청소솔로 먼지 청소부터] [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.011 mid0.009 abo0.007)"
     },
     {
       "slot_index": 1,
@@ -52,7 +54,9 @@
       "selection_method": "claude_review",
       "selection_note": "[방충망 청소솔] 5점 만점에서... → ★1.5 별점 카드 (끝 1.2초 정지 연장) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "above",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.250 mid0.000 abo0.000)"
     },
     {
       "slot_index": 2,
@@ -74,7 +78,9 @@
       "selection_method": "claude_review",
       "selection_note": "탁자 위 청소템들, 브라이언이 하나씩 점검 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.018 mid0.004 abo0.012)"
     },
     {
       "slot_index": 3,
@@ -96,11 +102,13 @@
       "selection_method": "claude_review",
       "selection_note": "방충망 청소솔을 들어 살펴봄 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.003 abo0.000)"
     },
     {
       "slot_index": 4,
-      "caption_text": "처음 본 물건이었음",
+      "caption_text": "처음 본 물건이었는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "Brian surprised, seeing the window screen brush for the first time",
@@ -124,7 +132,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.000)"
     },
     {
       "slot_index": 5,
@@ -152,7 +162,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.009 mid0.005 abo0.006)"
     },
     {
       "slot_index": 6,
@@ -180,11 +192,13 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.011 mid0.004 abo0.005)"
     },
     {
       "slot_index": 7,
-      "caption_text": "집 안으로 날아듦",
+      "caption_text": "집 안으로 날아들었어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "dust drifting into the room",
@@ -208,7 +222,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.006 mid0.002 abo0.004)"
     },
     {
       "slot_index": 8,
@@ -230,7 +246,9 @@
       "selection_method": "claude_review",
       "selection_note": "방충망에 세정제 뿌림 (칙칙) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.038 mid0.005 abo0.000)"
     },
     {
       "slot_index": 9,
@@ -258,11 +276,13 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.108 abo0.000)"
     },
     {
       "slot_index": 10,
-      "caption_text": "방충망엔 의미 없다고 함",
+      "caption_text": "방충망엔 의미 없다고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "Brian shaking his head, saying it is pointless",
@@ -280,7 +300,9 @@
       "selection_method": "claude_review",
       "selection_note": "'의미 없어 방충망은' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.015 mid0.008 abo0.005)"
     },
     {
       "slot_index": 11,
@@ -296,13 +318,15 @@
       "source_title": "국민가게 다이소 실태🔥 청소광 브라이언의 청소템 긴급 점검 (가성비템, 돈낭비템)",
       "source_start_sec": 524.0,
       "source_end_sec": 524.95,
-      "selected_scene_id": "9D3x2-hVOOE_524.00-524.95_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_브라이언이_포기한_방충망_솔\\clips_src\\9D3x2-hVOOE_524.00-524.95_src.mp4",
+      "selected_scene_id": "9D3x2-hVOOE_524.00-524.95_src_L1.13",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_브라이언이_포기한_방충망_솔\\clips_src\\9D3x2-hVOOE_524.00-524.95_src_L1.13.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "탁자 위 청소템 '다음 창틀 청소템' (끝 0.8초 정지 연장) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.004 abo0.003)"
     },
     {
       "slot_index": 12,
@@ -330,11 +354,13 @@
         "reason": "T-058 DEC-043 재작업: 밖에서 보이는 방충망을 극세사 장갑으로 닦음 근데 방충망 닦을 때 (슬롯 25~27과 같은 자막 이거 괜찮다가 두 번 나오지 않게 앞쪽만)"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 13,
-      "caption_text": "욕실용 극세사 장갑이었음",
+      "caption_text": "욕실용 극세사 장갑",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "microfiber cleaning glove close-up",
@@ -352,7 +378,9 @@
       "selection_method": "claude_review",
       "selection_note": "극세사 장갑 끼고 [바로 성능 테스트] (08:48 제품 설명 카드는 가격 표시가 있어 제외) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.002 abo0.002)"
     },
     {
       "slot_index": 14,
@@ -374,7 +402,9 @@
       "selection_method": "claude_review",
       "selection_note": "[세정제로 때 불리기부터] [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 15,
@@ -402,11 +432,13 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.006 abo0.001)"
     },
     {
       "slot_index": 16,
-      "caption_text": "먼지 냄새도 안 났다고 함",
+      "caption_text": "먼지 냄새도 안 났다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "Brian reacting that there is no dust smell",
@@ -430,7 +462,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.006 abo0.001)"
     },
     {
       "slot_index": 17,
@@ -458,7 +492,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.002 abo0.001)"
     },
     {
       "slot_index": 18,
@@ -480,7 +516,9 @@
       "selection_method": "claude_review",
       "selection_note": "장갑에서 떨어지는 구정물 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.017 mid0.000 abo0.001)"
     },
     {
       "slot_index": 19,
@@ -502,7 +540,9 @@
       "selection_method": "claude_review",
       "selection_note": "브라이언 '촬영 끝나고 청소 업체가 쓰는 것들 보면' → 세차 용품 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "above",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.039 mid0.000 abo0.007)"
     },
     {
       "slot_index": 20,
@@ -524,11 +564,13 @@
       "selection_method": "claude_review",
       "selection_note": "(19와 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "above",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.039 mid0.000 abo0.007)"
     },
     {
       "slot_index": 21,
-      "caption_text": "직접 봤다고 함",
+      "caption_text": "직접 봤대",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "Brian nodding while wiping the screen",
@@ -552,7 +594,9 @@
         "reason": "T-058 DEC-043 재작업: 브라이언 세차 용품으로 집 청소까지 (같은 구도 반복 피함)"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "above",
+      "caption_pos_note": "manual T-076b (auto bottom_in; text score bot0.001 mid0.001 abo0.011)"
     },
     {
       "slot_index": 22,
@@ -578,7 +622,9 @@
         "position": "인기순 2번째 루트 댓글, 좋아요 약 1,400 (2026-11-12 yt-dlp 수집)",
         "text": "여러분 힘빼고 닦으세요,, 잘못하면 방충망 빠집니다🥲"
       },
-      "selection_method": "comment_capture"
+      "selection_method": "comment_capture",
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.013 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 23,
@@ -604,11 +650,13 @@
         "position": "인기순 2번째 루트 댓글, 좋아요 약 1,400 (2026-11-12 yt-dlp 수집)",
         "text": "여러분 힘빼고 닦으세요,, 잘못하면 방충망 빠집니다🥲"
       },
-      "selection_method": "comment_capture"
+      "selection_method": "comment_capture",
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.013 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 24,
-      "caption_text": "댓글도 있음",
+      "caption_text": "댓글도 있더라",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
       "visual_query": "comment_capture: 여러분 힘빼고 닦으세요,, 잘못하면 방충망 빠집니다",
@@ -630,7 +678,9 @@
         "position": "인기순 2번째 루트 댓글, 좋아요 약 1,400 (2026-11-12 yt-dlp 수집)",
         "text": "여러분 힘빼고 닦으세요,, 잘못하면 방충망 빠집니다🥲"
       },
-      "selection_method": "comment_capture"
+      "selection_method": "comment_capture",
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.013 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 25,
@@ -658,7 +708,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.162 mid0.000 abo0.005)"
     },
     {
       "slot_index": 26,
@@ -686,7 +738,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.162 mid0.000 abo0.005)"
     },
     {
       "slot_index": 27,
@@ -714,7 +768,9 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       },
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "더브라이언 The Brian"
+      "source_channel": "더브라이언 The Brian",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.162 mid0.000 abo0.005)"
     }
   ],
   "clip_matching": {

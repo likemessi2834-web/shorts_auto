@@ -9,6 +9,9 @@ Checks `final.mp4` against `config/layouts.json` (via renderer) and `02_words.js
 3. Opening (layouts with `opening_spotlight`): the brightness jump where the dim card is released must be on the
    same frame as the caption change at the end of the first sentence group (and inside min_sec..max_sec).
 4. Frame sheet (jpg, written to --sheet-dir, default temp/qa/<folder>/): opening strip + evenly spaced frames.
+5. Captions inside the video box (T-076b, layouts with `caption.positions`): every caption is redrawn with the
+   renderer at its slot's `caption_pos`; its ink box at the largest pop scale must stay inside the video box,
+   above the bottom safe line (Y < 1248), at X 65..879 and Y >= 288 (the video hides it from check 1).
 Exit code 0 = all checks passed, 1 = something failed.
 """
 
@@ -23,7 +26,8 @@ from typing import Any, Dict, List, Tuple
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from renderer import BIN_DIR, ROOT_DIR, get_channel_layout, get_korean_font, get_layout_spec
+from renderer import (BIN_DIR, ROOT_DIR, create_overlay_png_for_caption, get_channel_layout, get_korean_font,
+                      get_layout_spec)
 
 FFMPEG = str(BIN_DIR / "ffmpeg.exe")
 W, H, FPS = 1080, 1920, 30
@@ -119,6 +123,40 @@ def scan_video(video: Path, spec: Dict[str, Any], open_secs: float) -> Dict[str,
     return {"frames": n, "deadzone_hits": hits, "caption_ink_right": cap_right, "luma": luma, "capdiff": capdiff}
 
 
+def check_inside_captions(layout_id: str, spec: Dict[str, Any], captions: List[Dict[str, Any]],
+                          scenes: List[Dict[str, Any]]) -> List[str]:
+    """T-076b check 5: problems (empty = ok) for captions drawn over the video box."""
+    import tempfile
+    cp = spec["caption"]
+    vx, vy, vw, vh = spec["video"]
+    top, bottom = 288, DEADZONES["bottom"][1]  # text safe area Y 288..1248 (T-060)
+    bad: List[str] = []
+    with tempfile.TemporaryDirectory() as td:
+        ov, cap = Path(td) / "ov.png", Path(td) / "cap.png"
+        for i, c in enumerate(captions):
+            pos = (scenes[i % len(scenes)].get("caption_pos") or "") if scenes else ""
+            key = pos or cp["default_pos"]
+            if key not in cp["positions"]:
+                bad.append(f"청크 {i}: caption_pos {key!r} 없음")
+                continue
+            if cap.exists():
+                cap.unlink()
+            *_, cc = create_overlay_png_for_caption(ov, layout_id, "x", "", c.get("display_text", ""),
+                                                    c.get("highlight_word", ""), caption_png=cap, caption_pos=pos)
+            if cc is None or not cap.is_file():
+                continue
+            with Image.open(cap) as im:
+                w, h = im.size
+            # same pop clamp as the renderer; the crop has 4 px padding around the ink
+            a = max(min(float(cp.get("pop_scale", 1.0)) if cp.get("anim") == "pop" else 1.0,
+                        2 * (880 - cc[0]) / w, 2 * cc[0] / w), 1.0)
+            x0, y0 = cc[0] - (w / 2 - 4) * a, cc[1] - (h / 2 - 4) * a
+            x1, y1 = cc[0] + (w / 2 - 4) * a, cc[1] + (h / 2 - 4) * a
+            if not (vy <= y0 and y1 <= vy + vh and top <= y0 and y1 < bottom and 65 <= x0 and x1 < 880):
+                bad.append(f"청크 {i} [{key}] 잉크 X{x0:.0f}~{x1:.0f} Y{y0:.0f}~{y1:.0f}")
+    return bad
+
+
 def make_sheet(video: Path, times: List[float], out: Path) -> None:
     cw = 180
     ch = cw * H // W
@@ -168,6 +206,13 @@ def main() -> int:
         fr = res["caption_ink_right"]
         print(f"  자막 글자가 X>=880에 닿은 프레임: {len(fr)}개")
         ok &= not fr
+    if spec["caption"].get("positions"):
+        scenes = timeline.get("timeline_scenes", [])
+        bad = check_inside_captions(layout_id, spec, captions, scenes)
+        used = sorted({(s.get("caption_pos") or spec["caption"]["default_pos"]) for s in scenes})
+        print(f"  영상 안 자막(위치 {','.join(used)}): 영상 칸·아래 1248·X<880 벗어난 청크 {len(bad)}개"
+              + (f" (첫 {bad[0]})" if bad else ""))
+        ok &= not bad
     if sp:
         luma, cd = res["luma"], res["capdiff"]
         # strip mode without a strip: only the video box dim is released, which always brightens the box, while later

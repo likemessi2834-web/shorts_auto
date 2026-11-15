@@ -1,0 +1,433 @@
+{
+  "voice_preset": "typecast_ch2",
+  "total_duration_sec": 25.46,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "청소광 브라이언 기준",
+      "highlight_word": "브라이언",
+      "start_sec": 0.0,
+      "end_sec": 0.91,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "방충망 솔은 꽝",
+      "highlight_word": "꽝",
+      "start_sec": 0.91,
+      "end_sec": 1.96,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "다이소 청소템을",
+      "highlight_word": "청소템을",
+      "start_sec": 1.96,
+      "end_sec": 2.65,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "점검하다가",
+      "highlight_word": "점검하다가",
+      "start_sec": 2.65,
+      "end_sec": 3.26,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 이유 질문 (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "처음 본 물건이었는데",
+      "highlight_word": "처음 본",
+      "start_sec": 3.26,
+      "end_sec": 4.35,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "솔로 문지르자",
+      "highlight_word": "솔로",
+      "start_sec": 4.35,
+      "end_sec": 5.31,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "먼지가 연기처럼",
+      "highlight_word": "연기처럼",
+      "start_sec": 5.31,
+      "end_sec": 6.1,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "집 안으로 날아들었어",
+      "highlight_word": "집 안으로",
+      "start_sec": 6.1,
+      "end_sec": 7.21,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "세정제를 뿌리고",
+      "highlight_word": "세정제를",
+      "start_sec": 7.21,
+      "end_sec": 7.98,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "다시 해 봐도",
+      "highlight_word": "다시",
+      "start_sec": 7.98,
+      "end_sec": 8.82,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "방충망엔 의미 없다고",
+      "highlight_word": "의미 없다고",
+      "start_sec": 8.82,
+      "end_sec": 10.04,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "근데 같은 날",
+      "highlight_word": "같은 날",
+      "start_sec": 10.04,
+      "end_sec": 10.67,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "방충망에 통한 건",
+      "highlight_word": "통한 건",
+      "start_sec": 10.67,
+      "end_sec": 11.45,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 전용 솔은 실패, 통한 건 욕실용 장갑 (20~45%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "욕실용 극세사 장갑",
+      "highlight_word": "극세사 장갑",
+      "start_sec": 11.45,
+      "end_sec": 12.52,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "세정제로 때를 불리고",
+      "highlight_word": "때를 불리고",
+      "start_sec": 12.52,
+      "end_sec": 13.71,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "장갑으로 쓸어 주니",
+      "highlight_word": "장갑으로",
+      "start_sec": 13.71,
+      "end_sec": 14.66,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "먼지 냄새도 안 났다고",
+      "highlight_word": "먼지 냄새도",
+      "start_sec": 14.66,
+      "end_sec": 15.78,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "닦고 난 물 색깔이",
+      "highlight_word": "물 색깔이",
+      "start_sec": 15.78,
+      "end_sec": 16.68,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바로 구정물로 변했음",
+      "highlight_word": "구정물로",
+      "start_sec": 16.68,
+      "end_sec": 17.71,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "청소 업체들도",
+      "highlight_word": "청소 업체들도",
+      "start_sec": 17.71,
+      "end_sec": 18.45,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "세차용품을 많이 쓰더라고",
+      "highlight_word": "세차용품을",
+      "start_sec": 18.45,
+      "end_sec": 19.83,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 방법과 증거 (45~82%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "직접 봤대",
+      "highlight_word": "직접",
+      "start_sec": 19.83,
+      "end_sec": 20.56,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "세게 문지르다간",
+      "highlight_word": "세게",
+      "start_sec": 20.56,
+      "end_sec": 21.27,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "방충망이 빠질 수 있다는",
+      "highlight_word": "빠질 수",
+      "start_sec": 21.27,
+      "end_sec": 22.2,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "댓글도 있더라",
+      "highlight_word": "댓글도",
+      "start_sec": 22.2,
+      "end_sec": 22.88,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "다음 방충망 청소는",
+      "highlight_word": "방충망 청소는",
+      "start_sec": 22.88,
+      "end_sec": 24.04,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "나도 이 장갑으로",
+      "highlight_word": "이 장갑으로",
+      "start_sec": 24.04,
+      "end_sec": 24.68,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "살살 해야겠다",
+      "highlight_word": "살살",
+      "start_sec": 24.68,
+      "end_sec": 25.46,
+      "duration_sec": 0.78
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.91,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다이소 청소템을')"
+    },
+    {
+      "time_sec": 2.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('점검하다가')"
+    },
+    {
+      "time_sec": 3.26,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('처음 본 물건이었는')"
+    },
+    {
+      "time_sec": 4.31,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('솔로 문지르자') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.35,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('솔로 문지르자')"
+    },
+    {
+      "time_sec": 5.31,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('먼지가 연기처럼')"
+    },
+    {
+      "time_sec": 6.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('집 안으로 날아들었')"
+    },
+    {
+      "time_sec": 7.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세정제를 뿌리고')"
+    },
+    {
+      "time_sec": 7.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다시 해 봐도')"
+    },
+    {
+      "time_sec": 8.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('방충망엔 의미 없다')"
+    },
+    {
+      "time_sec": 10.04,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 같은 날')"
+    },
+    {
+      "time_sec": 10.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('방충망에 통한 건')"
+    },
+    {
+      "time_sec": 11.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('욕실용 극세사 장갑')"
+    },
+    {
+      "time_sec": 12.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세정제로 때를 불리')"
+    },
+    {
+      "time_sec": 13.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('장갑으로 쓸어 주니')"
+    },
+    {
+      "time_sec": 14.66,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('먼지 냄새도 안 났')"
+    },
+    {
+      "time_sec": 15.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('닦고 난 물 색깔이')"
+    },
+    {
+      "time_sec": 16.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바로 구정물로 변했')"
+    },
+    {
+      "time_sec": 17.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('청소 업체들도')"
+    },
+    {
+      "time_sec": 18.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세차용품을 많이 쓰')"
+    },
+    {
+      "time_sec": 19.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직접 봤대')"
+    },
+    {
+      "time_sec": 20.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세게 문지르다간')"
+    },
+    {
+      "time_sec": 21.27,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('방충망이 빠질 수 ')"
+    },
+    {
+      "time_sec": 22.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('댓글도 있더라')"
+    },
+    {
+      "time_sec": 22.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다음 방충망 청소는')"
+    },
+    {
+      "time_sec": 24.04,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('나도 이 장갑으로')"
+    },
+    {
+      "time_sec": 24.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('살살 해야겠다')"
+    }
+  ]
+}

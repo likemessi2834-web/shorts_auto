@@ -26,11 +26,13 @@
       "selection_method": "claude_manual",
       "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "MBCNEWS"
+      "source_channel": "MBCNEWS",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.014 abo0.000)"
     },
     {
       "slot_index": 1,
-      "caption_text": "갔던 이유 앎?",
+      "caption_text": "갔던 이유 알아?",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
       "visual_query": "empty shelf or sold out notice for crab sticks",
@@ -47,7 +49,9 @@
       "selection_method": "claude_manual",
       "selection_note": "마트 진열대의 크래미 포장 클로즈업(MBCNEWS, DEC-043로 방송사 로고 그대로). 크래미가 품절까지 갔던 이유 앎? 이전: DmMcluPNc9Y 40초 포장 기계(제품이 작게 보여 약함) / 왼쪽 위 방송 꼬리표 글자와 오른쪽 로고가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "MBCNEWS"
+      "source_channel": "MBCNEWS",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.014 abo0.000)"
     },
     {
       "slot_index": 2,
@@ -68,7 +72,9 @@
       "selection_method": "claude_manual",
       "selection_note": "'소식에' = 휴대폰으로 소식을 보는 손 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "Free Footage"
+      "source_channel": "Free Footage",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 3,
@@ -89,7 +95,9 @@
       "selection_method": "claude_manual",
       "selection_note": "음악회 객석, 묵념하는 관객(참전용사 음악회) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 4,
@@ -110,7 +118,9 @@
       "selection_method": "claude_manual",
       "selection_note": "참전국 국기가 걸린 음악회 무대 전경(후원해 온) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.009 mid0.003 abo0.000)"
     },
     {
       "slot_index": 5,
@@ -131,11 +141,13 @@
       "selection_method": "claude_manual",
       "selection_note": "한성식품 크래미 포장 설비(착한 기업 = 이 회사). 오프닝이 같은 영상 40초 장면을 쓰게 되어 30초에서 바꿈 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "Wooyoung Lee"
+      "source_channel": "Wooyoung Lee",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.011 abo0.003)"
     },
     {
       "slot_index": 6,
-      "caption_text": "글이 퍼졌음",
+      "caption_text": "글이 퍼졌어",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "people scrolling social media posts on a smartphone",
@@ -152,7 +164,9 @@
       "selection_method": "claude_manual",
       "selection_note": "한성기업 살리기 SNS 글 화면(KBS News)(글이 퍼졌음). 이전: XlpGKauLvB0 3.5초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "KBS News"
+      "source_channel": "KBS News",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.004 mid0.022 abo0.000)"
     },
     {
       "slot_index": 7,
@@ -173,7 +187,9 @@
       "selection_method": "claude_manual",
       "selection_note": "SNS 반응 숫자가 계속 올라가는 휴대폰(돈쭐 내자는 사람들이 몰려). 처음 고른 3yKn1O9O4i4 16.6초(에스컬레이터)는 이 슬롯의 확대 크롭(1.16배, 위쪽 기준)에 박힌 자막 아래가 잘려 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "Free Footage"
+      "source_channel": "Free Footage",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.000 abo0.000)"
     },
     {
       "slot_index": 8,
@@ -194,7 +210,9 @@
       "selection_method": "claude_manual",
       "selection_note": "한성기업 공식 자사몰 '한성마켓' 화면(연합뉴스TV)(자사몰 주문이). 이전: QI1WBEhSlbU 7초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.017 mid0.000 abo0.047)"
     },
     {
       "slot_index": 9,
@@ -215,7 +233,9 @@
       "selection_method": "claude_manual",
       "selection_note": "'평소 대비 수십 배 넘는 주문량' 공지 화면(연합뉴스TV)(평소 수십 배가 됐고). 이전: DmMcluPNc9Y 86초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.039 mid0.050 abo0.185)"
     },
     {
       "slot_index": 10,
@@ -236,7 +256,9 @@
       "selection_method": "claude_manual",
       "selection_note": "'소시지·크래미 등 주요 가공식품 잇따라 품절' 화면(연합뉴스TV)(크래미까지 품절됨). 이전: ZXt8vyDNbUk 448초 / 원래 크기: 잘리는 것은 가장자리 로고·꼬리표뿐이고 핵심 글자는 온전함 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.002 abo0.000)"
     },
     {
       "slot_index": 11,
@@ -257,7 +279,9 @@
       "selection_method": "claude_manual",
       "selection_note": "회사 감사문 화면 '공식 입장문 내고 고객들에게 감사 인사'(연합뉴스TV)(회사는 고맙다면서도). 이전: DmMcluPNc9Y 66초 / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.016 mid0.082 abo0.028)"
     },
     {
       "slot_index": 12,
@@ -278,11 +302,13 @@
       "selection_method": "claude_manual",
       "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.010 mid0.065 abo0.094)"
     },
     {
       "slot_index": 13,
-      "caption_text": "직접 바로잡았음",
+      "caption_text": "직접 바로잡았는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "company website notice on a screen",
@@ -299,7 +325,9 @@
       "selection_method": "claude_manual",
       "selection_note": "감사문 속 정정 부분 '국산 원료 사용하는 착한 기업 소문 사실 관계 바로잡기도'(연합뉴스TV)(오해 하나를 직접 바로잡았음). 이전: DmMcluPNc9Y 12초(슬롯 5와 같은 설비 반복) / 화면 가장자리 글자(왼쪽 정렬 자막·SNS 글)가 크롭에 잘려 전체 화면을 줄여 넣음(fit, L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "연합뉴스TV"
+      "source_channel": "연합뉴스TV",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.010 mid0.065 abo0.094)"
     },
     {
       "slot_index": 14,
@@ -320,7 +348,9 @@
       "selection_method": "claude_manual",
       "selection_note": "포장된 냉동 연육(원료) 더미(국산 원료만 쓰는 건) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "YumYum얌얌"
+      "source_channel": "YumYum얌얌",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 15,
@@ -341,11 +371,13 @@
       "selection_method": "claude_manual",
       "selection_note": "냉동 연육 블록을 꺼내는 장면(수입산도) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "YumYum얌얌"
+      "source_channel": "YumYum얌얌",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 16,
-      "caption_text": "쓴다고 밝힌 거임",
+      "caption_text": "쓴다고 밝힌 거야",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "crab stick production line in a factory",
@@ -362,7 +394,9 @@
       "selection_method": "claude_manual",
       "selection_note": "잘게 부순 연육(쓴다고 밝힌 거임) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "YumYum얌얌"
+      "source_channel": "YumYum얌얌",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.000)"
     },
     {
       "slot_index": 17,
@@ -383,11 +417,13 @@
       "selection_method": "claude_manual",
       "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.006 mid0.002 abo0.000)"
     },
     {
       "slot_index": 18,
-      "caption_text": "뒷이야기가 생겼음",
+      "caption_text": "뒷이야기가 생겼는데",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 이번 달 뒷이야기",
       "visual_query": "concert hall stage lights before a performance",
@@ -404,7 +440,9 @@
       "selection_method": "claude_manual",
       "selection_note": "참전국 국기가 걸린 음악회 무대 전경(이번 달 뒷이야기 예고). 처음 고른 100초(어두운 무대의 사회자)는 피사체가 작고 어두워 뺌(L-VIS-005) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.006 mid0.002 abo0.000)"
     },
     {
       "slot_index": 19,
@@ -425,7 +463,9 @@
       "selection_method": "claude_manual",
       "selection_note": "음악회 무대 전경(11월 9일) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.011 mid0.000 abo0.000)"
     },
     {
       "slot_index": 20,
@@ -446,7 +486,9 @@
       "selection_method": "claude_manual",
       "selection_note": "북 공연 클로즈업(25번째 음악회) — 화면은 21회 실황 [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.004 mid0.006 abo0.010)"
     },
     {
       "slot_index": 21,
@@ -467,7 +509,9 @@
       "selection_method": "claude_manual",
       "selection_note": "북 공연 전경(열렸는데) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.019 abo0.000)"
     },
     {
       "slot_index": 22,
@@ -488,11 +532,13 @@
       "selection_method": "claude_manual",
       "selection_note": "객석 관객(회사는 1회부터) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.000 abo0.000)"
     },
     {
       "slot_index": 23,
-      "caption_text": "후원해 왔다고 함",
+      "caption_text": "후원해 왔다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
       "visual_query": "veterans in the audience applauding",
@@ -509,7 +555,9 @@
       "selection_method": "claude_manual",
       "selection_note": "공연 전경(후원해 왔다고 함) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "주식회사세진컴퍼니"
+      "source_channel": "주식회사세진컴퍼니",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.026 abo0.000)"
     },
     {
       "slot_index": 24,
@@ -535,7 +583,9 @@
       },
       "selection_method": "claude_manual",
       "selection_note": "실제 댓글 캡처 한 번, 끊김 없이(L-VIS-004)",
-      "alternatives": []
+      "alternatives": [],
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.096 mid0.022 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 25,
@@ -561,7 +611,9 @@
       },
       "selection_method": "claude_manual",
       "selection_note": "실제 댓글 캡처 한 번, 끊김 없이(L-VIS-004)",
-      "alternatives": []
+      "alternatives": [],
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.096 mid0.022 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 26,
@@ -587,11 +639,13 @@
       },
       "selection_method": "claude_manual",
       "selection_note": "실제 댓글 캡처 한 번, 끊김 없이(L-VIS-004)",
-      "alternatives": []
+      "alternatives": [],
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.096 mid0.022 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 27,
-      "caption_text": "댓글도 있음",
+      "caption_text": "댓글도 있었네",
       "visual_stage_tag": "proof_still_zoom",
       "visual_stage_label": "💬 4단계: 실제 댓글 캡처",
       "visual_query": "comment_capture: 택배기산데 오늘 한성 제품 엄청 배송함 ㅋㅋ",
@@ -613,7 +667,9 @@
       },
       "selection_method": "claude_manual",
       "selection_note": "실제 댓글 캡처 한 번, 끊김 없이(L-VIS-004)",
-      "alternatives": []
+      "alternatives": [],
+      "caption_pos": "above",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.096 mid0.022 abo0.000, reading screen: emptiest row)"
     },
     {
       "slot_index": 28,
@@ -634,7 +690,9 @@
       "selection_method": "claude_manual",
       "selection_note": "장보기(다음에 장 볼 땐) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "민루루"
+      "source_channel": "민루루",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.000 abo0.000)"
     },
     {
       "slot_index": 29,
@@ -655,7 +713,9 @@
       "selection_method": "claude_manual",
       "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "A place to find happiness in delicious food"
+      "source_channel": "A place to find happiness in delicious food",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.001 abo0.004)"
     },
     {
       "slot_index": 30,
@@ -676,7 +736,9 @@
       "selection_method": "claude_manual",
       "selection_note": "크래미를 찢는 손(나도 이거부터 담아야겠다, 자막 크래미(맛살)). 두 번째로 고른 ZXt8vyDNbUk 425초는 다른 회사 맛살 포장이 보여 마무리 지시어(이거)와 안 맞아 뺌. 처음 고른 tLUcFrIq3LI는 박힌 자막이 확대 크롭에 잘릴 위치라 바꿈(L-VIS-006) [DEC-051 원본 비율로 다시 자름]",
       "alternatives": [],
-      "source_channel": "A place to find happiness in delicious food"
+      "source_channel": "A place to find happiness in delicious food",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.001 abo0.004)"
     }
   ],
   "clip_matching": {
