@@ -38,7 +38,7 @@
     },
     {
       "slot_index": 1,
-      "caption_text": "쫄딱 망한 물건이 있음",
+      "caption_text": "쫄딱 망한 물건?",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
       "visual_query": "client rejecting the bubble wallpaper",
@@ -126,7 +126,7 @@
     },
     {
       "slot_index": 5,
-      "caption_text": "사이에 공기 방울이 갇힘",
+      "caption_text": "사이에 공기 방울이 갇혔어",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "air bubbles forming between two films on a drum",
@@ -302,7 +302,7 @@
     },
     {
       "slot_index": 13,
-      "caption_text": "첫 손님이 됨",
+      "caption_text": "첫 손님이 됐는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "inventors celebrating the deal (re-enactment)",
@@ -315,8 +315,8 @@
       "source_title": "[핫클립] 충격으로부터 제품을 보호하는 에어캡, 원래는 벽지로 개발 되었었다? / YTN 사이언스",
       "source_start_sec": 232.4,
       "source_end_sec": 233.4,
-      "selected_scene_id": "6Y_R2UbeJGw_232.40-233.40_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_002_GEN_원래_벽지였던_뽁뽁이\\clips_src\\6Y_R2UbeJGw_232.40-233.40_src.mp4",
+      "selected_scene_id": "6Y_R2UbeJGw_232.40-233.40_src_L1.15",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_002_GEN_원래_벽지였던_뽁뽁이\\clips_src\\6Y_R2UbeJGw_232.40-233.40_src_L1.15.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "재연: 계약 성사 악수 '성공이다!'(첫 손님) [DEC-051 원본 비율로 다시 자름]",
@@ -368,7 +368,7 @@
     },
     {
       "slot_index": 16,
-      "caption_text": "이 뽁뽁이임",
+      "caption_text": "이 뽁뽁이",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "hands squeezing bubble wrap close-up",
@@ -456,7 +456,7 @@
     },
     {
       "slot_index": 20,
-      "caption_text": "열을 잘 못 옮김",
+      "caption_text": "열을 잘 못 옮기거든",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "diagram: less heat passing through",
@@ -544,7 +544,7 @@
     },
     {
       "slot_index": 24,
-      "caption_text": "덜 빠져나가는 거임",
+      "caption_text": "덜 빠져나가는 거",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
       "visual_query": "window covered with bubble wrap",
@@ -632,7 +632,7 @@
     },
     {
       "slot_index": 28,
-      "caption_text": "결국 창문에 붙은 거임",
+      "caption_text": "결국 창문에 붙었네",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "hand smoothing bubble wrap on a window",

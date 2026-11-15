@@ -37,7 +37,7 @@
     },
     {
       "slot_index": 1,
-      "caption_text": "못 판 약사가 있음",
+      "caption_text": "못 판 약사?",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "pharmacist close-up, old drugstore (archival)",
@@ -92,8 +92,8 @@
       "source_title": "Lip Stick Making Issue Title - Arms And Charms (1939)",
       "source_start_sec": 8.1,
       "source_end_sec": 9.5,
-      "selected_scene_id": "rXj9uLz6TzU_8.10-9.50_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\rXj9uLz6TzU_8.10-9.50_src.mp4",
+      "selected_scene_id": "rXj9uLz6TzU_8.10-9.50_src_L1.62",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\rXj9uLz6TzU_8.10-9.50_src_L1.62.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "1939 화장품 작업실에서 흰 가운 남자가 재료를 붓고 계량 — '직접 만들었는데' [DEC-051 원본 비율로 다시 자름]"
@@ -134,8 +134,8 @@
       "source_title": "The Pharmacist (1946) | 4K-Restored Insight into Pharmacy Careers",
       "source_start_sec": 185.0,
       "source_end_sec": 186.25,
-      "selected_scene_id": "oI9UuJmuySo_185.00-186.25_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_185.00-186.25_src.mp4",
+      "selected_scene_id": "oI9UuJmuySo_185.00-186.25_src_L1.29",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_185.00-186.25_src_L1.29.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "약사가 계산대에서 종이로 물건을 싸는 손 — '싸서 팔았음' [DEC-051 원본 비율로 다시 자름]"
@@ -163,7 +163,7 @@
     },
     {
       "slot_index": 7,
-      "caption_text": "잘 안 팔렸음",
+      "caption_text": "잘 안 팔렸어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "pharmacist alone at counter (archival)",
@@ -176,8 +176,8 @@
       "source_title": "The Pharmacist (1946) | 4K-Restored Insight into Pharmacy Careers",
       "source_start_sec": 228.0,
       "source_end_sec": 228.85,
-      "selected_scene_id": "oI9UuJmuySo_228.00-228.85_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_228.00-228.85_src.mp4",
+      "selected_scene_id": "oI9UuJmuySo_228.00-228.85_src_L0.93",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_228.00-228.85_src_L0.93.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "손님 없이 혼자 진열장을 정리하는 약국 주인 — '잘 안 팔렸음' [DEC-051 원본 비율로 다시 자름]"
@@ -197,8 +197,8 @@
       "source_title": "The Pharmacist (1946) | 4K-Restored Insight into Pharmacy Careers",
       "source_start_sec": 84.0,
       "source_end_sec": 85.25,
-      "selected_scene_id": "oI9UuJmuySo_84.00-85.25_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_84.00-85.25_src.mp4",
+      "selected_scene_id": "oI9UuJmuySo_84.00-85.25_src_L1.31",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_84.00-85.25_src_L1.31.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "모퉁이 약국 건물 외관 [DEC-051 원본 비율로 다시 자름]"
@@ -260,8 +260,8 @@
       "source_title": "The Pharmacist (1946) | 4K-Restored Insight into Pharmacy Careers",
       "source_start_sec": 534.0,
       "source_end_sec": 534.65,
-      "selected_scene_id": "oI9UuJmuySo_534.00-534.65_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_534.00-534.65_src.mp4",
+      "selected_scene_id": "oI9UuJmuySo_534.00-534.65_src_L0.71",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\oI9UuJmuySo_534.00-534.65_src_L0.71.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "같은 장면 끝, 거래를 마무리 [DEC-051 원본 비율로 다시 자름]"
@@ -310,7 +310,7 @@
     },
     {
       "slot_index": 14,
-      "caption_text": "답을 찾았음",
+      "caption_text": "답을 찾았는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "lip balm tubes standing in a row",
@@ -323,8 +323,8 @@
       "source_title": "Homemade Chapstick (Only 4 Ingredients!) | Natural Lip Balm",
       "source_start_sec": 6.0,
       "source_end_sec": 6.8,
-      "selected_scene_id": "0FxGoidH3Ls_6.00-6.80_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\0FxGoidH3Ls_6.00-6.80_src.mp4",
+      "selected_scene_id": "0FxGoidH3Ls_6.00-6.80_src_L0.95",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\0FxGoidH3Ls_6.00-6.80_src_L0.95.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "투명 통에 채워 굳힌 립밤이 줄지어 섬 — '답을 찾았음'(통) [DEC-051 원본 비율로 다시 자름]"
@@ -394,7 +394,7 @@
     },
     {
       "slot_index": 18,
-      "caption_text": "놋쇠 통에 넣은 거임",
+      "caption_text": "놋쇠 통에 넣은 거",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "inserting sticks into metal tubes (archival)",
@@ -499,7 +499,7 @@
     },
     {
       "slot_index": 23,
-      "caption_text": "회사까지 세움",
+      "caption_text": "회사까지 세웠어",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "factory production line (archival)",
@@ -520,7 +520,7 @@
     },
     {
       "slot_index": 24,
-      "caption_text": "그 립밤이",
+      "caption_text": "그 립밤이 바로",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "applying ChapStick (vintage TV ad)",
@@ -533,8 +533,8 @@
       "source_title": "Vintage Chapstick Commercial 1977 Susy Chaffee",
       "source_start_sec": 15.5,
       "source_end_sec": 16.18,
-      "selected_scene_id": "AwNpZt9S8gc_15.50-16.18_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\AwNpZt9S8gc_15.50-16.18_src.mp4",
+      "selected_scene_id": "AwNpZt9S8gc_15.50-16.18_src_L0.73",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_005_GEN_헐값에_넘어간_립밤_제조법\\clips_src\\AwNpZt9S8gc_15.50-16.18_src_L0.73.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "챕스틱을 입술에 바름(1977 광고) — '그 립밤이' [DEC-051 원본 비율로 다시 자름]"
@@ -562,7 +562,7 @@
     },
     {
       "slot_index": 26,
-      "caption_text": "챕스틱임",
+      "caption_text": "챕스틱",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "ChapStick logo (vintage TV ad)",
@@ -625,7 +625,7 @@
     },
     {
       "slot_index": 29,
-      "caption_text": "포장 탓이었던 거임",
+      "caption_text": "포장 탓이었던 거",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🎯 4단계: 착지 장면",
       "visual_query": "lip balm tubes filled in a tray",

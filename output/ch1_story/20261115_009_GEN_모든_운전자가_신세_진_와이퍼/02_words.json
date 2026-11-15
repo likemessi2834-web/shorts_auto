@@ -1,0 +1,306 @@
+{
+  "voice_preset": "typecast_ch1",
+  "total_duration_sec": 28.44,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "와이퍼 없이 눈길 운전,",
+      "highlight_word": "와이퍼 없이",
+      "start_sec": 0.0,
+      "end_sec": 1.12,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "상상이 돼?",
+      "highlight_word": "상상이",
+      "start_sec": 1.12,
+      "end_sec": 1.8,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "눈 오는 날 뉴욕 전차",
+      "highlight_word": "뉴욕",
+      "start_sec": 1.8,
+      "end_sec": 2.83,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "기사가 몇 분마다",
+      "highlight_word": "분마다",
+      "start_sec": 2.83,
+      "end_sec": 3.6,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "손을 내밀어",
+      "highlight_word": "손을",
+      "start_sec": 3.6,
+      "end_sec": 4.2,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물 서사(전차를 타다가 발명한 여자) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "앞유리 눈을 닦고 있었는데",
+      "highlight_word": "앞유리",
+      "start_sec": 4.2,
+      "end_sec": 5.58,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그래서 안에서 손잡이로",
+      "highlight_word": "손잡이로",
+      "start_sec": 5.58,
+      "end_sec": 6.55,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "고무 날을 움직이는",
+      "highlight_word": "고무",
+      "start_sec": 6.55,
+      "end_sec": 7.32,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "와이퍼를 만들어",
+      "highlight_word": "와이퍼를",
+      "start_sec": 7.32,
+      "end_sec": 8.3,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "1903년에 특허를 받았어",
+      "highlight_word": "특허를",
+      "start_sec": 8.3,
+      "end_sec": 9.81,
+      "duration_sec": 1.51
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "하지만 아무도",
+      "highlight_word": "아무도",
+      "start_sec": 9.81,
+      "end_sec": 10.43,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "사 주지 않았다",
+      "highlight_word": "않았다",
+      "start_sec": 10.43,
+      "end_sec": 11.38,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "캐나다의 한 회사는",
+      "highlight_word": "캐나다의",
+      "start_sec": 11.38,
+      "end_sec": 12.28,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "팔 가치가 없다며",
+      "highlight_word": "없다며",
+      "start_sec": 12.28,
+      "end_sec": 13.02,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "거절했고",
+      "highlight_word": "거절했고",
+      "start_sec": 13.02,
+      "end_sec": 13.93,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "움직이는 와이퍼가",
+      "highlight_word": "움직이는",
+      "start_sec": 13.93,
+      "end_sec": 14.71,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "운전을 방해한다는",
+      "highlight_word": "방해한다는",
+      "start_sec": 14.71,
+      "end_sec": 15.48,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 전환/반전 - 안에서 손잡이로 움직이는 와이퍼·1903 특허 → '하지만' 아무도 안 삼(회사 거절·운전 방해) (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "말까지 나왔어",
+      "highlight_word": "말까지",
+      "start_sec": 15.48,
+      "end_sec": 16.34,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그땐 미국 사람 대부분이",
+      "highlight_word": "대부분이",
+      "start_sec": 16.34,
+      "end_sec": 17.46,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "차가 없었음",
+      "highlight_word": "없었음",
+      "start_sec": 17.46,
+      "end_sec": 18.32,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "결국 특허는",
+      "highlight_word": "특허는",
+      "start_sec": 18.32,
+      "end_sec": 18.97,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "대량 생산도 못 하고",
+      "highlight_word": "대량",
+      "start_sec": 18.97,
+      "end_sec": 20.2,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "1920년에 끝나 버렸는데",
+      "highlight_word": "1920년에",
+      "start_sec": 20.2,
+      "end_sec": 21.89,
+      "duration_sec": 1.69
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "바로 2년 뒤",
+      "highlight_word": "2년",
+      "start_sec": 21.89,
+      "end_sec": 22.5,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "캐딜락이 와이퍼를",
+      "highlight_word": "캐딜락이",
+      "start_sec": 22.5,
+      "end_sec": 23.39,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 차가 드물던 때 → 특허는 대량 생산 없이 1920년 끝 → '그런데' 2년 뒤 캐딜락 기본 장착 (55~88%)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "기본으로 달기 시작함",
+      "highlight_word": "기본으로",
+      "start_sec": 23.39,
+      "end_sec": 24.62,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 2011년에야 명예의 전당)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "메리 앤더슨이란 이름은",
+      "highlight_word": "앤더슨이란",
+      "start_sec": 24.62,
+      "end_sec": 25.71,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 2011년에야 명예의 전당)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "2011년에야",
+      "highlight_word": "2011년에야",
+      "start_sec": 25.71,
+      "end_sec": 26.69,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 2011년에야 명예의 전당)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "미국 발명가 명예의 전당에",
+      "highlight_word": "명예의",
+      "start_sec": 26.69,
+      "end_sec": 27.9,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 2011년에야 명예의 전당)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "올랐어",
+      "highlight_word": "올랐어",
+      "start_sec": 27.9,
+      "end_sec": 28.44,
+      "duration_sec": 0.54
+    }
+  ]
+}

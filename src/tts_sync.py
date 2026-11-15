@@ -44,6 +44,35 @@ VOICE_PRESETS = {
         "remove_silence_ms": None,  # None = no server-side pause trimming (keeps timestamps simple)
         "description": "타입캐스트 시험 보이스 (smart 감정, 1.15배속) — voice_id 선택 후 사용",
     },
+    # T-074: account voices (orchestrator pick from the user's shortlist). tempo = measured on the hotpack new A
+    # paragraph at tempo 1.0, scaled to ~8.2 syllables/s (learning/patterns/audio.md A-5: refs 7.39~9.10), then corrected
+    # by the first rendered videos (ch1 8.95, ch2 8.59, ch3 8.69 syl/s at the first tempos). Spare voices: same average factor.
+    # emotion None = smart emotion with prev/next sentence context.
+    "typecast_ch1": {
+        "engine": "typecast", "voice_id": "tc_632293f759d649937b97f323", "model": "ssfm-v31",
+        "tempo": 1.18, "pitch": 0, "remove_silence_ms": None,
+        "description": "ch1 발견상점: 진우(다큐·스토리텔링), 약 8.2음절/초",
+    },
+    "typecast_ch2": {
+        "engine": "typecast", "voice_id": "tc_68f9c6a72f0f04a417bb136f", "model": "ssfm-v31",
+        "tempo": 1.53, "pitch": 0, "remove_silence_ms": None,
+        "description": "ch2 프로의비밀템: 문정(설명형), 약 8.2음절/초",
+    },
+    "typecast_ch3": {
+        "engine": "typecast", "voice_id": "tc_6059dad0b83880769a50502f", "model": "ssfm-v31",
+        "tempo": 1.24, "pitch": 0, "remove_silence_ms": None,
+        "description": "ch3 품절대란템: 박창수(쇼츠), 약 8.2음절/초",
+    },
+    "typecast_piljae": {
+        "engine": "typecast", "voice_id": "tc_68257f68bc6e3c161ab5078d", "model": "ssfm-v31",
+        "tempo": 1.46, "pitch": 0, "remove_silence_ms": None,
+        "description": "예비: 필재, 약 8.2음절/초",
+    },
+    "typecast_seohyun": {
+        "engine": "typecast", "voice_id": "tc_69f2e455ea79fd197aa0476f", "model": "ssfm-v31",
+        "tempo": 1.26, "pitch": 0, "remove_silence_ms": None,
+        "description": "예비: 서현, 약 8.2음절/초",
+    },
 }
 
 # Lead/tail silence kept around speech when trimming a Typecast sentence (mirrors edge path's silenceremove).

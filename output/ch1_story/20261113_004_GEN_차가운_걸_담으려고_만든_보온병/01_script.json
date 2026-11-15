@@ -27,19 +27,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
-      "text": "남 좋은 일만 한 / 과학자가 있음 / 1892년 런던의 / 한 연구소에서 / 아주 차가운 액체 가스를 / 보관하려고 병을 만들었음 /"
+      "text": "남 좋은 일만 한 / 과학자가 있음 / 1892년 런던의 / 한 연구소에서 / 아주 차가운 액체 가스를 / 보관하려고 병을 만들었어 /"
     },
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
-      "text": "유리병 두 겹 사이 / 공기를 빼서 / 열이 잘 안 드나들게 함 / 근데 이 과학자는 / 특허를 안 냈음 / 그러다 독일 / 유리 기술자 두 명이 / 뜨거운 것도 / 지켜 준다는 걸 알아챔 / 그래서 1904년에 / 특허를 내고 / 써모스라는 이름을 붙임 /"
+      "text": "유리병 두 겹 사이 / 공기를 빼서 열이 / 잘 안 드나들게 한 거 / 근데 이 과학자는 / 특허를 안 냈는데 / 그러다 독일 / 유리 기술자 두 명이 / 뜨거운 것도 / 지켜 준다는 걸 알아챔 / 그래서 1904년에 / 특허를 내고 / 써모스라는 이름을 붙였어 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
-      "text": "과학자가 소송을 / 걸었지만 지고 말았음 / 근데 그 이름도 / 끝까지 못 지켰음 / 1962년 미국 법원이 / 써모스는 누구나 쓰는 / 보통 단어라고 판결함 /"
+      "text": "과학자가 소송을 / 걸었지만 지고 말았음 / 근데 그 이름도 / 끝까지 못 지켰는데 / 1962년 미국 법원이 / 써모스는 누구나 쓰는 / 보통 단어라고 판결했어 /"
     },
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
-      "text": "결국 그 이름은 / 누구 것도 아닌 / 모두의 것이 된 셈 /"
+      "text": "결국 그 이름은 / 누구 것도 아닌 / 모두의 것이 돼 버렸다 /"
     }
   ],
   "caption_chunks": [
@@ -68,7 +68,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었음",
+      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었어",
       "display_text": "1892년 런던의",
       "tts_text": "1892년 런던의",
       "highlight_word": "1892년",
@@ -79,7 +79,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었음",
+      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었어",
       "display_text": "한 연구소에서",
       "tts_text": "한 연구소에서",
       "highlight_word": "연구소에서",
@@ -90,7 +90,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었음",
+      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었어",
       "display_text": "아주 차가운 액체 가스를",
       "tts_text": "아주 차가운 액체 가스를",
       "highlight_word": "차가운",
@@ -101,9 +101,9 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(남 좋은 일만 한 과학자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었음",
-      "display_text": "보관하려고 병을 만들었음",
-      "tts_text": "보관하려고 병을 만들었음",
+      "full_sentence_tts": "1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었어",
+      "display_text": "보관하려고 병을 만들었어",
+      "tts_text": "보관하려고 병을 만들었어",
       "highlight_word": "병을",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
@@ -112,7 +112,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 함",
+      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 한 거",
       "display_text": "유리병 두 겹 사이",
       "tts_text": "유리병 두 겹 사이",
       "highlight_word": "두 겹",
@@ -123,9 +123,9 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 함",
-      "display_text": "공기를 빼서",
-      "tts_text": "공기를 빼서",
+      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 한 거",
+      "display_text": "공기를 빼서 열이",
+      "tts_text": "공기를 빼서 열이",
       "highlight_word": "공기를",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
@@ -134,9 +134,9 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 함",
-      "display_text": "열이 잘 안 드나들게 함",
-      "tts_text": "열이 잘 안 드나들게 함",
+      "full_sentence_tts": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 한 거",
+      "display_text": "잘 안 드나들게 한 거",
+      "tts_text": "잘 안 드나들게 한 거",
       "highlight_word": "드나들게",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
@@ -145,7 +145,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_3",
-      "full_sentence_tts": "근데 이 과학자는 특허를 안 냈음",
+      "full_sentence_tts": "근데 이 과학자는 특허를 안 냈는데",
       "display_text": "근데 이 과학자는",
       "tts_text": "근데 이 과학자는",
       "highlight_word": "근데",
@@ -156,10 +156,10 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_3",
-      "full_sentence_tts": "근데 이 과학자는 특허를 안 냈음",
-      "display_text": "특허를 안 냈음",
-      "tts_text": "특허를 안 냈음",
-      "highlight_word": "안 냈음",
+      "full_sentence_tts": "근데 이 과학자는 특허를 안 냈는데",
+      "display_text": "특허를 안 냈는데",
+      "tts_text": "특허를 안 냈는데",
+      "highlight_word": "안 냈는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "Dewar flask display case"
@@ -211,7 +211,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_5",
-      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙임",
+      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙였어",
       "display_text": "그래서 1904년에",
       "tts_text": "그래서 1904년에",
       "highlight_word": "1904년에",
@@ -222,7 +222,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_5",
-      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙임",
+      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙였어",
       "display_text": "특허를 내고",
       "tts_text": "특허를 내고",
       "highlight_word": "특허를",
@@ -233,9 +233,9 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 특허를 안 냄 → 독일 유리 기술자들이 뜨거운 것도 지킨다는 걸 알아채고 1904년 특허·써모스 이름 (15~45%)",
       "sentence_group_id": "2단계_5",
-      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙임",
-      "display_text": "써모스라는 이름을 붙임",
-      "tts_text": "써모스라는 이름을 붙임",
+      "full_sentence_tts": "그래서 1904년에 특허를 내고 써모스라는 이름을 붙였어",
+      "display_text": "써모스라는 이름을 붙였어",
+      "tts_text": "써모스라는 이름을 붙였어",
       "highlight_word": "써모스라는",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
@@ -266,7 +266,7 @@
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
       "sentence_group_id": "3단계_7",
-      "full_sentence_tts": "근데 그 이름도 끝까지 못 지켰음",
+      "full_sentence_tts": "근데 그 이름도 끝까지 못 지켰는데",
       "display_text": "근데 그 이름도",
       "tts_text": "근데 그 이름도",
       "highlight_word": "그 이름도",
@@ -277,10 +277,10 @@
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
       "sentence_group_id": "3단계_7",
-      "full_sentence_tts": "근데 그 이름도 끝까지 못 지켰음",
-      "display_text": "끝까지 못 지켰음",
-      "tts_text": "끝까지 못 지켰음",
-      "highlight_word": "못 지켰음",
+      "full_sentence_tts": "근데 그 이름도 끝까지 못 지켰는데",
+      "display_text": "끝까지 못 지켰는데",
+      "tts_text": "끝까지 못 지켰는데",
+      "highlight_word": "못 지켰는데",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
       "visual_query": "rows of vacuum flasks in 1968 factory"
@@ -288,7 +288,7 @@
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결함",
+      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결했어",
       "display_text": "1962년 미국 법원이",
       "tts_text": "1962년 미국 법원이",
       "highlight_word": "1962년",
@@ -299,7 +299,7 @@
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결함",
+      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결했어",
       "display_text": "써모스는 누구나 쓰는",
       "tts_text": "써모스는 누구나 쓰는",
       "highlight_word": "누구나",
@@ -310,9 +310,9 @@
     {
       "stage": "3단계: 핵심 정보 - 과학자 소송 패소 → 재꺾기 '근데 그 이름도' → 1962년 미국 법원 보통 단어 판결 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결함",
-      "display_text": "보통 단어라고 판결함",
-      "tts_text": "보통 단어라고 판결함",
+      "full_sentence_tts": "1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결했어",
+      "display_text": "보통 단어라고 판결했어",
+      "tts_text": "보통 단어라고 판결했어",
       "highlight_word": "보통 단어라고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
@@ -321,7 +321,7 @@
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
+      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다",
       "display_text": "결국 그 이름은",
       "tts_text": "결국 그 이름은",
       "highlight_word": "그 이름은",
@@ -332,7 +332,7 @@
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
+      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다",
       "display_text": "누구 것도 아닌",
       "tts_text": "누구 것도 아닌",
       "highlight_word": "누구",
@@ -343,22 +343,22 @@
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①, 이름이 모두의 것이 됨)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
-      "display_text": "모두의 것이 된 셈",
-      "tts_text": "모두의 것이 된 셈",
+      "full_sentence_tts": "결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다",
+      "display_text": "모두의 것이 돼 버렸다",
+      "tts_text": "모두의 것이 돼 버렸다",
       "highlight_word": "모두의",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 착지 장면",
       "visual_query": "family picnic in a flower meadow (vintage ad)"
     }
   ],
-  "clean_tts_text": "남 좋은 일만 한 과학자가 있음. 1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었음. 유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 함. 근데 이 과학자는 특허를 안 냈음. 그러다 독일 유리 기술자 두 명이 뜨거운 것도 지켜 준다는 걸 알아챔. 그래서 1904년에 특허를 내고 써모스라는 이름을 붙임. 과학자가 소송을 걸었지만 지고 말았음. 근데 그 이름도 끝까지 못 지켰음. 1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결함. 결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
+  "clean_tts_text": "남 좋은 일만 한 과학자가 있음. 1892년 런던의 한 연구소에서 아주 차가운 액체 가스를 보관하려고 병을 만들었어. 유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 한 거. 근데 이 과학자는 특허를 안 냈는데. 그러다 독일 유리 기술자 두 명이 뜨거운 것도 지켜 준다는 걸 알아챔. 그래서 1904년에 특허를 내고 써모스라는 이름을 붙였어. 과학자가 소송을 걸었지만 지고 말았음. 근데 그 이름도 끝까지 못 지켰는데. 1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결했어. 결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다.",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "근데 이 과학자는 특허를 안 냈음 / 근데 그 이름도 끝까지 못 지켰음",
+      "quoted_evidence": "근데 이 과학자는 특허를 안 냈는데 / 근데 그 이름도 끝까지 못 지켰는데",
       "matched_trigger_words": [
         "근데",
         "안 냈음",
@@ -370,7 +370,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 함 / 1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결함",
+      "quoted_evidence": "유리병 두 겹 사이 공기를 빼서 열이 잘 안 드나들게 한 거 / 1962년 미국 법원이 써모스는 누구나 쓰는 보통 단어라고 판결했어",
       "matched_trigger_words": [
         "두 겹",
         "공기를 빼서",
@@ -384,7 +384,7 @@
       "label": "Ownership (접근성)",
       "passed": true,
       "status_badge": "🟡 약하게 통과",
-      "quoted_evidence": "결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
+      "quoted_evidence": "결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다",
       "matched_trigger_words": [
         "모두의"
       ],
@@ -404,7 +404,7 @@
       "label": "Yearning (욕구)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "결국 그 이름은 누구 것도 아닌 모두의 것이 된 셈",
+      "quoted_evidence": "결국 그 이름은 누구 것도 아닌 모두의 것이 돼 버렸다",
       "matched_trigger_words": [
         "결국",
         "모두의"
