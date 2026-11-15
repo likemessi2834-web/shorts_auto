@@ -7,7 +7,7 @@ import asyncio
 import json
 import subprocess
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Tuple
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 BIN_DIR = ROOT_DIR / "bin"
@@ -34,7 +34,134 @@ VOICE_PRESETS = {
         "pitch": "+6Hz",
         "description": "초고속 도파민 몰입형 보이스 (1.3배속 프리셋)",
     },
+    # T-075: Typecast backend (src/tts_typecast.py). voice_id is filled after the user picks a voice.
+    "typecast_default": {
+        "engine": "typecast",
+        "voice_id": None,
+        "model": "ssfm-v31",
+        "tempo": 1.15,
+        "pitch": 0,
+        "remove_silence_ms": None,  # None = no server-side pause trimming (keeps timestamps simple)
+        "description": "타입캐스트 시험 보이스 (smart 감정, 1.15배속) — voice_id 선택 후 사용",
+    },
 }
+
+# Lead/tail silence kept around speech when trimming a Typecast sentence (mirrors edge path's silenceremove).
+TC_LEAD_KEEP = 0.03
+TC_TAIL_KEEP = 0.12
+MIN_CHUNK_SEC = 0.25
+
+
+def _spoken(s: str) -> str:
+    """Characters that are actually pronounced: drop whitespace and punctuation."""
+    return "".join(ch for ch in (s or "") if ch.isalnum())
+
+
+def align_chunks_to_characters(
+    chunk_texts: List[str], characters: List[Dict[str, Any]], sent_dur: float, offset: float = 0.0
+) -> List[Tuple[float, float]]:
+    """Chunk (start, end) inside one sentence from Typecast char timestamps.
+
+    Each boundary between chunk i-1 and i = onset time of chunk i's first spoken character.
+    First chunk starts at 0, last ends at sent_dur, so captions stay continuous (same as edge path).
+    `offset` is subtracted from character times (leading trim). Spaces/punctuation are ignored on
+    both sides; if the texts differ (e.g. full_sentence_tts wording), difflib maps positions.
+    """
+    import difflib
+
+    n = len(chunk_texts)
+    if n == 0:
+        return []
+
+    # Expand Typecast entries into spoken chars with their onset times
+    s_chars: List[str] = []
+    s_start: List[float] = []
+    for c in characters:
+        t = _spoken(str(c.get("text", "")))
+        for ch in t:
+            s_chars.append(ch)
+            s_start.append(float(c.get("start", 0.0)) - offset)
+    S = "".join(s_chars)
+
+    norm = [_spoken(t) for t in chunk_texts]
+    C = "".join(norm)
+    first_idx: List[int] = []
+    pos = 0
+    for t in norm:
+        first_idx.append(pos)
+        pos += len(t)
+
+    bounds = [0.0]
+    if S and C:
+        if S == C:
+            c2s = list(range(len(C)))
+        else:
+            c2s = [-1] * len(C)
+            sm = difflib.SequenceMatcher(None, C, S, autojunk=False)
+            for a, b, size in sm.get_matching_blocks():
+                for k in range(size):
+                    c2s[a + k] = b + k
+            # unmatched positions: next matched position, else proportional
+            nxt = -1
+            for k in range(len(C) - 1, -1, -1):
+                if c2s[k] >= 0:
+                    nxt = c2s[k]
+                else:
+                    c2s[k] = nxt if nxt >= 0 else min(int(k * len(S) / len(C)), len(S) - 1)
+        for i in range(1, n):
+            k = first_idx[i]
+            if k >= len(C):  # trailing chunks with no spoken chars
+                bounds.append(sent_dur)
+            else:
+                bounds.append(max(s_start[c2s[k]], 0.0))
+    else:  # no usable timestamps: fall back to spoken-char weights
+        weights = [max(len(t), 1) for t in norm]
+        acc = 0
+        for i in range(1, n):
+            acc += weights[i - 1]
+            bounds.append(sent_dur * acc / sum(weights))
+    bounds.append(sent_dur)
+
+    # Monotonic + minimum readable duration, clamped inside [0, sent_dur]
+    min_d = min(MIN_CHUNK_SEC, sent_dur / n)
+    for i in range(1, n):
+        bounds[i] = max(bounds[i], bounds[i - 1] + min_d)
+    for i in range(n - 1, 0, -1):
+        bounds[i] = min(bounds[i], bounds[i + 1] - min_d)
+    return [(round(bounds[i], 3), round(bounds[i + 1], 3)) for i in range(n)]
+
+
+def _typecast_sentence_wav(
+    text: str, prev_text: str, next_text: str, preset: Dict[str, Any], raw_wav: Path, out_wav: Path
+) -> Tuple[List[Dict[str, Any]], float]:
+    """Synthesize one sentence with Typecast, trim lead/tail silence by timestamps, 44100Hz mono.
+    Returns (characters, trim_offset_sec)."""
+    from tts_typecast import synthesize_with_timestamps
+
+    wav_bytes, chars = synthesize_with_timestamps(
+        text,
+        preset.get("voice_id") or "",
+        prev_text=prev_text,
+        next_text=next_text,
+        tempo=preset.get("tempo", 1.0),
+        pitch=preset.get("pitch", 0),
+        model=preset.get("model", "ssfm-v31"),
+        emotion=preset.get("emotion"),
+        remove_silence_ms=preset.get("remove_silence_ms"),
+    )
+    raw_wav.write_bytes(wav_bytes)
+    spoken = [c for c in chars if _spoken(str(c.get("text", "")))]
+    af = []
+    offset = 0.0
+    if spoken:
+        offset = max(float(spoken[0]["start"]) - TC_LEAD_KEEP, 0.0)
+        end = float(spoken[-1]["end"]) + TC_TAIL_KEEP
+        af = ["-af", f"atrim=start={offset:.3f}:end={end:.3f},asetpts=PTS-STARTPTS"]
+    subprocess.run(
+        [str(FFMPEG_EXE), "-y", "-i", str(raw_wav), *af, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(out_wav)],
+        capture_output=True,
+    )
+    return chars, offset
 
 
 def get_audio_duration(audio_path: Path) -> float:
@@ -119,12 +246,53 @@ def generate_tts_and_align_chunks(
     current_time = 0.0
     global_idx = 0
 
+    group_texts = [
+        (
+            g[0].get("full_sentence_tts")
+            or " ".join([c.get("tts_text", "").strip() for c in g if c.get("tts_text", "").strip()])
+        ).strip()
+        for g in groups
+    ]
+    use_typecast = preset.get("engine") == "typecast"
+    if use_typecast and not preset.get("voice_id"):
+        raise RuntimeError(f"Typecast 프리셋 '{preset_key}'의 voice_id가 비어 있습니다. 보이스를 고른 뒤 채우세요.")
+
     for g_idx, g_chunks in enumerate(groups):
-        full_tts = g_chunks[0].get("full_sentence_tts") or " ".join(
-            [c.get("tts_text", "").strip() for c in g_chunks if c.get("tts_text", "").strip()]
-        )
-        full_tts = full_tts.strip()
+        full_tts = group_texts[g_idx]
         if not full_tts:
+            continue
+
+        if use_typecast:
+            raw_wav = temp_audio_dir / f"sent_{g_idx:03d}_raw.wav"
+            trimmed_wav = temp_audio_dir / f"sent_{g_idx:03d}.wav"
+            prev_text = next((t for t in reversed(group_texts[:g_idx]) if t), "")
+            next_text = next((t for t in group_texts[g_idx + 1 :] if t), "")
+            chars, offset = _typecast_sentence_wav(full_tts, prev_text, next_text, preset, raw_wav, trimmed_wav)
+            sent_dur = get_audio_duration(trimmed_wav)
+            if sent_dur <= 0.15:
+                raise RuntimeError(f"Typecast 문장 {g_idx} 오디오가 비었습니다: {full_tts[:30]}")
+            spans = align_chunks_to_characters(
+                [c.get("tts_text", "") or c.get("display_text", "") for c in g_chunks], chars, sent_dur, offset
+            )
+            for c_i, ch in enumerate(g_chunks):
+                start_sec = round(current_time + spans[c_i][0], 2)
+                end_sec = round(current_time + spans[c_i][1], 2)
+                aligned_chunks.append(
+                    {
+                        "index": global_idx,
+                        "stage": ch.get("stage", ""),
+                        "sentence_group_id": ch.get("sentence_group_id", f"g_{g_idx}"),
+                        "display_text": ch.get("display_text", ""),
+                        "highlight_word": ch.get("highlight_word", ""),
+                        "start_sec": start_sec,
+                        "end_sec": end_sec,
+                        "duration_sec": round(end_sec - start_sec, 2),
+                    }
+                )
+                global_idx += 1
+            current_time = round(current_time + sent_dur, 2)
+            safe_wav_path = str(trimmed_wav.resolve()).replace("\\", "/")
+            concat_lines.append(f"file '{safe_wav_path}'")
             continue
 
         raw_mp3 = temp_audio_dir / f"sent_{g_idx:03d}_raw.mp3"
