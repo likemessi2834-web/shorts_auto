@@ -52,8 +52,8 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
       "visual_query": "extreme close-up of a glossy ring-shaped earplug held between two fingertips",
-      "selected_scene_id": "684mxqr098s_s016",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\684mxqr098s_s016.mp4",
+      "selected_scene_id": "684mxqr098s_163.34-166.34_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\684mxqr098s_163.34-166.34_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\684mxqr098s_s016.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
@@ -177,8 +177,9 @@
       "clip_score": 0.3243,
       "selected_rank": 3,
       "selection_method": "claude_review",
-      "selection_note": "Claude 검토: 1순위는 링 모양이 아닌 흰색 이어팁 귀마개. 3순위는 링 귀마개 2개를 손끝으로 든 장면으로 visual_query와 일치",
-      "review_previous_scene_id": "77fhevHUv7A_s016"
+      "selection_note": "Claude 검토: 1순위는 링 모양이 아닌 흰색 이어팁 귀마개. 3순위는 링 귀마개 2개를 손끝으로 든 장면으로 visual_query와 일치 [DEC-051 원본 비율로 다시 자름]",
+      "review_previous_scene_id": "77fhevHUv7A_s016",
+      "source_channel": "Mr LazyTech"
     },
     {
       "slot_index": 1,
@@ -186,8 +187,8 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
       "visual_query": "a ring-shaped earplug being pressed into an ear in slow motion",
-      "selected_scene_id": "684mxqr098s_s039",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\684mxqr098s_s039.mp4",
+      "selected_scene_id": "684mxqr098s_424.05-427.05_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\684mxqr098s_424.05-427.05_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\684mxqr098s_s039.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
@@ -311,8 +312,9 @@
       "clip_score": 0.3431,
       "selected_rank": 5,
       "selection_method": "claude_review",
-      "selection_note": "Claude 검토: 1순위(민트 링, 보라 배경)는 슬롯0 새 선택과 같은 영상·배경이라 반복으로 보임. 5순위 검정 링 귀마개 손끝 클로즈업으로 바꿔 변화를 줌(귀에 넣는 장면 후보 r2는 1:1 크롭 시 목만 보여 제외)",
-      "review_previous_scene_id": "684mxqr098s_s013"
+      "selection_note": "Claude 검토: 1순위(민트 링, 보라 배경)는 슬롯0 새 선택과 같은 영상·배경이라 반복으로 보임. 5순위 검정 링 귀마개 손끝 클로즈업으로 바꿔 변화를 줌(귀에 넣는 장면 후보 r2는 1:1 크롭 시 목만 보여 제외) [DEC-051 원본 비율로 다시 자름]",
+      "review_previous_scene_id": "684mxqr098s_s013",
+      "source_channel": "Mr LazyTech"
     },
     {
       "slot_index": 2,
@@ -320,8 +322,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "crowd jumping at a loud concert with bright stage lights and big speakers",
-      "selected_scene_id": "GFAt7v-TWIc_s043",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\GFAt7v-TWIc_s043.mp4",
+      "selected_scene_id": "GFAt7v-TWIc_256.19-257.39_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\GFAt7v-TWIc_256.19-257.39_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\GFAt7v-TWIc_s043.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=GFAt7v-TWIc",
@@ -445,7 +447,8 @@
       "clip_score": 0.2871,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Melvin Thinks"
     },
     {
       "slot_index": 3,
@@ -453,8 +456,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "a young man wincing and covering his ear after a loud night out",
-      "selected_scene_id": "Pw4qzij-ryE_s021",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\Pw4qzij-ryE_s021.mp4",
+      "selected_scene_id": "Pw4qzij-ryE_253.71-256.71_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\Pw4qzij-ryE_253.71-256.71_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\Pw4qzij-ryE_s021.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Pw4qzij-ryE",
@@ -578,7 +581,8 @@
       "clip_score": 0.2965,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Adam Fields DC"
     },
     {
       "slot_index": 4,
@@ -586,8 +590,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "two male friends walking out of a music venue at night",
-      "selected_scene_id": "-Db-0g1FuR8_s008",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\-Db-0g1FuR8_s008.mp4",
+      "selected_scene_id": "-Db-0g1FuR8_55.07-58.07_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\-Db-0g1FuR8_55.07-58.07_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\-Db-0g1FuR8_s008.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=-Db-0g1FuR8",
@@ -711,7 +715,8 @@
       "clip_score": 0.2851,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Capture Guide"
     },
     {
       "slot_index": 5,
@@ -719,8 +724,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "a pile of cheap orange foam earplugs spread on a table",
-      "selected_scene_id": "G1zKBKpSb_U_s004",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\G1zKBKpSb_U_s004.mp4",
+      "selected_scene_id": "G1zKBKpSb_U_26.25-29.25_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\G1zKBKpSb_U_26.25-29.25_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\G1zKBKpSb_U_s004.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
@@ -844,8 +849,9 @@
       "clip_score": 0.3286,
       "selected_rank": 2,
       "selection_method": "claude_review",
-      "selection_note": "Claude 검토: '다 껴봤지만'에는 폼 귀마개가 가득 든 통(2순위)이 1순위 단일 귀마개보다 visual_query(a pile of foam earplugs)에 맞음",
-      "review_previous_scene_id": "TlPcRR93Ol0_s011"
+      "selection_note": "Claude 검토: '다 껴봤지만'에는 폼 귀마개가 가득 든 통(2순위)이 1순위 단일 귀마개보다 visual_query(a pile of foam earplugs)에 맞음 [DEC-051 원본 비율로 다시 자름]",
+      "review_previous_scene_id": "TlPcRR93Ol0_s011",
+      "source_channel": "SoundGuys"
     },
     {
       "slot_index": 6,
@@ -853,8 +859,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "close-up of a bulky foam earplug sticking out of someone's ear",
-      "selected_scene_id": "TlPcRR93Ol0_s011",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\TlPcRR93Ol0_s011.mp4",
+      "selected_scene_id": "TlPcRR93Ol0_112.40-115.40_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\TlPcRR93Ol0_112.40-115.40_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\TlPcRR93Ol0_s011.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=TlPcRR93Ol0",
@@ -978,8 +984,9 @@
       "clip_score": 0.322,
       "selected_rank": 3,
       "selection_method": "claude_review",
-      "selection_note": "Claude 검토: 선택된 장면은 루프 귀마개 케이스라 '못생기거나'와 반대. 투박한 주황 플랜지 귀마개(3순위)로 교체",
-      "review_previous_scene_id": "G1zKBKpSb_U_s030"
+      "selection_note": "Claude 검토: 선택된 장면은 루프 귀마개 케이스라 '못생기거나'와 반대. 투박한 주황 플랜지 귀마개(3순위)로 교체 [DEC-051 원본 비율로 다시 자름]",
+      "review_previous_scene_id": "G1zKBKpSb_U_s030",
+      "source_channel": "Jacob Baldry"
     },
     {
       "slot_index": 7,
@@ -987,8 +994,8 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 불편/비교 장면 (동영상 필수)",
       "visual_query": "person pulling an uncomfortable foam earplug out of their ear with a frown",
-      "selected_scene_id": "684mxqr098s_s014",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\684mxqr098s_s014.mp4",
+      "selected_scene_id": "684mxqr098s_137.77-140.77_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\684mxqr098s_137.77-140.77_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\684mxqr098s_s014.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=684mxqr098s",
@@ -1112,7 +1119,8 @@
       "clip_score": 0.3468,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Mr LazyTech"
     },
     {
       "slot_index": 8,
@@ -1120,8 +1128,8 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "a man packing up his office desk and walking out",
-      "selected_scene_id": "cISYzA36-ZY_s024",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\cISYzA36-ZY_s024.mp4",
+      "selected_scene_id": "cISYzA36-ZY_77.99-80.58_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\cISYzA36-ZY_77.99-80.58_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\cISYzA36-ZY_s024.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=cISYzA36-ZY",
@@ -1245,7 +1253,8 @@
       "clip_score": 0.2615,
       "selected_rank": 4,
       "selection_method": "claude_review",
-      "selection_note": "T-023 2026-11-11: 기존 s005(Office 파쿠르)는 빠른 이동으로 모션블러가 심해 대체. s024는 정장 인물이 사무실에서 안정적으로 서 있는 선명한 컷(회사 맥락)."
+      "selection_note": "T-023 2026-11-11: 기존 s005(Office 파쿠르)는 빠른 이동으로 모션블러가 심해 대체. s024는 정장 인물이 사무실에서 안정적으로 서 있는 선명한 컷(회사 맥락). [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Alex Curro"
     },
     {
       "slot_index": 9,
@@ -1253,8 +1262,8 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "hands assembling a small earplug prototype on a workbench",
-      "selected_scene_id": "Ys18I46hzhE_s018",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\Ys18I46hzhE_s018.mp4",
+      "selected_scene_id": "Ys18I46hzhE_93.99-96.99_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\Ys18I46hzhE_93.99-96.99_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\Ys18I46hzhE_s018.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Ys18I46hzhE",
@@ -1378,7 +1387,8 @@
       "clip_score": 0.3751,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Apache Ranch Reviews"
     },
     {
       "slot_index": 10,
@@ -1386,8 +1396,8 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "reveal shot of a colorful ring-shaped earplug rotating on a clean background",
-      "selected_scene_id": "148SsUAUz80_s021",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\148SsUAUz80_s021.mp4",
+      "selected_scene_id": "148SsUAUz80_251.22-254.22_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\148SsUAUz80_251.22-254.22_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\148SsUAUz80_s021.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=148SsUAUz80",
@@ -1511,7 +1521,8 @@
       "clip_score": 0.2996,
       "selected_rank": 3,
       "selection_method": "clip_dedup",
-      "selection_note": "상위 2개가 앞 슬롯에서 이미 쓰여 3순위 선택"
+      "selection_note": "상위 2개가 앞 슬롯에서 이미 쓰여 3순위 선택 [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Tools Mart"
     },
     {
       "slot_index": 11,
@@ -1519,8 +1530,8 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '하지만' 반전 & 제품 외관 등장",
       "visual_query": "side by side comparison of a foam earplug and a ring-shaped earplug",
-      "selected_scene_id": "G1zKBKpSb_U_s006",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\G1zKBKpSb_U_s006.mp4",
+      "selected_scene_id": "G1zKBKpSb_U_43.71-45.91_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\G1zKBKpSb_U_43.71-45.91_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\G1zKBKpSb_U_s006.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
@@ -1644,7 +1655,8 @@
       "clip_score": 0.3622,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "SoundGuys"
     },
     {
       "slot_index": 12,
@@ -1785,8 +1797,8 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
       "visual_query": "exploded view of an earplug showing the inner acoustic channel and filter layers",
-      "selected_scene_id": "148SsUAUz80_s020",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\148SsUAUz80_s020.mp4",
+      "selected_scene_id": "148SsUAUz80_243.18-246.18_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\148SsUAUz80_243.18-246.18_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\148SsUAUz80_s020.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=148SsUAUz80",
@@ -1910,7 +1922,8 @@
       "clip_score": 0.3089,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Tools Mart"
     },
     {
       "slot_index": 14,
@@ -1918,8 +1931,8 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
       "visual_query": "macro shot of a tiny mesh filter inside an earplug",
-      "selected_scene_id": "Ys18I46hzhE_s017",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\Ys18I46hzhE_s017.mp4",
+      "selected_scene_id": "Ys18I46hzhE_88.85-91.85_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\Ys18I46hzhE_88.85-91.85_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\Ys18I46hzhE_s017.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Ys18I46hzhE",
@@ -2043,7 +2056,8 @@
       "clip_score": 0.2998,
       "selected_rank": 3,
       "selection_method": "clip_dedup",
-      "selection_note": "상위 2개가 앞 슬롯에서 이미 쓰여 3순위 선택"
+      "selection_note": "상위 2개가 앞 슬롯에서 이미 쓰여 3순위 선택 [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Apache Ranch Reviews"
     },
     {
       "slot_index": 15,
@@ -2051,8 +2065,8 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
       "visual_query": "audio equalizer bars for bass, mid and treble on a screen",
-      "selected_scene_id": "vRa_Zk90lDc_s015",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\vRa_Zk90lDc_s015.mp4",
+      "selected_scene_id": "vRa_Zk90lDc_180.13-183.13_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\vRa_Zk90lDc_180.13-183.13_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\vRa_Zk90lDc_s015.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=vRa_Zk90lDc",
@@ -2176,7 +2190,8 @@
       "clip_score": 0.2813,
       "selected_rank": 1,
       "selection_method": "clip_top1",
-      "selection_note": ""
+      "selection_note": " [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Nathan James Larsen"
     },
     {
       "slot_index": 16,
@@ -2184,8 +2199,8 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 핵심 기믹 초근접 시연 (빠른 컷 전환)",
       "visual_query": "all equalizer bars dropping down evenly at the same time",
-      "selected_scene_id": "1OyfQ5Tdjr4_s002",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\1OyfQ5Tdjr4_s002.mp4",
+      "selected_scene_id": "1OyfQ5Tdjr4_12.22-15.22_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\1OyfQ5Tdjr4_12.22-15.22_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\1OyfQ5Tdjr4_s002.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=1OyfQ5Tdjr4",
@@ -2309,8 +2324,9 @@
       "clip_score": 0.2846,
       "selected_rank": 5,
       "selection_method": "claude_review",
-      "selection_note": "Claude 검토: 1순위에 무관한 한국어 원본 자막('제가 띄어 놓은게 바로')이 박혀 있어 동적 자막과 충돌. BASS/MIDDLE/TREBLE 노브(5순위)로 교체",
-      "review_previous_scene_id": "G_3em71zOww_s027"
+      "selection_note": "Claude 검토: 1순위에 무관한 한국어 원본 자막('제가 띄어 놓은게 바로')이 박혀 있어 동적 자막과 충돌. BASS/MIDDLE/TREBLE 노브(5순위)로 교체 [DEC-051 원본 비율로 다시 자름]",
+      "review_previous_scene_id": "G_3em71zOww_s027",
+      "source_channel": "Marshall"
     },
     {
       "slot_index": 17,
@@ -2794,8 +2810,8 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
       "visual_query": "person putting earplugs into a small case before heading out to a concert",
-      "selected_scene_id": "brpK5luLQQY_s003",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\brpK5luLQQY_s003.mp4",
+      "selected_scene_id": "brpK5luLQQY_15.64-18.64_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\brpK5luLQQY_15.64-18.64_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\brpK5luLQQY_s003.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=brpK5luLQQY",
@@ -2919,7 +2935,8 @@
       "clip_score": 0.3388,
       "selected_rank": 2,
       "selection_method": "clip_dedup",
-      "selection_note": "상위 1개가 앞 슬롯에서 이미 쓰여 2순위 선택"
+      "selection_note": "상위 1개가 앞 슬롯에서 이미 쓰여 2순위 선택 [DEC-051 원본 비율로 다시 자름]",
+      "source_channel": "Aussie Expat 2"
     },
     {
       "slot_index": 25,
@@ -2927,8 +2944,8 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 1인칭 마무리",
       "visual_query": "close-up of a ring-shaped earplug in its carry case held in a hand",
-      "selected_scene_id": "G1zKBKpSb_U_s030",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\clips\\G1zKBKpSb_U_s030.mp4",
+      "selected_scene_id": "G1zKBKpSb_U_230.13-233.13_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261111_002_SHOP_소리를_막지_않는_귀마개\\clips_src\\G1zKBKpSb_U_230.13-233.13_src.mp4",
       "selected_thumb_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\ch1_story_20261111_002\\thumbs\\G1zKBKpSb_U_s030.jpg",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=G1zKBKpSb_U",
@@ -3052,7 +3069,7 @@
       "clip_score": 0.3439,
       "selected_rank": null,
       "selection_method": "user_feedback_L-SCR-001",
-      "selection_note": "T-034: \"이거\"가 가리키는 루프 귀마개(케이스 속, 손에 든 클로즈업)로 교체. 슬롯 24와 다른 영상, 영상 내 다른 곳에서 미사용 장면. 후보는 슬롯 24의 alternatives(1순위).",
+      "selection_note": "T-034: \"이거\"가 가리키는 루프 귀마개(케이스 속, 손에 든 클로즈업)로 교체. 슬롯 24와 다른 영상, 영상 내 다른 곳에서 미사용 장면. 후보는 슬롯 24의 alternatives(1순위). [DEC-051 원본 비율로 다시 자름]",
       "review_previous_scene_id": "5MocR_S8SEU_s003",
       "replaced_from": {
         "selected_scene_id": "148SsUAUz80_s044",
@@ -3068,7 +3085,8 @@
         "selection_note": "Claude 검토: 1순위는 envato 워터마크가 박힌 스톡 미리보기이고 귀마개가 아닌 헤드폰. 웃는 페스티벌 관객(2순위)으로 교체",
         "caption_text": "나도 귀부터 챙겨야겠다",
         "reason": "T-034 L-SCR-001: 마무리 멘트 \"이거부터\"가 가리키는 제품이 화면에 보이도록 교체"
-      }
+      },
+      "source_channel": "SoundGuys"
     }
   ],
   "clip_matching": {
