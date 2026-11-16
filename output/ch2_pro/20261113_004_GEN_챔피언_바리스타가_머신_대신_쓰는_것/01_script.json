@@ -27,19 +27,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
-      "text": "챔피언 바리스타가 / 머신 대신 쓰는 이거 / 라떼아트 연습엔 / 커피 머신이 / 꼭 있어야 하는 줄 알았음 /"
+      "text": "챔피언 바리스타가 / 머신 대신 쓰는 이거 / 라떼아트 연습엔 / 커피 머신이 꼭 / 있어야 하는 줄 알았는데 /"
     },
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
-      "text": "근데 라떼아트 챔피언 / 이지유 바리스타는 / 커피 우리는 / 프렌치프레스로 거품을 냄 / 누르는 거름망이 / 스팀 노즐 역할을 / 대신하는 거임 /"
+      "text": "라떼아트 챔피언 / 이지유 바리스타는 / 커피 우리는 / 프렌치프레스로 거품을 냄 / 누르는 거름망이 / 스팀 노즐 역할을 / 대신하는 거 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
-      "text": "우유를 전자레인지에 / 1분 30초 데우고 / 여덟 번 펌프질해서 / 공기를 넣음 / 거름망을 가운데까지 내려서 / 빠르게 위아래로 치면 / 광택 나는 거품이 됨 / 에스프레소 대신 / 초코 파우더를 뿌려서 / 그림 연습을 함 / 그림이 안 나오면 / 두세 번만 더 펌프질해서 / 한 번 데운 우유로 / 열 번 넘게 그린다고 함 /"
+      "text": "우유를 전자레인지에 / 1분 30초 데우고 / 여덟 번 펌프질해서 / 공기를 넣어 주기 / 거름망을 가운데까지 내려서 / 빠르게 위아래로 치면 / 광택 나는 거품이 되네 / 에스프레소 대신 / 초코 파우더를 뿌려서 / 그림 연습을 함 / 그림이 안 나오면 / 두세 번만 더 펌프질해서 / 한 번 데운 우유로 / 열 번 넘게 그린대 /"
     },
     {
       "stage": "4단계: 감정 착지 - 1인칭 결심(부정형)",
-      "text": "이제 프렌치프레스로 / 커피만 내리진 않을 듯 /"
+      "text": "이제 프렌치프레스로 / 커피만 내리진 않을 거야 /"
     }
   ],
   "caption_chunks": [
@@ -66,7 +66,7 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았음",
+      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았는데",
       "tts_text": "라떼아트 연습엔",
       "display_text": "라떼아트 연습엔",
       "highlight_word": "연습엔",
@@ -76,9 +76,9 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았음",
-      "tts_text": "커피 머신이",
-      "display_text": "커피 머신이",
+      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았는데",
+      "tts_text": "커피 머신이 꼭",
+      "display_text": "커피 머신이 꼭",
       "highlight_word": "머신이",
       "visual_stage_tag": "hook_problem",
       "visual_query": "espresso machine"
@@ -86,27 +86,27 @@
     {
       "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았음",
-      "tts_text": "꼭 있어야 하는 줄 알았음",
-      "display_text": "꼭 있어야 하는 줄 알았음",
-      "highlight_word": "꼭",
+      "full_sentence_tts": "라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았는데",
+      "tts_text": "있어야 하는 줄 알았는데",
+      "display_text": "있어야 하는 줄 알았는데",
+      "highlight_word": "알았는데",
       "visual_stage_tag": "hook_problem",
       "visual_query": "question about no machine"
     },
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
-      "tts_text": "근데 라떼아트 챔피언",
-      "display_text": "근데 라떼아트 챔피언",
-      "highlight_word": "근데",
+      "full_sentence_tts": "라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
+      "tts_text": "라떼아트 챔피언",
+      "display_text": "라떼아트 챔피언",
+      "highlight_word": "챔피언",
       "visual_stage_tag": "pivot_reveal",
       "visual_query": "latte art champion caption with trophies"
     },
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
+      "full_sentence_tts": "라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
       "tts_text": "이지유 바리스타는",
       "display_text": "이지유 바리스타는",
       "highlight_word": "이지유",
@@ -116,7 +116,7 @@
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
+      "full_sentence_tts": "라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
       "tts_text": "커피 우리는",
       "display_text": "커피 우리는",
       "highlight_word": "우리는",
@@ -126,7 +126,7 @@
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
+      "full_sentence_tts": "라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄",
       "tts_text": "프렌치프레스로 거품을 냄",
       "display_text": "프렌치프레스로 거품을 냄",
       "highlight_word": "프렌치프레스로",
@@ -136,7 +136,7 @@
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거임",
+      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거",
       "tts_text": "누르는 거름망이",
       "display_text": "누르는 거름망이",
       "highlight_word": "거름망이",
@@ -146,7 +146,7 @@
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거임",
+      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거",
       "tts_text": "스팀 노즐 역할을",
       "display_text": "스팀 노즐 역할을",
       "highlight_word": "노즐",
@@ -156,9 +156,9 @@
     {
       "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거임",
-      "tts_text": "대신하는 거임",
-      "display_text": "대신하는 거임",
+      "full_sentence_tts": "누르는 거름망이 스팀 노즐 역할을 대신하는 거",
+      "tts_text": "대신하는 거",
+      "display_text": "대신하는 거",
       "highlight_word": "대신하는",
       "visual_stage_tag": "pivot_reveal",
       "visual_query": "plunging milk inside french press"
@@ -166,7 +166,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣음",
+      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣어 주기",
       "tts_text": "우유를 전자레인지에",
       "display_text": "우유를 전자레인지에",
       "highlight_word": "전자레인지에",
@@ -176,7 +176,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣음",
+      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣어 주기",
       "tts_text": "1분 30초 데우고",
       "display_text": "1분 30초 데우고",
       "highlight_word": "1분",
@@ -186,7 +186,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣음",
+      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣어 주기",
       "tts_text": "여덟 번 펌프질해서",
       "display_text": "여덟 번 펌프질해서",
       "highlight_word": "여덟",
@@ -196,9 +196,9 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣음",
-      "tts_text": "공기를 넣음",
-      "display_text": "공기를 넣음",
+      "full_sentence_tts": "우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣어 주기",
+      "tts_text": "공기를 넣어 주기",
+      "display_text": "공기를 넣어 주기",
       "highlight_word": "공기를",
       "visual_stage_tag": "proof_closeup",
       "visual_query": "milk expands in french press"
@@ -206,7 +206,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 됨",
+      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 되네",
       "tts_text": "거름망을 가운데까지 내려서",
       "display_text": "거름망을 가운데까지 내려서",
       "highlight_word": "가운데까지",
@@ -216,7 +216,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 됨",
+      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 되네",
       "tts_text": "빠르게 위아래로 치면",
       "display_text": "빠르게 위아래로 치면",
       "highlight_word": "빠르게",
@@ -226,9 +226,9 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 됨",
-      "tts_text": "광택 나는 거품이 됨",
-      "display_text": "광택 나는 거품이 됨",
+      "full_sentence_tts": "거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 되네",
+      "tts_text": "광택 나는 거품이 되네",
+      "display_text": "광택 나는 거품이 되네",
       "highlight_word": "광택",
       "visual_stage_tag": "proof_closeup",
       "visual_query": "glossy milk foam"
@@ -266,7 +266,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린다고 함",
+      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린대",
       "tts_text": "그림이 안 나오면",
       "display_text": "그림이 안 나오면",
       "highlight_word": "안",
@@ -276,7 +276,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린다고 함",
+      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린대",
       "tts_text": "두세 번만 더 펌프질해서",
       "display_text": "두세 번만 더 펌프질해서",
       "highlight_word": "두세",
@@ -286,7 +286,7 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린다고 함",
+      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린대",
       "tts_text": "한 번 데운 우유로",
       "display_text": "한 번 데운 우유로",
       "highlight_word": "한",
@@ -296,9 +296,9 @@
     {
       "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린다고 함",
-      "tts_text": "열 번 넘게 그린다고 함",
-      "display_text": "열 번 넘게 그린다고 함",
+      "full_sentence_tts": "그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린대",
+      "tts_text": "열 번 넘게 그린대",
+      "display_text": "열 번 넘게 그린대",
       "highlight_word": "열",
       "visual_stage_tag": "proof_still_zoom",
       "visual_query": "10+ times caption"
@@ -306,7 +306,7 @@
     {
       "stage": "4단계: 감정 착지 - 1인칭 결심(부정형)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "이제 프렌치프레스로 커피만 내리진 않을 듯",
+      "full_sentence_tts": "이제 프렌치프레스로 커피만 내리진 않을 거야",
       "tts_text": "이제 프렌치프레스로",
       "display_text": "이제 프렌치프레스로",
       "highlight_word": "프렌치프레스로",
@@ -316,22 +316,22 @@
     {
       "stage": "4단계: 감정 착지 - 1인칭 결심(부정형)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "이제 프렌치프레스로 커피만 내리진 않을 듯",
-      "tts_text": "커피만 내리진 않을 듯",
-      "display_text": "커피만 내리진 않을 듯",
+      "full_sentence_tts": "이제 프렌치프레스로 커피만 내리진 않을 거야",
+      "tts_text": "커피만 내리진 않을 거야",
+      "display_text": "커피만 내리진 않을 거야",
       "highlight_word": "커피만",
       "visual_stage_tag": "landing_use",
       "visual_query": "latte art finished"
     }
   ],
-  "clean_tts_text": "챔피언 바리스타가 머신 대신 쓰는 이거. 라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았음. 근데 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄. 누르는 거름망이 스팀 노즐 역할을 대신하는 거임. 우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣음. 거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 됨. 에스프레소 대신 초코 파우더를 뿌려서 그림 연습을 함. 그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린다고 함. 이제 프렌치프레스로 커피만 내리진 않을 듯.",
+  "clean_tts_text": "챔피언 바리스타가 머신 대신 쓰는 이거. 라떼아트 연습엔 커피 머신이 꼭 있어야 하는 줄 알았는데. 라떼아트 챔피언 이지유 바리스타는 커피 우리는 프렌치프레스로 거품을 냄. 누르는 거름망이 스팀 노즐 역할을 대신하는 거. 우유를 전자레인지에 1분 30초 데우고 여덟 번 펌프질해서 공기를 넣어 주기. 거름망을 가운데까지 내려서 빠르게 위아래로 치면 광택 나는 거품이 되네. 에스프레소 대신 초코 파우더를 뿌려서 그림 연습을 함. 그림이 안 나오면 두세 번만 더 펌프질해서 한 번 데운 우유로 열 번 넘게 그린대. 이제 프렌치프레스로 커피만 내리진 않을 거야.",
   "pinned_comment_tmi": "📌 영상 속 머신 없는 라떼아트 연습법 (이지유 바리스타)\n· 머그잔에 우유를 담아 전자레인지에 1분 30초 데우기\n· 350ml 프렌치프레스에 붓고, 넘치지 않게 위를 잘 막은 채 8번 정도 펌프질로 공기 넣기\n· 거름망을 가운데쯤까지 내려 너무 느리지 않게 위아래로 치기(스팀의 롤링 작업 역할)\n· 컵에 초코 파우더를 뿌리면 에스프레소 역할 → 그 위에 그림 연습\n· 그림이 잘 안 나오면 프렌치프레스로 2~3번만 다시 공기 넣기. 처음부터 10번 넘게 넣으면 거품이 너무 두꺼워져 수습이 안 된다고 함\n\n🎬 영상에 못 담은 비하인드\n· 본인이 만든 방법은 아니지만 '너무 잘 쓰고 있는 방법'이라고 함(1부)\n· 프렌치프레스는 350ml가 보통 커피잔에 맞고, 너무 크면 우유가 바닥에 깔려 잘 안 섞인다고 함. 거름망이 바닥 가까이까지 내려가는 게 좋다고\n· 우유가 식으면 더는 안 만들어져서, 따뜻할 때 빠르게 연습하는 게 요령\n\n📹 클립 출처: 안스타 Ahnstar 「에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)」, 「라떼아트 연습 우유값을 혁신적으로 아낄 수 있는 방법 (이지유 바리스타 1부)」",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "근데 라떼아트 챔피언 / 이지유 바리스타는 / 커피 우리는 / 프렌치프레스로 거품을 냄",
+      "quoted_evidence": "라떼아트 챔피언 / 이지유 바리스타는 / 커피 우리는 / 프렌치프레스로 거품을 냄",
       "matched_trigger_words": [
         "근데",
         "프렌치프레스"
@@ -342,7 +342,7 @@
       "label": "Trust",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "누르는 거름망이 / 스팀 노즐 역할을 / 대신하는 거임",
+      "quoted_evidence": "누르는 거름망이 / 스팀 노즐 역할을 / 대신하는 거",
       "matched_trigger_words": [
         "라떼아트 챔피언",
         "스팀 노즐"
@@ -353,7 +353,7 @@
       "label": "Ownership",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "우유를 전자레인지에 / 1분 30초 데우고 / 여덟 번 펌프질해서 / 공기를 넣음",
+      "quoted_evidence": "우유를 전자레인지에 / 1분 30초 데우고 / 여덟 번 펌프질해서 / 공기를 넣어 주기",
       "matched_trigger_words": [
         "전자레인지"
       ],
@@ -363,7 +363,7 @@
       "label": "Relatability",
       "passed": true,
       "status_badge": "⚠️",
-      "quoted_evidence": "라떼아트 연습엔 / 커피 머신이 / 꼭 있어야 하는 줄 알았음",
+      "quoted_evidence": "라떼아트 연습엔 / 커피 머신이 꼭 / 있어야 하는 줄 알았는데",
       "matched_trigger_words": [
         "커피 머신"
       ],
@@ -373,7 +373,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "이제 프렌치프레스로 / 커피만 내리진 않을 듯",
+      "quoted_evidence": "이제 프렌치프레스로 / 커피만 내리진 않을 거야",
       "matched_trigger_words": [
         "프렌치프레스"
       ],

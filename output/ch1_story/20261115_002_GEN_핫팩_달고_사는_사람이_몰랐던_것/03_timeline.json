@@ -49,14 +49,18 @@
       "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
       "source_channel": "깨알",
       "source_title": "핫팩, 어떻게 따뜻해 지는걸까? 핫팩안에 들어있는 가루의 정체는?",
-      "source_start_sec": 4.0,
+      "source_start_sec": 4.4,
       "source_end_sec": 5.7,
-      "selected_scene_id": "fcrQj499L54_4.00-5.70_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_녹이_슬어야_뜨거워지는_핫팩\\clips_src\\fcrQj499L54_4.00-5.70_src.mp4",
+      "selected_scene_id": "fcrQj499L54_4.40-5.70_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_001_GEN_녹이_슬어야_뜨거워지는_핫팩\\clips_src\\fcrQj499L54_4.40-5.70_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "뜯기 전 핫팩 세 개 + 물음표 캐릭터 = '차가운 이유?' [DEC-051 원본 비율로 다시 자름]",
-      "crop": "렌더러 기본(4:3 박스에 맞춰 좌우만 잘림), 로고·박힌 자막 그대로(DEC-042·043)"
+      "selection_note": "뜯기 전 핫팩 세 개 + 물음표 캐릭터 = '차가운 이유?' [DEC-051 원본 비율로 다시 자름] [T-074 시작 4.0→4.4: 원본 검은 글자 카드 뒤 만화 장면부터]",
+      "crop": "렌더러 기본(4:3 박스에 맞춰 좌우만 잘림), 로고·박힌 자막 그대로(DEC-042·043)",
+      "replaced_from": {
+        "source_start_sec": 4.0,
+        "reason": "T-074: 앞 0.37초 검은 글자 카드('…군대 생각나네') 제외(L-VIS-018)"
+      }
     },
     {
       "slot_index": 2,

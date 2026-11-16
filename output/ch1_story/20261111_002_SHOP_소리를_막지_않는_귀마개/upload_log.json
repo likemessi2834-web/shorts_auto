@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:26:31+09:00",
+   "steps": [
+    {
+     "t": "22:26:50",
+     "msg": "plan",
+     "day": "2026-11-17",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:27:22",
+     "msg": "uploaded",
+     "video_id": "c0ukHUjd1kk",
+     "is_short": true
+    },
+    {
+     "t": "22:27:59",
+     "msg": "published",
+     "dir": "20261111_002_SHOP_소리를_막지_않는_귀마개",
+     "video_id": "c0ukHUjd1kk",
+     "schedule": "public"
+    },
+    {
+     "t": "22:28:21",
+     "msg": "uploaded",
+     "video_id": "1uD1z9-7W1E",
+     "is_short": true
+    },
+    {
+     "t": "22:29:04",
+     "msg": "scheduled",
+     "dir": "20261115_001_SHOP_귀_울림_때문에_생긴_귀마개",
+     "video_id": "1uD1z9-7W1E",
+     "schedule": "2026. 11. 17. 오후 6:00"
+    },
+    {
+     "t": "22:29:04",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

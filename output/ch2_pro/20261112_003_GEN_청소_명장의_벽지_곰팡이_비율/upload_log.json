@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:51:04+09:00",
+   "steps": [
+    {
+     "t": "22:51:16",
+     "msg": "plan",
+     "day": "2026-11-19",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:51:40",
+     "msg": "uploaded",
+     "video_id": "ymblKwPxCaQ",
+     "is_short": true
+    },
+    {
+     "t": "22:52:33",
+     "msg": "scheduled",
+     "dir": "20261112_003_GEN_청소_명장의_벽지_곰팡이_비율",
+     "video_id": "ymblKwPxCaQ",
+     "schedule": "2026. 11. 19. 오전 11:00"
+    },
+    {
+     "t": "22:52:57",
+     "msg": "uploaded",
+     "video_id": "5Zj83FK8ZLU",
+     "is_short": true
+    },
+    {
+     "t": "22:53:38",
+     "msg": "scheduled",
+     "dir": "20261115_003_GEN_벽지_안_뜯고_하는_곰팡이_청소",
+     "video_id": "5Zj83FK8ZLU",
+     "schedule": "2026. 11. 19. 오후 6:00"
+    },
+    {
+     "t": "22:53:38",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

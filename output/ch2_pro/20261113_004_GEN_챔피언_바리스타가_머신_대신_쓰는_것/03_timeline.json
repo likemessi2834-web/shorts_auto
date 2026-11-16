@@ -30,7 +30,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거품으로 초코 파우더 위에 하트를 붓는 장면 + 박힌 자막 \"이제 정말 가정에서도 머신 없이 라떼아트를 연습할 수 있겠네요\"(결과 먼저) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.048배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.001 abo0.003)"
     },
     {
       "slot_index": 1,
@@ -52,7 +54,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거품으로 초코 파우더 위에 하트를 붓는 장면 + 박힌 자막 \"이제 정말 가정에서도 머신 없이 라떼아트를 연습할 수 있겠네요\"(결과 먼저) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.066배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.003 abo0.001)"
     },
     {
       "slot_index": 2,
@@ -74,11 +78,13 @@
       "selection_method": "claude_review",
       "selection_note": "오프닝의 에스프레소 위 라떼아트 붓기(머신으로 뽑은 정석 라떼, 글자 없음) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.12배 → 끝 1.172배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.005)"
     },
     {
       "slot_index": 3,
-      "caption_text": "커피 머신이",
+      "caption_text": "커피 머신이 꼭",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "espresso machine",
@@ -96,11 +102,13 @@
       "selection_method": "claude_review",
       "selection_note": "카페의 큰 에스프레소 머신 앞에 선 바리스타 뒷모습 [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.064배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.005 abo0.015)"
     },
     {
       "slot_index": 4,
-      "caption_text": "꼭 있어야 하는 줄 알았음",
+      "caption_text": "있어야 하는 줄 알았는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "question about no machine",
@@ -118,11 +126,13 @@
       "selection_method": "claude_review",
       "selection_note": "화면 문구 \"에스프레소 머신이 없을 때 라떼아트를 연습하는 방법\"(원본 질문) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.098배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.062 mid0.013 abo0.025)"
     },
     {
       "slot_index": 5,
-      "caption_text": "근데 라떼아트 챔피언",
+      "caption_text": "라떼아트 챔피언",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "latte art champion caption with trophies",
@@ -140,7 +150,9 @@
       "selection_method": "claude_review",
       "selection_note": "1부: 트로피 앞 인터뷰 + 화면 문구 \"*Latte art Champion\"(렌더 끝 1.227배에서도 문구 x 0.17~0.83이 화면 안) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.16배 → 끝 1.227배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.017 mid0.005 abo0.007)"
     },
     {
       "slot_index": 6,
@@ -162,7 +174,9 @@
       "selection_method": "claude_review",
       "selection_note": "이지유 바리스타 얼굴(글자 없음, 다음 문구가 뜨기 전) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.083배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.009 abo0.005)"
     },
     {
       "slot_index": 7,
@@ -184,7 +198,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스에 우유를 붓는 장면 + 화면 문구 \"*350ml 프렌치프레스에 붓는다\"(1.16배 슬롯이라 0.95로 줄여 넣음) [DEC-051 원본 비율로 다시 자름]",
       "crop": "0.95배로 줄여 넣음(렌더 1.16배 → 끝 1.197배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.090 mid0.001 abo0.003)"
     },
     {
       "slot_index": 8,
@@ -206,7 +222,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거름망을 위아래로 치는 클로즈업 → 화면 문구 \"*프렌치프레스의 거름망이 노즐의 역할\"(슬롯 9부터) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.052배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.005 abo0.000)"
     },
     {
       "slot_index": 9,
@@ -228,7 +246,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거름망을 위아래로 치는 클로즈업 → 화면 문구 \"*프렌치프레스의 거름망이 노즐의 역할\"(슬롯 9부터) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.066배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.027 mid0.004 abo0.000)"
     },
     {
       "slot_index": 10,
@@ -250,11 +270,13 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거름망을 위아래로 치는 클로즈업 → 화면 문구 \"*프렌치프레스의 거름망이 노즐의 역할\"(슬롯 9부터) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.080배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.059 mid0.004 abo0.000)"
     },
     {
       "slot_index": 11,
-      "caption_text": "대신하는 거임",
+      "caption_text": "대신하는 거",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "plunging milk inside french press",
@@ -272,7 +294,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 거름망을 위아래로 치는 클로즈업 → 화면 문구 \"*프렌치프레스의 거름망이 노즐의 역할\"(슬롯 9부터) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.091배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.025 mid0.003 abo0.000)"
     },
     {
       "slot_index": 12,
@@ -294,7 +318,9 @@
       "selection_method": "claude_review",
       "selection_note": "데운 우유 머그 클로즈업 + 박힌 자막 \"제가 전자레인지에 우유 한컵을 1분 30초 데워왔어요\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.092배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.015 abo0.002)"
     },
     {
       "slot_index": 13,
@@ -310,13 +336,15 @@
       "source_title": "에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)",
       "source_start_sec": 50.0,
       "source_end_sec": 51.07,
-      "selected_scene_id": "nQCyw-l1vw4_50.00-51.07_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_50.00-51.07_src.mp4",
+      "selected_scene_id": "nQCyw-l1vw4_50.00-51.07_src_L1.11",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_50.00-51.07_src_L1.11.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "우유를 머그에 따르는 장면 + 화면 문구 \"전자레인지에 1분 30초\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.085배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.073 mid0.002 abo0.009)"
     },
     {
       "slot_index": 14,
@@ -338,11 +366,13 @@
       "selection_method": "claude_review",
       "selection_note": "펌프질 + 화면 문구 \"8번\" → 뚜껑을 열어 부푼 거품을 보여 줌 [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.047배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.008 mid0.012 abo0.016)"
     },
     {
       "slot_index": 15,
-      "caption_text": "공기를 넣음",
+      "caption_text": "공기를 넣어 주기",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "milk expands in french press",
@@ -354,13 +384,15 @@
       "source_title": "에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)",
       "source_start_sec": 84.07,
       "source_end_sec": 84.75,
-      "selected_scene_id": "nQCyw-l1vw4_84.07-84.75_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_84.07-84.75_src.mp4",
+      "selected_scene_id": "nQCyw-l1vw4_84.07-84.75_src_L0.84",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_84.07-84.75_src_L0.84.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "펌프질 + 화면 문구 \"8번\" → 뚜껑을 열어 부푼 거품을 보여 줌 (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.057배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.005)"
     },
     {
       "slot_index": 16,
@@ -382,7 +414,9 @@
       "selection_method": "claude_review",
       "selection_note": "박힌 자막 \"가운데에서 반정도를\" → 클로즈업 펌프질 + 화면 문구 \"*너무 느리지 않게\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.055배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.009 abo0.007)"
     },
     {
       "slot_index": 17,
@@ -404,11 +438,13 @@
       "selection_method": "claude_review",
       "selection_note": "박힌 자막 \"가운데에서 반정도를\" → 클로즈업 펌프질 + 화면 문구 \"*너무 느리지 않게\" (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.074배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.072 mid0.009 abo0.004)"
     },
     {
       "slot_index": 18,
-      "caption_text": "광택 나는 거품이 됨",
+      "caption_text": "광택 나는 거품이 되네",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거 클로즈업",
       "visual_query": "glossy milk foam",
@@ -426,7 +462,9 @@
       "selection_method": "claude_review",
       "selection_note": "프렌치프레스 속 거품 클로즈업 + 박힌 자막 \"광택감이 있어요\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.086배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.005 abo0.002)"
     },
     {
       "slot_index": 19,
@@ -448,7 +486,9 @@
       "selection_method": "claude_review",
       "selection_note": "파우더 뿌린 컵 + 박힌 자막 \"파우더를 뿌리면 에스프레소 역할을 해주는거고\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.045배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.031 mid0.008 abo0.001)"
     },
     {
       "slot_index": 20,
@@ -470,7 +510,9 @@
       "selection_method": "claude_review",
       "selection_note": "파우더 뿌린 컵 + 박힌 자막 \"파우더를 뿌리면 에스프레소 역할을 해주는거고\" (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.064배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.011 mid0.005 abo0.001)"
     },
     {
       "slot_index": 21,
@@ -486,13 +528,15 @@
       "source_title": "에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)",
       "source_start_sec": 120.5,
       "source_end_sec": 121.32,
-      "selected_scene_id": "nQCyw-l1vw4_120.50-121.32_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_120.50-121.32_src.mp4",
+      "selected_scene_id": "nQCyw-l1vw4_120.50-121.32_src_L0.85",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_120.50-121.32_src_L0.85.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "초코 파우더 위에 로제타를 그리는 장면(글자 없음) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.072배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 22,
@@ -508,13 +552,15 @@
       "source_title": "에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)",
       "source_start_sec": 219.3,
       "source_end_sec": 220.27,
-      "selected_scene_id": "nQCyw-l1vw4_219.30-220.27_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_219.30-220.27_src.mp4",
+      "selected_scene_id": "nQCyw-l1vw4_219.30-220.27_src_L1.03",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\clips_src\\nQCyw-l1vw4_219.30-220.27_src_L1.03.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "박힌 자막 \"거품이 줄어들고 있구나라는 느낌이\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.080배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.001 abo0.016)"
     },
     {
       "slot_index": 23,
@@ -536,7 +582,9 @@
       "selection_method": "claude_review",
       "selection_note": "화면 문구 \"*그림이 잘 안나오면 다시 프렌치 프레스를 사용하여 2-3회 정도 공기를 주입한다\"(1.12배 슬롯, 0.95로 줄여 넣음) [DEC-051 원본 비율로 다시 자름]",
       "crop": "0.95배로 줄여 넣음(렌더 1.12배 → 끝 1.198배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "mid_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.042 mid0.007 abo0.010)"
     },
     {
       "slot_index": 24,
@@ -558,11 +606,13 @@
       "selection_method": "claude_review",
       "selection_note": "그린 라떼를 피처에 다시 붓고 조금만 남기는 장면 + 박힌 자막 \"그래서 이렇게 에스프레소 만큼만 남기고\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.080배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.004 abo0.004)"
     },
     {
       "slot_index": 25,
-      "caption_text": "열 번 넘게 그린다고 함",
+      "caption_text": "열 번 넘게 그린대",
       "visual_stage_tag": "proof_still_zoom",
       "visual_stage_label": "🔍 3단계: 증거 화면",
       "visual_query": "10+ times caption",
@@ -580,7 +630,9 @@
       "selection_method": "claude_review",
       "selection_note": "박힌 자막 \"10회 이상은 거뜬히 하는 것 같아요\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.095배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.005 abo0.008)"
     },
     {
       "slot_index": 26,
@@ -602,11 +654,13 @@
       "selection_method": "claude_review",
       "selection_note": "바리스타가 쓰는 프렌치프레스를 손에 들고 보여 줌(쇼핑몰 캡처가 뜨기 전) [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.12배 → 끝 1.187배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.000 abo0.026)"
     },
     {
       "slot_index": 27,
-      "caption_text": "커피만 내리진 않을 듯",
+      "caption_text": "커피만 내리진 않을 거야",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🎯 4단계: 착지 장면",
       "visual_query": "latte art finished",
@@ -624,7 +678,9 @@
       "selection_method": "claude_review",
       "selection_note": "같은 우유로 다시 그린 스완 + 박힌 자막 \"스완도 이렇게 그릴 수 있고\" [DEC-051 원본 비율로 다시 자름]",
       "crop": "줄이지 않음(렌더 1.03배 → 끝 1.091배)",
-      "source_channel": "Ahnstar"
+      "source_channel": "Ahnstar",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     }
   ]
 }

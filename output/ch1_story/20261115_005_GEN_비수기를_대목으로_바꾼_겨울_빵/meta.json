@@ -3,8 +3,8 @@
   "account_code": "ch1_story",
   "ref_video_id": "smsRGsz7sq8",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T20:52:17.042819",
+  "status": "uploaded",
+  "created_at": "2026-11-16T21:58:38.663847",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "비수기를 대목으로 바꾼 겨울 빵",
@@ -252,10 +252,10 @@
       "end_sec": 135.2
     }
   ],
-  "ab_test": {
-    "variant": "B",
-    "pair_folder": "20261113_002_GEN_빵_회사가_몰래_만든_겨울_빵",
-    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
-    "task": "T-074"
+  "youtube": {
+    "video_id": "D23So9FB6-4",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-20T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/D23So9FB6-4"
   }
 }

@@ -1,0 +1,25 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:38:32+09:00",
+   "steps": [
+    {
+     "t": "22:38:44",
+     "msg": "plan",
+     "day": "2026-11-22",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:40:33",
+     "msg": "FAILED",
+     "error": "Locator.wait_for: Timeout 90000ms exceeded.\nCall log:\n  - waiting for locator(\"ytcp-uploads-dialog\").locator(\"a[href*='youtube.com/shorts/'], a[href*='youtu.be/']\").first to be visible\n",
+     "shot": "output\\ch1_story\\20261113_004_GEN_차가운_걸_담으려고_만든_보온병\\yt_publisher_fail.png"
+    }
+   ]
+  }
+ ]
+}

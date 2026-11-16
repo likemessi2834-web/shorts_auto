@@ -30,7 +30,7 @@
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "근데 보통 넣는 / 다진 마늘은 / 아예 뺌",
+      "quoted_evidence": "근데 보통 넣는 / 다진 마늘은 / 아예 빼는데",
       "matched_trigger_words": [
         "근데",
         "아예"
@@ -52,7 +52,7 @@
       "label": "Ownership",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "숟가락으로 넣음",
+      "quoted_evidence": "숟가락으로 넣기",
       "matched_trigger_words": [
         "숟가락"
       ],
@@ -73,7 +73,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "제철 겨울 무로 / 54321 / 한번 무쳐 보셈",
+      "quoted_evidence": "제철 겨울 무로 / 54321 / 한번 무쳐 봐",
       "matched_trigger_words": [
         "보셈",
         "겨울 무"
@@ -172,19 +172,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 공감형 불만",
-      "text": "보쌈집 무생채 맛 / 집에선 안 나는 사람? / 류수영은 / 54321 / 이것만 외우면 된다고 함 /"
+      "text": "보쌈집 무생채 맛 / 집에선 안 나는 사람? / 류수영은 / 54321 / 이것만 외우면 된대 /"
     },
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
-      "text": "무 500g에 / 고춧가루 5 설탕 4 / 식초 3 간장 2 / 액젓 1을 / 숟가락으로 넣음 / 근데 보통 넣는 / 다진 마늘은 / 아예 뺌 / 마늘이 들어가면 / 맛이 무거워져서 / 대파만 넣는다고 함 /"
+      "text": "무 500g에 / 고춧가루 5 설탕 4 / 식초 3 간장 2 / 액젓 1을 / 숟가락으로 넣기 / 근데 보통 넣는 / 다진 마늘은 / 아예 빼는데 / 마늘이 들어가면 / 맛이 무거워져서 / 대파만 넣는다고 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
-      "text": "설탕이랑 소금부터 / 무에 버무리면 / 무에서 물이 쭉 나옴 / 여기에 고춧가루를 넣으면 / 금세 빨갛게 물들고 / 나머지 양념은 그다음임 / 근데 진짜는 다음 날임 / 하루 지나 / 물이 흥건해지면 / 그때가 맛있다고 함 /"
+      "text": "설탕이랑 소금부터 / 무에 버무리면 / 무에서 물이 쭉 나옴 / 여기에 고춧가루를 넣으면 / 금세 빨갛게 물들고 / 나머지 양념은 그다음 / 근데 진짜는 다음 날임 / 하루 지나 / 물이 흥건해지면 / 그때가 맛있대 /"
     },
     {
       "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
-      "text": "제철 겨울 무로 / 54321 / 한번 무쳐 보셈 /"
+      "text": "제철 겨울 무로 / 54321 / 한번 무쳐 봐 /"
     }
   ],
   "caption_chunks": [
@@ -213,7 +213,7 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된대",
       "display_text": "류수영은",
       "tts_text": "류수영은",
       "highlight_word": "류수영은",
@@ -224,7 +224,7 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된대",
       "display_text": "54321",
       "tts_text": "오사삼이일",
       "highlight_word": "54321",
@@ -235,9 +235,9 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된다고 함",
-      "display_text": "이것만 외우면 된다고 함",
-      "tts_text": "이것만 외우면 된다고 함",
+      "full_sentence_tts": "류수영은 오사삼이일, 이것만 외우면 된대",
+      "display_text": "이것만 외우면 된대",
+      "tts_text": "이것만 외우면 된대",
       "highlight_word": "외우면",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
@@ -246,7 +246,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기",
       "display_text": "무 500g에",
       "tts_text": "무 오백 그램에",
       "highlight_word": "500g",
@@ -257,7 +257,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기",
       "display_text": "고춧가루 5 설탕 4",
       "tts_text": "고춧가루 다섯 설탕 넷",
       "highlight_word": "고춧가루 5",
@@ -268,7 +268,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기",
       "display_text": "식초 3 간장 2",
       "tts_text": "식초 셋 간장 둘",
       "highlight_word": "식초 3",
@@ -279,7 +279,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기",
       "display_text": "액젓 1을",
       "tts_text": "액젓 하나를",
       "highlight_word": "액젓 1을",
@@ -290,9 +290,9 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음",
-      "display_text": "숟가락으로 넣음",
-      "tts_text": "숟가락으로 넣음",
+      "full_sentence_tts": "무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기",
+      "display_text": "숟가락으로 넣기",
+      "tts_text": "숟가락으로 넣기",
       "highlight_word": "숟가락으로",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -301,7 +301,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 빼는데",
       "display_text": "근데 보통 넣는",
       "tts_text": "근데 보통 넣는",
       "highlight_word": "근데",
@@ -312,7 +312,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 빼는데",
       "display_text": "다진 마늘은",
       "tts_text": "다진 마늘은",
       "highlight_word": "마늘은",
@@ -323,10 +323,10 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 뺌",
-      "display_text": "아예 뺌",
-      "tts_text": "아예 뺌",
-      "highlight_word": "아예 뺌",
+      "full_sentence_tts": "근데 보통 넣는 다진 마늘은 아예 빼는데",
+      "display_text": "아예 빼는데",
+      "tts_text": "아예 빼는데",
+      "highlight_word": "아예",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "no garlic caption"
@@ -334,7 +334,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고",
       "display_text": "마늘이 들어가면",
       "tts_text": "마늘이 들어가면",
       "highlight_word": "마늘이",
@@ -345,7 +345,7 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고",
       "display_text": "맛이 무거워져서",
       "tts_text": "맛이 무거워져서",
       "highlight_word": "무거워져서",
@@ -356,9 +356,9 @@
     {
       "stage": "2단계: 전환/반전 - 비율 공개 후 마늘을 뺌",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함",
-      "display_text": "대파만 넣는다고 함",
-      "tts_text": "대파만 넣는다고 함",
+      "full_sentence_tts": "마늘이 들어가면 맛이 무거워져서 대파만 넣는다고",
+      "display_text": "대파만 넣는다고",
+      "tts_text": "대파만 넣는다고",
       "highlight_word": "대파만",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -400,7 +400,7 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음",
       "display_text": "여기에 고춧가루를 넣으면",
       "tts_text": "여기에 고춧가루를 넣으면",
       "highlight_word": "고춧가루를",
@@ -411,7 +411,7 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음",
       "display_text": "금세 빨갛게 물들고",
       "tts_text": "금세 빨갛게 물들고",
       "highlight_word": "빨갛게",
@@ -422,10 +422,10 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임",
-      "display_text": "나머지 양념은 그다음임",
-      "tts_text": "나머지 양념은 그다음임",
-      "highlight_word": "그다음임",
+      "full_sentence_tts": "여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음",
+      "display_text": "나머지 양념은 그다음",
+      "tts_text": "나머지 양념은 그다음",
+      "highlight_word": "그다음",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "vinegar 3 soy 2 fish sauce 1 caption"
@@ -444,7 +444,7 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있대",
       "display_text": "하루 지나",
       "tts_text": "하루 지나",
       "highlight_word": "하루",
@@ -455,7 +455,7 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있대",
       "display_text": "물이 흥건해지면",
       "tts_text": "물이 흥건해지면",
       "highlight_word": "흥건해지면",
@@ -466,10 +466,10 @@
     {
       "stage": "3단계: 핵심 정보 - 넣는 순서 + 재꺾기(다음 날)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있다고 함",
-      "display_text": "그때가 맛있다고 함",
-      "tts_text": "그때가 맛있다고 함",
-      "highlight_word": "맛있다고",
+      "full_sentence_tts": "하루 지나 물이 흥건해지면 그때가 맛있대",
+      "display_text": "그때가 맛있대",
+      "tts_text": "그때가 맛있대",
+      "highlight_word": "맛있대",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "just made vs aged one day"
@@ -477,7 +477,7 @@
     {
       "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 봐",
       "display_text": "제철 겨울 무로",
       "tts_text": "제철 겨울 무로",
       "highlight_word": "겨울 무로",
@@ -488,7 +488,7 @@
     {
       "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 봐",
       "display_text": "54321",
       "tts_text": "오사삼이일",
       "highlight_word": "54321",
@@ -499,14 +499,14 @@
     {
       "stage": "4단계: 감정 착지 - 권유(⑧, 따라 하기)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 보셈",
-      "display_text": "한번 무쳐 보셈",
-      "tts_text": "한번 무쳐 보셈",
-      "highlight_word": "무쳐 보셈",
+      "full_sentence_tts": "제철 겨울 무로 오사삼이일, 한번 무쳐 봐",
+      "display_text": "한번 무쳐 봐",
+      "tts_text": "한번 무쳐 봐",
+      "highlight_word": "무쳐",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "anyone can follow caption"
     }
   ],
-  "clean_tts_text": "보쌈집 무생채 맛, 집에선 안 나는 사람. 류수영은 오사삼이일, 이것만 외우면 된다고 함. 무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣음. 근데 보통 넣는 다진 마늘은 아예 뺌. 마늘이 들어가면 맛이 무거워져서 대파만 넣는다고 함. 설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴. 여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음임. 근데 진짜는 다음 날임. 하루 지나 물이 흥건해지면 그때가 맛있다고 함. 제철 겨울 무로 오사삼이일, 한번 무쳐 보셈."
+  "clean_tts_text": "보쌈집 무생채 맛, 집에선 안 나는 사람? 류수영은 오사삼이일, 이것만 외우면 된대. 무 오백 그램에 고춧가루 다섯, 설탕 넷, 식초 셋, 간장 둘, 액젓 하나를 숟가락으로 넣기. 근데 보통 넣는 다진 마늘은 아예 빼는데. 마늘이 들어가면 맛이 무거워져서 대파만 넣는다고. 설탕이랑 소금부터 무에 버무리면 무에서 물이 쭉 나옴. 여기에 고춧가루를 넣으면 금세 빨갛게 물들고 나머지 양념은 그다음. 근데 진짜는 다음 날임. 하루 지나 물이 흥건해지면 그때가 맛있대. 제철 겨울 무로 오사삼이일, 한번 무쳐 봐."
 }

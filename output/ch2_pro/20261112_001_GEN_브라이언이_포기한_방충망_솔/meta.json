@@ -3,8 +3,8 @@
   "account_code": "ch2_pro",
   "ref_video_id": "Vhcte4OLmBg",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T21:06:29.040472",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:05:24.213867",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "브라이언이 포기한 방충망 솔",
@@ -304,5 +304,11 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       }
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "AqmvCa1m8d4",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-17T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/AqmvCa1m8d4"
+  }
 }

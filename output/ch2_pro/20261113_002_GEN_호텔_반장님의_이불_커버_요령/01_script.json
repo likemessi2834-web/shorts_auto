@@ -42,7 +42,7 @@
       "label": "Trust",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "숙박업 침구 교육에서도 / 힘 말고 요령이 / 핵심이라고 함",
+      "quoted_evidence": "숙박업 침구 교육에서도 / 힘 말고 요령이 / 핵심이라고",
       "matched_trigger_words": [
         "교육",
         "요령"
@@ -74,7 +74,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "이건 거의 / 마술 수준임",
+      "quoted_evidence": "이건 거의 / 마술 수준이네",
       "matched_trigger_words": [
         "마술"
       ],
@@ -151,7 +151,7 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
-      "text": "호텔 반장님은 / 이불 커버에 / 힘을 안 씀 / 숙박업 침구 교육에서도 / 힘 말고 요령이 / 핵심이라고 함 /"
+      "text": "이불 커버에 / 힘 안 쓰는 / 호텔 반장님 / 숙박업 침구 교육에서도 / 힘 말고 요령이 / 핵심이라고 /"
     },
     {
       "stage": "2단계: 전환/반전 - 씨름 대신 뒤집어서 거꾸로",
@@ -159,21 +159,21 @@
     },
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
-      "text": "커버랑 이불 모서리를 / 같이 쥐고 / 이불은 앞으로 던지면서 / 팔은 몸 쪽으로 당김 / 그다음 삼각형으로 / 털어 내리면 / 바람을 타고 / 끝까지 들어감 / 근데 다들 / 마지막에 망치는 게 있음 / 구김 편다고 / 속 이불을 당기면 / 반대쪽이 울어서 / 겉 커버만 / 살짝 당겨야 한다고 함 /"
+      "text": "커버랑 이불 모서리를 / 같이 쥐고 / 이불은 앞으로 던지면서 / 팔은 몸 쪽으로 당기기 / 그다음 삼각형으로 / 털어 내리면 / 바람을 타고 / 끝까지 들어감 / 근데 다들 / 마지막에 망치는 게 있는데 / 구김 편다고 / 속 이불을 당기면 / 반대쪽이 울어서 / 겉 커버만 / 살짝 당겨야 한대 /"
     },
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①)",
-      "text": "실제 반장님 시연 보면 / 힘 하나 안 들이고 / 툭툭 털어서 끝냄 / 이건 거의 / 마술 수준임 /"
+      "text": "실제 반장님 시연 보면 / 힘 하나 안 들이고 / 툭툭 털어서 끝냄 / 이건 거의 / 마술 수준이네 /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "호텔 반장님은 이불 커버에 힘을 안 씀",
-      "display_text": "호텔 반장님은",
-      "tts_text": "호텔 반장님은",
-      "highlight_word": "반장님은",
+      "full_sentence_tts": "이불 커버에 힘 안 쓰는 호텔 반장님",
+      "display_text": "이불 커버에",
+      "tts_text": "이불 커버에",
+      "highlight_word": "이불 커버",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
       "visual_query": "head housekeeper flicks duvet cover over hotel bed"
@@ -181,10 +181,10 @@
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "호텔 반장님은 이불 커버에 힘을 안 씀",
-      "display_text": "이불 커버에",
-      "tts_text": "이불 커버에",
-      "highlight_word": "이불 커버",
+      "full_sentence_tts": "이불 커버에 힘 안 쓰는 호텔 반장님",
+      "display_text": "힘 안 쓰는",
+      "tts_text": "힘 안 쓰는",
+      "highlight_word": "힘",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
       "visual_query": "duvet cover thrown in the air"
@@ -192,10 +192,10 @@
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "호텔 반장님은 이불 커버에 힘을 안 씀",
-      "display_text": "힘을 안 씀",
-      "tts_text": "힘을 안 씀",
-      "highlight_word": "안 씀",
+      "full_sentence_tts": "이불 커버에 힘 안 쓰는 호텔 반장님",
+      "display_text": "호텔 반장님",
+      "tts_text": "호텔 반장님",
+      "highlight_word": "반장님",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
       "visual_query": "duvet settles on bed"
@@ -203,7 +203,7 @@
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고 함",
+      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고",
       "display_text": "숙박업 침구 교육에서도",
       "tts_text": "숙박업 침구 교육에서도",
       "highlight_word": "침구 교육",
@@ -214,7 +214,7 @@
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고 함",
+      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고",
       "display_text": "힘 말고 요령이",
       "tts_text": "힘 말고 요령이",
       "highlight_word": "요령이",
@@ -225,9 +225,9 @@
     {
       "stage": "1단계: 후킹 - 내부자 비밀",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고 함",
-      "display_text": "핵심이라고 함",
-      "tts_text": "핵심이라고 함",
+      "full_sentence_tts": "숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고",
+      "display_text": "핵심이라고",
+      "tts_text": "핵심이라고",
       "highlight_word": "핵심",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
@@ -313,7 +313,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당김",
+      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당기기",
       "display_text": "커버랑 이불 모서리를",
       "tts_text": "커버랑 이불 모서리를",
       "highlight_word": "모서리",
@@ -324,7 +324,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당김",
+      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당기기",
       "display_text": "같이 쥐고",
       "tts_text": "같이 쥐고",
       "highlight_word": "같이 쥐고",
@@ -335,7 +335,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당김",
+      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당기기",
       "display_text": "이불은 앞으로 던지면서",
       "tts_text": "이불은 앞으로 던지면서",
       "highlight_word": "던지면서",
@@ -346,9 +346,9 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당김",
-      "display_text": "팔은 몸 쪽으로 당김",
-      "tts_text": "팔은 몸 쪽으로 당김",
+      "full_sentence_tts": "커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당기기",
+      "display_text": "팔은 몸 쪽으로 당기기",
+      "tts_text": "팔은 몸 쪽으로 당기기",
       "highlight_word": "몸 쪽으로",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -401,7 +401,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "근데 다들 마지막에 망치는 게 있음",
+      "full_sentence_tts": "근데 다들 마지막에 망치는 게 있는데",
       "display_text": "근데 다들",
       "tts_text": "근데 다들",
       "highlight_word": "다들",
@@ -412,9 +412,9 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "근데 다들 마지막에 망치는 게 있음",
-      "display_text": "마지막에 망치는 게 있음",
-      "tts_text": "마지막에 망치는 게 있음",
+      "full_sentence_tts": "근데 다들 마지막에 망치는 게 있는데",
+      "display_text": "마지막에 망치는 게 있는데",
+      "tts_text": "마지막에 망치는 게 있는데",
       "highlight_word": "망치는",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -423,7 +423,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함",
+      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대",
       "display_text": "구김 편다고",
       "tts_text": "구김 편다고",
       "highlight_word": "구김",
@@ -434,7 +434,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함",
+      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대",
       "display_text": "속 이불을 당기면",
       "tts_text": "속 이불을 당기면",
       "highlight_word": "속 이불",
@@ -445,7 +445,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함",
+      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대",
       "display_text": "반대쪽이 울어서",
       "tts_text": "반대쪽이 울어서",
       "highlight_word": "울어서",
@@ -456,7 +456,7 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함",
+      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대",
       "display_text": "겉 커버만",
       "tts_text": "겉 커버만",
       "highlight_word": "겉 커버만",
@@ -467,9 +467,9 @@
     {
       "stage": "3단계: 핵심 정보 - 던지고 당기기 + 재꺾기(구김은 겉 커버만)",
       "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함",
-      "display_text": "살짝 당겨야 한다고 함",
-      "tts_text": "살짝 당겨야 한다고 함",
+      "full_sentence_tts": "구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대",
+      "display_text": "살짝 당겨야 한대",
+      "tts_text": "살짝 당겨야 한대",
       "highlight_word": "살짝",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -511,7 +511,7 @@
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "이건 거의 마술 수준임",
+      "full_sentence_tts": "이건 거의 마술 수준이네",
       "display_text": "이건 거의",
       "tts_text": "이건 거의",
       "highlight_word": "거의",
@@ -522,14 +522,14 @@
     {
       "stage": "4단계: 감정 착지 - 한 줄 평(①)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "이건 거의 마술 수준임",
-      "display_text": "마술 수준임",
-      "tts_text": "마술 수준임",
+      "full_sentence_tts": "이건 거의 마술 수준이네",
+      "display_text": "마술 수준이네",
+      "tts_text": "마술 수준이네",
       "highlight_word": "마술",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "finished hotel bed"
     }
   ],
-  "clean_tts_text": "호텔 반장님은 이불 커버에 힘을 안 씀. 숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고 함. 보통은 커버 속에 팔을 넣고 이불이랑 씨름하는데. 근데 침구 교육에선 뒤집힌 커버를 그대로 펴서 거꾸로 씌움. 커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당김. 그다음 삼각형으로 털어 내리면 바람을 타고 끝까지 들어감. 근데 다들 마지막에 망치는 게 있음. 구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한다고 함. 실제 반장님 시연 보면 힘 하나 안 들이고 툭툭 털어서 끝냄. 이건 거의 마술 수준임."
+  "clean_tts_text": "이불 커버에 힘 안 쓰는 호텔 반장님. 숙박업 침구 교육에서도 힘 말고 요령이 핵심이라고. 보통은 커버 속에 팔을 넣고 이불이랑 씨름하는데. 근데 침구 교육에선 뒤집힌 커버를 그대로 펴서 거꾸로 씌움. 커버랑 이불 모서리를 같이 쥐고 이불은 앞으로 던지면서 팔은 몸 쪽으로 당기기. 그다음 삼각형으로 털어 내리면 바람을 타고 끝까지 들어감. 근데 다들 마지막에 망치는 게 있는데. 구김 편다고 속 이불을 당기면 반대쪽이 울어서 겉 커버만 살짝 당겨야 한대. 실제 반장님 시연 보면 힘 하나 안 들이고 툭툭 털어서 끝냄. 이건 거의 마술 수준이네."
 }

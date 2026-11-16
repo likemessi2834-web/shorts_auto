@@ -3,8 +3,8 @@
   "account_code": "ch1_story",
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T20:39:11.881797",
+  "status": "uploaded",
+  "created_at": "2026-11-16T21:41:03.308906",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "원래 벽지였던 뽁뽁이",
@@ -228,10 +228,10 @@
       "end_sec": 242.6
     }
   ],
-  "ab_test": {
-    "variant": "A",
-    "pair_folder": "20261115_003_GEN_택배_상자에_든_망한_벽지",
-    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
-    "task": "T-074"
+  "youtube": {
+    "video_id": "J68B8BZWj1w",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-18T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/J68B8BZWj1w"
   }
 }

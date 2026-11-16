@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:48:36+09:00",
+   "steps": [
+    {
+     "t": "22:48:49",
+     "msg": "plan",
+     "day": "2026-11-18",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:49:15",
+     "msg": "uploaded",
+     "video_id": "LueDuLsCFy4",
+     "is_short": true
+    },
+    {
+     "t": "22:49:56",
+     "msg": "scheduled",
+     "dir": "20261112_002_GEN_드라이_맡기면_숨_죽는_패딩",
+     "video_id": "LueDuLsCFy4",
+     "schedule": "2026. 11. 18. 오전 11:00"
+    },
+    {
+     "t": "22:50:23",
+     "msg": "uploaded",
+     "video_id": "OK8-SUmZ13I",
+     "is_short": true
+    },
+    {
+     "t": "22:51:04",
+     "msg": "scheduled",
+     "dir": "20261115_002_GEN_패딩_세탁소_맡기기_전에_볼_것",
+     "video_id": "OK8-SUmZ13I",
+     "schedule": "2026. 11. 18. 오후 6:00"
+    },
+    {
+     "t": "22:51:04",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

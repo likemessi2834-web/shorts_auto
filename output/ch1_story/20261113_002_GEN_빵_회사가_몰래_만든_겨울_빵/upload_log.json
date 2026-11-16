@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:33:57+09:00",
+   "steps": [
+    {
+     "t": "22:34:10",
+     "msg": "plan",
+     "day": "2026-11-20",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:34:33",
+     "msg": "uploaded",
+     "video_id": "UiWowa06zug",
+     "is_short": true
+    },
+    {
+     "t": "22:35:10",
+     "msg": "published",
+     "dir": "20261113_002_GEN_빵_회사가_몰래_만든_겨울_빵",
+     "video_id": "UiWowa06zug",
+     "schedule": "public"
+    },
+    {
+     "t": "22:35:33",
+     "msg": "uploaded",
+     "video_id": "D23So9FB6-4",
+     "is_short": true
+    },
+    {
+     "t": "22:36:10",
+     "msg": "published",
+     "dir": "20261115_005_GEN_비수기를_대목으로_바꾼_겨울_빵",
+     "video_id": "D23So9FB6-4",
+     "schedule": "public"
+    },
+    {
+     "t": "22:36:10",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

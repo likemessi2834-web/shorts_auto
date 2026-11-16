@@ -1,6 +1,6 @@
 {
-  "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 29.3,
+  "voice_preset": "typecast_ch2",
+  "total_duration_sec": 25.25,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +9,8 @@
       "display_text": "패딩 드라이 맡기면",
       "highlight_word": "드라이",
       "start_sec": 0.0,
-      "end_sec": 0.98,
-      "duration_sec": 0.98
+      "end_sec": 0.8,
+      "duration_sec": 0.8
     },
     {
       "index": 1,
@@ -18,9 +18,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "숨 죽는 이유?",
       "highlight_word": "숨 죽는",
-      "start_sec": 0.98,
-      "end_sec": 1.72,
-      "duration_sec": 0.74
+      "start_sec": 0.8,
+      "end_sec": 1.48,
+      "duration_sec": 0.68
     },
     {
       "index": 2,
@@ -28,9 +28,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "세탁 30년 넘은 장인도",
       "highlight_word": "30년",
-      "start_sec": 1.72,
-      "end_sec": 3.2,
-      "duration_sec": 1.48
+      "start_sec": 1.48,
+      "end_sec": 2.81,
+      "duration_sec": 1.33
     },
     {
       "index": 3,
@@ -38,19 +38,19 @@
       "sentence_group_id": "1단계_1",
       "display_text": "집에서 빠는 법을",
       "highlight_word": "집에서",
-      "start_sec": 3.2,
-      "end_sec": 4.23,
-      "duration_sec": 1.03
+      "start_sec": 2.81,
+      "end_sec": 3.47,
+      "duration_sec": 0.66
     },
     {
       "index": 4,
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "display_text": "직접 보여 줬음",
+      "display_text": "직접 보여 줬어",
       "highlight_word": "직접",
-      "start_sec": 4.23,
-      "end_sec": 5.12,
-      "duration_sec": 0.89
+      "start_sec": 3.47,
+      "end_sec": 4.2,
+      "duration_sec": 0.73
     },
     {
       "index": 5,
@@ -58,9 +58,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "패딩은 보통",
       "highlight_word": "보통",
-      "start_sec": 5.12,
-      "end_sec": 5.79,
-      "duration_sec": 0.67
+      "start_sec": 4.2,
+      "end_sec": 4.85,
+      "duration_sec": 0.65
     },
     {
       "index": 6,
@@ -68,9 +68,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "세탁소 드라이에 맡기는데",
       "highlight_word": "세탁소",
-      "start_sec": 5.79,
-      "end_sec": 7.25,
-      "duration_sec": 1.46
+      "start_sec": 4.85,
+      "end_sec": 6.23,
+      "duration_sec": 1.38
     },
     {
       "index": 7,
@@ -78,9 +78,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "하지만 드라이 세제가",
       "highlight_word": "드라이 세제가",
-      "start_sec": 7.25,
-      "end_sec": 8.45,
-      "duration_sec": 1.2
+      "start_sec": 6.23,
+      "end_sec": 7.28,
+      "duration_sec": 1.05
     },
     {
       "index": 8,
@@ -88,19 +88,19 @@
       "sentence_group_id": "2단계_1",
       "display_text": "털 속 천연 기름기를",
       "highlight_word": "기름기를",
-      "start_sec": 8.45,
-      "end_sec": 9.52,
-      "duration_sec": 1.07
+      "start_sec": 7.28,
+      "end_sec": 8.15,
+      "duration_sec": 0.87
     },
     {
       "index": 9,
       "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
       "sentence_group_id": "2단계_1",
-      "display_text": "녹일 수 있다고 함",
+      "display_text": "녹일 수 있다고",
       "highlight_word": "녹일 수",
-      "start_sec": 9.52,
-      "end_sec": 10.46,
-      "duration_sec": 0.94
+      "start_sec": 8.15,
+      "end_sec": 9.0,
+      "duration_sec": 0.85
     },
     {
       "index": 10,
@@ -108,9 +108,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "이 기름기가",
       "highlight_word": "기름기가",
-      "start_sec": 10.46,
-      "end_sec": 11.12,
-      "duration_sec": 0.66
+      "start_sec": 9.0,
+      "end_sec": 9.62,
+      "duration_sec": 0.62
     },
     {
       "index": 11,
@@ -118,9 +118,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "공기층을 만들어 주는 거라",
       "highlight_word": "공기층을",
-      "start_sec": 11.12,
-      "end_sec": 12.58,
-      "duration_sec": 1.46
+      "start_sec": 9.62,
+      "end_sec": 10.68,
+      "duration_sec": 1.06
     },
     {
       "index": 12,
@@ -128,9 +128,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "녹으면 숨이 죽는 거",
       "highlight_word": "숨이 죽는",
-      "start_sec": 12.58,
-      "end_sec": 13.65,
-      "duration_sec": 1.07
+      "start_sec": 10.68,
+      "end_sec": 11.69,
+      "duration_sec": 1.01
     },
     {
       "index": 13,
@@ -138,9 +138,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "장인은 30도 정도",
       "highlight_word": "30도",
-      "start_sec": 13.65,
-      "end_sec": 14.81,
-      "duration_sec": 1.16
+      "start_sec": 11.69,
+      "end_sec": 12.79,
+      "duration_sec": 1.1
     },
     {
       "index": 14,
@@ -148,9 +148,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "미지근한 물을 씀",
       "highlight_word": "미지근한",
-      "start_sec": 14.81,
-      "end_sec": 15.83,
-      "duration_sec": 1.02
+      "start_sec": 12.79,
+      "end_sec": 13.69,
+      "duration_sec": 0.9
     },
     {
       "index": 15,
@@ -158,9 +158,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "소매랑 주머니, 목깃만",
       "highlight_word": "소매랑",
-      "start_sec": 15.83,
-      "end_sec": 17.17,
-      "duration_sec": 1.34
+      "start_sec": 13.69,
+      "end_sec": 14.89,
+      "duration_sec": 1.2
     },
     {
       "index": 16,
@@ -168,9 +168,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "세제 원액으로",
       "highlight_word": "원액으로",
-      "start_sec": 17.17,
-      "end_sec": 17.97,
-      "duration_sec": 0.8
+      "start_sec": 14.89,
+      "end_sec": 15.43,
+      "duration_sec": 0.54
     },
     {
       "index": 17,
@@ -178,9 +178,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "먼저 문질러 두면",
       "highlight_word": "문질러",
-      "start_sec": 17.97,
-      "end_sec": 18.91,
-      "duration_sec": 0.94
+      "start_sec": 15.43,
+      "end_sec": 16.35,
+      "duration_sec": 0.92
     },
     {
       "index": 18,
@@ -188,19 +188,19 @@
       "sentence_group_id": "3단계_1",
       "display_text": "본세탁은",
       "highlight_word": "본세탁은",
-      "start_sec": 18.91,
-      "end_sec": 19.45,
-      "duration_sec": 0.54
+      "start_sec": 16.35,
+      "end_sec": 16.77,
+      "duration_sec": 0.42
     },
     {
       "index": 19,
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "display_text": "10분도 안 걸린다고 함",
+      "display_text": "10분도 안 걸린대",
       "highlight_word": "10분도",
-      "start_sec": 19.45,
-      "end_sec": 20.78,
-      "duration_sec": 1.33
+      "start_sec": 16.77,
+      "end_sec": 17.8,
+      "duration_sec": 1.03
     },
     {
       "index": 20,
@@ -208,9 +208,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "탈수 뒤엔",
       "highlight_word": "탈수",
-      "start_sec": 20.78,
-      "end_sec": 21.36,
-      "duration_sec": 0.58
+      "start_sec": 17.8,
+      "end_sec": 18.34,
+      "duration_sec": 0.54
     },
     {
       "index": 21,
@@ -218,9 +218,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "수건 사이에 끼우고",
       "highlight_word": "수건 사이에",
-      "start_sec": 21.36,
-      "end_sec": 22.51,
-      "duration_sec": 1.15
+      "start_sec": 18.34,
+      "end_sec": 19.21,
+      "duration_sec": 0.87
     },
     {
       "index": 22,
@@ -228,19 +228,19 @@
       "sentence_group_id": "3단계_2",
       "display_text": "발로 지그시 밟아",
       "highlight_word": "발로",
-      "start_sec": 22.51,
-      "end_sec": 23.52,
-      "duration_sec": 1.01
+      "start_sec": 19.21,
+      "end_sec": 20.09,
+      "duration_sec": 0.88
     },
     {
       "index": 23,
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_2",
-      "display_text": "물부터 빼 줌",
+      "display_text": "물부터 빼 주기",
       "highlight_word": "물부터",
-      "start_sec": 23.52,
-      "end_sec": 24.24,
-      "duration_sec": 0.72
+      "start_sec": 20.09,
+      "end_sec": 20.95,
+      "duration_sec": 0.86
     },
     {
       "index": 24,
@@ -248,9 +248,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "뜨거운 물에",
       "highlight_word": "뜨거운 물에",
-      "start_sec": 24.24,
-      "end_sec": 24.91,
-      "duration_sec": 0.67
+      "start_sec": 20.95,
+      "end_sec": 21.43,
+      "duration_sec": 0.48
     },
     {
       "index": 25,
@@ -258,9 +258,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "세제 왕창 넣고 담그는 게",
       "highlight_word": "왕창",
-      "start_sec": 24.91,
-      "end_sec": 26.25,
-      "duration_sec": 1.34
+      "start_sec": 21.43,
+      "end_sec": 22.49,
+      "duration_sec": 1.06
     },
     {
       "index": 26,
@@ -268,9 +268,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "제일 나쁜 방법이라고 함",
       "highlight_word": "제일 나쁜",
-      "start_sec": 26.25,
-      "end_sec": 27.58,
-      "duration_sec": 1.33
+      "start_sec": 22.49,
+      "end_sec": 23.67,
+      "duration_sec": 1.18
     },
     {
       "index": 27,
@@ -278,19 +278,19 @@
       "sentence_group_id": "4단계_1",
       "display_text": "패딩 빠는 날 쓰게",
       "highlight_word": "빠는 날",
-      "start_sec": 27.58,
-      "end_sec": 28.58,
-      "duration_sec": 1.0
+      "start_sec": 23.67,
+      "end_sec": 24.62,
+      "duration_sec": 0.95
     },
     {
       "index": 28,
       "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
       "sentence_group_id": "4단계_1",
-      "display_text": "저장해 두셈",
+      "display_text": "저장해 두기",
       "highlight_word": "저장해",
-      "start_sec": 28.58,
-      "end_sec": 29.3,
-      "duration_sec": 0.72
+      "start_sec": 24.62,
+      "end_sec": 25.25,
+      "duration_sec": 0.63
     }
   ],
   "sfx_events": [
@@ -300,149 +300,149 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 0.98,
+      "time_sec": 0.8,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 1.72,
+      "time_sec": 1.48,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('세탁 30년 넘은 ')"
     },
     {
-      "time_sec": 3.2,
+      "time_sec": 2.81,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('집에서 빠는 법을')"
     },
     {
-      "time_sec": 4.23,
+      "time_sec": 3.47,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('직접 보여 줬음')"
+      "context_reason": "자막/컷 전환 틱 ('직접 보여 줬어')"
     },
     {
-      "time_sec": 5.08,
+      "time_sec": 4.16,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('패딩은 보통') 모멘텀 전환 후시(Whoosh)"
     },
     {
-      "time_sec": 5.12,
+      "time_sec": 4.2,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('패딩은 보통')"
     },
     {
-      "time_sec": 5.79,
+      "time_sec": 4.85,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('세탁소 드라이에 맡')"
     },
     {
-      "time_sec": 7.25,
+      "time_sec": 6.23,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('하지만 드라이 세제')"
     },
     {
-      "time_sec": 8.45,
+      "time_sec": 7.28,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('털 속 천연 기름기')"
     },
     {
-      "time_sec": 9.52,
+      "time_sec": 8.15,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('녹일 수 있다고 함')"
+      "context_reason": "자막/컷 전환 틱 ('녹일 수 있다고')"
     },
     {
-      "time_sec": 10.46,
+      "time_sec": 9.0,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('이 기름기가')"
     },
     {
-      "time_sec": 11.12,
+      "time_sec": 9.62,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('공기층을 만들어 주')"
     },
     {
-      "time_sec": 12.58,
+      "time_sec": 10.68,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('녹으면 숨이 죽는 ')"
     },
     {
-      "time_sec": 13.65,
+      "time_sec": 11.69,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('장인은 30도 정도')"
     },
     {
-      "time_sec": 14.81,
+      "time_sec": 12.79,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('미지근한 물을 씀')"
     },
     {
-      "time_sec": 15.83,
+      "time_sec": 13.69,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('소매랑 주머니, 목')"
     },
     {
-      "time_sec": 17.17,
+      "time_sec": 14.89,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('세제 원액으로')"
     },
     {
-      "time_sec": 17.97,
+      "time_sec": 15.43,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('먼저 문질러 두면')"
     },
     {
-      "time_sec": 18.91,
+      "time_sec": 16.35,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('본세탁은')"
     },
     {
-      "time_sec": 19.45,
+      "time_sec": 16.77,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('10분도 안 걸린다')"
+      "context_reason": "자막/컷 전환 틱 ('10분도 안 걸린대')"
     },
     {
-      "time_sec": 20.78,
+      "time_sec": 17.8,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('탈수 뒤엔')"
     },
     {
-      "time_sec": 21.36,
+      "time_sec": 18.34,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('수건 사이에 끼우고')"
     },
     {
-      "time_sec": 22.51,
+      "time_sec": 19.21,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('발로 지그시 밟아')"
     },
     {
-      "time_sec": 23.52,
+      "time_sec": 20.09,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('물부터 빼 줌')"
+      "context_reason": "자막/컷 전환 틱 ('물부터 빼 주기')"
     },
     {
-      "time_sec": 24.24,
+      "time_sec": 20.95,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('뜨거운 물에')"
     },
     {
-      "time_sec": 24.91,
+      "time_sec": 21.43,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('세제 왕창 넣고 담')"
     },
     {
-      "time_sec": 26.25,
+      "time_sec": 22.49,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('제일 나쁜 방법이라')"
     },
     {
-      "time_sec": 27.58,
+      "time_sec": 23.67,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('패딩 빠는 날 쓰게')"
     },
     {
-      "time_sec": 28.58,
+      "time_sec": 24.62,
       "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('저장해 두셈')"
+      "context_reason": "자막/컷 전환 틱 ('저장해 두기')"
     }
   ]
 }

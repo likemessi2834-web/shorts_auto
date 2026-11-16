@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:29:04+09:00",
+   "steps": [
+    {
+     "t": "22:29:17",
+     "msg": "plan",
+     "day": "2026-11-18",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:29:42",
+     "msg": "uploaded",
+     "video_id": "J68B8BZWj1w",
+     "is_short": true
+    },
+    {
+     "t": "22:30:22",
+     "msg": "scheduled",
+     "dir": "20261112_002_GEN_원래_벽지였던_뽁뽁이",
+     "video_id": "J68B8BZWj1w",
+     "schedule": "2026. 11. 18. 오전 11:00"
+    },
+    {
+     "t": "22:30:47",
+     "msg": "uploaded",
+     "video_id": "V3S5bGj0jN0",
+     "is_short": true
+    },
+    {
+     "t": "22:31:28",
+     "msg": "scheduled",
+     "dir": "20261115_003_GEN_택배_상자에_든_망한_벽지",
+     "video_id": "V3S5bGj0jN0",
+     "schedule": "2026. 11. 18. 오후 6:00"
+    },
+    {
+     "t": "22:31:28",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

@@ -30,7 +30,7 @@
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "근데 제일 큰 이유는 / 따로 있었음 / 복싱 글러브 속에",
+      "quoted_evidence": "근데 제일 큰 이유는 / 따로 있었어 / 복싱 글러브 속에",
       "matched_trigger_words": [
         "근데",
         "따로",
@@ -42,7 +42,7 @@
       "label": "Trust",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "6개월 동안 / 찾다가 산 물건이라고 함",
+      "quoted_evidence": "6개월 동안 / 찾다가 산 물건이라는데",
       "matched_trigger_words": [
         "6개월",
         "속까지"
@@ -53,7 +53,7 @@
       "label": "Ownership",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "켜 두고 자면 / 된다고 함",
+      "quoted_evidence": "켜 두고 자면 / 된다고",
       "matched_trigger_words": [
         "켜 두고",
         "자면"
@@ -64,7 +64,7 @@
       "label": "Relatability",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "신발에 물이 꽉 차는데 / 밤엔 말릴 수가 / 없었다고 함",
+      "quoted_evidence": "신발에 물이 꽉 차는데 / 밤엔 말릴 수가 / 없었대",
       "matched_trigger_words": [
         "물이 꽉",
         "밤엔"
@@ -75,7 +75,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "알고 보니 / 신발 건조기 말고 / 글러브 건조기였던 거임",
+      "quoted_evidence": "알고 보니 / 신발 건조기 말고 / 글러브 건조기였던 거",
       "matched_trigger_words": [
         "알고 보니",
         "글러브"
@@ -163,19 +163,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 이유 질문",
-      "text": "미쓰라가 / 신발 건조기 산 / 진짜 이유? / 6개월 동안 / 찾다가 산 물건이라고 함 /"
+      "text": "미쓰라가 / 신발 건조기 산 / 진짜 이유? / 6개월 동안 / 찾다가 산 물건이라는데 /"
     },
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
-      "text": "흠뻑쇼 같은 공연 끝나면 / 신발에 물이 꽉 차는데 / 밤엔 말릴 수가 / 없었다고 함 / 근데 드라이기로 / 위에서 말리면 / 신발 속은 안 마름 / 그래서 이건 / 신발 안에 꽂아서 / 속까지 말림 /"
+      "text": "흠뻑쇼 같은 공연 끝나면 / 신발에 물이 꽉 차는데 / 밤엔 말릴 수가 / 없었대 / 근데 드라이기로 / 위에서 말리면 / 신발 속은 안 마르잖아 / 그래서 이건 / 신발 안에 꽂아서 / 속까지 말림 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
-      "text": "바람은 약한 편인데 / 세게 말릴 필요 없이 / 켜 두고 자면 / 된다고 함 / 근데 제일 큰 이유는 / 따로 있었음 / 복싱 글러브 속에 / 땀이 엄청 차는데 / 사실 이것 때문에 / 산 게 제일 크다고 함 / 냄새 맡아 본 멤버는 / 좀 난다고 했지만 / 본인은 매일 말린다고 함 /"
+      "text": "바람은 약한 편인데 / 세게 말릴 필요 없이 / 켜 두고 자면 / 된다고 / 근데 제일 큰 이유는 / 따로 있었어 / 복싱 글러브 속에 / 땀이 엄청 차는데 / 사실 이것 때문에 / 산 게 제일 크대 / 냄새 맡아 본 멤버는 / 좀 난다고 했지만 / 본인은 매일 말린다고 함 /"
     },
     {
       "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
-      "text": "알고 보니 / 신발 건조기 말고 / 글러브 건조기였던 거임 /"
+      "text": "알고 보니 / 신발 건조기 말고 / 글러브 건조기였던 거 /"
     }
   ],
   "caption_chunks": [
@@ -215,7 +215,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "육 개월 동안 찾다가 산 물건이라고 함",
+      "full_sentence_tts": "육 개월 동안 찾다가 산 물건이라는데",
       "display_text": "6개월 동안",
       "tts_text": "육 개월 동안",
       "highlight_word": "6개월",
@@ -226,9 +226,9 @@
     {
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "육 개월 동안 찾다가 산 물건이라고 함",
-      "display_text": "찾다가 산 물건이라고 함",
-      "tts_text": "찾다가 산 물건이라고 함",
+      "full_sentence_tts": "육 개월 동안 찾다가 산 물건이라는데",
+      "display_text": "찾다가 산 물건이라는데",
+      "tts_text": "찾다가 산 물건이라는데",
       "highlight_word": "찾다가",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
@@ -237,7 +237,7 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었다고 함",
+      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었대",
       "display_text": "흠뻑쇼 같은 공연 끝나면",
       "tts_text": "흠뻑쇼 같은 공연 끝나면",
       "highlight_word": "흠뻑쇼",
@@ -248,7 +248,7 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었다고 함",
+      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었대",
       "display_text": "신발에 물이 꽉 차는데",
       "tts_text": "신발에 물이 꽉 차는데",
       "highlight_word": "물이 꽉",
@@ -259,7 +259,7 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었다고 함",
+      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었대",
       "display_text": "밤엔 말릴 수가",
       "tts_text": "밤엔 말릴 수가",
       "highlight_word": "밤엔",
@@ -270,10 +270,10 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었다고 함",
-      "display_text": "없었다고 함",
-      "tts_text": "없었다고 함",
-      "highlight_word": "없었다고",
+      "full_sentence_tts": "흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었대",
+      "display_text": "없었대",
+      "tts_text": "없었대",
+      "highlight_word": "없었대",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "members reacting"
@@ -281,7 +281,7 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마름",
+      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마르잖아",
       "display_text": "근데 드라이기로",
       "tts_text": "근데 드라이기로",
       "highlight_word": "드라이기로",
@@ -292,7 +292,7 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마름",
+      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마르잖아",
       "display_text": "위에서 말리면",
       "tts_text": "위에서 말리면",
       "highlight_word": "위에서",
@@ -303,9 +303,9 @@
     {
       "stage": "2단계: 전환/반전 - 위에서 말리면 속은 안 마름",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마름",
-      "display_text": "신발 속은 안 마름",
-      "tts_text": "신발 속은 안 마름",
+      "full_sentence_tts": "근데 드라이기로 위에서 말리면 신발 속은 안 마르잖아",
+      "display_text": "신발 속은 안 마르잖아",
+      "tts_text": "신발 속은 안 마르잖아",
       "highlight_word": "신발 속은",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -347,7 +347,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고 함",
+      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고",
       "display_text": "바람은 약한 편인데",
       "tts_text": "바람은 약한 편인데",
       "highlight_word": "약한 편인데",
@@ -358,7 +358,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고 함",
+      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고",
       "display_text": "세게 말릴 필요 없이",
       "tts_text": "세게 말릴 필요 없이",
       "highlight_word": "필요 없이",
@@ -369,7 +369,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고 함",
+      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고",
       "display_text": "켜 두고 자면",
       "tts_text": "켜 두고 자면",
       "highlight_word": "자면",
@@ -380,9 +380,9 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고 함",
-      "display_text": "된다고 함",
-      "tts_text": "된다고 함",
+      "full_sentence_tts": "바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고",
+      "display_text": "된다고",
+      "tts_text": "된다고",
       "highlight_word": "된다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -391,7 +391,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "근데 제일 큰 이유는 따로 있었음",
+      "full_sentence_tts": "근데 제일 큰 이유는 따로 있었어",
       "display_text": "근데 제일 큰 이유는",
       "tts_text": "근데 제일 큰 이유는",
       "highlight_word": "제일 큰",
@@ -402,9 +402,9 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "근데 제일 큰 이유는 따로 있었음",
-      "display_text": "따로 있었음",
-      "tts_text": "따로 있었음",
+      "full_sentence_tts": "근데 제일 큰 이유는 따로 있었어",
+      "display_text": "따로 있었어",
+      "tts_text": "따로 있었어",
       "highlight_word": "따로",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -413,7 +413,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크다고 함",
+      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크대",
       "display_text": "복싱 글러브 속에",
       "tts_text": "복싱 글러브 속에",
       "highlight_word": "복싱 글러브",
@@ -424,7 +424,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크다고 함",
+      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크대",
       "display_text": "땀이 엄청 차는데",
       "tts_text": "땀이 엄청 차는데",
       "highlight_word": "땀이",
@@ -435,7 +435,7 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크다고 함",
+      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크대",
       "display_text": "사실 이것 때문에",
       "tts_text": "사실 이것 때문에",
       "highlight_word": "이것 때문에",
@@ -446,10 +446,10 @@
     {
       "stage": "3단계: 핵심 정보 - 켜 두고 자기 + 재꺾기(진짜 이유는 글러브)",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크다고 함",
-      "display_text": "산 게 제일 크다고 함",
-      "tts_text": "산 게 제일 크다고 함",
-      "highlight_word": "제일 크다고",
+      "full_sentence_tts": "복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크대",
+      "display_text": "산 게 제일 크대",
+      "tts_text": "산 게 제일 크대",
+      "highlight_word": "제일",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "Mithra holding glove"
@@ -490,7 +490,7 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거임",
+      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거",
       "display_text": "알고 보니",
       "tts_text": "알고 보니",
       "highlight_word": "알고 보니",
@@ -501,7 +501,7 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거임",
+      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거",
       "display_text": "신발 건조기 말고",
       "tts_text": "신발 건조기 말고",
       "highlight_word": "신발 건조기",
@@ -512,14 +512,14 @@
     {
       "stage": "4단계: 감정 착지 - 펀치라인(②) + 훅 회수",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거임",
-      "display_text": "글러브 건조기였던 거임",
-      "tts_text": "글러브 건조기였던 거임",
+      "full_sentence_tts": "알고 보니 신발 건조기 말고 글러브 건조기였던 거",
+      "display_text": "글러브 건조기였던 거",
+      "tts_text": "글러브 건조기였던 거",
       "highlight_word": "글러브",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "gloves on dryer, members laughing"
     }
   ],
-  "clean_tts_text": "미쓰라가 신발 건조기 산 진짜 이유?. 육 개월 동안 찾다가 산 물건이라고 함. 흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었다고 함. 근데 드라이기로 위에서 말리면 신발 속은 안 마름. 그래서 이건 신발 안에 꽂아서 속까지 말림. 바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고 함. 근데 제일 큰 이유는 따로 있었음. 복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크다고 함. 냄새 맡아 본 멤버는 좀 난다고 했지만 본인은 매일 말린다고 함. 알고 보니 신발 건조기 말고 글러브 건조기였던 거임."
+  "clean_tts_text": "미쓰라가 신발 건조기 산 진짜 이유? 육 개월 동안 찾다가 산 물건이라는데. 흠뻑쇼 같은 공연 끝나면 신발에 물이 꽉 차는데 밤엔 말릴 수가 없었대. 근데 드라이기로 위에서 말리면 신발 속은 안 마르잖아. 그래서 이건 신발 안에 꽂아서 속까지 말림. 바람은 약한 편인데 세게 말릴 필요 없이 켜 두고 자면 된다고. 근데 제일 큰 이유는 따로 있었어. 복싱 글러브 속에 땀이 엄청 차는데 사실 이것 때문에 산 게 제일 크대. 냄새 맡아 본 멤버는 좀 난다고 했지만 본인은 매일 말린다고 함. 알고 보니 신발 건조기 말고 글러브 건조기였던 거."
 }
