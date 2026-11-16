@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:31:28+09:00",
+   "steps": [
+    {
+     "t": "22:31:41",
+     "msg": "plan",
+     "day": "2026-11-19",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:32:07",
+     "msg": "uploaded",
+     "video_id": "OR-t4nNjPO4",
+     "is_short": true
+    },
+    {
+     "t": "22:32:51",
+     "msg": "scheduled",
+     "dir": "20261113_001_GEN_에어컨_공장이_김치_담근_이유",
+     "video_id": "OR-t4nNjPO4",
+     "schedule": "2026. 11. 19. 오전 11:00"
+    },
+    {
+     "t": "22:33:17",
+     "msg": "uploaded",
+     "video_id": "L7VW0-xItl4",
+     "is_short": true
+    },
+    {
+     "t": "22:33:57",
+     "msg": "scheduled",
+     "dir": "20261115_004_GEN_에어컨_직원들의_김치_숙제",
+     "video_id": "L7VW0-xItl4",
+     "schedule": "2026. 11. 19. 오후 6:00"
+    },
+    {
+     "t": "22:33:57",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

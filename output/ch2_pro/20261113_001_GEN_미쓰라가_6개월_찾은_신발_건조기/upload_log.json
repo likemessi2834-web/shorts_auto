@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:56:19+09:00",
+   "steps": [
+    {
+     "t": "22:56:32",
+     "msg": "plan",
+     "day": "2026-11-21",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:56:54",
+     "msg": "uploaded",
+     "video_id": "WjZbGfbwa_k",
+     "is_short": true
+    },
+    {
+     "t": "22:57:36",
+     "msg": "scheduled",
+     "dir": "20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기",
+     "video_id": "WjZbGfbwa_k",
+     "schedule": "2026. 11. 21. 오전 11:00"
+    },
+    {
+     "t": "22:57:59",
+     "msg": "uploaded",
+     "video_id": "0rnhNpobDQ4",
+     "is_short": true
+    },
+    {
+     "t": "22:58:40",
+     "msg": "scheduled",
+     "dir": "20261115_005_GEN_딴_데_쓰려고_산_신발_건조기",
+     "video_id": "0rnhNpobDQ4",
+     "schedule": "2026. 11. 21. 오후 6:00"
+    },
+    {
+     "t": "22:58:40",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

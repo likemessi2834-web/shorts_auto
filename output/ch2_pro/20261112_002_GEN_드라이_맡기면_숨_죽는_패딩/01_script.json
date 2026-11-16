@@ -30,7 +30,7 @@
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고 함",
+      "quoted_evidence": "하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고",
       "matched_trigger_words": [
         "하지만"
       ],
@@ -50,7 +50,7 @@
       "label": "Ownership",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "본세탁은 / 10분도 안 걸린다고 함",
+      "quoted_evidence": "본세탁은 / 10분도 안 걸린대",
       "matched_trigger_words": [
         "10분"
       ],
@@ -70,7 +70,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "패딩 빠는 날 쓰게 / 저장해 두셈",
+      "quoted_evidence": "패딩 빠는 날 쓰게 / 저장해 두기",
       "matched_trigger_words": [
         "저장"
       ],
@@ -162,19 +162,19 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 이유 질문",
-      "text": "패딩 드라이 맡기면 / 숨 죽는 이유? / 세탁 30년 넘은 장인도 / 집에서 빠는 법을 / 직접 보여 줬음 /"
+      "text": "패딩 드라이 맡기면 / 숨 죽는 이유? / 세탁 30년 넘은 장인도 / 집에서 빠는 법을 / 직접 보여 줬어 /"
     },
     {
       "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
-      "text": "패딩은 보통 / 세탁소 드라이에 맡기는데 / 하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고 함 / 이 기름기가 / 공기층을 만들어 주는 거라 / 녹으면 숨이 죽는 거 /"
+      "text": "패딩은 보통 / 세탁소 드라이에 맡기는데 / 하지만 드라이 세제가 / 털 속 천연 기름기를 / 녹일 수 있다고 / 이 기름기가 / 공기층을 만들어 주는 거라 / 녹으면 숨이 죽는 거 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
-      "text": "장인은 30도 정도 / 미지근한 물을 씀 / 소매랑 주머니, 목깃만 / 세제 원액으로 / 먼저 문질러 두면 / 본세탁은 / 10분도 안 걸린다고 함 / 탈수 뒤엔 / 수건 사이에 끼우고 / 발로 지그시 밟아 / 물부터 빼 줌 /"
+      "text": "장인은 30도 정도 / 미지근한 물을 씀 / 소매랑 주머니, 목깃만 / 세제 원액으로 / 먼저 문질러 두면 / 본세탁은 / 10분도 안 걸린대 / 탈수 뒤엔 / 수건 사이에 끼우고 / 발로 지그시 밟아 / 물부터 빼 주기 /"
     },
     {
       "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
-      "text": "뜨거운 물에 / 세제 왕창 넣고 담그는 게 / 제일 나쁜 방법이라고 함 / 패딩 빠는 날 쓰게 / 저장해 두셈 /"
+      "text": "뜨거운 물에 / 세제 왕창 넣고 담그는 게 / 제일 나쁜 방법이라고 함 / 패딩 빠는 날 쓰게 / 저장해 두기 /"
     }
   ],
   "caption_chunks": [
@@ -203,7 +203,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬어",
       "display_text": "세탁 30년 넘은 장인도",
       "tts_text": "세탁 30년 넘은 장인도",
       "highlight_word": "30년",
@@ -214,7 +214,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬어",
       "display_text": "집에서 빠는 법을",
       "tts_text": "집에서 빠는 법을",
       "highlight_word": "집에서",
@@ -225,9 +225,9 @@
     {
       "stage": "1단계: 후킹 - 이유 질문",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음",
-      "display_text": "직접 보여 줬음",
-      "tts_text": "직접 보여 줬음",
+      "full_sentence_tts": "세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬어",
+      "display_text": "직접 보여 줬어",
+      "tts_text": "직접 보여 줬어",
       "highlight_word": "직접",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
@@ -258,7 +258,7 @@
     {
       "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고",
       "display_text": "하지만 드라이 세제가",
       "tts_text": "하지만 드라이 세제가",
       "highlight_word": "드라이 세제가",
@@ -269,7 +269,7 @@
     {
       "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고",
       "display_text": "털 속 천연 기름기를",
       "tts_text": "털 속 천연 기름기를",
       "highlight_word": "기름기를",
@@ -280,9 +280,9 @@
     {
       "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함",
-      "display_text": "녹일 수 있다고 함",
-      "tts_text": "녹일 수 있다고 함",
+      "full_sentence_tts": "하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고",
+      "display_text": "녹일 수 있다고",
+      "tts_text": "녹일 수 있다고",
       "highlight_word": "녹일 수",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
@@ -346,9 +346,9 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대",
       "display_text": "소매랑 주머니, 목깃만",
-      "tts_text": "소매랑 주머니, 목깃만",
+      "tts_text": "소매랑 주머니 목깃만",
       "highlight_word": "소매랑",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -357,7 +357,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대",
       "display_text": "세제 원액으로",
       "tts_text": "세제 원액으로",
       "highlight_word": "원액으로",
@@ -368,7 +368,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대",
       "display_text": "먼저 문질러 두면",
       "tts_text": "먼저 문질러 두면",
       "highlight_word": "문질러",
@@ -379,7 +379,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대",
       "display_text": "본세탁은",
       "tts_text": "본세탁은",
       "highlight_word": "본세탁은",
@@ -390,9 +390,9 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함",
-      "display_text": "10분도 안 걸린다고 함",
-      "tts_text": "10분도 안 걸린다고 함",
+      "full_sentence_tts": "소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대",
+      "display_text": "10분도 안 걸린대",
+      "tts_text": "10분도 안 걸린대",
       "highlight_word": "10분도",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -401,7 +401,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 주기",
       "display_text": "탈수 뒤엔",
       "tts_text": "탈수 뒤엔",
       "highlight_word": "탈수",
@@ -412,7 +412,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 주기",
       "display_text": "수건 사이에 끼우고",
       "tts_text": "수건 사이에 끼우고",
       "highlight_word": "수건 사이에",
@@ -423,7 +423,7 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 주기",
       "display_text": "발로 지그시 밟아",
       "tts_text": "발로 지그시 밟아",
       "highlight_word": "발로",
@@ -434,9 +434,9 @@
     {
       "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌",
-      "display_text": "물부터 빼 줌",
-      "tts_text": "물부터 빼 줌",
+      "full_sentence_tts": "탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 주기",
+      "display_text": "물부터 빼 주기",
+      "tts_text": "물부터 빼 주기",
       "highlight_word": "물부터",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
@@ -478,7 +478,7 @@
     {
       "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두셈",
+      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두기",
       "display_text": "패딩 빠는 날 쓰게",
       "tts_text": "패딩 빠는 날 쓰게",
       "highlight_word": "빠는 날",
@@ -489,14 +489,14 @@
     {
       "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두셈",
-      "display_text": "저장해 두셈",
-      "tts_text": "저장해 두셈",
+      "full_sentence_tts": "패딩 빠는 날 쓰게 저장해 두기",
+      "display_text": "저장해 두기",
+      "tts_text": "저장해 두기",
       "highlight_word": "저장해",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "fluffy padding final"
     }
   ],
-  "clean_tts_text": "패딩 드라이 맡기면 숨 죽는 이유? 세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬음. 패딩은 보통 세탁소 드라이에 맡기는데. 하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고 함. 이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거. 장인은 30도 정도 미지근한 물을 씀. 소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린다고 함. 탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 줌. 뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함. 패딩 빠는 날 쓰게 저장해 두셈."
+  "clean_tts_text": "패딩 드라이 맡기면 숨 죽는 이유? 세탁 30년 넘은 장인도 집에서 빠는 법을 직접 보여 줬어. 패딩은 보통 세탁소 드라이에 맡기는데. 하지만 드라이 세제가 털 속 천연 기름기를 녹일 수 있다고. 이 기름기가 공기층을 만들어 주는 거라 녹으면 숨이 죽는 거. 장인은 30도 정도 미지근한 물을 씀. 소매랑 주머니, 목깃만 세제 원액으로 먼저 문질러 두면 본세탁은 10분도 안 걸린대. 탈수 뒤엔 수건 사이에 끼우고 발로 지그시 밟아 물부터 빼 주기. 뜨거운 물에 세제 왕창 넣고 담그는 게 제일 나쁜 방법이라고 함. 패딩 빠는 날 쓰게 저장해 두기."
 }

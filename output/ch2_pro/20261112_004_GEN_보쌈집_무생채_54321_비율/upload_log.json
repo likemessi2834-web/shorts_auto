@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:53:38+09:00",
+   "steps": [
+    {
+     "t": "22:53:51",
+     "msg": "plan",
+     "day": "2026-11-20",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:54:16",
+     "msg": "uploaded",
+     "video_id": "ArhKV5eX8nQ",
+     "is_short": true
+    },
+    {
+     "t": "22:54:57",
+     "msg": "scheduled",
+     "dir": "20261112_004_GEN_보쌈집_무생채_54321_비율",
+     "video_id": "ArhKV5eX8nQ",
+     "schedule": "2026. 11. 20. 오전 11:00"
+    },
+    {
+     "t": "22:55:23",
+     "msg": "uploaded",
+     "video_id": "s8feHoIzm7A",
+     "is_short": true
+    },
+    {
+     "t": "22:56:19",
+     "msg": "scheduled",
+     "dir": "20261115_004_GEN_류수영이_외우라는_무생채_숫자",
+     "video_id": "s8feHoIzm7A",
+     "schedule": "2026. 11. 20. 오후 6:00"
+    },
+    {
+     "t": "22:56:19",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

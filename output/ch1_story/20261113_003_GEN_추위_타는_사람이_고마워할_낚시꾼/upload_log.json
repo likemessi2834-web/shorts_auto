@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:36:11+09:00",
+   "steps": [
+    {
+     "t": "22:36:23",
+     "msg": "plan",
+     "day": "2026-11-21",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:36:48",
+     "msg": "uploaded",
+     "video_id": "F6rV13M-1Xw",
+     "is_short": true
+    },
+    {
+     "t": "22:37:29",
+     "msg": "scheduled",
+     "dir": "20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼",
+     "video_id": "F6rV13M-1Xw",
+     "schedule": "2026. 11. 21. 오전 11:00"
+    },
+    {
+     "t": "22:37:55",
+     "msg": "uploaded",
+     "video_id": "aj3ymn_Pj3s",
+     "is_short": true
+    },
+    {
+     "t": "22:38:32",
+     "msg": "published",
+     "dir": "20261115_006_GEN_거위털_사_들인_낚시꾼",
+     "video_id": "aj3ymn_Pj3s",
+     "schedule": "public"
+    },
+    {
+     "t": "22:38:32",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

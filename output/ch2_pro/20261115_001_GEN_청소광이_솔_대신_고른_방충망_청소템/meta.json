@@ -3,8 +3,8 @@
   "account_code": "ch2_pro",
   "ref_video_id": "Vhcte4OLmBg",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T21:11:07.558161",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:15:21.817587",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "청소광이 솔 대신 고른 방충망 청소템",
@@ -304,5 +304,11 @@
         "reason": "T-058 오케스트레이터 검수: 노출 날아간 컷 또는 박힌 자막 잘림"
       }
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "uZ7To7-9Gpc",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-17T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/uZ7To7-9Gpc"
+  }
 }

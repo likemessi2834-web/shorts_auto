@@ -3,8 +3,8 @@
   "account_code": "ch2_pro",
   "ref_video_id": "W0qBPDuwnKI",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T18:23:42.647739",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:09:43.789412",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "미쓰라가 6개월 찾은 신발 건조기",
@@ -241,5 +241,11 @@
       "start_sec": 593.62,
       "end_sec": 596.47
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "WjZbGfbwa_k",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-21T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/WjZbGfbwa_k"
+  }
 }

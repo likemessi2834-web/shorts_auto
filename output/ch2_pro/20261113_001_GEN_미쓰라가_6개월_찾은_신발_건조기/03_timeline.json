@@ -30,7 +30,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라가 신발 건조기를 들어 보임 + 그래픽 '쓰라's 살림꿀템 신발 드라이어', 자막 '이게 신발 건조기인데' (제품부터 보여 주는 첫 화면) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.055 mid0.008 abo0.001)"
     },
     {
       "slot_index": 1,
@@ -52,7 +54,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라가 신발 건조기를 들어 보임 + 그래픽 '쓰라's 살림꿀템 신발 드라이어', 자막 '이게 신발 건조기인데' (제품부터 보여 주는 첫 화면) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.055 mid0.008 abo0.001)"
     },
     {
       "slot_index": 2,
@@ -74,7 +78,9 @@
       "selection_method": "claude_review",
       "selection_note": "그래픽 '신발 드라이어'가 남은 넓은 화면, 멤버가 놀리며 묻는 장면 + 자막 '너 발에서 땀 많이 나?' (진짜 이유? 궁금증) [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.970배로 줄여 검은 여백에 넣음(렌더 확대 1.158배에서 박힌 자막·그래픽이 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "above",
+      "caption_pos_note": "manual T-076b (auto mid_in; text score bot0.037 mid0.008 abo0.000)"
     },
     {
       "slot_index": 3,
@@ -96,11 +102,13 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라 클로즈업 + 자막 '저거 6개월 동안 찾다가 산 거야' + 그래픽 '이미 다 찾아 봤음' (숫자 6개월 일치, L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.96배(깨끗한 구간이 대사보다 0.05초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.004 abo0.047)"
     },
     {
       "slot_index": 4,
-      "caption_text": "찾다가 산 물건이라고 함",
+      "caption_text": "찾다가 산 물건이라는데",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "Mithra close-up already searched",
@@ -118,7 +126,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라 클로즈업 + 자막 '저거 6개월 동안 찾다가 산 거야' + 그래픽 '이미 다 찾아 봤음' (숫자 6개월 일치, L-SCR-003) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.96배(깨끗한 구간이 대사보다 0.05초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.004 abo0.047)"
     },
     {
       "slot_index": 5,
@@ -140,7 +150,9 @@
       "selection_method": "claude_review",
       "selection_note": "그래픽 '신발 드라이어' + 자막 '우리 흠뻑쇼 같은 거 끝나고 나서' [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.900배로 줄여 검은 여백에 넣음(렌더 확대 1.244배에서 박힌 자막·그래픽이 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.031 mid0.010 abo0.000)"
     },
     {
       "slot_index": 6,
@@ -162,7 +174,9 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '신발에 완전히 물 차 가지고 가잖아' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.008 abo0.000)"
     },
     {
       "slot_index": 7,
@@ -184,11 +198,13 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '근데 그걸 말릴 수가 없잖아 밤에' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.90배(깨끗한 구간이 대사보다 0.13초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.010 abo0.000)"
     },
     {
       "slot_index": 8,
-      "caption_text": "없었다고 함",
+      "caption_text": "없었대",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "members reacting",
@@ -206,7 +222,9 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '근데 그걸 말릴 수가 없잖아 밤에' (두 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.90배(깨끗한 구간이 대사보다 0.13초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.010 abo0.000)"
     },
     {
       "slot_index": 9,
@@ -228,7 +246,9 @@
       "selection_method": "claude_review",
       "selection_note": "멤버가 스탠드 드라이어를 가리킴 + 자막 '여기다 말리면 되잖아' [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.965배로 줄여 검은 여백에 넣음(렌더 확대 1.217배에서 박힌 자막·그래픽이 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.006 abo0.000)"
     },
     {
       "slot_index": 10,
@@ -250,11 +270,13 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '저기다 어떻게 이렇게 대고 있을 거야?' (위에서 말리는 시늉) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.012 abo0.000)"
     },
     {
       "slot_index": 11,
-      "caption_text": "신발 속은 안 마름",
+      "caption_text": "신발 속은 안 마르잖아",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "caption but inside does not dry",
@@ -266,13 +288,15 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 505.26,
       "source_end_sec": 506.23,
-      "selected_scene_id": "ptY-k37UXK4_505.26-506.23_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_505.26-506.23_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_505.26-506.23_src_L1.25",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_505.26-506.23_src_L1.25.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "미쓰라 + 자막 '어 속이 안 말라' [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.965배로 줄여 검은 여백에 넣음(렌더 확대 1.216배에서 박힌 자막·그래픽이 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.012 abo0.011)"
     },
     {
       "slot_index": 12,
@@ -294,7 +318,9 @@
       "selection_method": "claude_review",
       "selection_note": "실내화를 건조기 관에 끼움 + 자막 '(실내화 끼우기)' → '아아~ / 이런 느낌으로 들어가는데' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.010 abo0.000)"
     },
     {
       "slot_index": 13,
@@ -316,7 +342,9 @@
       "selection_method": "claude_review",
       "selection_note": "실내화를 건조기 관에 끼움 + 자막 '(실내화 끼우기)' → '아아~ / 이런 느낌으로 들어가는데' (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.002 mid0.010 abo0.000)"
     },
     {
       "slot_index": 14,
@@ -332,13 +360,15 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 509.95,
       "source_end_sec": 510.68,
-      "selected_scene_id": "ptY-k37UXK4_509.95-510.68_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_509.95-510.68_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_509.95-510.68_src_L0.80",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_509.95-510.68_src_L0.80.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "그래픽 '신발 \"속\"을 말려주는 게 포인트!' + 자막 '그러면 이게 안이 다 말라져' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.009 mid0.008 abo0.000)"
     },
     {
       "slot_index": 15,
@@ -354,13 +384,15 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 515.74,
       "source_end_sec": 518.51,
-      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src_L2.82",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src_L2.82.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "실내화 꽂힌 건조기 앞 미쓰라 + 자막 '힘이 좀 약하다' → '세게 말릴 필요가 없어' → '켜놓고 자는 거야' (세 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.96배(깨끗한 구간이 대사보다 0.09초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.016 abo0.001)"
     },
     {
       "slot_index": 16,
@@ -376,13 +408,15 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 515.74,
       "source_end_sec": 518.51,
-      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src_L2.82",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src_L2.82.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "실내화 꽂힌 건조기 앞 미쓰라 + 자막 '힘이 좀 약하다' → '세게 말릴 필요가 없어' → '켜놓고 자는 거야' (세 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.96배(깨끗한 구간이 대사보다 0.09초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.016 abo0.001)"
     },
     {
       "slot_index": 17,
@@ -398,17 +432,19 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 515.74,
       "source_end_sec": 518.51,
-      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_515.74-518.51_src_L2.82",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_515.74-518.51_src_L2.82.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "실내화 꽂힌 건조기 앞 미쓰라 + 자막 '힘이 좀 약하다' → '세게 말릴 필요가 없어' → '켜놓고 자는 거야' (세 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.96배(깨끗한 구간이 대사보다 0.09초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.016 abo0.001)"
     },
     {
       "slot_index": 18,
-      "caption_text": "된다고 함",
+      "caption_text": "된다고",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "caption hang and sleep at night",
@@ -426,7 +462,9 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '걸어놓고 그냥 자면 돼 밤에' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.016 abo0.000)"
     },
     {
       "slot_index": 19,
@@ -442,17 +480,19 @@
       "source_title": "와이프한테 칭찬받은 내돈내산 살림템 공개",
       "source_start_sec": 530.25,
       "source_end_sec": 531.44,
-      "selected_scene_id": "ptY-k37UXK4_530.25-531.44_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_530.25-531.44_src.mp4",
+      "selected_scene_id": "ptY-k37UXK4_530.25-531.44_src_L1.32",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기\\clips_src\\ptY-k37UXK4_530.25-531.44_src_L1.32.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "미쓰라 + 자막 '이거를 내가' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.013 mid0.018 abo0.000)"
     },
     {
       "slot_index": 20,
-      "caption_text": "따로 있었음",
+      "caption_text": "따로 있었어",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "not shoes caption",
@@ -470,7 +510,9 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '신발 말고' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.007 abo0.009)"
     },
     {
       "slot_index": 21,
@@ -492,7 +534,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라가 복싱 글러브를 들고 + 자막 '이게 안에 땀이 엄청 차' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.99배(깨끗한 구간이 대사보다 -0.01초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.017 abo0.000)"
     },
     {
       "slot_index": 22,
@@ -514,7 +558,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라가 복싱 글러브를 들고 + 자막 '이게 안에 땀이 엄청 차' (두 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043) / 속도 0.99배(깨끗한 구간이 대사보다 -0.01초 짧아 살짝 늦춤)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.017 abo0.000)"
     },
     {
       "slot_index": 23,
@@ -536,11 +582,13 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라 클로즈업, 글러브를 들고 + 자막 '사실 얘 때문에 산 게 제일 커' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.012 mid0.013 abo0.000)"
     },
     {
       "slot_index": 24,
-      "caption_text": "산 게 제일 크다고 함",
+      "caption_text": "산 게 제일 크대",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "Mithra holding glove",
@@ -558,7 +606,9 @@
       "selection_method": "claude_review",
       "selection_note": "미쓰라 클로즈업, 글러브를 들고 + 자막 '사실 얘 때문에 산 게 제일 커' (두 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.012 mid0.013 abo0.000)"
     },
     {
       "slot_index": 25,
@@ -580,7 +630,9 @@
       "selection_method": "claude_review",
       "selection_note": "멤버가 글러브 냄새를 맡음 + 그래픽 '쿵카쿵카', 자막 '안에 땀 때문에 냄새가 엄청 차' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.019 mid0.051 abo0.000)"
     },
     {
       "slot_index": 26,
@@ -602,7 +654,9 @@
       "selection_method": "claude_review",
       "selection_note": "다른 멤버가 글러브를 들고 + 자막 '걸어놔 / 좀 나는데?' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.010 abo0.000)"
     },
     {
       "slot_index": 27,
@@ -624,7 +678,9 @@
       "selection_method": "claude_review",
       "selection_note": "자막 '뻥치지 마' → '야 / 이거 매일 말려' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.017 mid0.009 abo0.000)"
     },
     {
       "slot_index": 28,
@@ -646,7 +702,9 @@
       "selection_method": "claude_review",
       "selection_note": "건조기에 복싱 글러브 두 짝이 꽂힌 넓은 화면 (마무리, 훅 화면과 다름) (세 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.015 mid0.011 abo0.000)"
     },
     {
       "slot_index": 29,
@@ -668,11 +726,13 @@
       "selection_method": "claude_review",
       "selection_note": "건조기에 복싱 글러브 두 짝이 꽂힌 넓은 화면 (마무리, 훅 화면과 다름) (세 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.015 mid0.011 abo0.000)"
     },
     {
       "slot_index": 30,
-      "caption_text": "글러브 건조기였던 거임",
+      "caption_text": "글러브 건조기였던 거",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "gloves on dryer, members laughing",
@@ -690,7 +750,9 @@
       "selection_method": "claude_review",
       "selection_note": "건조기에 복싱 글러브 두 짝이 꽂힌 넓은 화면 (마무리, 훅 화면과 다름) (세 슬롯 한 컷) (앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "EPIK HIGH"
+      "source_channel": "EPIK HIGH",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.015 mid0.011 abo0.000)"
     }
   ],
   "clip_matching": {

@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:45:46+09:00",
+   "steps": [
+    {
+     "t": "22:45:58",
+     "msg": "plan",
+     "day": "2026-11-17",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:46:26",
+     "msg": "uploaded",
+     "video_id": "AqmvCa1m8d4",
+     "is_short": true
+    },
+    {
+     "t": "22:47:27",
+     "msg": "published",
+     "dir": "20261112_001_GEN_브라이언이_포기한_방충망_솔",
+     "video_id": "AqmvCa1m8d4",
+     "schedule": "public"
+    },
+    {
+     "t": "22:47:54",
+     "msg": "uploaded",
+     "video_id": "uZ7To7-9Gpc",
+     "is_short": true
+    },
+    {
+     "t": "22:48:36",
+     "msg": "scheduled",
+     "dir": "20261115_001_GEN_청소광이_솔_대신_고른_방충망_청소템",
+     "video_id": "uZ7To7-9Gpc",
+     "schedule": "2026. 11. 17. 오후 6:00"
+    },
+    {
+     "t": "22:48:36",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

@@ -302,5 +302,162 @@
       "end_sec": 28.44,
       "duration_sec": 0.54
     }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.12,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('눈 오는 날 뉴욕 ')"
+    },
+    {
+      "time_sec": 2.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('기사가 몇 분마다')"
+    },
+    {
+      "time_sec": 3.6,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('손을 내밀어')"
+    },
+    {
+      "time_sec": 4.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('앞유리 눈을 닦고 ')"
+    },
+    {
+      "time_sec": 5.54,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('그래서 안에서 손잡') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 5.58,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 안에서 손잡')"
+    },
+    {
+      "time_sec": 6.55,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('고무 날을 움직이는')"
+    },
+    {
+      "time_sec": 7.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('와이퍼를 만들어')"
+    },
+    {
+      "time_sec": 8.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1903년에 특허를')"
+    },
+    {
+      "time_sec": 9.81,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하지만 아무도')"
+    },
+    {
+      "time_sec": 10.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('사 주지 않았다')"
+    },
+    {
+      "time_sec": 11.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('캐나다의 한 회사는')"
+    },
+    {
+      "time_sec": 12.28,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('팔 가치가 없다며')"
+    },
+    {
+      "time_sec": 13.02,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('거절했고')"
+    },
+    {
+      "time_sec": 13.93,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('움직이는 와이퍼가')"
+    },
+    {
+      "time_sec": 14.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('운전을 방해한다는')"
+    },
+    {
+      "time_sec": 15.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('말까지 나왔어')"
+    },
+    {
+      "time_sec": 16.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그땐 미국 사람 대')"
+    },
+    {
+      "time_sec": 17.46,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('차가 없었음')"
+    },
+    {
+      "time_sec": 18.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('결국 특허는')"
+    },
+    {
+      "time_sec": 18.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대량 생산도 못 하')"
+    },
+    {
+      "time_sec": 20.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('1920년에 끝나 ')"
+    },
+    {
+      "time_sec": 21.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바로 2년 뒤')"
+    },
+    {
+      "time_sec": 22.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('캐딜락이 와이퍼를')"
+    },
+    {
+      "time_sec": 23.39,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('기본으로 달기 시작')"
+    },
+    {
+      "time_sec": 24.62,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('메리 앤더슨이란 이')"
+    },
+    {
+      "time_sec": 25.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('2011년에야')"
+    },
+    {
+      "time_sec": 26.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('미국 발명가 명예의')"
+    },
+    {
+      "time_sec": 27.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('올랐어')"
+    }
   ]
 }

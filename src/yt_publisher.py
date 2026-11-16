@@ -271,7 +271,12 @@ def upload_one(page, ch: str, file: Path, v: dict, when: dt.datetime, log: Log) 
     page.locator("input[type=file]").first.set_input_files(str(file))
     root = page.locator("ytcp-uploads-dialog")
     link = root.locator("a[href*='youtube.com/shorts/'], a[href*='youtu.be/']").first
-    link.wait_for(timeout=90000)
+    try:
+        link.wait_for(timeout=90000)
+    except Exception:
+        if page.get_by_text("일일 업로드 한도").count():  # T-077: 10 uploads/day until the one-time verification
+            raise NeedsUser("일일 업로드 한도 도달(24시간 뒤 재시도 또는 일회성 인증)")
+        raise
     href = link.get_attribute("href")
     vid = href.rstrip("/").split("/")[-1]
     log("uploaded", video_id=vid, is_short="/shorts/" in href)
@@ -319,9 +324,15 @@ def set_schedule(page, when: dt.datetime):
 
 
 def read_back_schedule(page, vid: str) -> str:
-    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
-    page.wait_for_timeout(9000)
-    if not page.get_by_text("예약됨", exact=True).count():
+    # T-077: the edit page can load slowly right after an upload -> retry before concluding "public"
+    for _ in range(3):
+        page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+        page.wait_for_timeout(9000)
+        if page.get_by_text("임시본 상태").count():  # T-077: unfinished upload, not scheduled
+            return "draft"
+        if page.get_by_text("예약됨", exact=True).count():
+            break
+    else:
         return "public"
     page.get_by_text("예약됨", exact=True).first.click()
     page.wait_for_timeout(3000)
@@ -330,6 +341,30 @@ def read_back_schedule(page, vid: str) -> str:
          for i in range(page.locator("#time-of-day-container input").count())]
     page.keyboard.press("Escape")
     return f"{d} {' '.join(t)}".strip()
+
+
+def finish_draft(page, vid: str, when: dt.datetime):
+    """T-077: an upload left as '임시본' -> reopen via '초안 수정' and finish with the schedule."""
+    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+    page.wait_for_timeout(9000)
+    page.get_by_role("button", name="초안 수정").first.click()
+    page.wait_for_timeout(6000)
+    root = page.locator("ytcp-uploads-dialog")
+    kids = root.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")
+    if kids.count():
+        kids.first.click()
+    for _ in range(3):
+        root.locator("#next-button").click()
+        page.wait_for_timeout(2500)
+    root.locator("#second-container-expand-button").click()
+    page.wait_for_timeout(2000)
+    set_schedule(page, when)
+    page.wait_for_timeout(1500)
+    root.locator("#done-button").click()
+    page.wait_for_timeout(10000)
+    close = page.locator("ytcp-video-share-dialog #close-button")
+    if close.count() and close.first.is_visible():
+        close.first.click()
 
 
 def fix_schedule(page, vid: str, when: dt.datetime):
@@ -371,6 +406,12 @@ def cmd_publish(acc: dict, page, args, log: Log):
         vid = upload_one(page, ch, f, v, when, log)
         got = read_back_schedule(page, vid)
         want = f"{kr_date(when.date())} {ampm(when.strftime('%H:%M'))}"
+        if got == "draft":
+            log("left as draft -> finishing", video_id=vid)
+            finish_draft(page, vid, when)
+            got = read_back_schedule(page, vid)
+            if got in ("draft", "public"):
+                raise SystemExit(f"{vid}: 예약 저장 실패({got}) — 스튜디오에서 확인 필요")
         if got != "public" and got != want:
             log("schedule mismatch -> fixing", got=got, want=want)
             fix_schedule(page, vid, when)

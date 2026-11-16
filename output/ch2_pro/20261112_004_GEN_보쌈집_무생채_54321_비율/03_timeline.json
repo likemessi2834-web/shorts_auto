@@ -30,7 +30,9 @@
       "selection_method": "claude_review",
       "selection_note": "6:50 그래픽 '보쌈집에서 맛볼 수 있는 무김치' (보쌈 접시, 결과 먼저 보여 주는 훅) [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.895배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.156배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.036)"
     },
     {
       "slot_index": 1,
@@ -52,7 +54,9 @@
       "selection_method": "claude_review",
       "selection_note": "패널 자막 '무생채 집에서 하기 어렵지..' (훅 불만과 같은 말) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.009 mid0.000 abo0.001)"
     },
     {
       "slot_index": 2,
@@ -74,7 +78,9 @@
       "selection_method": "claude_review",
       "selection_note": "류수영 정면 클로즈업 (손글씨 자막 나오기 전) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.003 abo0.000)"
     },
     {
       "slot_index": 3,
@@ -96,11 +102,13 @@
       "selection_method": "claude_review",
       "selection_note": "화면 숫자 '54321' 전체가 뜬 구간 (숫자 일치, L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.003 mid0.000 abo0.006)"
     },
     {
       "slot_index": 4,
-      "caption_text": "이것만 외우면 된다고 함",
+      "caption_text": "이것만 외우면 된대",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "just memorize the ratio caption",
@@ -118,7 +126,9 @@
       "selection_method": "claude_review",
       "selection_note": "본인 '쉬워요! 비율만 외우면 돼요!' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.018 mid0.001 abo0.002)"
     },
     {
       "slot_index": 5,
@@ -140,7 +150,9 @@
       "selection_method": "claude_review",
       "selection_note": "화면 '무 500g 기준' (숫자 일치) [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.930배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.217배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.000)"
     },
     {
       "slot_index": 6,
@@ -162,7 +174,9 @@
       "selection_method": "claude_review",
       "selection_note": "'고춧가루 5' 다음 '설탕 4' 라벨이 뜨는 순간까지 (말 순서와 같음, 식초 3 전에 끝) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.003 abo0.010)"
     },
     {
       "slot_index": 7,
@@ -178,13 +192,15 @@
       "source_title": "[어남선생 레시피] 보쌈집 무생채st 무생채! 54321 비율만 기억하세요! [신상출시 편스토랑/Fun-Staurant] | KBS 230203 방송",
       "source_start_sec": 157.0,
       "source_end_sec": 158.05,
-      "selected_scene_id": "Wv5DlgNWbBg_157.00-158.05_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_004_GEN_보쌈집_무생채_54321_비율\\clips_src\\Wv5DlgNWbBg_157.00-158.05_src.mp4",
+      "selected_scene_id": "Wv5DlgNWbBg_157.00-158.05_src_L1.16",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_004_GEN_보쌈집_무생채_54321_비율\\clips_src\\Wv5DlgNWbBg_157.00-158.05_src_L1.16.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "'식초 3'에 이어 '간장 2' 라벨이 뜸 (액젓 1 전에 끝) [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.885배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.217배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.002 abo0.003)"
     },
     {
       "slot_index": 8,
@@ -206,11 +222,13 @@
       "selection_method": "claude_review",
       "selection_note": "다섯 라벨 '액젓 1 간장 2 식초 3 설탕 4 고춧가루 5'가 한 줄로 (액젓 1 강조) [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.885배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.166배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.000)"
     },
     {
       "slot_index": 9,
-      "caption_text": "숟가락으로 넣음",
+      "caption_text": "숟가락으로 넣기",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "spooning sugar",
@@ -228,7 +246,9 @@
       "selection_method": "claude_review",
       "selection_note": "숟가락으로 설탕을 퍼 담는 손 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 10,
@@ -250,7 +270,9 @@
       "selection_method": "claude_review",
       "selection_note": "그래픽 '(일반적으로) 무생채에 넣는 다진 마늘' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.012 mid0.000 abo0.053)"
     },
     {
       "slot_index": 11,
@@ -272,11 +294,13 @@
       "selection_method": "claude_review",
       "selection_note": "(앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.012 mid0.000 abo0.053)"
     },
     {
       "slot_index": 12,
-      "caption_text": "아예 뺌",
+      "caption_text": "아예 빼는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "no garlic caption",
@@ -288,13 +312,15 @@
       "source_title": "[어남선생 레시피] 보쌈집 무생채st 무생채! 54321 비율만 기억하세요! [신상출시 편스토랑/Fun-Staurant] | KBS 230203 방송",
       "source_start_sec": 290.3,
       "source_end_sec": 290.9,
-      "selected_scene_id": "Wv5DlgNWbBg_290.30-290.90_src",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_004_GEN_보쌈집_무생채_54321_비율\\clips_src\\Wv5DlgNWbBg_290.30-290.90_src.mp4",
+      "selected_scene_id": "Wv5DlgNWbBg_290.30-290.90_src_L0.81",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_004_GEN_보쌈집_무생채_54321_비율\\clips_src\\Wv5DlgNWbBg_290.30-290.90_src_L0.81.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
       "selection_note": "본인 '그리고 마늘을 안 넣었잖아!' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.019 mid0.002 abo0.001)"
     },
     {
       "slot_index": 13,
@@ -316,7 +342,9 @@
       "selection_method": "claude_review",
       "selection_note": "'(개인 취향) 마늘을 넣으면 맛이 무거워진다' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.004 mid0.000 abo0.000)"
     },
     {
       "slot_index": 14,
@@ -338,11 +366,13 @@
       "selection_method": "claude_review",
       "selection_note": "(앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.004 mid0.000 abo0.000)"
     },
     {
       "slot_index": 15,
-      "caption_text": "대파만 넣는다고 함",
+      "caption_text": "대파만 넣는다고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "chopping green onion",
@@ -360,7 +390,9 @@
       "selection_method": "claude_review",
       "selection_note": "대파를 송송 써는 손 (마늘 대신 대파) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 16,
@@ -382,7 +414,9 @@
       "selection_method": "claude_review",
       "selection_note": "무채 위에 설탕을 붓는 장면 '(설탕 4T)' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.121 abo0.009)"
     },
     {
       "slot_index": 17,
@@ -404,7 +438,9 @@
       "selection_method": "claude_review",
       "selection_note": "손으로 무채를 버무림 ('벌써 물이' 자막 나오기 전에 끝) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 18,
@@ -426,7 +462,9 @@
       "selection_method": "claude_review",
       "selection_note": "볼 바닥에 고인 물 + '벌써 물이 나오기 시작' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.003 abo0.005)"
     },
     {
       "slot_index": 19,
@@ -448,7 +486,9 @@
       "selection_method": "claude_review",
       "selection_note": "무채 위 고춧가루 + '고춧가루 5T' [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.975배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.108배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.001 abo0.002)"
     },
     {
       "slot_index": 20,
@@ -470,11 +510,13 @@
       "selection_method": "claude_review",
       "selection_note": "'금세 빨갛게 물든 무' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 21,
-      "caption_text": "나머지 양념은 그다음임",
+      "caption_text": "나머지 양념은 그다음",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "vinegar 3 soy 2 fish sauce 1 caption",
@@ -492,7 +534,9 @@
       "selection_method": "claude_review",
       "selection_note": "'식초 3 간장 2 액젓 1' 세 줄이 다 뜬 구간 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.018 mid0.012 abo0.006)"
     },
     {
       "slot_index": 22,
@@ -514,7 +558,9 @@
       "selection_method": "claude_review",
       "selection_note": "본인 + '두고두고 먹으면 더 맛있는 무생채' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.002)"
     },
     {
       "slot_index": 23,
@@ -536,7 +582,9 @@
       "selection_method": "claude_review",
       "selection_note": "통을 여는 손 + '하루 전에 만든 무생채' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.001 mid0.000 abo0.000)"
     },
     {
       "slot_index": 24,
@@ -558,11 +606,13 @@
       "selection_method": "claude_review",
       "selection_note": "물기 흥건한 하루 숙성 무생채 통 + '하루 전에 만든 무생채' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.003)"
     },
     {
       "slot_index": 25,
-      "caption_text": "그때가 맛있다고 함",
+      "caption_text": "그때가 맛있대",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 시연 장면",
       "visual_query": "just made vs aged one day",
@@ -580,7 +630,9 @@
       "selection_method": "claude_review",
       "selection_note": "'방금' / '하루숙성' 나란히 비교 [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.005 mid0.006 abo0.006)"
     },
     {
       "slot_index": 26,
@@ -602,7 +654,9 @@
       "selection_method": "claude_review",
       "selection_note": "본인 + '겨울에 제일 맛있는 무' [DEC-051 원본 비율로 다시 자름]",
       "crop": "원본 전체를 0.970배로 줄여 검은 여백에 넣음(렌더 확대 최대 1.172배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.000 mid0.000 abo0.000)"
     },
     {
       "slot_index": 27,
@@ -624,11 +678,13 @@
       "selection_method": "claude_review",
       "selection_note": "손으로 무치는 장면 + '쉽게' (훅 화면과 다름) [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.014 mid0.001 abo0.010)"
     },
     {
       "slot_index": 28,
-      "caption_text": "한번 무쳐 보셈",
+      "caption_text": "한번 무쳐 봐",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
       "visual_query": "anyone can follow caption",
@@ -646,7 +702,9 @@
       "selection_method": "claude_review",
       "selection_note": "손으로 무치는 장면 + '따라 할 수 있는' [DEC-051 원본 비율로 다시 자름]",
       "crop": "없음(16:9 원본 그대로, DEC-043)",
-      "source_channel": "KBS Entertain"
+      "source_channel": "KBS Entertain",
+      "caption_pos": "bottom_in",
+      "caption_pos_note": "auto T-076b thr 0.035 (text score bot0.007 mid0.004 abo0.006)"
     }
   ],
   "clip_matching": {

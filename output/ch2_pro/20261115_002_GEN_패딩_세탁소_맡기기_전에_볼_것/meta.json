@@ -1,0 +1,237 @@
+{
+  "prod_id": "20261115_002_GEN_패딩_세탁소_맡기기_전에_볼_것",
+  "account_code": "ch2_pro",
+  "ref_video_id": "4WihBGtFmxI",
+  "category_type": "GENERAL",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:16:26.524670",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "패딩 세탁소 맡기기 전에 볼 것",
+      "description": "패딩 세탁소에만 맡기는 사람\n#패딩세탁 #패딩빨래 #세탁꿀팁 #드라이클리닝 #살림팁 #쇼츠",
+      "pinned_comment": "📌 영상 속 방법 (세탁예술가 성선영 대표 시연 기준)\n· 물 온도는 30~35도, 집 세탁기 37도까지는 괜찮다고 함\n· 소매·주머니 옆·목깃만 세제 원액 + 수세미로 먼저 문지르기\n· 오리털은 표면 세탁이라 오래 담가 두는 세탁은 금지\n· 지퍼는 실리콘 보호대(없으면 비닐을 말아 케이블타이로)로 감싸 세탁통에 부딪히지 않게\n· 건조는 가장 낮은 냉풍부터\n\n🎬 영상에 못 담은 비하인드\n· 드라이 표시가 붙은 패딩은 겉감·충전재보다 접착 심지·끈·가죽 장식 때문인 경우가 많다고 함 → 세탁 라벨부터 확인\n· 높은 온도는 봉제선 안쪽 테이핑 접착을 약하게 할 수 있어서 낮은 온도로 빤다고 함\n· 탈수 뒤 수건으로 밟아 물을 빼면 두꺼운 패딩은 100g 가까이 가벼워진다고 함\n· 세제는 종류보다 쓰는 방법이 중요하다는 게 본인 말 (\"나쁜 세제는 이 세상에 없어요\")\n\n📹 클립 출처: 집터뷰 「겨울 내내 입었던 패딩은 세탁소 맡기지 말고 집에서 '이렇게' 빨고 보관하세요 I 세탁예술가 EP. 10」 (2026-03-29) · KNN NEWS 「\"패딩, 드라이클리닝 절대 금물\" 올바른 패딩 세탁법 알고 보니?」 (2025-12-23)"
+    },
+    "instagram_reels": "패딩 세탁소에만 맡기는 사람\n#패딩세탁 #패딩빨래 #세탁꿀팁 #드라이클리닝 #살림팁 #릴스",
+    "tiktok": "패딩 세탁소에만 맡기는 사람\n#패딩세탁 #패딩빨래 #세탁꿀팁 #드라이클리닝 #살림팁",
+    "threads": "패딩 세탁소에만 맡기는 사람",
+    "naver_clip": "패딩 세탁소에만 맡기는 사람\n#패딩세탁 #패딩빨래 #세탁꿀팁 #드라이클리닝 #살림팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 2.5,
+      "end_sec": 5.0
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 5.5,
+      "end_sec": 8.0
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 19.5,
+      "end_sec": 21.4
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 6.5,
+      "end_sec": 8.2
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 12.0,
+      "end_sec": 14.3
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 21.0,
+      "end_sec": 23.4
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 23.5,
+      "end_sec": 27.8
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 23.5,
+      "end_sec": 27.8
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 11.5,
+      "end_sec": 15.4
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 11.5,
+      "end_sec": 15.4
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OTuir8qHYbY",
+      "start_sec": 15.6,
+      "end_sec": 18.5
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 684.5,
+      "end_sec": 686.4
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 787.0,
+      "end_sec": 788.9
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 134.8,
+      "end_sec": 137.0
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 134.8,
+      "end_sec": 137.0
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 330.0,
+      "end_sec": 333.0
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 322.0,
+      "end_sec": 324.5
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 344.5,
+      "end_sec": 347.0
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 572.5,
+      "end_sec": 574.5
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 14.6,
+      "end_sec": 15.9
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 789.0,
+      "end_sec": 791.0
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 799.0,
+      "end_sec": 801.4
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 801.5,
+      "end_sec": 809.0
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 801.5,
+      "end_sec": 809.0
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 1.5,
+      "end_sec": 3.6
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 1.5,
+      "end_sec": 3.6
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 4.3,
+      "end_sec": 4.95
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 833.0,
+      "end_sec": 838.5
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ATG3YjLh0vo",
+      "start_sec": 833.0,
+      "end_sec": 838.5
+    }
+  ],
+  "youtube": {
+    "video_id": "OK8-SUmZ13I",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-18T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/OK8-SUmZ13I"
+  }
+}
