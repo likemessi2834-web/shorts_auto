@@ -14,7 +14,7 @@ description: 쇼핑(SHOP)·일반(GENERAL) 쇼츠 대본 후보를 만든다. �
 - `docs/lessons/script.md` (L-SCR) — 전부
 - `config/accounts.json`(계정 컨셉), `config/rules_<계정>.md`
 - `config/trigger_lexicon.json`의 `user_rejected_patterns`(쓰면 안 되는 문구)
-- 말투·길이 기준: `rules.md` 4절 맥락 목표값 표 + R-30·30a~d(4-1)·30e·34·36~41(T-077, DEC-059). ch1 승인 대본 `output/ch1_story/20261111_002_SHOP_소리를_막지_않는_귀마개/01_script.json`은 구조·형식 기준
+- 말투·길이 기준: `rules.md` 4절 맥락 목표값 표 + R-30·30a~d(4-1)·30e·34·36~41(T-077, DEC-059), 스토리 규칙 R-29 ⑪·R-39 보강·R-42·훅 유형 2개(T-079, DEC-061, 근거 `learning/patterns/story.md`). ch1 승인 대본 `output/ch1_story/20261111_002_SHOP_소리를_막지_않는_귀마개/01_script.json`은 구조·형식 기준
 - 레퍼런스 영상이 학습 카드에 있으면 `learning/samples/<영상ID>.md`
 
 ## 1. 입력 확인
