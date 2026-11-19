@@ -4,7 +4,7 @@
   "ref_video_id": "smsRGsz7sq8",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T06:46:30.866828",
+  "created_at": "2026-11-15T20:50:15.583970",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "빵 회사가 몰래 만든 겨울 빵",
@@ -251,5 +251,11 @@
       "start_sec": 133.35,
       "end_sec": 135.2
     }
-  ]
+  ],
+  "ab_test": {
+    "variant": "A",
+    "pair_folder": "20261115_005_GEN_비수기를_대목으로_바꾼_겨울_빵",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
 }

@@ -13,9 +13,9 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 품절 현장 먼저",
       "visual_query": "app list of nearby stores all marked sold out",
-      "selected_scene_id": "btyddtccLok_378_80_d1_47",
+      "selected_scene_id": "btyddtccLok_378.80-380.27_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_378_80_d1_47.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_378.80-380.27_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -24,8 +24,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "주변 파리바게뜨 매장 목록이 모두 'Sold out'으로 표시된 앱 화면 + 박힌 자막 '주변 파리바게트 다 품절…'(다섯 군데를 돌고도). 결과(품절) 먼저 보여 주는 첫 화면",
-      "alternatives": []
+      "selection_note": "주변 파리바게뜨 매장 목록이 모두 'Sold out'으로 표시된 앱 화면 + 박힌 자막 '주변 파리바게트 다 품절…'(다섯 군데를 돌고도). 결과(품절) 먼저 보여 주는 첫 화면 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 1,
@@ -33,9 +34,9 @@
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 품절 현장 먼저",
       "visual_query": "almost empty bakery tray",
-      "selected_scene_id": "kZAzkAzfy-w_13_00_d1_32",
+      "selected_scene_id": "kZAzkAzfy-w_13.00-14.32_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_13_00_d1_32.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_13.00-14.32_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -44,8 +45,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "거의 빈 빵 진열 선반(빈손이었다는 빵)",
-      "alternatives": []
+      "selection_note": "거의 빈 빵 진열 선반(빈손이었다는 빵) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 2,
@@ -53,9 +55,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "⚡ 1단계: 품절 현장 먼저",
       "visual_query": "Paris Baguette store poster of the new choco churros",
-      "selected_scene_id": "kZAzkAzfy-w_10_30_d0_99",
+      "selected_scene_id": "kZAzkAzfy-w_10.30-11.29_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_10_30_d0_99.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_10.30-11.29_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -64,8 +66,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "파리바게뜨 매장 간판(파리바게뜨)",
-      "alternatives": []
+      "selection_note": "파리바게뜨 매장 간판(파리바게뜨) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 3,
@@ -73,9 +76,9 @@
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "⚡ 1단계: 품절 현장 먼저",
       "visual_query": "Paris Baguette store poster of the new choco churros",
-      "selected_scene_id": "kZAzkAzfy-w_4_00_d1_40",
+      "selected_scene_id": "kZAzkAzfy-w_4.00-5.40_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_4_00_d1_40.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_4.00-5.40_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -84,8 +87,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "매장 유리창 포스터 '파바 신상 / 파바 초코 쫀득 츄러스'(초코쫀득츄러스임) — 정체 공개",
-      "alternatives": []
+      "selection_note": "매장 유리창 포스터 '파바 신상 / 파바 초코 쫀득 츄러스'(초코쫀득츄러스임) — 정체 공개 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 4,
@@ -93,9 +97,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "choco churros next to original sugar churros in a store display",
-      "selected_scene_id": "kZAzkAzfy-w_7_00_d2_33",
+      "selected_scene_id": "kZAzkAzfy-w_7.00-9.33_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_7_00_d2_33.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_7.00-9.33_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -104,8 +108,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "매장 진열대: 설탕 묻힌 원래 쫀득 츄러스와 초코 츄러스가 나란히(근데 알고 보면 원래 팔던 츄러스에)",
-      "alternatives": []
+      "selection_note": "매장 진열대: 설탕 묻힌 원래 쫀득 츄러스와 초코 츄러스가 나란히(근데 알고 보면 원래 팔던 츄러스에) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 5,
@@ -113,9 +118,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "original sugar churros in a store display",
-      "selected_scene_id": "kZAzkAzfy-w_7_00_d2_33",
+      "selected_scene_id": "kZAzkAzfy-w_7.00-9.33_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_7_00_d2_33.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_7.00-9.33_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -124,8 +129,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "(슬롯 4와 같은 컷 이어짐) 매장 진열대: 설탕 묻힌 원래 쫀득 츄러스와 초코 츄러스가 나란히(근데 알고 보면 원래 팔던 츄러스에)",
-      "alternatives": []
+      "selection_note": "(슬롯 4와 같은 컷 이어짐) 매장 진열대: 설탕 묻힌 원래 쫀득 츄러스와 초코 츄러스가 나란히(근데 알고 보면 원래 팔던 츄러스에) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 6,
@@ -133,9 +139,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "chocolate coated churros lined up",
-      "selected_scene_id": "xmPeHWMHsHI_12_00_d1_31",
+      "selected_scene_id": "xmPeHWMHsHI_12.00-13.31_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\xmPeHWMHsHI_12_00_d1_31.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\xmPeHWMHsHI_12.00-13.31_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=xmPeHWMHsHI",
       "source_title": "Captain-Q ASMR 캡틴큐 · 품절대란이라고?! 파리바게트 신상 초코 쫀득 츄러스",
@@ -144,8 +150,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "초코를 입힌 츄러스 네 개 클로즈업(초코만 더한 거임). 오른쪽 아래 채널 로고는 그대로(DEC-043)",
-      "alternatives": []
+      "selection_note": "초코를 입힌 츄러스 네 개 클로즈업(초코만 더한 거임). 오른쪽 아래 채널 로고는 그대로(DEC-043) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Captain-Q ASMR Mukbang Eating show"
     },
     {
       "slot_index": 7,
@@ -153,9 +160,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "dark chocolate dough inside a broken churro",
-      "selected_scene_id": "VW0YdPE02i8_31_40_d1_56",
+      "selected_scene_id": "VW0YdPE02i8_31.40-32.96_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\VW0YdPE02i8_31_40_d1_56.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\VW0YdPE02i8_31.40-32.96_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=VW0YdPE02i8",
       "source_title": "헤이 주디 Hey Judy Eats · 초코츄러스 신상 먹방",
@@ -164,8 +171,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "부러뜨린 단면 — 속까지 진한 초코 반죽(초코 반죽을 튀겨서)",
-      "alternatives": []
+      "selection_note": "부러뜨린 단면 — 속까지 진한 초코 반죽(초코 반죽을 튀겨서) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "헤이 주디 Hey Judy Eats"
     },
     {
       "slot_index": 8,
@@ -173,9 +181,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "hands breaking a crispy churro",
-      "selected_scene_id": "xmPeHWMHsHI_90_00_d1_24",
+      "selected_scene_id": "xmPeHWMHsHI_90.00-91.24_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\xmPeHWMHsHI_90_00_d1_24.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\xmPeHWMHsHI_90.00-91.24_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=xmPeHWMHsHI",
       "source_title": "Captain-Q ASMR 캡틴큐 · 품절대란이라고?! 파리바게트 신상 초코 쫀득 츄러스",
@@ -184,8 +192,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "손으로 츄러스를 부러뜨림(겉은 바삭하고)",
-      "alternatives": []
+      "selection_note": "손으로 츄러스를 부러뜨림(겉은 바삭하고) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Captain-Q ASMR Mukbang Eating show"
     },
     {
       "slot_index": 9,
@@ -193,9 +202,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "chewy inside of the churro",
-      "selected_scene_id": "btyddtccLok_442_90_d1_09",
+      "selected_scene_id": "btyddtccLok_442.90-443.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_442_90_d1_09.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_442.90-443.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -204,8 +213,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "쫀득한 단면 + 박힌 자막 '이름처럼 쫀득쫀득한 츄러스'(속은 쫄깃함)",
-      "alternatives": []
+      "selection_note": "쫀득한 단면 + 박힌 자막 '이름처럼 쫀득쫀득한 츄러스'(속은 쫄깃함) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 10,
@@ -213,9 +223,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "whipped cream on a churro",
-      "selected_scene_id": "VW0YdPE02i8_121_00_d1_71",
+      "selected_scene_id": "VW0YdPE02i8_121.00-122.71_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\VW0YdPE02i8_121_00_d1_71.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\VW0YdPE02i8_121.00-122.71_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=VW0YdPE02i8",
       "source_title": "헤이 주디 Hey Judy Eats · 초코츄러스 신상 먹방",
@@ -224,8 +234,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "츄러스 위에 휘핑크림(생크림이나 아이스크림을)",
-      "alternatives": []
+      "selection_note": "츄러스 위에 휘핑크림(생크림이나 아이스크림을) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "헤이 주디 Hey Judy Eats"
     },
     {
       "slot_index": 11,
@@ -233,9 +244,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "dipping churro into cream",
-      "selected_scene_id": "xmPeHWMHsHI_112_90_d1_19",
+      "selected_scene_id": "xmPeHWMHsHI_112.90-114.09_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\xmPeHWMHsHI_112_90_d1_19.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\xmPeHWMHsHI_112.90-114.09_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=xmPeHWMHsHI",
       "source_title": "Captain-Q ASMR 캡틴큐 · 품절대란이라고?! 파리바게트 신상 초코 쫀득 츄러스",
@@ -244,8 +255,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "츄러스를 초코 크림에 찍음(곁들이는 조합이)",
-      "alternatives": []
+      "selection_note": "츄러스를 초코 크림에 찍음(곁들이는 조합이) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Captain-Q ASMR Mukbang Eating show"
     },
     {
       "slot_index": 12,
@@ -253,9 +265,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "dunking churro in milk",
-      "selected_scene_id": "VW0YdPE02i8_48_00_d1_58",
+      "selected_scene_id": "VW0YdPE02i8_48.00-49.58_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\VW0YdPE02i8_48_00_d1_58.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\VW0YdPE02i8_48.00-49.58_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=VW0YdPE02i8",
       "source_title": "헤이 주디 Hey Judy Eats · 초코츄러스 신상 먹방",
@@ -264,8 +276,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "츄러스를 우유에 찍어 먹는 장면 — 영상 속 '다들 우유 찍먹하던데'(SNS에 퍼지면서)",
-      "alternatives": []
+      "selection_note": "츄러스를 우유에 찍어 먹는 장면 — 영상 속 '다들 우유 찍먹하던데'(SNS에 퍼지면서) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "헤이 주디 Hey Judy Eats"
     },
     {
       "slot_index": 13,
@@ -273,9 +286,9 @@
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 정체는 원래 츄러스 + 초코",
       "visual_query": "staff taking the last churros from an almost empty tray",
-      "selected_scene_id": "kZAzkAzfy-w_16_00_d1_32",
+      "selected_scene_id": "kZAzkAzfy-w_16.00-17.32_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_16_00_d1_32.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_16.00-17.32_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -284,8 +297,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "직원이 거의 빈 판에서 마지막 츄러스를 집음(일부 매장은 품절됨)",
-      "alternatives": []
+      "selection_note": "직원이 거의 빈 판에서 마지막 츄러스를 집음(일부 매장은 품절됨) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     },
     {
       "slot_index": 14,
@@ -293,9 +307,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "many chocolate churros lined up",
-      "selected_scene_id": "btyddtccLok_411_00_d1_48",
+      "selected_scene_id": "btyddtccLok_411.00-412.48_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_411_00_d1_48.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_411.00-412.48_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -304,8 +318,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "매장 진열대에 봉지째 가득 쌓인 초코 츄러스(하루 평균 10만 개씩). 숫자 없는 화면",
-      "alternatives": []
+      "selection_note": "매장 진열대에 봉지째 가득 쌓인 초코 츄러스(하루 평균 10만 개씩). 숫자 없는 화면 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 15,
@@ -313,9 +328,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "customer buying churros at the counter",
-      "selected_scene_id": "btyddtccLok_423_00_d0_89",
+      "selected_scene_id": "btyddtccLok_423.00-423.89_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_423_00_d0_89.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_423.00-423.89_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -324,8 +339,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "매장 계산대에서 츄러스를 사는 장면 + 박힌 자막 '초코츄러스 인기 폭발'(팔리면서). 직원 얼굴은 원본에서 흐림 처리됨",
-      "alternatives": []
+      "selection_note": "매장 계산대에서 츄러스를 사는 장면 + 박힌 자막 '초코츄러스 인기 폭발'(팔리면서). 직원 얼굴은 원본에서 흐림 처리됨 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 16,
@@ -333,9 +349,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "several packaged choco churros",
-      "selected_scene_id": "btyddtccLok_494_30_d2_08",
+      "selected_scene_id": "btyddtccLok_494.30-496.38_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_494_30_d2_08.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_494.30-496.38_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -344,8 +360,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "봉지째 쌓인 초코 츄러스 여러 개(누적 600만 개를 넘었다고 함). '하루 20개' 자막 구간(122초)은 숫자가 달라 쓰지 않음(L-SCR-003)",
-      "alternatives": []
+      "selection_note": "봉지째 쌓인 초코 츄러스 여러 개(누적 600만 개를 넘었다고 함). '하루 20개' 자막 구간(122초)은 숫자가 달라 쓰지 않음(L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 17,
@@ -353,9 +370,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "several packaged choco churros",
-      "selected_scene_id": "btyddtccLok_494_30_d2_08",
+      "selected_scene_id": "btyddtccLok_494.30-496.38_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_494_30_d2_08.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_494.30-496.38_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -364,8 +381,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "(슬롯 16와 같은 컷 이어짐) 봉지째 쌓인 초코 츄러스 여러 개(누적 600만 개를 넘었다고 함). '하루 20개' 자막 구간(122초)은 숫자가 달라 쓰지 않음(L-SCR-003)",
-      "alternatives": []
+      "selection_note": "(슬롯 16와 같은 컷 이어짐) 봉지째 쌓인 초코 츄러스 여러 개(누적 600만 개를 넘었다고 함). '하루 20개' 자막 구간(122초)은 숫자가 달라 쓰지 않음(L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 18,
@@ -373,9 +391,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "Paris Baguette store interior",
-      "selected_scene_id": "btyddtccLok_406_30_d1_69",
+      "selected_scene_id": "btyddtccLok_406.30-407.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_406_30_d1_69.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_406.30-407.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -384,8 +402,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "파리바게뜨 매장 안(본사가 수량을 막지 않고)",
-      "alternatives": []
+      "selection_note": "파리바게뜨 매장 안(본사가 수량을 막지 않고) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 19,
@@ -393,9 +412,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "visiting another Paris Baguette store",
-      "selected_scene_id": "btyddtccLok_466_30_d1_55",
+      "selected_scene_id": "btyddtccLok_466.30-467.85_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_466_30_d1_55.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_466.30-467.85_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -404,8 +423,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "박힌 자막 '두 번째 파리바게뜨 방문!'(매장이 직접 주문해서)",
-      "alternatives": []
+      "selection_note": "박힌 자막 '두 번째 파리바게뜨 방문!'(매장이 직접 주문해서) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 20,
@@ -413,9 +433,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "only one choco churro left on the display",
-      "selected_scene_id": "btyddtccLok_470_30_d0_99",
+      "selected_scene_id": "btyddtccLok_470.30-471.29_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_470_30_d0_99.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_470.30-471.29_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -424,8 +444,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "진열대에 하나 남은 초코 츄러스 + 박힌 자막 '하나 남은 초코츄러스 발견!'(품절 시간도)",
-      "alternatives": []
+      "selection_note": "진열대에 하나 남은 초코 츄러스 + 박힌 자막 '하나 남은 초코츄러스 발견!'(품절 시간도) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 21,
@@ -433,9 +454,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "comparing churros from two stores",
-      "selected_scene_id": "btyddtccLok_491_50_d1_55",
+      "selected_scene_id": "btyddtccLok_491.50-493.05_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\btyddtccLok_491_50_d1_55.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\btyddtccLok_491.50-493.05_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=btyddtccLok",
       "source_title": "갓나온 맛도리 and 스브스뉴스 · SNS 유행 음식 솔직 리뷰(초코츄러스 편)",
@@ -444,8 +465,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "박힌 자막 '점바점은 있는 편'(매장마다 다르다고 함)",
-      "alternatives": []
+      "selection_note": "박힌 자막 '점바점은 있는 편'(매장마다 다르다고 함) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "갓나온 맛도리"
     },
     {
       "slot_index": 22,
@@ -453,9 +475,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "very long choco churro held up",
-      "selected_scene_id": "NnnB1X7nq_s_98_20_d1_19",
+      "selected_scene_id": "NnnB1X7nq_s_98.20-99.39_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\NnnB1X7nq_s_98_20_d1_19.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\NnnB1X7nq_s_98.20-99.39_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=NnnB1X7nq_s",
       "source_title": "Haeeon Eats해언 · 대왕 초코쫀득츄러스, 통초코바 아이스크림",
@@ -464,8 +486,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "아주 긴 초코 츄러스를 들어 올림(심지어 길이를)",
-      "alternatives": []
+      "selection_note": "아주 긴 초코 츄러스를 들어 올림(심지어 길이를) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "Haeeon Eats해언"
     },
     {
       "slot_index": 23,
@@ -473,9 +496,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "long version choco churros close-up",
-      "selected_scene_id": "5jn4irm0E-c_0_30_d2_69",
+      "selected_scene_id": "5jn4irm0E-c_0.30-2.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\5jn4irm0E-c_0_30_d2_69.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\5jn4irm0E-c_0.30-2.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=5jn4irm0E-c",
       "source_title": "온화 ONHWA · 홍무화과 롱롱초코츄러스 먹방",
@@ -484,8 +507,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면",
-      "alternatives": []
+      "selection_note": "긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "온화 ONHWA"
     },
     {
       "slot_index": 24,
@@ -493,9 +517,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "long version choco churros close-up",
-      "selected_scene_id": "5jn4irm0E-c_0_30_d2_69",
+      "selected_scene_id": "5jn4irm0E-c_0.30-2.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\5jn4irm0E-c_0_30_d2_69.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\5jn4irm0E-c_0.30-2.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=5jn4irm0E-c",
       "source_title": "온화 ONHWA · 홍무화과 롱롱초코츄러스 먹방",
@@ -504,8 +528,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "(슬롯 23와 같은 컷 이어짐) 긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면",
-      "alternatives": []
+      "selection_note": "(슬롯 23와 같은 컷 이어짐) 긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "온화 ONHWA"
     },
     {
       "slot_index": 25,
@@ -513,9 +538,9 @@
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 숫자와 매장별 품절 이유",
       "visual_query": "long version choco churros close-up",
-      "selected_scene_id": "5jn4irm0E-c_0_30_d2_69",
+      "selected_scene_id": "5jn4irm0E-c_0.30-2.99_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\5jn4irm0E-c_0_30_d2_69.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\5jn4irm0E-c_0.30-2.99_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=5jn4irm0E-c",
       "source_title": "온화 ONHWA · 홍무화과 롱롱초코츄러스 먹방",
@@ -524,8 +549,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "(슬롯 23와 같은 컷 이어짐) 긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면",
-      "alternatives": []
+      "selection_note": "(슬롯 23와 같은 컷 이어짐) 긴 버전(롱롱) 초코 츄러스 클로즈업(더 늘린 버전은 닷새 만에 10만 개가 팔림). 숫자 없는 화면 [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "온화 ONHWA"
     },
     {
       "slot_index": 26,
@@ -533,9 +559,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 질문",
       "visual_query": "long churro on a wooden table",
-      "selected_scene_id": "rgAYHzbq8P0_648_00_d1_11",
+      "selected_scene_id": "rgAYHzbq8P0_648.00-649.11_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\rgAYHzbq8P0_648_00_d1_11.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\rgAYHzbq8P0_648.00-649.11_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=rgAYHzbq8P0",
       "source_title": "구잇 GujaEat · 신상 도넛 … 파바 초코쫀득츄러스",
@@ -544,8 +570,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "길쭉한 츄러스를 손가락으로 들어 보임(길쭉한 모양이)",
-      "alternatives": []
+      "selection_note": "길쭉한 츄러스를 손가락으로 들어 보임(길쭉한 모양이) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "구잇 GujaEat"
     },
     {
       "slot_index": 27,
@@ -553,9 +580,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 질문",
       "visual_query": "Pepero Day stick snack boxes in a store",
-      "selected_scene_id": "Nr49gnvw4W4_58_00_d1_25",
+      "selected_scene_id": "Nr49gnvw4W4_58.00-59.25_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\Nr49gnvw4W4_58_00_d1_25.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\Nr49gnvw4W4_58.00-59.25_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Nr49gnvw4W4",
       "source_title": "MBN News · 과자보다 굿즈…달라진 빼빼로 데이",
@@ -564,8 +591,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "빼빼로 상자(빼빼로를 닮아서)",
-      "alternatives": []
+      "selection_note": "빼빼로 상자(빼빼로를 닮아서) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "MBN News"
     },
     {
       "slot_index": 28,
@@ -573,9 +601,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 질문",
       "visual_query": "Pepero Day gift displays in a store",
-      "selected_scene_id": "Nr49gnvw4W4_14_30_d1_80",
+      "selected_scene_id": "Nr49gnvw4W4_14.30-16.10_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\Nr49gnvw4W4_14_30_d1_80.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\Nr49gnvw4W4_14.30-16.10_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Nr49gnvw4W4",
       "source_title": "MBN News · 과자보다 굿즈…달라진 빼빼로 데이",
@@ -584,8 +612,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "빼빼로데이 진열대(선물로도 주목받았다고 함)",
-      "alternatives": []
+      "selection_note": "빼빼로데이 진열대(선물로도 주목받았다고 함) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "MBN News"
     },
     {
       "slot_index": 29,
@@ -593,9 +622,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 질문",
       "visual_query": "Pepero Day displays in a store",
-      "selected_scene_id": "Nr49gnvw4W4_23_40_d1_26",
+      "selected_scene_id": "Nr49gnvw4W4_23.40-24.66_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\Nr49gnvw4W4_23_40_d1_26.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\Nr49gnvw4W4_23.40-24.66_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=Nr49gnvw4W4",
       "source_title": "MBN News · 과자보다 굿즈…달라진 빼빼로 데이",
@@ -604,8 +633,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "빼빼로데이 막대과자 진열대를 훑는 화면(이번 빼빼로데이에). 24.9초부터 다른 장면이라 그 전에서 끝냄(L-VIS-016)",
-      "alternatives": []
+      "selection_note": "빼빼로데이 막대과자 진열대를 훑는 화면(이번 빼빼로데이에). 24.9초부터 다른 장면이라 그 전에서 끝냄(L-VIS-016) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "MBN News"
     },
     {
       "slot_index": 30,
@@ -613,9 +643,9 @@
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 질문",
       "visual_query": "unwrapping the choco churro from a Paris Baguette bag",
-      "selected_scene_id": "kZAzkAzfy-w_26_00_d1_38",
+      "selected_scene_id": "kZAzkAzfy-w_26.00-27.38_src",
       "selected_thumb_path": "",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch3_02\\clips\\kZAzkAzfy-w_26_00_d1_38.mp4",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_다섯_군데_돌아도_못_산_빵\\clips_src\\kZAzkAzfy-w_26.00-27.38_src.mp4",
       "source_platform": "youtube",
       "source_url": "https://www.youtube.com/watch?v=kZAzkAzfy-w",
       "source_title": "바다곰 조해웅 · 파리바게트 초코츄러스 먹방! (밤티❌)",
@@ -624,8 +654,9 @@
       "source_type": "new_clip",
       "source_badge": "🎥 신규클립",
       "selection_method": "claude_manual",
-      "selection_note": "파리바게뜨 로고 봉투에 담긴 초코 츄러스(이거 받은 사람 있음?) — '이거'가 가리키는 제품이 보이는 화면, 첫 화면과 다름(L-VIS-008·009)",
-      "alternatives": []
+      "selection_note": "파리바게뜨 로고 봉투에 담긴 초코 츄러스(이거 받은 사람 있음?) — '이거'가 가리키는 제품이 보이는 화면, 첫 화면과 다름(L-VIS-008·009) [DEC-051 원본 비율로 다시 자름]",
+      "alternatives": [],
+      "source_channel": "바다곰 조해웅"
     }
   ],
   "clip_matching": {

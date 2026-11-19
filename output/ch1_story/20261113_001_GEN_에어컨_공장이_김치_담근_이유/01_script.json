@@ -27,28 +27,28 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
-      "text": "에어컨 공장에 / 황당한 지시가 떨어짐 / 전국을 돌면서 / 김치 맛을 연구하라는 거임 /"
+      "text": "에어컨 공장에 떨어진 / 황당한 지시? / 전국을 돌면서 / 김치 맛을 연구하라는 거 /"
     },
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
-      "text": "웬 김치냐 싶지만 / 알고 보니 계산이 있었음 / 에어컨은 여름에 / 바짝 만들고 나면 / 공장이 노는데 / 대리점 사장 한 명이 / 그 공장으로 / 김치냉장고를 / 만들자고 한 거 / 프랑스엔 / 와인 냉장고가 있듯이 / 한국엔 김치냉장고가 / 필요하다면서 /"
+      "text": "웬 김치냐 싶지만 / 알고 보니 계산이 있었는데 / 에어컨은 여름에 / 바짝 만들고 나면 / 공장이 노는데 / 대리점 사장 한 명이 / 그 공장으로 / 김치냉장고를 / 만들자고 했어 / 프랑스엔 / 와인 냉장고가 있듯이 / 한국엔 김치냉장고가 / 필요하다고 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
-      "text": "직원들은 3년 동안 / 김치를 직접 담가 가며 / 연구했음 / 보통 냉장고처럼 / 찬 바람을 돌리지 않고 / 땅에 묻은 김장독처럼 / 김치 칸 자체를 식힘 /"
+      "text": "직원들은 3년 동안 / 김치를 직접 담가 가며 / 연구했음 / 보통 냉장고처럼 / 찬 바람을 돌리지 않고 / 땅에 묻은 김장독처럼 / 김치 칸 자체를 식히는 거 /"
     },
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
-      "text": "그렇게 1995년에 / 나온 게 바로 딤채임 / 여름 장사하던 공장이 / 겨울 김장독을 / 새로 만든 셈 /"
+      "text": "그렇게 1995년에 / 나온 게 바로 딤채 / 여름 장사하던 공장이 / 겨울 김장독을 / 새로 만든 거구나 /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "에어컨 공장에 황당한 지시가 떨어짐",
-      "display_text": "에어컨 공장에",
-      "tts_text": "에어컨 공장에",
+      "full_sentence_tts": "에어컨 공장에 떨어진 황당한 지시?",
+      "display_text": "에어컨 공장에 떨어진",
+      "tts_text": "에어컨 공장에 떨어진",
       "highlight_word": "에어컨",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
@@ -57,9 +57,9 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "에어컨 공장에 황당한 지시가 떨어짐",
-      "display_text": "황당한 지시가 떨어짐",
-      "tts_text": "황당한 지시가 떨어짐",
+      "full_sentence_tts": "에어컨 공장에 떨어진 황당한 지시?",
+      "display_text": "황당한 지시?",
+      "tts_text": "황당한 지시?",
       "highlight_word": "황당한",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
@@ -68,7 +68,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거임",
+      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거",
       "display_text": "전국을 돌면서",
       "tts_text": "전국을 돌면서",
       "highlight_word": "전국을",
@@ -79,9 +79,9 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거임",
-      "display_text": "김치 맛을 연구하라는 거임",
-      "tts_text": "김치 맛을 연구하라는 거임",
+      "full_sentence_tts": "전국을 돌면서 김치 맛을 연구하라는 거",
+      "display_text": "김치 맛을 연구하라는 거",
+      "tts_text": "김치 맛을 연구하라는 거",
       "highlight_word": "김치",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
@@ -90,7 +90,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었음",
+      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었는데",
       "display_text": "웬 김치냐 싶지만",
       "tts_text": "웬 김치냐 싶지만",
       "highlight_word": "김치냐",
@@ -101,9 +101,9 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었음",
-      "display_text": "알고 보니 계산이 있었음",
-      "tts_text": "알고 보니 계산이 있었음",
+      "full_sentence_tts": "웬 김치냐 싶지만 알고 보니 계산이 있었는데",
+      "display_text": "알고 보니 계산이 있었는데",
+      "tts_text": "알고 보니 계산이 있었는데",
       "highlight_word": "계산이",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
@@ -112,7 +112,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "에어컨은 여름에",
       "tts_text": "에어컨은 여름에",
       "highlight_word": "여름에",
@@ -123,7 +123,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "바짝 만들고 나면",
       "tts_text": "바짝 만들고 나면",
       "highlight_word": "바짝",
@@ -134,7 +134,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "공장이 노는데",
       "tts_text": "공장이 노는데",
       "highlight_word": "노는데",
@@ -145,7 +145,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "대리점 사장 한 명이",
       "tts_text": "대리점 사장 한 명이",
       "highlight_word": "대리점",
@@ -156,7 +156,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "그 공장으로",
       "tts_text": "그 공장으로",
       "highlight_word": "공장으로",
@@ -167,7 +167,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
       "display_text": "김치냉장고를",
       "tts_text": "김치냉장고를",
       "highlight_word": "김치냉장고를",
@@ -178,9 +178,9 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거",
-      "display_text": "만들자고 한 거",
-      "tts_text": "만들자고 한 거",
+      "full_sentence_tts": "에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어",
+      "display_text": "만들자고 했어",
+      "tts_text": "만들자고 했어",
       "highlight_word": "만들자고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
@@ -189,7 +189,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다고",
       "display_text": "프랑스엔",
       "tts_text": "프랑스엔",
       "highlight_word": "프랑스엔",
@@ -200,7 +200,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다고",
       "display_text": "와인 냉장고가 있듯이",
       "tts_text": "와인 냉장고가 있듯이",
       "highlight_word": "와인",
@@ -211,7 +211,7 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다고",
       "display_text": "한국엔 김치냉장고가",
       "tts_text": "한국엔 김치냉장고가",
       "highlight_word": "한국엔",
@@ -222,10 +222,10 @@
     {
       "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서",
-      "display_text": "필요하다면서",
-      "tts_text": "필요하다면서",
-      "highlight_word": "필요하다면서",
+      "full_sentence_tts": "프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다고",
+      "display_text": "필요하다고",
+      "tts_text": "필요하다고",
+      "highlight_word": "필요하다고",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
       "visual_query": "kimchi container in fridge"
@@ -266,7 +266,7 @@
     {
       "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식히는 거",
       "display_text": "보통 냉장고처럼",
       "tts_text": "보통 냉장고처럼",
       "highlight_word": "보통",
@@ -277,7 +277,7 @@
     {
       "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식히는 거",
       "display_text": "찬 바람을 돌리지 않고",
       "tts_text": "찬 바람을 돌리지 않고",
       "highlight_word": "않고",
@@ -288,7 +288,7 @@
     {
       "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식히는 거",
       "display_text": "땅에 묻은 김장독처럼",
       "tts_text": "땅에 묻은 김장독처럼",
       "highlight_word": "김장독처럼",
@@ -299,9 +299,9 @@
     {
       "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘",
-      "display_text": "김치 칸 자체를 식힘",
-      "tts_text": "김치 칸 자체를 식힘",
+      "full_sentence_tts": "보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식히는 거",
+      "display_text": "김치 칸 자체를 식히는 거",
+      "tts_text": "김치 칸 자체를 식히는 거",
       "highlight_word": "자체를",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
@@ -310,7 +310,7 @@
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채임",
+      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채",
       "display_text": "그렇게 1995년에",
       "tts_text": "그렇게 1995년에",
       "highlight_word": "1995년에",
@@ -321,10 +321,10 @@
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채임",
-      "display_text": "나온 게 바로 딤채임",
-      "tts_text": "나온 게 바로 딤채임",
-      "highlight_word": "딤채임",
+      "full_sentence_tts": "그렇게 1995년에 나온 게 바로 딤채",
+      "display_text": "나온 게 바로 딤채",
+      "tts_text": "나온 게 바로 딤채",
+      "highlight_word": "딤채",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "Dimchae logo / product reveal"
@@ -332,7 +332,7 @@
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 거구나",
       "display_text": "여름 장사하던 공장이",
       "tts_text": "여름 장사하던 공장이",
       "highlight_word": "여름",
@@ -343,7 +343,7 @@
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 거구나",
       "display_text": "겨울 김장독을",
       "tts_text": "겨울 김장독을",
       "highlight_word": "김장독을",
@@ -354,23 +354,23 @@
     {
       "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
       "sentence_group_id": "4단계_1",
-      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
-      "display_text": "새로 만든 셈",
-      "tts_text": "새로 만든 셈",
+      "full_sentence_tts": "여름 장사하던 공장이 겨울 김장독을 새로 만든 거구나",
+      "display_text": "새로 만든 거구나",
+      "tts_text": "새로 만든 거구나",
       "highlight_word": "새로",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
       "visual_query": "kimchi in the fridge"
     }
   ],
-  "clean_tts_text": "에어컨 공장에 황당한 지시가 떨어짐. 전국을 돌면서 김치 맛을 연구하라는 거임. 웬 김치냐 싶지만 알고 보니 계산이 있었음. 에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 한 거. 프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다면서. 직원들은 3년 동안 김치를 직접 담가 가며 연구했음. 보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식힘. 그렇게 1995년에 나온 게 바로 딤채임. 여름 장사하던 공장이 겨울 김장독을 새로 만든 셈.",
+  "clean_tts_text": "에어컨 공장에 떨어진 황당한 지시? 전국을 돌면서 김치 맛을 연구하라는 거. 웬 김치냐 싶지만 알고 보니 계산이 있었는데. 에어컨은 여름에 바짝 만들고 나면 공장이 노는데 대리점 사장 한 명이 그 공장으로 김치냉장고를 만들자고 했어. 프랑스엔 와인 냉장고가 있듯이 한국엔 김치냉장고가 필요하다고. 직원들은 3년 동안 김치를 직접 담가 가며 연구했음. 보통 냉장고처럼 찬 바람을 돌리지 않고 땅에 묻은 김장독처럼 김치 칸 자체를 식히는 거. 그렇게 1995년에 나온 게 바로 딤채. 여름 장사하던 공장이 겨울 김장독을 새로 만든 거구나.",
   "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- '딤채'는 김치의 옛 이름에서 따온 이름이에요. 사내 공모로 정했대요(아주경제 2020).\n- 처음엔 차량용·가정용 에어컨을 만들던 만도기계 가전 부문에서 시작했어요. 와인 냉장고, 일본의 생선 냉장고처럼 '한국 전통 냉장고'를 만들자는 게 대리점 사장의 제안이었대요.\n- 땅에 묻은 김장독은 속 온도가 0도에서 영하 1도 사이로 유지된다고 해요. 찬 바람을 돌리는 보통 냉장고는 안쪽 온도 차이가 10도 넘게 날 수 있어서 국물 많은 김치엔 안 맞았대요(아주경제 2020).\n- 출시 첫해엔 약 4천 대, 이듬해엔 약 2만 대가 팔렸대요(뉴데일리 2015). 주부 모니터를 모아 먼저 써 보게 하는 방식으로 입소문을 냈다고 해요.\n\n🎬 영상 출처(유튜브): IBK기업은행 팩토리 유니버스, MBC강원영동 옛날티브이, 위니아 딤채 광고(Winia Story), 한국산업단지공단, 주당한병, 더함 thehaam",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "웬 김치냐 싶지만 알고 보니 계산이 있었음 / 에어컨은 여름에 바짝 만들고 나면 공장이 노는데",
+      "quoted_evidence": "웬 김치냐 싶지만 알고 보니 계산이 있었는데 / 에어컨은 여름에 바짝 만들고 나면 공장이 노는데",
       "matched_trigger_words": [
         "황당한",
         "알고 보니",
@@ -382,7 +382,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음 / 찬 바람을 돌리는 대신 김치 칸 자체를 식힘",
+      "quoted_evidence": "직원들은 3년 동안 김치를 직접 담가 가며 연구했음 / 찬 바람을 돌리는 대신 김치 칸 자체를 식히는 거",
       "matched_trigger_words": [
         "3년",
         "김장독",
@@ -394,7 +394,7 @@
       "label": "Ownership (접근성)",
       "passed": true,
       "status_badge": "🟡 약하게 통과",
-      "quoted_evidence": "한국엔 김치냉장고가 필요하다면서",
+      "quoted_evidence": "한국엔 김치냉장고가 필요하다고",
       "matched_trigger_words": [
         "김치냉장고",
         "김장독"
@@ -416,7 +416,7 @@
       "label": "Yearning (욕구)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "그렇게 1995년에 나온 게 바로 딤채임 / 여름 장사하던 공장이 겨울 김장독을 새로 만든 셈",
+      "quoted_evidence": "그렇게 1995년에 나온 게 바로 딤채 / 여름 장사하던 공장이 겨울 김장독을 새로 만든 거구나",
       "matched_trigger_words": [
         "딤채",
         "김장독"

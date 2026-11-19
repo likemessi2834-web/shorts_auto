@@ -28,26 +28,26 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
-      "text": "크래미가 품절까지 / 갔던 이유 앎? / 회사가 어렵다는 소식에 / 참전용사 음악회를 / 25년째 후원해 온 / 착한 기업이라는 / 글이 퍼졌음 /"
+      "text": "크래미가 품절까지 / 갔던 이유 알아? / 회사가 어렵다는 소식에 / 참전용사 음악회를 / 25년째 후원해 온 / 착한 기업이라는 / 글이 퍼졌어 /"
     },
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
-      "text": "돈쭐 내자는 사람들이 몰려 / 자사몰 주문이 / 평소 수십 배가 됐고 / 크래미까지 품절됨 / 근데 회사는 고맙다면서도 / 오해 하나를 / 직접 바로잡았음 / 국산 원료만 쓰는 건 / 아니고 수입산도 / 쓴다고 밝힌 거임 /"
+      "text": "돈쭐 내자는 사람들이 몰려 / 자사몰 주문이 / 평소 수십 배가 됐고 / 크래미까지 품절됨 / 근데 회사는 고맙다면서도 / 오해 하나를 / 직접 바로잡았는데 / 국산 원료만 쓰는 건 / 아니고 수입산도 / 쓴다고 밝힌 거야 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
-      "text": "그리고 이번 달에 / 뒷이야기가 생겼음 / 지난 11월 9일 / 25번째 음악회가 / 열렸는데 / 회사는 1회부터 / 후원해 왔다고 함 /"
+      "text": "그리고 이번 달에 / 뒷이야기가 생겼는데 / 지난 11월 9일 / 25번째 음악회가 / 열렸는데 / 회사는 1회부터 / 후원해 왔다고 /"
     },
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
-      "text": "그때 택배 기사인데 / 오늘 한성 제품을 / 엄청 배송했다는 / 댓글도 있음 / 다음에 장 볼 땐 / 나도 이거부터 / 담아야겠다 /"
+      "text": "그때 택배 기사인데 / 오늘 한성 제품을 / 엄청 배송했다는 / 댓글도 있었네 / 다음에 장 볼 땐 / 나도 이거부터 / 담아야겠다 /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "크래미가 품절까지 갔던 이유 앎?",
+      "full_sentence_tts": "크래미가 품절까지 갔던 이유 알아?",
       "display_text": "크래미가 품절까지",
       "tts_text": "크래미가 품절까지",
       "highlight_word": "품절까지",
@@ -58,9 +58,9 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "크래미가 품절까지 갔던 이유 앎?",
-      "display_text": "갔던 이유 앎?",
-      "tts_text": "갔던 이유 앎?",
+      "full_sentence_tts": "크래미가 품절까지 갔던 이유 알아?",
+      "display_text": "갔던 이유 알아?",
+      "tts_text": "갔던 이유 알아?",
       "highlight_word": "이유",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 작동 클로즈업 (동영상 필수)",
@@ -69,7 +69,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음",
+      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어",
       "display_text": "회사가 어렵다는 소식에",
       "tts_text": "회사가 어렵다는 소식에",
       "highlight_word": "어렵다는",
@@ -80,7 +80,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음",
+      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어",
       "display_text": "참전용사 음악회를",
       "tts_text": "참전용사 음악회를",
       "highlight_word": "참전용사",
@@ -91,7 +91,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음",
+      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어",
       "display_text": "25년째 후원해 온",
       "tts_text": "25년째 후원해 온",
       "highlight_word": "25년째",
@@ -102,7 +102,7 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음",
+      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어",
       "display_text": "착한 기업이라는",
       "tts_text": "착한 기업이라는",
       "highlight_word": "착한 기업",
@@ -113,10 +113,10 @@
     {
       "stage": "1단계: 후킹 - 이유 질문 / 이슈 계기 (0~20%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음",
-      "display_text": "글이 퍼졌음",
-      "tts_text": "글이 퍼졌음",
-      "highlight_word": "퍼졌음",
+      "full_sentence_tts": "회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어",
+      "display_text": "글이 퍼졌어",
+      "tts_text": "글이 퍼졌어",
+      "highlight_word": "퍼졌어",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 이슈 계기 (동영상 필수)",
       "visual_query": "people scrolling social media posts on a smartphone"
@@ -168,7 +168,7 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았음",
+      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았는데",
       "display_text": "근데 회사는 고맙다면서도",
       "tts_text": "근데 회사는 고맙다면서도",
       "highlight_word": "고맙다면서도",
@@ -179,7 +179,7 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았음",
+      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았는데",
       "display_text": "오해 하나를",
       "tts_text": "오해 하나를",
       "highlight_word": "오해",
@@ -190,10 +190,10 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았음",
-      "display_text": "직접 바로잡았음",
-      "tts_text": "직접 바로잡았음",
-      "highlight_word": "바로잡았음",
+      "full_sentence_tts": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았는데",
+      "display_text": "직접 바로잡았는데",
+      "tts_text": "직접 바로잡았는데",
+      "highlight_word": "바로잡았는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
       "visual_query": "company website notice on a screen"
@@ -201,7 +201,7 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거임",
+      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거야",
       "display_text": "국산 원료만 쓰는 건",
       "tts_text": "국산 원료만 쓰는 건",
       "highlight_word": "국산 원료만",
@@ -212,7 +212,7 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거임",
+      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거야",
       "display_text": "아니고 수입산도",
       "tts_text": "아니고 수입산도",
       "highlight_word": "수입산도",
@@ -223,9 +223,9 @@
     {
       "stage": "2단계: 전환/반전 - 품절 / 회사의 정정 (20~45%)",
       "sentence_group_id": "2단계_2",
-      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거임",
-      "display_text": "쓴다고 밝힌 거임",
-      "tts_text": "쓴다고 밝힌 거임",
+      "full_sentence_tts": "국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거야",
+      "display_text": "쓴다고 밝힌 거야",
+      "tts_text": "쓴다고 밝힌 거야",
       "highlight_word": "밝힌",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 회사의 정정",
@@ -234,7 +234,7 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "그리고 이번 달에 뒷이야기가 생겼음",
+      "full_sentence_tts": "그리고 이번 달에 뒷이야기가 생겼는데",
       "display_text": "그리고 이번 달에",
       "tts_text": "그리고 이번 달에",
       "highlight_word": "이번 달",
@@ -245,9 +245,9 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "그리고 이번 달에 뒷이야기가 생겼음",
-      "display_text": "뒷이야기가 생겼음",
-      "tts_text": "뒷이야기가 생겼음",
+      "full_sentence_tts": "그리고 이번 달에 뒷이야기가 생겼는데",
+      "display_text": "뒷이야기가 생겼는데",
+      "tts_text": "뒷이야기가 생겼는데",
       "highlight_word": "뒷이야기",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 이번 달 뒷이야기",
@@ -256,7 +256,7 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
+      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
       "display_text": "지난 11월 9일",
       "tts_text": "지난 11월 9일",
       "highlight_word": "11월 9일",
@@ -267,7 +267,7 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
+      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
       "display_text": "25번째 음악회가",
       "tts_text": "스물다섯 번째 음악회가",
       "highlight_word": "25번째",
@@ -278,7 +278,7 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
+      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
       "display_text": "열렸는데",
       "tts_text": "열렸는데",
       "highlight_word": "",
@@ -289,7 +289,7 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
+      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
       "display_text": "회사는 1회부터",
       "tts_text": "회사는 1회부터",
       "highlight_word": "1회부터",
@@ -300,9 +300,9 @@
     {
       "stage": "3단계: 핵심 정보 - 이번 달 뒷이야기 (45~82%)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
-      "display_text": "후원해 왔다고 함",
-      "tts_text": "후원해 왔다고 함",
+      "full_sentence_tts": "지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
+      "display_text": "후원해 왔다고",
+      "tts_text": "후원해 왔다고",
       "highlight_word": "후원",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔬 3단계: 25번째 음악회",
@@ -311,7 +311,7 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있음",
+      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있었네",
       "display_text": "그때 택배 기사인데",
       "tts_text": "그때 택배 기사인데",
       "highlight_word": "택배 기사",
@@ -322,7 +322,7 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있음",
+      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있었네",
       "display_text": "오늘 한성 제품을",
       "tts_text": "오늘 한성 제품을",
       "highlight_word": "한성 제품",
@@ -333,7 +333,7 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있음",
+      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있었네",
       "display_text": "엄청 배송했다는",
       "tts_text": "엄청 배송했다는",
       "highlight_word": "엄청",
@@ -344,9 +344,9 @@
     {
       "stage": "4단계: 감정 착지 - 댓글 + 1인칭 마무리 (82~100%)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있음",
-      "display_text": "댓글도 있음",
-      "tts_text": "댓글도 있음",
+      "full_sentence_tts": "그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있었네",
+      "display_text": "댓글도 있었네",
+      "tts_text": "댓글도 있었네",
       "highlight_word": "댓글",
       "visual_stage_tag": "proof_still_zoom",
       "visual_stage_label": "💬 4단계: 실제 댓글 캡처",
@@ -386,14 +386,14 @@
       "visual_query": "crab stick kimbap being rolled"
     }
   ],
-  "clean_tts_text": "크래미가 품절까지 갔던 이유 앎? 회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌음. 돈쭐 내자는 사람들이 몰려 자사몰 주문이 평소 수십 배가 됐고 크래미까지 품절됨. 근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았음. 국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거임. 그리고 이번 달에 뒷이야기가 생겼음. 지난 11월 9일 25번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함. 그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있음. 다음에 장 볼 땐 나도 이거부터 담아야겠다.",
+  "clean_tts_text": "크래미가 품절까지 갔던 이유 알아? 회사가 어렵다는 소식에 참전용사 음악회를 25년째 후원해 온 착한 기업이라는 글이 퍼졌어. 돈쭐 내자는 사람들이 몰려 자사몰 주문이 평소 수십 배가 됐고 크래미까지 품절됨. 근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았는데. 국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거야. 그리고 이번 달에 뒷이야기가 생겼는데. 지난 11월 9일 스물다섯 번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고. 그때 택배 기사인데 오늘 한성 제품을 엄청 배송했다는 댓글도 있었네. 다음에 장 볼 땐 나도 이거부터 담아야겠다.",
   "pinned_comment_tmi": "📌 영상 속 제품: 한성기업 '크래미' (게맛살)\n(지금은 제휴 링크가 없어 구매 링크는 넣지 않았어요)\n\n💡 영상에 못 담은 비하인드\n- 한성기업은 1963년 부산에서 시작한 회사예요. 크래미는 올해로 출시 25주년이래요.\n- '영웅을 위한 음악회'는 (사)호국문화진흥위원회가 열고, 한성기업은 1회부터 후원해 왔어요. 올해 25회는 11월 9일 여의도 KBS홀에서 열렸어요.\n- 이번 음악회에는 다시 한국을 찾은 유엔 참전용사와 유가족 36명이 함께할 예정이라고 보도됐어요.\n- 회사는 원재료 원산지를 홈페이지에 공개하고 있다고 했어요.\n- 돈쭐 당시 회사는 \"거창한 수식어보다 기본에 충실한 정직한 식품기업으로 남겠다\"고 했대요.\n\n🎬 영상 출처: MBCNEWS·KBS News·연합뉴스TV(돈쭐 보도), 주식회사세진컴퍼니(제21회 영웅을 위한 음악회 실황), Wooyoung Lee(한성식품 크래미 포장 자동화), YumYum얌얌(게맛살 생산과정), A place to find happiness in delicious food(크래미전 요리), 민루루(마트 장보기 브이로그), Free Footage(휴대폰 장면)\n💬 댓글 출처: 득템 채널 '요즘 가장 핫한 식품회사 제품들 (+돈쭐나는 이유)' 영상의 댓글\n📰 내용 출처: 한국경제·파이낸셜뉴스·아시아경제·세계일보(2026년 7월), 이투데이(2026년 11월 9일)",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았음 / 국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거임",
+      "quoted_evidence": "근데 회사는 고맙다면서도 오해 하나를 직접 바로잡았는데 / 국산 원료만 쓰는 건 아니고 수입산도 쓴다고 밝힌 거야",
       "matched_trigger_words": [
         "근데",
         "바로잡았음"
@@ -404,7 +404,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "평소 수십 배가 됐고 / 지난 11월 9일 25번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고 함",
+      "quoted_evidence": "평소 수십 배가 됐고 / 지난 11월 9일 25번째 음악회가 열렸는데 회사는 1회부터 후원해 왔다고",
       "matched_trigger_words": [
         "수십 배",
         "11월 9일",
@@ -427,7 +427,7 @@
       "label": "Relatability (공감)",
       "passed": true,
       "status_badge": "🟡 약하게 통과",
-      "quoted_evidence": "크래미가 품절까지 갔던 이유 앎?",
+      "quoted_evidence": "크래미가 품절까지 갔던 이유 알아?",
       "matched_trigger_words": [
         "품절",
         "이유 앎?"

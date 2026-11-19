@@ -1,0 +1,468 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "숫돌 칼 갈기 요령 — 신동민 셰프(채널 '마스터셰프 신동민')의 숫돌 관리·칼 가는 법 (제휴 링크 없음)",
+  "upload_short_title": "숫돌 가루를 안 씻는 이유",
+  "selected_banner_title": "셰프가 숫돌\n검은 가루를 안 씻는 이유",
+  "banner_highlight_word": "검은 가루",
+  "selected_formula": "① 상식 파괴/역설 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. '칼을 가는데 돌을 간다'는 셰프 본인 말이 ① 상식 파괴로 바로 서고 ch2 컨셉(프로의 방법, RULE-CH2-001)에 맞음. 최근 ②가 많아 ①·③ 중에서 고름(③은 대상이 좁음). 마무리는 바로 앞 007(⑥ 1인칭 결심)·006(⑦ 질문)과 다른 ② 펀치라인 + 훅 회수.",
+  "title_candidates": [
+    {
+      "title": "셰프는 칼 갈 때 칼 말고 돌을 간다",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "04:05~04:10 \"칼을 간다고 생각하지 않아요\" \"칼을 가는 게 아니라 돌을 간다는 생각으로 가야 돼\". 칼을 가는데 돌을 간다는 역설"
+    },
+    {
+      "title": "칼 갈다 나온 검은 가루 바로 씻는 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "03:17~03:21 \"검은색 돌가루가 나와요 그럼 보통 보면 다 물로 씻어버려\". 숫돌 쓰는 사람만 불러 대상이 좁음(R-14)"
+    },
+    {
+      "title": "셰프가 숫돌 검은 가루를 안 씻는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "03:20~03:25 \"그러면 안 돼 같이 마찰되면서 갈리는 거기 때문에\". 훅 문장과 내용이 겹치고 이유형은 5개 전 영상에서 썼음"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만(검은 가루 씻는 사람?)",
+      "text": "숫돌 검은 가루, / 다들 그냥 씻어 버리지? /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "text": "근데 24년 동안 요리한 / 신동민 셰프는 / 그거 씻으면 안 된대 / 그 가루가 칼이랑 / 같이 마찰되면서 / 날을 갈아 주거든 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "text": "셰프는 아예 / 칼이 아니라 / 돌을 간다고 생각한대 / 보통은 가운데만 / 세게 갈아서 / 돌이 휘고 / 칼도 같이 꺾인다는데 / 그래서 중간중간 / 숫돌을 평평한 데 대 보고 / 뜬 데가 없는지 봐 주기 / 다 갈고 나서 / 돌이 평평하게 남아야 / 잘 간 거라고 / 각도가 헷갈리면 / 100원짜리 동전을 / 칼 밑에 끼워 맞춰 봐 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "text": "그 검은 가루는 / 씻을 때가 아니라 / 숫돌이 일하는 중이란 뜻 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 공감형 불만(검은 가루 씻는 사람?)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "숫돌 검은 가루, 다들 그냥 씻어 버리지?",
+      "tts_text": "숫돌 검은 가루",
+      "display_text": "숫돌 검은 가루,",
+      "highlight_word": "검은",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "sharpening knife on whetstone, dark slurry"
+    },
+    {
+      "stage": "1단계: 후킹 - 공감형 불만(검은 가루 씻는 사람?)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "숫돌 검은 가루, 다들 그냥 씻어 버리지?",
+      "tts_text": "다들 그냥 씻어 버리지?",
+      "display_text": "다들 그냥 씻어 버리지?",
+      "highlight_word": "씻어",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef saying people wash it off"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 24년 동안 요리한 신동민 셰프는 그거 씻으면 안 된대",
+      "tts_text": "근데 24년 동안 요리한",
+      "display_text": "근데 24년 동안 요리한",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "chef intro caption 24 years"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 24년 동안 요리한 신동민 셰프는 그거 씻으면 안 된대",
+      "tts_text": "신동민 셰프는",
+      "display_text": "신동민 셰프는",
+      "highlight_word": "신동민",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "chef shin dongmin medium shot"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 24년 동안 요리한 신동민 셰프는 그거 씻으면 안 된대",
+      "tts_text": "그거 씻으면 안 된대",
+      "display_text": "그거 씻으면 안 된대",
+      "highlight_word": "안",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "caption 'that is wrong'"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그 가루가 칼이랑 같이 마찰되면서 날을 갈아 주거든",
+      "tts_text": "그 가루가 칼이랑",
+      "display_text": "그 가루가 칼이랑",
+      "highlight_word": "가루",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "caption black stone powder comes out"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그 가루가 칼이랑 같이 마찰되면서 날을 갈아 주거든",
+      "tts_text": "같이 마찰되면서",
+      "display_text": "같이 마찰되면서",
+      "highlight_word": "마찰",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "caption rubbing together"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 씻으면 안 되는 이유",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그 가루가 칼이랑 같이 마찰되면서 날을 갈아 주거든",
+      "tts_text": "날을 갈아 주거든",
+      "display_text": "날을 갈아 주거든",
+      "highlight_word": "날을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "close-up sharpening stroke"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "셰프는 아예 칼이 아니라 돌을 간다고 생각한대",
+      "tts_text": "셰프는 아예",
+      "display_text": "셰프는 아예",
+      "highlight_word": "아예",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "chef explaining at whetstone"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "셰프는 아예 칼이 아니라 돌을 간다고 생각한대",
+      "tts_text": "칼이 아니라",
+      "display_text": "칼이 아니라",
+      "highlight_word": "칼이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption I don't think I'm sharpening the knife"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "셰프는 아예 칼이 아니라 돌을 간다고 생각한대",
+      "tts_text": "돌을 간다고 생각한대",
+      "display_text": "돌을 간다고 생각한대",
+      "highlight_word": "돌을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption think you're grinding the stone"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통은 가운데만 세게 갈아서 돌이 휘고 칼도 같이 꺾인다는데",
+      "tts_text": "보통은 가운데만",
+      "display_text": "보통은 가운데만",
+      "highlight_word": "가운데만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "pressing knife in middle of stone"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통은 가운데만 세게 갈아서 돌이 휘고 칼도 같이 꺾인다는데",
+      "tts_text": "세게 갈아서",
+      "display_text": "세게 갈아서",
+      "highlight_word": "세게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "pressing hard"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통은 가운데만 세게 갈아서 돌이 휘고 칼도 같이 꺾인다는데",
+      "tts_text": "돌이 휘고",
+      "display_text": "돌이 휘고",
+      "highlight_word": "휘고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption stone is curved"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "보통은 가운데만 세게 갈아서 돌이 휘고 칼도 같이 꺾인다는데",
+      "tts_text": "칼도 같이 꺾인다는데",
+      "display_text": "칼도 같이 꺾인다는데",
+      "highlight_word": "꺾인다는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption knives end up bent"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그래서 중간중간 숫돌을 평평한 데 대 보고 뜬 데가 없는지 봐 주기",
+      "tts_text": "그래서 중간중간",
+      "display_text": "그래서 중간중간",
+      "highlight_word": "중간중간",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "checking while sharpening"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그래서 중간중간 숫돌을 평평한 데 대 보고 뜬 데가 없는지 봐 주기",
+      "tts_text": "숫돌을 평평한 데 대 보고",
+      "display_text": "숫돌을 평평한 데 대 보고",
+      "highlight_word": "평평한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "laying whetstone on flat counter"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그래서 중간중간 숫돌을 평평한 데 대 보고 뜬 데가 없는지 봐 주기",
+      "tts_text": "뜬 데가 없는지 봐 주기",
+      "display_text": "뜬 데가 없는지 봐 주기",
+      "highlight_word": "뜬",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "chef bends to look for gaps"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다 갈고 나서 돌이 평평하게 남아야 잘 간 거라고",
+      "tts_text": "다 갈고 나서",
+      "display_text": "다 갈고 나서",
+      "highlight_word": "다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "after sharpening"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다 갈고 나서 돌이 평평하게 남아야 잘 간 거라고",
+      "tts_text": "돌이 평평하게 남아야",
+      "display_text": "돌이 평평하게 남아야",
+      "highlight_word": "평평하게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption stone must be flat"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다 갈고 나서 돌이 평평하게 남아야 잘 간 거라고",
+      "tts_text": "잘 간 거라고",
+      "display_text": "잘 간 거라고",
+      "highlight_word": "잘",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption then you sharpened well"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 맞춰 봐",
+      "tts_text": "각도가 헷갈리면",
+      "display_text": "각도가 헷갈리면",
+      "highlight_word": "각도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "caption if you don't know the angle"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 맞춰 봐",
+      "tts_text": "100원짜리 동전을",
+      "display_text": "100원짜리 동전을",
+      "highlight_word": "100원짜리",
+      "visual_stage_tag": "proof_still_zoom",
+      "visual_query": "caption 100 won coin"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 칼이 아니라 돌을 간다",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 맞춰 봐",
+      "tts_text": "칼 밑에 끼워 맞춰 봐",
+      "display_text": "칼 밑에 끼워 맞춰 봐",
+      "highlight_word": "끼워",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "coin under blade on stone"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그 검은 가루는 씻을 때가 아니라 숫돌이 일하는 중이란 뜻",
+      "tts_text": "그 검은 가루는",
+      "display_text": "그 검은 가루는",
+      "highlight_word": "검은",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "caption black stone comes out"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그 검은 가루는 씻을 때가 아니라 숫돌이 일하는 중이란 뜻",
+      "tts_text": "씻을 때가 아니라",
+      "display_text": "씻을 때가 아니라",
+      "highlight_word": "때가",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "sharpening close-up"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 펀치라인(②, 때 말장난) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그 검은 가루는 씻을 때가 아니라 숫돌이 일하는 중이란 뜻",
+      "tts_text": "숫돌이 일하는 중이란 뜻",
+      "display_text": "숫돌이 일하는 중이란 뜻",
+      "highlight_word": "일하는",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "shiny sharpened blade"
+    }
+  ],
+  "clean_tts_text": "숫돌 검은 가루, 다들 그냥 씻어 버리지? 근데 24년 동안 요리한 신동민 셰프는 그거 씻으면 안 된대. 그 가루가 칼이랑 같이 마찰되면서 날을 갈아 주거든. 셰프는 아예 칼이 아니라 돌을 간다고 생각한대. 보통은 가운데만 세게 갈아서 돌이 휘고 칼도 같이 꺾인다는데. 그래서 중간중간 숫돌을 평평한 데 대 보고 뜬 데가 없는지 봐 주기. 다 갈고 나서 돌이 평평하게 남아야 잘 간 거라고. 각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 맞춰 봐. 그 검은 가루는 씻을 때가 아니라 숫돌이 일하는 중이란 뜻.",
+  "pinned_comment_tmi": "📌 영상 속 숫돌 요령 (신동민 셰프)\n· 칼 갈다 나오는 검은 돌가루는 바로 씻어 내지 않기 — 칼과 같이 마찰되면서 갈리는 거라고 함\n· 칼이 아니라 돌을 간다는 생각으로, 가운데만 누르지 말고 숫돌 전체를 고르게\n· 갈다가 숫돌을 평평한 데 대 보고 뜬 곳이 없는지 확인. 다 갈았을 때 돌이 평평하면 잘 간 것\n· 각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 기준을 잡음\n\n🎬 영상에 못 담은 비하인드\n· 숫돌은 갈기 전 30분~1시간 정도 물에 담가 두기를 추천. 계속 담가 두면 돌이 부스러지거나 금방 망가진다고 함\n· 숫돌을 두 개 살 땐 같은 방수로(예: 1000방 두 개). 마지막에 두 돌을 맞대 평탄 작업을 하는데, 거친 돌과 같이 갈면 고운 돌이 망가진다고 함\n· 숫자가 적힌 면은 바닥으로 두고 반대쪽을 쓰면 앞뒤가 헷갈리지 않음\n· 칼을 갈 때 뒤로 누가 지나가면 손을 멈춘다고 함. 원본의 날 확인 장면은 화면에도 '함부로 따라하지 마세요'라고 나오니 따라 하지 마세요\n\n📹 클립 출처: 마스터셰프 신동민 「마스터의 칼 가는 법 | 숫돌 관리, 구매, 칼 가는 법의 총정리」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 24년 동안 요리한 / 신동민 셰프는 / 그거 씻으면 안 된대",
+      "matched_trigger_words": [
+        "근데",
+        "안 된다고"
+      ],
+      "explanation": "지저분해서 씻어 내던 검은 가루가 사실 칼을 갈아 주는 것이라는 반전(2단계 꺾기), 3단계에서 '칼이 아니라 돌을 간다'로 한 번 더 뒤집음"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "그 가루가 칼이랑 / 같이 마찰되면서 / 날을 갈아 주거든",
+      "matched_trigger_words": [
+        "24년",
+        "마찰",
+        "100원짜리 동전"
+      ],
+      "explanation": "24년 요리한 셰프 본인 시연과 화면 자막(\"그러면 안 돼\", \"돌이 거의 다 평평해야 돼\", \"100원짜리 동전\")으로 원리와 증거를 같이 보여 줌"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "🟡",
+      "quoted_evidence": "각도가 헷갈리면 / 100원짜리 동전을 / 칼 밑에 끼워 맞춰 봐",
+      "matched_trigger_words": [
+        "100원짜리 동전"
+      ],
+      "explanation": "약하게 통과: 동전·평평한 면 확인은 누구나 할 수 있지만, 숫돌을 가진 사람이 대상"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "숫돌 검은 가루, / 다들 그냥 씻어 버리지?",
+      "matched_trigger_words": [
+        "씻어 내는 사람"
+      ],
+      "explanation": "칼 갈면 시커멓게 나오는 가루를 더러워서 바로 헹구는 흔한 습관(원본 \"보통 보면 다 물로 씻어버려\")"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "그 검은 가루는 / 씻을 때가 아니라 / 숫돌이 일하는 중이란 뜻",
+      "matched_trigger_words": [
+        "숫돌이 일하는 중"
+      ],
+      "explanation": "② 펀치라인(때=더러움/시점 말장난)으로 훅의 검은 가루를 다시 보게 함 + 고정댓글에 담그는 시간·숫돌 고르는 법"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "숫돌 칼 가는 법",
+      "숫돌 관리",
+      "칼 가는 법 셰프"
+    ],
+    "en": [
+      "whetstone knife sharpening how to",
+      "whetstone flattening chef tips"
+    ],
+    "zh": [
+      "磨刀石 磨刀 方法",
+      "磨刀石 保养 演示"
+    ]
+  },
+  "hashtags": [
+    "숫돌",
+    "칼갈기",
+    "칼가는법",
+    "주방꿀팁",
+    "셰프"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "원본(마스터셰프 신동민 3ZUv8m5ZeSY, 10분)은 숫돌 종류·구매·담그기·주의사항·외날/양날 갈기·양파 썰기까지 순서대로 설명하는 강의형. 우리는 '검은 가루를 씻는 습관'이라는 공감형 불만으로 열고, 그 가루가 칼을 갈아 준다는 반전과 '칼이 아니라 돌을 간다'(평평함 확인) 한 줄기에 집중, 100원 동전 각도 팁까지만 담고 '때' 말장난 펀치라인으로 닫음. 담그는 시간·숫돌 구매법은 고정댓글로. 날을 손으로 확인하는 장면(원본 경고 표시)은 쓰지 않음. 형식 근거 봄집사 NXhVfQBvpS4(프로 도구 활용).",
+  "fact_sources": [
+    {
+      "claim": "신동민 셰프는 24년 동안 요리했다(2024-01 영상 기준 본인 발언)",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=7",
+      "quote": "00:07 \"제가 24년 동안 요리하면서 느꼈던 부분이랑\" / 화면 \"제가 24년 동안\""
+    },
+    {
+      "claim": "칼을 갈면 검은 돌가루가 나오고 보통 물로 씻어 버린다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=194",
+      "quote": "03:14~03:19 \"갈다 보면 검은색 돌가루가 나와요 그럼 보통 보면 다 물로 씻어버려\" / 화면 \"검은색\" \"돌가루가 나와요\""
+    },
+    {
+      "claim": "씻으면 안 된다. 같이 마찰되면서 갈리기 때문",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=199",
+      "quote": "03:19~03:25 화면 \"그러면 안 돼\" \"같이 마찰되면서\" \"갈리는 거기 때문에\" \"까만돌이 나올 수 있도록 갈아줍니다\""
+    },
+    {
+      "claim": "칼이 아니라 돌을 간다는 생각으로 간다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=244",
+      "quote": "04:04~04:10 \"저는 칼을 간다 생각하지 않아요 칼을 가는 게 아니라 돌을 간다는 생각으로 가야 돼\" / 화면 \"칼을 간다고 생각하지 않아요\""
+    },
+    {
+      "claim": "가운데만 힘을 주고 갈면 돌이 휘고 칼이 꺾인다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=163",
+      "quote": "02:43~02:51 화면 \"안정성을 위해서\" \"힘을 주고\" \"그래서 돌들이\" \"휘어있어요 이렇게\" \"그럼 나중에 칼들이 다\" \"꺾여있는 거야 다들\""
+    },
+    {
+      "claim": "갈면서 숫돌을 평평한 데 대 보고 뜬 곳을 확인한다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=176",
+      "quote": "02:56~03:02 \"내가 잘 갈고 있는지 안 갈고 있는지 확인하려면 평평한 부분을 대고 한번 보세요 이렇게 구멍이 띄어진 부분이 있나 없나\" / 화면: 숫돌을 들어 작업대에 엎어 대고 허리를 숙여 틈을 봄"
+    },
+    {
+      "claim": "다 갈았을 때 돌이 평평하면 잘 간 것",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=187",
+      "quote": "03:08~03:11 화면 \"돌이 항상 끝나고 나면\" \"돌이 거의 다 평평해야 돼\" \"그럼 잘 갈았다고 생각하는 거야\""
+    },
+    {
+      "claim": "각도를 모르면 100원짜리 동전을 칼 밑에 넣어 기준을 잡는다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=305",
+      "quote": "05:05~05:12 화면 \"'각도를 모르겠어요' 하잖아요\" \"이걸 좀 제끼시고\" \"100원짜리 동전\" \"넣고\" \"기준점을 딱 세워줍니다\""
+    },
+    {
+      "claim": "(고정댓글) 숫돌은 30분~1시간 담가 두고, 계속 담가 두면 부스러진다",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=99",
+      "quote": "01:39~01:51 \"물 속에다가 계속 담가 놓는 경우가 있어 그러면 ... 돌이 나중에 부스러지거나 금방 망가져요 ... 30분에서 한시간 정도를 담아두는 걸 추천드려요\""
+    },
+    {
+      "claim": "(고정댓글) 같은 방수 숫돌 두 개를 사서 평탄 작업",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=37",
+      "quote": "00:37~01:13 \"1200방하고 800방 하고 같이 가게 되면 ... 미방이 더 망가져요 ... 같은 방수로 구매하시는 게 좋습니다 ... 1천방 두 개 800방이면 800방 두 개\""
+    },
+    {
+      "claim": "(고정댓글) 숫자 적힌 면은 바닥으로",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=148",
+      "quote": "02:28~02:38 \"숫자 있는 부분을 쓰지 마시고 반대편을 쓰세요 ... 숫자 있는 거를 항상 바닥이라 생각하고\""
+    },
+    {
+      "claim": "(고정댓글) 뒤로 누가 지나가면 멈춘다 / 날 확인 장면 경고",
+      "source": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY&t=205",
+      "quote": "03:25~03:29 화면 \"누가 지나가거나 하면\" \"스톱 해야 됩니다\" / 07:55~07:58 화면 \"※함부로 따라하지 마세요!※\""
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261113_005_GEN_칼_말고_돌을_가는_셰프",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목만 다름, DEC-053 ④)",
+    "source": "temp/T-073/scripts (T-073 말투 개편, T-072 B 문구)",
+    "task": "T-074"
+  }
+}

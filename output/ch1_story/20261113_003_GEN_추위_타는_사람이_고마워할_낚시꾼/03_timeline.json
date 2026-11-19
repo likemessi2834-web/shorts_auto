@@ -29,11 +29,11 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 5.0,
       "source_end_sec": 5.68,
-      "selected_scene_id": "trZJ4GZ1qqs_5.00-5.68",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_5.00-5.68.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_5.00-5.68_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_5.00-5.68_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "눈 내리는 어두운 겨울 강, 강 한가운데 낚시꾼(딤 아래 어두운 첫 화면)"
+      "selection_note": "눈 내리는 어두운 겨울 강, 강 한가운데 낚시꾼(딤 아래 어두운 첫 화면) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 1,
@@ -50,15 +50,15 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 143.0,
       "source_end_sec": 143.96,
-      "selected_scene_id": "trZJ4GZ1qqs_143.00-143.96",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_143.00-143.96.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_143.00-143.96_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_143.00-143.96_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "함박눈 속 강물에 선 낚시꾼 뒷모습(얼어 죽을 뻔한)"
+      "selection_note": "함박눈 속 강물에 선 낚시꾼 뒷모습(얼어 죽을 뻔한) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 2,
-      "caption_text": "남자가 있음",
+      "caption_text": "남자?",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "Eddie Bauer archival portrait",
@@ -71,11 +71,11 @@
       "source_title": "Eddie Bauer Evening Magazine segment",
       "source_start_sec": 21.0,
       "source_end_sec": 21.82,
-      "selected_scene_id": "4pmfTJ2v8kA_21.00-21.82",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\4pmfTJ2v8kA_21.00-21.82.mp4",
+      "selected_scene_id": "4pmfTJ2v8kA_21.00-21.82_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\4pmfTJ2v8kA_21.00-21.82_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "Eddie Bauer 회사 소개 영상 속 젊은 시절 사진(체크 셔츠·모자)",
+      "selection_note": "Eddie Bauer 회사 소개 영상 속 젊은 시절 사진(체크 셔츠·모자) [DEC-051 원본 비율로 다시 자름]",
       "crop": "위·아래 검은 띠만 잘라냄, 프로그램 로고 그대로"
     },
     {
@@ -93,11 +93,11 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 132.0,
       "source_end_sec": 132.85,
-      "selected_scene_id": "trZJ4GZ1qqs_132.00-132.85",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_132.00-132.85.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_132.00-132.85_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_132.00-132.85_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "넓은 겨울 강과 멀리 선 낚시꾼(딤 해제 직후, 밝은 화면)"
+      "selection_note": "넓은 겨울 강과 멀리 선 낚시꾼(딤 해제 직후, 밝은 화면) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 4,
@@ -114,11 +114,11 @@
       "source_title": "Eddie Bauer Evening Magazine segment",
       "source_start_sec": 24.0,
       "source_end_sec": 25.28,
-      "selected_scene_id": "4pmfTJ2v8kA_24.00-25.28",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\4pmfTJ2v8kA_24.00-25.28.mp4",
+      "selected_scene_id": "4pmfTJ2v8kA_24.00-25.28_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\4pmfTJ2v8kA_24.00-25.28_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "옛 사진: 사람들이 줄줄이 꿴 물고기를 들고 선 모습(물고기 잔뜩)",
+      "selection_note": "옛 사진: 사람들이 줄줄이 꿴 물고기를 들고 선 모습(물고기 잔뜩) [DEC-051 원본 비율로 다시 자름]",
       "crop": "위·아래 검은 띠만 잘라냄"
     },
     {
@@ -136,15 +136,15 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 129.0,
       "source_end_sec": 129.99,
-      "selected_scene_id": "trZJ4GZ1qqs_129.00-129.99",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_129.00-129.99.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_129.00-129.99_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_129.00-129.99_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "두꺼운 후드 겉옷을 입은 낚시꾼 클로즈업(코트)"
+      "selection_note": "두꺼운 후드 겉옷을 입은 낚시꾼 클로즈업(코트) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 6,
-      "caption_text": "친구한테 맡김",
+      "caption_text": "친구한테 맡겼어",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "two people hiking out with gear",
@@ -157,11 +157,11 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 175.0,
       "source_end_sec": 175.99,
-      "selected_scene_id": "trZJ4GZ1qqs_175.00-175.99",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_175.00-175.99.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_175.00-175.99_src_L1.03",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_175.00-175.99_src_L1.03.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "어스름 속 장비를 들고 강가에서 올라오는 두 사람(친구)"
+      "selection_note": "어스름 속 장비를 들고 강가에서 올라오는 두 사람(친구) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 7,
@@ -178,11 +178,11 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 309.2,
       "source_end_sec": 310.74,
-      "selected_scene_id": "trZJ4GZ1qqs_309.20-310.74",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_309.20-310.74.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_309.20-310.74_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_309.20-310.74_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "커다란 스틸헤드(물고기) 클로즈업"
+      "selection_note": "커다란 스틸헤드(물고기) 클로즈업 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 8,
@@ -199,11 +199,11 @@
       "source_title": "March 6 2021 - Snowshoeing Up Steep Climbs On King Mountain (With Rope Climb!)",
       "source_start_sec": 1369.6,
       "source_end_sec": 1371.0,
-      "selected_scene_id": "XdlbAcIhhv4_1369.60-1371.00",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\XdlbAcIhhv4_1369.60-1371.00.mp4",
+      "selected_scene_id": "XdlbAcIhhv4_1369.60-1371.00_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\XdlbAcIhhv4_1369.60-1371.00_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "장갑 낀 손으로 눈 덮인 바위 절벽을 붙잡고 오르는 1인칭 화면"
+      "selection_note": "장갑 낀 손으로 눈 덮인 바위 절벽을 붙잡고 오르는 1인칭 화면 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 9,
@@ -220,11 +220,11 @@
       "source_title": "Frozen T-shirt experiment",
       "source_start_sec": 45.0,
       "source_end_sec": 46.12,
-      "selected_scene_id": "fVzidz9bx4o_45.00-46.12",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\fVzidz9bx4o_45.00-46.12.mp4",
+      "selected_scene_id": "fVzidz9bx4o_45.00-46.12_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\fVzidz9bx4o_45.00-46.12_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "영하 날씨에 젖은 빨간 셔츠를 옷걸이에 들고 있는 기상캐스터"
+      "selection_note": "영하 날씨에 젖은 빨간 셔츠를 옷걸이에 들고 있는 기상캐스터 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 10,
@@ -241,11 +241,11 @@
       "source_title": "The Frozen T-Shirt Experiment",
       "source_start_sec": 30.0,
       "source_end_sec": 31.12,
-      "selected_scene_id": "msQAmK6jVrI_30.00-31.12",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\msQAmK6jVrI_30.00-31.12.mp4",
+      "selected_scene_id": "msQAmK6jVrI_30.00-31.12_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\msQAmK6jVrI_30.00-31.12_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "밤 추위에 그대로 얼어 판처럼 굳은 셔츠"
+      "selection_note": "밤 추위에 그대로 얼어 판처럼 굳은 셔츠 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 11,
@@ -262,15 +262,15 @@
       "source_title": "Winter Hike in Snow and Sleet | Quinalt Loop in the Olympic Peninsula | 4k Forest Walk |",
       "source_start_sec": 230.0,
       "source_end_sec": 231.54,
-      "selected_scene_id": "_gR9URNoOCo_230.00-231.54",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\_gR9URNoOCo_230.00-231.54.mp4",
+      "selected_scene_id": "_gR9URNoOCo_230.00-231.54_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\_gR9URNoOCo_230.00-231.54_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "눈 오는 숲, 땅에서 올려다본 나무 꼭대기"
+      "selection_note": "눈 오는 숲, 땅에서 올려다본 나무 꼭대기 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 12,
-      "caption_text": "선 채로 잠들어 버림",
+      "caption_text": "선 채로 잠들어 버렸어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "snowy forest, still",
@@ -283,11 +283,11 @@
       "source_title": "Winter Hike in Snow and Sleet | Quinalt Loop in the Olympic Peninsula | 4k Forest Walk |",
       "source_start_sec": 250.6,
       "source_end_sec": 251.85,
-      "selected_scene_id": "_gR9URNoOCo_250.60-251.85",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\_gR9URNoOCo_250.60-251.85.mp4",
+      "selected_scene_id": "_gR9URNoOCo_250.60-251.85_src_L1.30",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\_gR9URNoOCo_250.60-251.85_src_L1.30.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "올려다본 나무들이 빙글 도는 화면(선 채로 잠듦)"
+      "selection_note": "올려다본 나무들이 빙글 도는 화면(선 채로 잠듦) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 13,
@@ -304,15 +304,15 @@
       "source_title": "Winter Hike in Snow and Sleet | Quinalt Loop in the Olympic Peninsula | 4k Forest Walk |",
       "source_start_sec": 244.0,
       "source_end_sec": 245.48,
-      "selected_scene_id": "_gR9URNoOCo_244.00-245.48",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\_gR9URNoOCo_244.00-245.48.mp4",
+      "selected_scene_id": "_gR9URNoOCo_244.00-245.48_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\_gR9URNoOCo_244.00-245.48_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "어두운 겨울 숲(겨우 깨서 신호)"
+      "selection_note": "어두운 겨울 숲(겨우 깨서 신호) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 14,
-      "caption_text": "친구 덕에 살았음",
+      "caption_text": "친구 덕에 살았는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "archival photo of fishing partners",
@@ -325,11 +325,11 @@
       "source_title": "Eddie Bauer Evening Magazine segment",
       "source_start_sec": 79.9,
       "source_end_sec": 81.07,
-      "selected_scene_id": "4pmfTJ2v8kA_79.90-81.07",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\4pmfTJ2v8kA_79.90-81.07.mp4",
+      "selected_scene_id": "4pmfTJ2v8kA_79.90-81.07_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\4pmfTJ2v8kA_79.90-81.07_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "옛 사진: 강에서 배를 탄 두 사람이 물고기를 건지는 모습(친구 덕에)",
+      "selection_note": "옛 사진: 강에서 배를 탄 두 사람이 물고기를 건지는 모습(친구 덕에) [DEC-051 원본 비율로 다시 자름]",
       "crop": "위·아래 검은 띠만 잘라냄"
     },
     {
@@ -347,11 +347,11 @@
       "source_title": "Eddie Bauer Evening Magazine segment",
       "source_start_sec": 73.1,
       "source_end_sec": 74.05,
-      "selected_scene_id": "4pmfTJ2v8kA_73.10-74.05",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\4pmfTJ2v8kA_73.10-74.05.mp4",
+      "selected_scene_id": "4pmfTJ2v8kA_73.10-74.05_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\4pmfTJ2v8kA_73.10-74.05_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "벽에 걸린 낚시꾼 시절 사진 액자들(그때 떠오른 게)",
+      "selection_note": "벽에 걸린 낚시꾼 시절 사진 액자들(그때 떠오른 게) [DEC-051 원본 비율로 다시 자름]",
       "crop": "위·아래 검은 띠만 잘라냄"
     },
     {
@@ -369,16 +369,16 @@
       "source_title": "Russo-Japanese War, russian army",
       "source_start_sec": 10.0,
       "source_end_sec": 10.81,
-      "selected_scene_id": "78dMTSkYXtI_10.00-10.81",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\78dMTSkYXtI_10.00-10.81.mp4",
+      "selected_scene_id": "78dMTSkYXtI_10.00-10.81_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\78dMTSkYXtI_10.00-10.81_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "1900년대 러시아군 기록 영상 속 병사 얼굴(삼촌 세대의 러시아 군인)",
+      "selection_note": "1900년대 러시아군 기록 영상 속 병사 얼굴(삼촌 세대의 러시아 군인) [DEC-051 원본 비율로 다시 자름]",
       "crop": "기록 영상 테두리 안 4:3 화면만(비율 맞춤), 채널 로고(붉은 별) 그대로"
     },
     {
       "slot_index": 17,
-      "caption_text": "러시아 군인 얘기였음",
+      "caption_text": "러시아 군인 얘기",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
       "visual_query": "Russian soldiers archival film",
@@ -391,11 +391,11 @@
       "source_title": "Russo-Japanese War, russian army",
       "source_start_sec": 206.0,
       "source_end_sec": 207.36,
-      "selected_scene_id": "78dMTSkYXtI_206.00-207.36",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\78dMTSkYXtI_206.00-207.36.mp4",
+      "selected_scene_id": "78dMTSkYXtI_206.00-207.36_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\78dMTSkYXtI_206.00-207.36_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "외투에 담요를 두른 채 행진하는 러시아 병사들",
+      "selection_note": "외투에 담요를 두른 채 행진하는 러시아 병사들 [DEC-051 원본 비율로 다시 자름]",
       "crop": "기록 영상 테두리 안 4:3 화면만"
     },
     {
@@ -413,11 +413,11 @@
       "source_title": "Russo-Japanese War, russian army",
       "source_start_sec": 200.6,
       "source_end_sec": 201.72,
-      "selected_scene_id": "78dMTSkYXtI_200.60-201.72",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\78dMTSkYXtI_200.60-201.72.mp4",
+      "selected_scene_id": "78dMTSkYXtI_200.60-201.72_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\78dMTSkYXtI_200.60-201.72_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "두꺼운 외투를 입은 병사들 클로즈업(코트)",
+      "selection_note": "두꺼운 외투를 입은 병사들 클로즈업(코트) [DEC-051 원본 비율로 다시 자름]",
       "crop": "기록 영상 테두리 안 4:3 화면만"
     },
     {
@@ -435,11 +435,11 @@
       "source_title": "Russo-Japanese War, russian army",
       "source_start_sec": 118.0,
       "source_end_sec": 118.83,
-      "selected_scene_id": "78dMTSkYXtI_118.00-118.83",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\78dMTSkYXtI_118.00-118.83.mp4",
+      "selected_scene_id": "78dMTSkYXtI_118.00-118.83_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\78dMTSkYXtI_118.00-118.83_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "희게 덮인 산비탈 참호(만주 겨울)",
+      "selection_note": "희게 덮인 산비탈 참호(만주 겨울) [DEC-051 원본 비율로 다시 자름]",
       "crop": "기록 영상 테두리 안 4:3 화면만"
     },
     {
@@ -457,11 +457,11 @@
       "source_title": "Russo-Japanese War, russian army",
       "source_start_sec": 122.2,
       "source_end_sec": 123.03,
-      "selected_scene_id": "78dMTSkYXtI_122.20-123.03",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\78dMTSkYXtI_122.20-123.03.mp4",
+      "selected_scene_id": "78dMTSkYXtI_122.20-123.03_src_L0.88",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\78dMTSkYXtI_122.20-123.03_src_L0.88.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "긴 외투 차림으로 참호 앞을 지나는 병사들(버텼다)",
+      "selection_note": "긴 외투 차림으로 참호 앞을 지나는 병사들(버텼다) [DEC-051 원본 비율로 다시 자름]",
       "crop": "기록 영상 테두리 안 4:3 화면만"
     },
     {
@@ -479,11 +479,11 @@
       "source_title": "같은 털인데 가격 왜 다른가 했더니. 국민 겨울 교복 패딩 속 털 채워지는 과정ㅣ오리털 패딩 제작과정ㅣ한국공장ㅣ극한직업│#골라듄다큐",
       "source_start_sec": 48.0,
       "source_end_sec": 49.46,
-      "selected_scene_id": "UOyYpit_BiU_48.00-49.46",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\UOyYpit_BiU_48.00-49.46.mp4",
+      "selected_scene_id": "UOyYpit_BiU_48.00-49.46_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\UOyYpit_BiU_48.00-49.46_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "공장에 수북이 쌓인 깃털·솜털 원료(털을 사다가)",
+      "selection_note": "공장에 수북이 쌓인 깃털·솜털 원료(털을 사다가) [DEC-051 원본 비율로 다시 자름]",
       "crop": "'오리털 원료' 자막이 나오는 구간(54초~)은 피함"
     },
     {
@@ -501,11 +501,11 @@
       "source_title": "같은 털인데 가격 왜 다른가 했더니. 국민 겨울 교복 패딩 속 털 채워지는 과정ㅣ오리털 패딩 제작과정ㅣ한국공장ㅣ극한직업│#골라듄다큐",
       "source_start_sec": 796.0,
       "source_end_sec": 797.33,
-      "selected_scene_id": "UOyYpit_BiU_796.00-797.33",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\UOyYpit_BiU_796.00-797.33.mp4",
+      "selected_scene_id": "UOyYpit_BiU_796.00-797.33_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\UOyYpit_BiU_796.00-797.33_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "재봉틀로 패딩 겉감을 누비는 손"
+      "selection_note": "재봉틀로 패딩 겉감을 누비는 손 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 23,
@@ -522,11 +522,11 @@
       "source_title": "같은 털인데 가격 왜 다른가 했더니. 국민 겨울 교복 패딩 속 털 채워지는 과정ㅣ오리털 패딩 제작과정ㅣ한국공장ㅣ극한직업│#골라듄다큐",
       "source_start_sec": 734.5,
       "source_end_sec": 736.04,
-      "selected_scene_id": "UOyYpit_BiU_734.50-736.04",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\UOyYpit_BiU_734.50-736.04.mp4",
+      "selected_scene_id": "UOyYpit_BiU_734.50-736.04_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\UOyYpit_BiU_734.50-736.04_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "칸칸이 털이 채워져 부푼 누빔 칸들(털이 한쪽으로 안 쏠리게)"
+      "selection_note": "칸칸이 털이 채워져 부푼 누빔 칸들(털이 한쪽으로 안 쏠리게) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 24,
@@ -543,11 +543,11 @@
       "source_title": "Eddie Bauer Evening Magazine segment",
       "source_start_sec": 26.6,
       "source_end_sec": 28.0,
-      "selected_scene_id": "4pmfTJ2v8kA_26.60-28.00",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\4pmfTJ2v8kA_26.60-28.00.mp4",
+      "selected_scene_id": "4pmfTJ2v8kA_26.60-28.00_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\4pmfTJ2v8kA_26.60-28.00_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "박물관의 옛 스카이라이너, 마름모 누빔 다운재킷",
+      "selection_note": "박물관의 옛 스카이라이너, 마름모 누빔 다운재킷 [DEC-051 원본 비율로 다시 자름]",
       "crop": "위·아래 검은 띠만 잘라냄"
     },
     {
@@ -565,16 +565,16 @@
       "source_title": "First Look: The Original Down Jacket Gets an Update | Eddie Bauer x Huckberry Skyliner | Gear Lab",
       "source_start_sec": 76.1,
       "source_end_sec": 77.5,
-      "selected_scene_id": "vU6mFM4h5sw_76.10-77.50",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\vU6mFM4h5sw_76.10-77.50.mp4",
+      "selected_scene_id": "vU6mFM4h5sw_76.10-77.50_src_L1.46",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\vU6mFM4h5sw_76.10-77.50_src_L1.46.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "미국 특허청 디자인 특허 문서(스카이라이너)",
+      "selection_note": "미국 특허청 디자인 특허 문서(스카이라이너) [DEC-051 원본 비율로 다시 자름]",
       "crop": "끝 배율 1.03×(1+0.05×1.28)≈1.10에서 문서 맨 위 'UNITED STATES PATENT OFFICE'가 잘리지 않게 이 클립만 88%로 줄여 넣음(배경은 원본과 같은 남색)"
     },
     {
       "slot_index": 26,
-      "caption_text": "다운재킷 특허를 받음",
+      "caption_text": "다운재킷 특허를 받았어",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
       "visual_query": "patent drawing diamond quilting",
@@ -587,11 +587,11 @@
       "source_title": "First Look: The Original Down Jacket Gets an Update | Eddie Bauer x Huckberry Skyliner | Gear Lab",
       "source_start_sec": 91.0,
       "source_end_sec": 92.41,
-      "selected_scene_id": "vU6mFM4h5sw_91.00-92.41",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\vU6mFM4h5sw_91.00-92.41.mp4",
+      "selected_scene_id": "vU6mFM4h5sw_91.00-92.41_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\vU6mFM4h5sw_91.00-92.41_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "특허 도면 FIG.1·FIG.2 마름모 누빔 재킷",
+      "selection_note": "특허 도면 FIG.1·FIG.2 마름모 누빔 재킷 [DEC-051 원본 비율로 다시 자름]",
       "crop": "끝 배율 1.12×(1+0.05×1.29)≈1.19에서 도면 위아래가 잘리지 않게 이 클립만 80%로 줄여 넣음"
     },
     {
@@ -609,11 +609,11 @@
       "source_title": "First Look: The Original Down Jacket Gets an Update | Eddie Bauer x Huckberry Skyliner | Gear Lab",
       "source_start_sec": 144.1,
       "source_end_sec": 145.63,
-      "selected_scene_id": "vU6mFM4h5sw_144.10-145.63",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\vU6mFM4h5sw_144.10-145.63.mp4",
+      "selected_scene_id": "vU6mFM4h5sw_144.10-145.63_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\vU6mFM4h5sw_144.10-145.63_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "숲에서 마름모 누빔 스카이라이너(복각판)를 입은 사람(이 패딩)"
+      "selection_note": "숲에서 마름모 누빔 스카이라이너(복각판)를 입은 사람(이 패딩) [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 28,
@@ -630,15 +630,15 @@
       "source_title": "WINTER RUN by Todd Moen - Pacific Northwest Winter Steelhead Fly Fishing",
       "source_start_sec": 247.1,
       "source_end_sec": 247.85,
-      "selected_scene_id": "trZJ4GZ1qqs_247.10-247.85",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\trZJ4GZ1qqs_247.10-247.85.mp4",
+      "selected_scene_id": "trZJ4GZ1qqs_247.10-247.85_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\trZJ4GZ1qqs_247.10-247.85_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "겨울 강에서 낚싯대를 휘두르는 낚시꾼"
+      "selection_note": "겨울 강에서 낚싯대를 휘두르는 낚시꾼 [DEC-051 원본 비율로 다시 자름]"
     },
     {
       "slot_index": 29,
-      "caption_text": "가 봐야겠음",
+      "caption_text": "가 봐야지",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 착지 장면",
       "visual_query": "walking into the forest in quilted jacket",
@@ -651,11 +651,11 @@
       "source_title": "First Look: The Original Down Jacket Gets an Update | Eddie Bauer x Huckberry Skyliner | Gear Lab",
       "source_start_sec": 200.6,
       "source_end_sec": 201.5,
-      "selected_scene_id": "vU6mFM4h5sw_200.60-201.50",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch1_05\\clips\\vU6mFM4h5sw_200.60-201.50.mp4",
+      "selected_scene_id": "vU6mFM4h5sw_200.60-201.50_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\clips_src\\vU6mFM4h5sw_200.60-201.50_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "스카이라이너를 입고 숲으로 걸어 들어가는 뒷모습(가 봐야겠음)"
+      "selection_note": "스카이라이너를 입고 숲으로 걸어 들어가는 뒷모습(가 봐야겠음) [DEC-051 원본 비율로 다시 자름]"
     }
   ]
 }

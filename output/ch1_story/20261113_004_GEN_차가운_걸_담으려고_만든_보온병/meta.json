@@ -4,7 +4,7 @@
   "ref_video_id": "MUPk8KnmOz4",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T07:50:09.933810",
+  "created_at": "2026-11-15T20:58:42.034266",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "차가운 걸 담으려고 만든 보온병",
@@ -220,5 +220,11 @@
       "start_sec": 182.75,
       "end_sec": 183.85
     }
-  ]
+  ],
+  "ab_test": {
+    "variant": "A",
+    "pair_folder": "20261115_007_GEN_보온병의_진짜_주인",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
 }

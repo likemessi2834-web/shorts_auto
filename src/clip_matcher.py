@@ -792,6 +792,49 @@ def _promote(slot: Dict[str, Any], cand: Dict[str, Any], note: str) -> None:
     slot["selection_note"] = note
 
 
+def _scene_key(sc: Dict[str, Any]) -> Tuple[Any, Any, Any]:
+    return sc.get("source_url"), sc.get("source_start_sec"), sc.get("source_end_sec")
+
+
+def _slot_needs(output_dir: Path, scenes: List[Dict[str, Any]]) -> Dict[Tuple[Any, Any, Any], float]:
+    """T-071: seconds each source window must last in the render, computed like renderer.py (caption i -> scene
+    i % n, length max(round(end-start, 2), 0.5); consecutive slots on the same clip play as one shot, so the run's
+    earlier time is added). Empty when 02_words.json is missing."""
+    wp = output_dir / "02_words.json"
+    if not wp.is_file() or not scenes:
+        return {}
+    caps = json.loads(wp.read_text(encoding="utf-8")).get("aligned_captions", [])
+    need: Dict[Tuple[Any, Any, Any], float] = {}
+    cont, prev = 0.0, 0.0
+    for i, c in enumerate(caps):
+        k = _scene_key(scenes[i % len(scenes)])
+        dur = max(round(c["end_sec"] - c["start_sec"], 2), 0.5)
+        cont = cont + prev if i > 0 and _scene_key(scenes[(i - 1) % len(scenes)]) == k else 0.0
+        prev = dur
+        need[k] = max(need.get(k, 0.0), cont + dur)
+    return need
+
+
+def _first_cut_after(clip: Path, t0: float):
+    """T-071: time (s from clip start) of the first frame at/after t0 that no longer looks like the last frame before
+    t0 (64x36 gray, mean abs diff > 12). Compares against that fixed frame, not the previous one, so dissolves
+    (L-VIS-027) are caught too. None = no change, False = detection failed."""
+    import numpy as np
+
+    r = subprocess.run([str(FFMPEG_EXE), "-v", "error", "-i", str(clip), "-vf", "fps=30,scale=64:36,format=gray",
+                        "-f", "rawvideo", "-"], capture_output=True, timeout=120)
+    if r.returncode != 0 or not r.stdout:
+        return False
+    fr = np.frombuffer(r.stdout, np.uint8).reshape(-1, 36, 64).astype(np.int16)
+    i0 = int(t0 * 30 + 1e-6)
+    if i0 < 1 or i0 >= len(fr):
+        return False
+    for i in range(i0, len(fr)):
+        if np.abs(fr[i] - fr[i0 - 1]).mean() > 12:
+            return i / 30
+    return None
+
+
 def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]:
     """DEC-051 (T-071): re-cut every selected scene of an existing video at the source aspect (height 1080, no square
     crop, no shrink+blur 'fit'), from the same source_url and the same start/end recorded in 03_timeline.json, then
@@ -802,6 +845,8 @@ def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]
     clips_dir = temp_job_dir / "clips_src"
     clips_dir.mkdir(parents=True, exist_ok=True)
     streams: Dict[str, Optional[str]] = {}
+    need = _slot_needs(output_dir, tl.get("timeline_scenes", []))
+    enc = ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p"]
     ok, failed = 0, []
     for sc in tl.get("timeline_scenes", []):
         url = sc.get("source_url") or ""
@@ -809,16 +854,32 @@ def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]
             continue
         s, e = float(sc["source_start_sec"]), float(sc["source_end_sec"])
         vid = re.sub(r"[^\w-]", "", url.split("v=")[-1].split("/")[-1])[:20]
-        out = clips_dir / f"{vid}_{s:.2f}-{e:.2f}_src.mp4"
+        base = round(e - s, 2)
+        want = round(need.get(_scene_key(sc), 0.0) + 0.04, 2)  # +1 frame margin
+        ext = want > base + 0.02  # T-071: slot needs >= the recorded window (frame rounding) -> extend, never loop
+        out = clips_dir / (f"{vid}_{s:.2f}-{e:.2f}_src" + (f"_L{want:.2f}" if ext else "") + ".mp4")
         if not (out.exists() and out.stat().st_size > 5_000):
             if url not in streams:
                 streams[url] = _get_stream_url(url)
             if not streams[url]:
                 failed.append(sc.get("slot_index"))
                 continue
-            subprocess.run([str(FFMPEG_EXE), "-y", "-ss", str(s), "-i", streams[url], "-t", str(round(e - s, 2)),
-                            "-vf", "scale=-2:1080", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                            "-pix_fmt", "yuv420p", str(out)], capture_output=True, timeout=180)
+            if not ext:
+                subprocess.run([str(FFMPEG_EXE), "-y", "-ss", str(s), "-t", str(base), "-i", streams[url],
+                                "-vf", "scale=-2:1080", *enc, str(out)], capture_output=True, timeout=180)
+            else:
+                # T-071 (L-VIS-031): take the source past `e` only up to 0.05 s before the picture changes
+                # (_first_cut_after); whatever is still missing is a freeze of the last frame (tpad). Input -ss/-t order.
+                raw = clips_dir / (out.stem + "_raw.mp4")
+                subprocess.run([str(FFMPEG_EXE), "-y", "-ss", str(s), "-t", str(want), "-i", streams[url],
+                                "-vf", "scale=-2:1080", *enc, str(raw)], capture_output=True, timeout=180)
+                if raw.exists() and raw.stat().st_size > 5_000:
+                    cut = _first_cut_after(raw, base)  # a change within 0.05 s of `e` -> no extension
+                    keep = base if cut is False else want if cut is None else max(base, min(want, cut - 0.05))
+                    subprocess.run([str(FFMPEG_EXE), "-y", "-t", f"{keep:.3f}", "-i", str(raw),
+                                    "-vf", f"tpad=stop_mode=clone:stop_duration={want}", "-t", str(want), *enc,
+                                    str(out)], capture_output=True, timeout=180)
+                    raw.unlink()
         if out.exists() and out.stat().st_size > 5_000:
             sc["selected_clip_path"] = str(out)
             sc["selected_scene_id"] = out.stem

@@ -1,0 +1,223 @@
+{
+  "prod_id": "20261115_009_GEN_숫돌_가루를_안_씻는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "NXhVfQBvpS4",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T19:59:09.607357",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "숫돌 가루를 안 씻는 이유",
+      "description": "셰프가 숫돌 검은 가루를 안 씻는 이유\n#숫돌 #칼갈기 #칼가는법 #주방꿀팁 #셰프 #쇼츠",
+      "pinned_comment": "📌 영상 속 숫돌 요령 (신동민 셰프)\n· 칼 갈다 나오는 검은 돌가루는 바로 씻어 내지 않기 — 칼과 같이 마찰되면서 갈리는 거라고 함\n· 칼이 아니라 돌을 간다는 생각으로, 가운데만 누르지 말고 숫돌 전체를 고르게\n· 갈다가 숫돌을 평평한 데 대 보고 뜬 곳이 없는지 확인. 다 갈았을 때 돌이 평평하면 잘 간 것\n· 각도가 헷갈리면 100원짜리 동전을 칼 밑에 끼워 기준을 잡음\n\n🎬 영상에 못 담은 비하인드\n· 숫돌은 갈기 전 30분~1시간 정도 물에 담가 두기를 추천. 계속 담가 두면 돌이 부스러지거나 금방 망가진다고 함\n· 숫돌을 두 개 살 땐 같은 방수로(예: 1000방 두 개). 마지막에 두 돌을 맞대 평탄 작업을 하는데, 거친 돌과 같이 갈면 고운 돌이 망가진다고 함\n· 숫자가 적힌 면은 바닥으로 두고 반대쪽을 쓰면 앞뒤가 헷갈리지 않음\n· 칼을 갈 때 뒤로 누가 지나가면 손을 멈춘다고 함. 원본의 날 확인 장면은 화면에도 '함부로 따라하지 마세요'라고 나오니 따라 하지 마세요\n\n📹 클립 출처: 마스터셰프 신동민 「마스터의 칼 가는 법 | 숫돌 관리, 구매, 칼 가는 법의 총정리」"
+    },
+    "instagram_reels": "셰프가 숫돌 검은 가루를 안 씻는 이유\n#숫돌 #칼갈기 #칼가는법 #주방꿀팁 #셰프 #릴스",
+    "tiktok": "셰프가 숫돌 검은 가루를 안 씻는 이유\n#숫돌 #칼갈기 #칼가는법 #주방꿀팁 #셰프",
+    "threads": "셰프가 숫돌 검은 가루를 안 씻는 이유",
+    "naver_clip": "셰프가 숫돌 검은 가루를 안 씻는 이유\n#숫돌 #칼갈기 #칼가는법 #주방꿀팁 #셰프"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 346.2,
+      "end_sec": 347.38
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 198.24,
+      "end_sec": 199.16
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 8.14,
+      "end_sec": 9.66
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 11.26,
+      "end_sec": 12.17
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 200.02,
+      "end_sec": 200.63
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 197.25,
+      "end_sec": 198.15
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 347.75,
+      "end_sec": 348.74
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 201.77,
+      "end_sec": 202.74
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 245.6,
+      "end_sec": 246.27
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 247.03,
+      "end_sec": 247.7
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 249.2,
+      "end_sec": 250.67
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 165.2,
+      "end_sec": 166.09
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 166.09,
+      "end_sec": 166.72
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 168.12,
+      "end_sec": 168.66
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 170.0,
+      "end_sec": 171.22
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 176.25,
+      "end_sec": 177.3
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 178.67,
+      "end_sec": 180.17
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 181.12,
+      "end_sec": 182.16
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 187.5,
+      "end_sec": 188.23
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 189.5,
+      "end_sec": 190.7
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 190.8,
+      "end_sec": 191.69
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 304.3,
+      "end_sec": 305.27
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 307.15,
+      "end_sec": 307.99
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 309.0,
+      "end_sec": 309.97
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 204.62,
+      "end_sec": 205.49
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 340.0,
+      "end_sec": 341.02
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ZUv8m5ZeSY",
+      "start_sec": 468.55,
+      "end_sec": 470.15
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261113_005_GEN_칼_말고_돌을_가는_셰프",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

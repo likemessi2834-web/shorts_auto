@@ -471,87 +471,87 @@
       "claim": "#L1 2002년 '워터 슬리핑 마스크' 출시, '슬리핑 뷰티' 새 카테고리 제시",
       "source": "https://www.apgroup.com/int/ko/news/2021-07-06.html",
       "quote": "라네즈는 2002년 ‘워터 슬리핑 마스크’를 출시하며 ‘슬리핑 뷰티’라는 새로운 카테고리를 제시한 바 있다.",
-      "source_file": "temp/T-072/articles/a04.txt",
+      "source_file": "temp/T-077/articles/a04.txt",
       "used_in": "s02 / ⑧"
     },
     {
       "claim": "#L2 수면 중 피부는 피지 분비가 가장 적고 수분 손실량은 높음(아모레퍼시픽 관계자)",
       "source": "https://www.fnnews.com/news/202211061831179280",
       "quote": "아모레퍼시픽 관계자는 \"수면 중의 피부는 피지 분비가 가장 적은 반면, 수분 손실량은 높다\"며 \"복잡하고 귀찮은 과정 없이 '간편하게 바르고 자는 마스크'를 통해 잠자는 시간 동안 피부 컨디션을 회복시키고 보습, 정화, 진정 기능을 통해 재생의 시간을 갖도록 돕고자 했다\"고 설명했다.",
-      "source_file": "temp/T-072/articles/a10.txt",
+      "source_file": "temp/T-077/articles/a10.txt",
       "used_in": "s03"
     },
     {
       "claim": "#L3 '간편하게 바르고 자는 마스크'로 보습·정화·진정을 돕고자 함(관계자 발언, s04 직접 인용 R-40)",
       "source": "https://www.fnnews.com/news/202211061831179280",
       "quote": "아모레퍼시픽 관계자는 \"수면 중의 피부는 피지 분비가 가장 적은 반면, 수분 손실량은 높다\"며 \"복잡하고 귀찮은 과정 없이 '간편하게 바르고 자는 마스크'를 통해 잠자는 시간 동안 피부 컨디션을 회복시키고 보습, 정화, 진정 기능을 통해 재생의 시간을 갖도록 돕고자 했다\"고 설명했다.",
-      "source_file": "temp/T-072/articles/a10.txt",
+      "source_file": "temp/T-077/articles/a10.txt",
       "used_in": "s01 바르고 그냥 자는 팩 / s04"
     },
     {
       "claim": "#L4 2015년 자료: 잠을 자지 않고 제품을 쓴 임상, 바르지 않고 8시간 숙면한 피부와 비교",
       "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
       "quote": "이러한 효능은 수면을 하지 않고 워터 슬리핑 마스크를 사용한 임상 실험 결과로도 입증되었다. / 제품을 도포하지 않은 상태로 8시간 숙면한 피부보다 비수면 상태라도 제품을 도포한 피부는 수분, 각질량, 윤기, 칙칙함 등이 개선된다는 결과를 얻었다.",
-      "source_file": "temp/T-072/articles/a06.txt",
+      "source_file": "temp/T-077/articles/a06.txt",
       "used_in": "s06 2015년 출시 땐 잠을 안 잔 피부 … 8시간 푹 잔 피부랑 비교함 / s07"
     },
     {
       "claim": "#L5 2025년 자료 각주: 8시간 숙면 피부 대비 4시간 수면 부족 상태 비교 시험, 숙면 유도효과를 의미하지 않음",
       "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
       "quote": "8시간 숙면 피부 대비 4시간 수면 부족 상태에서 제품 사용 후 피부 수분량, 탄력, 밝기, 윤기를 비교한 인체적용시험 결과이며, 숙면 유도효과를 의미하는 것이 아님.",
-      "source_file": "temp/T-072/articles/a05.txt",
+      "source_file": "temp/T-077/articles/a05.txt",
       "used_in": "s06 작년 리뉴얼 땐 잠이 4시간 모자란 피부 / s07 / ⑧"
     },
     {
       "claim": "#L7 2025년 8월 '슬리핑 마스크' 2종 리뉴얼 출시(대본 '작년 리뉴얼' = 2025년, 오늘 2026-11-14 기준)",
       "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
       "quote": "글로벌 뷰티 브랜드 라네즈가 더욱 새로워진 '슬리핑 마스크' 2종을 리뉴얼 출시했다.",
-      "source_file": "temp/T-072/articles/a05.txt",
+      "source_file": "temp/T-077/articles/a05.txt",
       "used_in": "s06"
     },
     {
       "claim": "#L6 라네즈 슬리핑 마스크 누적 판매 5,830만 개(2007.07~2024.11 국내·해외 누계)",
       "source": "https://www.apgroup.com/int/ko/news/2025-08-04-1.html",
       "quote": "라네즈 슬리핑 마스크는 누적 판매 5,830만 개 / 2007.07~2024.11 국내 및 해외 누계 판매 수량",
-      "source_file": "temp/T-072/articles/a05.txt",
+      "source_file": "temp/T-077/articles/a05.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#L8 2015년 '워터 슬리핑 마스크'는 '워터 슬리핑 팩_EX'를 5년간 연구해 업그레이드한 제품",
       "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
       "quote": "라네즈 워터 슬리핑 마스크는 라네즈 글로벌 베스트 셀러, 워터 슬리핑 팩_EX가 5년간의 연구를 통해 업그레이드 된 제품으로, 수면 상태의 피부에 최적화되어 밤 사이 피부 컨디션을 활성화시키고 수분을 보충해주어 푹 잔 듯한 숙면 피부로 만들어 주는 슬리핑 전용 마스크이다.",
-      "source_file": "temp/T-072/articles/a06.txt",
+      "source_file": "temp/T-077/articles/a06.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#L9 2015년 임상 조건(엘리드, 25-35세 여성 24명, 2014.10.07~10.14)",
       "source": "https://www.apgroup.com/int/ko/news/brand-2015-03-230.html",
       "quote": "(*연구기관 : ㈜ 엘리드, *연구대상 : 25-35세 여성 24명, *연구기간 : 2014년 10월 07일~2014년 10월 14일)",
-      "source_file": "temp/T-072/articles/a06.txt",
+      "source_file": "temp/T-077/articles/a06.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#L10 2021년 심포지엄: 부족한 수면 시간은 모공·안색 등 피부 문제",
       "source": "https://www.apgroup.com/int/ko/news/2021-07-06.html",
       "quote": "루첸펑 연구원은 “최근 스마트폰 사용으로 인해 수면의 질이 나빠지는 경우가 많다. / 부족한 수면 시간은 모공, 안색 등 피부에 다양한 문제가 된다”라고 설명했다.",
-      "source_file": "temp/T-072/articles/a04.txt",
+      "source_file": "temp/T-077/articles/a04.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#L11 2000년대 초반부터 밤사이 피부 케어 연구 바탕으로 슬리핑 마스크 등 출시",
       "source": "https://www.fnnews.com/news/202211061831179280",
       "quote": "6일 업계에 따르면 아모레퍼시픽은 지난 2000년대 초반부터 밤사이 수면의 정화 작용을 도우면서 피부를 케어하는 연구를 바탕으로 '슬리핑 마스크'나 '립 슬리핑 마스크' 등을 선보여왔다.",
-      "source_file": "temp/T-072/articles/a10.txt",
+      "source_file": "temp/T-077/articles/a10.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#L12 (다른 제품) 립 슬리핑 마스크 베리향, 2022년 7월 아마존 프라임데이 뷰티·퍼스널 케어 최다 판매",
       "source": "https://www.fnnews.com/news/202211061831179280",
       "quote": "아마존이 지난 7월 진행한 '아마존프라임 데이' 행사에서 라네즈의 '립 슬리핑 마스크 베리향'은 아마존 뷰티·퍼스널 케어 부문에서 가장 많이 판매한 제품으로 집계됐다.",
-      "source_file": "temp/T-072/articles/a10.txt",
+      "source_file": "temp/T-077/articles/a10.txt",
       "used_in": "⑧"
     }
   ],
   "ab_variant": "A",
-  "ab_condition": "설명란 A/B(FB-031): upload_description 첫 줄만 다름 — A 제품명형('라네즈 워터 슬리핑 마스크, 바르고 그냥 자는 팩이 생긴 이유') / B 일반어형('바르고 그냥 자는 수면팩이 생긴 이유', 브랜드명은 해시태그 줄에만). 대본·제목(②⑦)·화면·⑧·해시태그 줄은 같음. 성과 비교는 트래픽 소스 '유튜브 검색' 유입을 함께 봄[가설]. 짝: A 20261114_014_GEN_바르고_그냥_자는_팩이_생긴_이유 / B 20261114_015_GEN_바르고_그냥_자는_팩이_생긴_이유_B"
+  "ab_condition": "설명란 A/B(FB-034): upload_description 첫 줄만 다름 — A 제품명형('라네즈 워터 슬리핑 마스크, 바르고 그냥 자는 팩이 생긴 이유') / B 일반어형('바르고 그냥 자는 수면팩이 생긴 이유', 브랜드명은 해시태그 줄에만). 대본·제목(②⑦)·화면·⑧·해시태그 줄은 같음. 성과 비교는 트래픽 소스 '유튜브 검색' 유입을 함께 봄[가설]. 짝: A 20261114_014_GEN_바르고_그냥_자는_팩이_생긴_이유 / B 20261114_015_GEN_바르고_그냥_자는_팩이_생긴_이유_B"
 }

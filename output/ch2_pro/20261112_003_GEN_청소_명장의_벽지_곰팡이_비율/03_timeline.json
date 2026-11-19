@@ -24,12 +24,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 8.55,
       "source_end_sec": 9.32,
-      "selected_scene_id": "9Yvr7CJlL3I_8.55-9.32_fit925",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_8.55-9.32_fit925.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_8.55-9.32_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_8.55-9.32_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "인트로 벽지 곰팡이 <청소 전>/<청소 후> 비교 + 자막 '없어지는 거예요, 사라지는 거예요' (결과 먼저 보여 주는 훅)",
-      "crop": "원본 전체를 0.925배로 줄여 검은 여백에 넣음(렌더 확대 1.142배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "인트로 벽지 곰팡이 <청소 전>/<청소 후> 비교 + 자막 '없어지는 거예요, 사라지는 거예요' (결과 먼저 보여 주는 훅) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.925배로 줄여 검은 여백에 넣음(렌더 확대 1.142배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 1,
@@ -45,12 +46,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 814.1,
       "source_end_sec": 815.02,
-      "selected_scene_id": "9Yvr7CJlL3I_814.10-815.02_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_814.10-815.02_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_814.10-815.02_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_814.10-815.02_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "장갑 손가락이 가리키는 벽지 곰팡이 클로즈업 + 자막 '어쨌든 곰팡이에요'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "장갑 손가락이 가리키는 벽지 곰팡이 클로즈업 + 자막 '어쨌든 곰팡이에요' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 2,
@@ -66,12 +68,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 881.35,
       "source_end_sec": 881.96,
-      "selected_scene_id": "9Yvr7CJlL3I_881.35-881.96_fit960",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_881.35-881.96_fit960.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_881.35-881.96_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_881.35-881.96_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "걸레를 들고 '이거 하나면 됩니다. 하나' (병은 아직 안 보임 → '이것만' 궁금증 유지)",
-      "crop": "원본 전체를 0.960배로 줄여 검은 여백에 넣음(렌더 확대 1.154배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "걸레를 들고 '이거 하나면 됩니다. 하나' (병은 아직 안 보임 → '이것만' 궁금증 유지) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.960배로 줄여 검은 여백에 넣음(렌더 확대 1.154배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 3,
@@ -87,12 +90,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 14.55,
       "source_end_sec": 15.48,
-      "selected_scene_id": "9Yvr7CJlL3I_14.55-15.48_fit975",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_14.55-15.48_fit975.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_14.55-15.48_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_14.55-15.48_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "이름 카드 '20년 경력 청소 명장' (숫자 20년 일치, L-SCR-003)",
-      "crop": "원본 전체를 0.975배로 줄여 검은 여백에 넣음(렌더 확대 1.078배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "이름 카드 '20년 경력 청소 명장' (숫자 20년 일치, L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.975배로 줄여 검은 여백에 넣음(렌더 확대 1.078배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 4,
@@ -108,12 +112,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 15.48,
       "source_end_sec": 16.72,
-      "selected_scene_id": "9Yvr7CJlL3I_15.48-16.72_fit960",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_15.48-16.72_fit960.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_15.48-16.72_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_15.48-16.72_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "이름 카드 '청소 관련 특허 7종 취득' (숫자 7종 일치, L-SCR-003)",
-      "crop": "원본 전체를 0.960배로 줄여 검은 여백에 넣음(렌더 확대 1.094배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "이름 카드 '청소 관련 특허 7종 취득' (숫자 7종 일치, L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.960배로 줄여 검은 여백에 넣음(렌더 확대 1.094배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 5,
@@ -129,12 +134,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 16.72,
       "source_end_sec": 17.97,
-      "selected_scene_id": "9Yvr7CJlL3I_16.72-17.97_fit880",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_16.72-17.97_fit880.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_16.72-17.97_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_16.72-17.97_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "본인 정면, 이름 카드가 사라지는 구간 + 자막 '많은 사람이 궁금해하시는 것 같아요'",
-      "crop": "원본 전체를 0.880배로 줄여 검은 여백에 넣음(렌더 확대 1.190배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "본인 정면, 이름 카드가 사라지는 구간 + 자막 '많은 사람이 궁금해하시는 것 같아요' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.880배로 줄여 검은 여백에 넣음(렌더 확대 1.190배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 6,
@@ -150,12 +156,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 818.1,
       "source_end_sec": 819.16,
-      "selected_scene_id": "9Yvr7CJlL3I_818.10-819.16_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_818.10-819.16_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_818.10-819.16_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_818.10-819.16_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "벽지 앞 설명 + 자막 '곰팡이 세균이 들어와서 안착을 합니다. 고착을 합니다'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "벽지 앞 설명 + 자막 '곰팡이 세균이 들어와서 안착을 합니다. 고착을 합니다' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 7,
@@ -171,12 +178,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 821.1,
       "source_end_sec": 821.89,
-      "selected_scene_id": "9Yvr7CJlL3I_821.10-821.89_fit920",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_821.10-821.89_fit920.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_821.10-821.89_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_821.10-821.89_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "벽을 짚으며 + 자막 '뿌리를 내리는 거죠'",
-      "crop": "원본 전체를 0.920배로 줄여 검은 여백에 넣음(렌더 확대 1.206배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "벽을 짚으며 + 자막 '뿌리를 내리는 거죠' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.920배로 줄여 검은 여백에 넣음(렌더 확대 1.206배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 8,
@@ -192,12 +200,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 825.0,
       "source_end_sec": 825.79,
-      "selected_scene_id": "9Yvr7CJlL3I_825.00-825.79_fit955",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_825.00-825.79_fit955.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_825.00-825.79_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_825.00-825.79_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '그래서 겉에만 해준다고 사실은 되는 게 아니에요. 원래는'",
-      "crop": "원본 전체를 0.955배로 줄여 검은 여백에 넣음(렌더 확대 1.164배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "자막 '그래서 겉에만 해준다고 사실은 되는 게 아니에요. 원래는' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.955배로 줄여 검은 여백에 넣음(렌더 확대 1.164배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 9,
@@ -213,12 +222,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 826.95,
       "source_end_sec": 828.02,
-      "selected_scene_id": "9Yvr7CJlL3I_826.95-828.02_fit910",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_826.95-828.02_fit910.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_826.95-828.02_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_826.95-828.02_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "벽지를 가리키며 + 자막 '근데 벽지를 다 뜯어내고 다시 하는 수밖에 없는데'",
-      "crop": "원본 전체를 0.910배로 줄여 검은 여백에 넣음(렌더 확대 1.222배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "벽지를 가리키며 + 자막 '근데 벽지를 다 뜯어내고 다시 하는 수밖에 없는데' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.910배로 줄여 검은 여백에 넣음(렌더 확대 1.222배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 10,
@@ -234,12 +244,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 829.45,
       "source_end_sec": 830.53,
-      "selected_scene_id": "9Yvr7CJlL3I_829.45-830.53_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_829.45-830.53_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_829.45-830.53_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_829.45-830.53_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '그렇게는 할 수 없고'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "자막 '그렇게는 할 수 없고' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 11,
@@ -255,12 +266,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 833.05,
       "source_end_sec": 833.86,
-      "selected_scene_id": "9Yvr7CJlL3I_833.05-833.86_fit920",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_833.05-833.86_fit920.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_833.05-833.86_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_833.05-833.86_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "벽 표면을 짚으며 + 자막 '그 부분만 곰팡이균을 죽인다'",
-      "crop": "원본 전체를 0.920배로 줄여 검은 여백에 넣음(렌더 확대 1.207배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "벽 표면을 짚으며 + 자막 '그 부분만 곰팡이균을 죽인다' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.920배로 줄여 검은 여백에 넣음(렌더 확대 1.207배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 12,
@@ -276,12 +288,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 868.1,
       "source_end_sec": 869.18,
-      "selected_scene_id": "9Yvr7CJlL3I_868.10-869.18_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_868.10-869.18_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_868.10-869.18_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_868.10-869.18_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "락스 병을 들어 라벨을 보여 줌 (정체 공개)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "락스 병을 들어 라벨을 보여 줌 (정체 공개) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 13,
@@ -297,12 +310,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 888.05,
       "source_end_sec": 888.97,
-      "selected_scene_id": "9Yvr7CJlL3I_888.05-888.97_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_888.05-888.97_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_888.05-888.97_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_888.05-888.97_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "파란 걸레로 곰팡이 벽을 닦아 내림 + 자막 '이렇게 해서 한번 닦아내요, 밑으로 쭉'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "파란 걸레로 곰팡이 벽을 닦아 내림 + 자막 '이렇게 해서 한번 닦아내요, 밑으로 쭉' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 14,
@@ -318,12 +332,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 896.1,
       "source_end_sec": 897.17,
-      "selected_scene_id": "9Yvr7CJlL3I_896.10-897.17_fit945",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_896.10-897.17_fit945.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_896.10-897.17_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_896.10-897.17_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "걸레에 묻은 때 + 자막 '때가 이렇게 있잖아'",
-      "crop": "원본 전체를 0.945배로 줄여 검은 여백에 넣음(렌더 확대 1.180배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "걸레에 묻은 때 + 자막 '때가 이렇게 있잖아' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.945배로 줄여 검은 여백에 넣음(렌더 확대 1.180배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 15,
@@ -339,12 +354,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 906.1,
       "source_end_sec": 907.32,
-      "selected_scene_id": "9Yvr7CJlL3I_906.10-907.32_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_906.10-907.32_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_906.10-907.32_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_906.10-907.32_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "희석하는 장면 + 자막 '물이 10이고 락스가 1입니다' (숫자 일치, L-SCR-003)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "희석하는 장면 + 자막 '물이 10이고 락스가 1입니다' (숫자 일치, L-SCR-003) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 16,
@@ -360,12 +376,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 908.1,
       "source_end_sec": 909.02,
-      "selected_scene_id": "9Yvr7CJlL3I_908.10-909.02_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_908.10-909.02_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_908.10-909.02_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_908.10-909.02_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '찬물에 하셔야 돼요'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "자막 '찬물에 하셔야 돼요' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 17,
@@ -381,12 +398,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 913.6,
       "source_end_sec": 914.59,
-      "selected_scene_id": "9Yvr7CJlL3I_913.60-914.59_fit950",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_913.60-914.59_fit950.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_913.60-914.59_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_913.60-914.59_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "분홍 걸레를 대야 위에서 짬 + 자막 '이렇게 해서 한번 짜줘요, 살짝'",
-      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.175배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "분홍 걸레를 대야 위에서 짬 + 자막 '이렇게 해서 한번 짜줘요, 살짝' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.175배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 18,
@@ -402,12 +420,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 915.6,
       "source_end_sec": 916.87,
-      "selected_scene_id": "9Yvr7CJlL3I_915.60-916.87_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_915.60-916.87_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_915.60-916.87_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_915.60-916.87_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "분홍 걸레로 벽지를 닦음 + 자막 '그래서 그냥 이렇게 닦아주는 거야'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "분홍 걸레로 벽지를 닦음 + 자막 '그래서 그냥 이렇게 닦아주는 거야' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 19,
@@ -423,12 +442,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 928.55,
       "source_end_sec": 929.68,
-      "selected_scene_id": "9Yvr7CJlL3I_928.55-929.68_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_928.55-929.68_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_928.55-929.68_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_928.55-929.68_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "본인 + 자막 '자, 밖에서 한 10~15분 있다가 저희가 들어왔거든요' (대본 '10여 분'과 범위 일치)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "본인 + 자막 '자, 밖에서 한 10~15분 있다가 저희가 들어왔거든요' (대본 '10여 분'과 범위 일치) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 20,
@@ -444,12 +464,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 885.6,
       "source_end_sec": 886.59,
-      "selected_scene_id": "9Yvr7CJlL3I_885.60-886.59_fit950",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_885.60-886.59_fit950.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_885.60-886.59_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_885.60-886.59_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "닦기 전 까만 곰팡이 클로즈업",
-      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.175배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "닦기 전 까만 곰팡이 클로즈업 [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.175배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 21,
@@ -465,12 +486,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 922.6,
       "source_end_sec": 923.44,
-      "selected_scene_id": "9Yvr7CJlL3I_922.60-923.44_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_922.60-923.44_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_922.60-923.44_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_922.60-923.44_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "닦은 뒤 하얘지는 벽 + 자막 '좀 있으면 기다리면 하얘지는 거죠'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "닦은 뒤 하얘지는 벽 + 자막 '좀 있으면 기다리면 하얘지는 거죠' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 22,
@@ -486,12 +508,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 855.1,
       "source_end_sec": 856.53,
-      "selected_scene_id": "9Yvr7CJlL3I_855.10-856.53_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_855.10-856.53_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_855.10-856.53_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_855.10-856.53_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "락스 병을 들고 + 자막 '락스는 여러분이 굉장히 조심해야 될 부분이 있는데'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "락스 병을 들고 + 자막 '락스는 여러분이 굉장히 조심해야 될 부분이 있는데' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 23,
@@ -507,12 +530,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 858.6,
       "source_end_sec": 859.73,
-      "selected_scene_id": "9Yvr7CJlL3I_858.60-859.73_fit845",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_858.60-859.73_fit845.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_858.60-859.73_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_858.60-859.73_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "빨간 큰 자막 '다른 세제하고 혼용해서 쓰면 안 돼요' (가로 전체라 축소해 넣음)",
-      "crop": "원본 전체를 0.845배로 줄여 검은 여백에 넣음(렌더 확대 1.183배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "빨간 큰 자막 '다른 세제하고 혼용해서 쓰면 안 돼요' (가로 전체라 축소해 넣음) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.845배로 줄여 검은 여백에 넣음(렌더 확대 1.183배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 24,
@@ -528,12 +552,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 862.6,
       "source_end_sec": 864.0,
-      "selected_scene_id": "9Yvr7CJlL3I_862.60-864.00_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_862.60-864.00_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_862.60-864.00_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_862.60-864.00_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '그러면 바로 염소가스가 올라와요' (두 슬롯 한 컷)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "자막 '그러면 바로 염소가스가 올라와요' (두 슬롯 한 컷) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 25,
@@ -549,12 +574,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 862.6,
       "source_end_sec": 864.0,
-      "selected_scene_id": "9Yvr7CJlL3I_862.60-864.00_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_862.60-864.00_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_862.60-864.00_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_862.60-864.00_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "(앞 슬롯과 같은 컷 이어짐)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "(앞 슬롯과 같은 컷 이어짐) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 26,
@@ -570,12 +596,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 864.6,
       "source_end_sec": 865.45,
-      "selected_scene_id": "9Yvr7CJlL3I_864.60-865.45_fit950",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_864.60-865.45_fit950.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_864.60-865.45_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_864.60-865.45_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '락스가 반응을 한다는 얘기죠'",
-      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.168배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "자막 '락스가 반응을 한다는 얘기죠' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.950배로 줄여 검은 여백에 넣음(렌더 확대 1.168배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 27,
@@ -591,12 +618,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 931.3,
       "source_end_sec": 932.0,
-      "selected_scene_id": "9Yvr7CJlL3I_931.30-932.00_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_931.30-932.00_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_931.30-932.00_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_931.30-932.00_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "닦은 뒤 벽을 가리키는 팔(곰팡이 없어진 벽)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "닦은 뒤 벽을 가리키는 팔(곰팡이 없어진 벽) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 28,
@@ -612,12 +640,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 947.6,
       "source_end_sec": 948.44,
-      "selected_scene_id": "9Yvr7CJlL3I_947.60-948.44_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_947.60-948.44_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_947.60-948.44_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_947.60-948.44_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '근데 이제는 어쨌든 간에 문 좀 열어놓으시고'",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "자막 '근데 이제는 어쨌든 간에 문 좀 열어놓으시고' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 29,
@@ -633,12 +662,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 949.6,
       "source_end_sec": 950.85,
-      "selected_scene_id": "9Yvr7CJlL3I_949.60-950.85_fit945",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_949.60-950.85_fit945.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_949.60-950.85_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_949.60-950.85_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "자막 '락스 냄새 싹 없어지면 환경이 개선된 거예요'",
-      "crop": "원본 전체를 0.945배로 줄여 검은 여백에 넣음(렌더 확대 1.190배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)"
+      "selection_note": "자막 '락스 냄새 싹 없어지면 환경이 개선된 거예요' [DEC-051 원본 비율로 다시 자름]",
+      "crop": "원본 전체를 0.945배로 줄여 검은 여백에 넣음(렌더 확대 1.190배에서 박힌 글자가 잘리지 않게, L-VIS-007·017)",
+      "source_channel": "집터뷰"
     },
     {
       "slot_index": 30,
@@ -654,12 +684,13 @@
       "source_title": "\"벽에 이걸 바르세요.\" 청소 업체는 '이걸'로 곰팡이 싹 없앱니다 (집터뷰)",
       "source_start_sec": 953.1,
       "source_end_sec": 953.79,
-      "selected_scene_id": "9Yvr7CJlL3I_953.10-953.79_full",
-      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-063_ch2_02\\clips\\9Yvr7CJlL3I_953.10-953.79_full.mp4",
+      "selected_scene_id": "9Yvr7CJlL3I_953.10-953.79_src",
+      "selected_clip_path": "C:\\Users\\korea\\Desktop\\shorts_auto\\temp\\T-071\\20261112_003_GEN_청소_명장의_벽지_곰팡이_비율\\clips_src\\9Yvr7CJlL3I_953.10-953.79_src.mp4",
       "selected_thumb_path": "",
       "selection_method": "claude_review",
-      "selection_note": "본인 마무리 말 + 자막 '환경을 개선시키고 살기 좋은 집으로 만드는 거예요' (훅 화면과 다름)",
-      "crop": "없음(16:9 원본 그대로, DEC-043)"
+      "selection_note": "본인 마무리 말 + 자막 '환경을 개선시키고 살기 좋은 집으로 만드는 거예요' (훅 화면과 다름) [DEC-051 원본 비율로 다시 자름]",
+      "crop": "없음(16:9 원본 그대로, DEC-043)",
+      "source_channel": "집터뷰"
     }
   ],
   "clip_matching": {
