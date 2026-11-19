@@ -1,0 +1,448 @@
+{
+  "voice_preset": "typecast_ch1",
+  "total_duration_sec": 27.46,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "에어컨 직원들이",
+      "highlight_word": "에어컨",
+      "start_sec": 0.0,
+      "end_sec": 0.75,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "전국 출장 간 이유?",
+      "highlight_word": "전국",
+      "start_sec": 0.75,
+      "end_sec": 1.97,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "전국을 돌면서",
+      "highlight_word": "전국을",
+      "start_sec": 1.97,
+      "end_sec": 2.73,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물 서사(황당한 지시) (0~12%)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "김치 맛을 연구하라는 거",
+      "highlight_word": "김치",
+      "start_sec": 2.73,
+      "end_sec": 4.0,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "웬 김치냐 싶지만",
+      "highlight_word": "김치냐",
+      "start_sec": 4.0,
+      "end_sec": 5.06,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "알고 보니 계산이 있었는데",
+      "highlight_word": "계산이",
+      "start_sec": 5.06,
+      "end_sec": 6.56,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "에어컨은 여름에",
+      "highlight_word": "여름에",
+      "start_sec": 6.56,
+      "end_sec": 7.21,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "바짝 만들고 나면",
+      "highlight_word": "바짝",
+      "start_sec": 7.21,
+      "end_sec": 7.96,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "공장이 노는데",
+      "highlight_word": "노는데",
+      "start_sec": 7.96,
+      "end_sec": 8.91,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "대리점 사장 한 명이",
+      "highlight_word": "대리점",
+      "start_sec": 8.91,
+      "end_sec": 9.83,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그 공장으로",
+      "highlight_word": "공장으로",
+      "start_sec": 9.83,
+      "end_sec": 10.39,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "김치냉장고를",
+      "highlight_word": "김치냉장고를",
+      "start_sec": 10.39,
+      "end_sec": 10.99,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "만들자고 했어",
+      "highlight_word": "만들자고",
+      "start_sec": 10.99,
+      "end_sec": 11.88,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "프랑스엔",
+      "highlight_word": "프랑스엔",
+      "start_sec": 11.88,
+      "end_sec": 12.34,
+      "duration_sec": 0.46
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "와인 냉장고가 있듯이",
+      "highlight_word": "와인",
+      "start_sec": 12.34,
+      "end_sec": 13.45,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "한국엔 김치냉장고가",
+      "highlight_word": "한국엔",
+      "start_sec": 13.45,
+      "end_sec": 14.47,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - '알고 보니' 쉬는 여름 공장 + 대리점 사장 제안 (12~55%)",
+      "sentence_group_id": "2단계_2",
+      "display_text": "필요하다고",
+      "highlight_word": "필요하다고",
+      "start_sec": 14.47,
+      "end_sec": 15.14,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "직원들은 3년 동안",
+      "highlight_word": "3년",
+      "start_sec": 15.14,
+      "end_sec": 16.03,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "김치를 직접 담가 가며",
+      "highlight_word": "담가",
+      "start_sec": 16.03,
+      "end_sec": 17.03,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "연구했음",
+      "highlight_word": "연구했음",
+      "start_sec": 17.03,
+      "end_sec": 17.75,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "보통 냉장고처럼",
+      "highlight_word": "보통",
+      "start_sec": 17.75,
+      "end_sec": 18.65,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "찬 바람을 돌리지 않고",
+      "highlight_word": "않고",
+      "start_sec": 18.65,
+      "end_sec": 19.88,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "땅에 묻은 김장독처럼",
+      "highlight_word": "김장독처럼",
+      "start_sec": 19.88,
+      "end_sec": 21.06,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 3년 김치 연구 + 김장독식 직접 냉각 (55~85%)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "김치 칸 자체를 식히는 거",
+      "highlight_word": "자체를",
+      "start_sec": 21.06,
+      "end_sec": 22.45,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그렇게 1995년에",
+      "highlight_word": "1995년에",
+      "start_sec": 22.45,
+      "end_sec": 23.69,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "나온 게 바로 딤채",
+      "highlight_word": "딤채",
+      "start_sec": 23.69,
+      "end_sec": 24.88,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "여름 장사하던 공장이",
+      "highlight_word": "여름",
+      "start_sec": 24.88,
+      "end_sec": 25.88,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "겨울 김장독을",
+      "highlight_word": "김장독을",
+      "start_sec": 25.88,
+      "end_sec": 26.52,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 정체 공개 + 한 줄 평(⑩) (85~100%)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "새로 만든 거구나",
+      "highlight_word": "새로",
+      "start_sec": 26.52,
+      "end_sec": 27.46,
+      "duration_sec": 0.94
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.75,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.97,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('전국을 돌면서')"
+    },
+    {
+      "time_sec": 2.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('김치 맛을 연구하라')"
+    },
+    {
+      "time_sec": 3.96,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('웬 김치냐 싶지만') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.0,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('웬 김치냐 싶지만')"
+    },
+    {
+      "time_sec": 5.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('알고 보니 계산이 ')"
+    },
+    {
+      "time_sec": 6.56,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('에어컨은 여름에')"
+    },
+    {
+      "time_sec": 7.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바짝 만들고 나면')"
+    },
+    {
+      "time_sec": 7.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공장이 노는데')"
+    },
+    {
+      "time_sec": 8.91,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('대리점 사장 한 명')"
+    },
+    {
+      "time_sec": 9.83,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그 공장으로')"
+    },
+    {
+      "time_sec": 10.39,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('김치냉장고를')"
+    },
+    {
+      "time_sec": 10.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('만들자고 했어')"
+    },
+    {
+      "time_sec": 11.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('프랑스엔')"
+    },
+    {
+      "time_sec": 12.34,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('와인 냉장고가 있듯')"
+    },
+    {
+      "time_sec": 13.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한국엔 김치냉장고가')"
+    },
+    {
+      "time_sec": 14.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('필요하다고')"
+    },
+    {
+      "time_sec": 15.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직원들은 3년 동안')"
+    },
+    {
+      "time_sec": 16.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('김치를 직접 담가 ')"
+    },
+    {
+      "time_sec": 17.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('연구했음')"
+    },
+    {
+      "time_sec": 17.75,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('보통 냉장고처럼')"
+    },
+    {
+      "time_sec": 18.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('찬 바람을 돌리지 ')"
+    },
+    {
+      "time_sec": 19.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('땅에 묻은 김장독처')"
+    },
+    {
+      "time_sec": 21.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('김치 칸 자체를 식')"
+    },
+    {
+      "time_sec": 22.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그렇게 1995년에')"
+    },
+    {
+      "time_sec": 23.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('나온 게 바로 딤채')"
+    },
+    {
+      "time_sec": 24.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('여름 장사하던 공장')"
+    },
+    {
+      "time_sec": 25.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겨울 김장독을')"
+    },
+    {
+      "time_sec": 26.52,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('새로 만든 거구나')"
+    }
+  ]
+}

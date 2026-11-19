@@ -7,7 +7,7 @@
   "selected_banner_title": "톱스타 화장 맡던 사람의\n광 내는 쿠션",
   "banner_highlight_word": "광",
   "selected_formula": "② 비밀 누설 공식",
-  "selection_reason": "사용자 선택(2026-11-14): set1_jss_cushion.md 제목 #2 + 시안 2 그대로. 프로(톱스타 메이크업 담당, J4) 관점이라 ch2 페르소나·R-13 ch2 → ②에 맞고, '광 내는 쿠션'으로 방향을 먼저 잡은 뒤 2단계 '근데 이걸 잡티 가리려고 사면'(J7)이 커버 기대를 뒤집는다. 맥락 B(실용 팁·사용법) → 말투 A/B(R-30b, DEC-054). 레이아웃: LayoutC_CelebrityRecipe_ch4(ch2형 프로 꿀팁, config/rules_ch4_mix.md; ② 2줄·줄당 15자 이내 — 12자/6자).",
+  "selection_reason": "사용자 선택(2026-11-14): set1_jss_cushion.md 제목 #2 + 시안 2 그대로. 프로(톱스타 메이크업 담당, J4) 관점이라 ch2 페르소나·R-13 ch2 → ②에 맞고, '광 내는 쿠션'으로 방향을 먼저 잡은 뒤 2단계 '근데 이걸 잡티 가리려고 사면'(J7)이 커버 기대를 뒤집는다. 맥락 B(실용 팁·사용법) → 말투 A/B(R-30b, DEC-059). 레이아웃: LayoutC_CelebrityRecipe_ch4(ch2형 프로 꿀팁, config/rules_ch4_mix.md; ② 2줄·줄당 15자 이내 — 12자/6자).",
   "planned_layout_id": "LayoutC_CelebrityRecipe_ch4",
   "visual_source_policy": "공식·방송 영상만(JUNGSAEMMOOL·다이소 공식, MBC 등 방송, 공식 판매처 이미지). 리뷰 유튜버 영상 금지(사용자 2026-11-14)",
   "title_candidates": [
@@ -462,101 +462,101 @@
       "claim": "#J1 다이소가 메이크업 아티스트 정샘물과 협업한 다이소 전용 브랜드 '줌 바이 정샘물'",
       "source": "https://biz.sbs.co.kr/amp/article/20000283998",
       "quote": "다이소가 국내 유명 메이크업 아티스트 정샘물과 협업한 다이소 전용 브랜드 ‘줌 바이 정샘물’이 출시하자마자 품귀 현상이 일어났습니다.",
-      "source_file": "temp/T-072/articles/a00.txt",
+      "source_file": "temp/T-077/articles/a00.txt",
       "used_in": "s01 다이소 쿠션 / ⑧"
     },
     {
       "claim": "#J2 1월 5일 출시 직후 동시 품절, 10일 오전 기준 글로시업쿠션 등 8개 제품 소진",
       "source": "https://biz.sbs.co.kr/amp/article/20000283998",
       "quote": "다이소가 지난 5일 선보인 정샘물 뷰티의 전용 브랜드 ‘줌 바이 정샘물’은 출시 직후부터 온라인과 오프라인에서 동시 품절이 이어지고 있습니다. / 어제 (10일) 오전 기준 글로시업쿠션, 광프렙부스터, 메이크업픽서, 스킨패드 등 8개 제품의 판매 수량이 모두 소진됐습니다.",
-      "source_file": "temp/T-072/articles/a00.txt",
+      "source_file": "temp/T-077/articles/a00.txt",
       "used_in": "s02 올해 1월 나오자마자 품절됐고 / ⑧"
     },
     {
       "claim": "#J3 재입고 물량도 3시간이 채 안 돼 동나는 상황 반복",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "재입고 물량마저 3시간이 채 안 돼 동나는 상황이 반복됐다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s02 재입고 물량도 3시간을 못 버텼어"
     },
     {
       "claim": "#J4 '투명 메이크업'을 유행시킨 메이크업 아티스트, 다수 톱스타의 메이크업 담당",
       "source": "https://www.sidae.com/article/2026011014102513015",
       "quote": "정샘물은 '투명 메이크업'을 유행시킨 국내 정상급 메이크업 아티스트로 배우 이승연·김태희·송혜교·전지현·고소영·탕웨이와 가수 이효리 등 다수 톱스타의 메이크업을 담당한 바 있다.",
-      "source_file": "temp/T-072/articles/a01.txt",
+      "source_file": "temp/T-077/articles/a01.txt",
       "used_in": "s01 톱스타 화장 맡던 사람 / s02 투명 메이크업으로 유명한"
     },
     {
       "claim": "#J5 '투명 메이크업'으로 유명한 정샘물 원장의 브랜드가 기획에 참여, 고가 라인 노하우로 성분·발색 조율",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "저가 쿠션은 품질이 떨어질 것이라는 편견과 달리, 이 제품은 ‘투명 메이크업’으로 유명한 정샘물 원장의 브랜드가 직접 기획에 참여했다. / 고가 라인의 노하우를 바탕으로 성분과 발색을 조율한 것이다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s02 / ⑦ 원장 / ⑧"
     },
     {
       "claim": "#J6 잡티·결점을 가리는 커버용이 아니라 얇은 윤기·광을 더하는 광채 표현용",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "이 쿠션은 피부의 잡티나 결점을 가리는 일반적인 커버용 제품이 아니다. / 피부에 얇은 윤기와 광을 더해주는 ‘광채 표현’에 특화된 제품이다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s04 / ② 광 내는 쿠션"
     },
     {
       "claim": "#J7 커버력을 기대하고 사면 실망할 가능성이 큼",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "따라서 커버력을 기대하고 구매하면 실망할 가능성이 크다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s03 잡티 가리려고 사면 실망하기 쉬움"
     },
     {
       "claim": "#J8 베이스 메이크업을 마친 뒤 광대·콧대처럼 입체감을 줄 부위에 소량씩 두드리는 마무리 단계용",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "베이스 메이크업을 마친 뒤, 광대나 콧대처럼 입체감을 주고 싶은 부위에 소량씩 두드려 은은한 윤기를 더하는 마무리 단계용으로 적합하다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s05"
     },
     {
       "claim": "#J9 한 번에 많이 바르면 유분처럼 보일 수 있어 양 조절이 중요",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "광채 제품 특성상 한 번에 많은 양을 바르면 오히려 유분처럼 보일 수 있어 양 조절이 중요하다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "s06"
     },
     {
       "claim": "#J10 용량·패키지는 간소화, 내용물 핵심 기술력은 유지(흥행 원인)",
       "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
       "quote": "물론 5,000원이라는 균일가 정책에 맞춰 용량과 패키지는 간소화됐다. / 하지만 내용물을 기획하는 핵심 기술력은 그대로 유지한 것이 흥행의 주요 원인으로 꼽힌다.",
-      "source_file": "temp/T-072/articles/a02.txt",
+      "source_file": "temp/T-077/articles/a02.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#J11 라인업 총 13종",
       "source": "https://www.sidae.com/article/2026011014102513015",
       "quote": "총 13종으로 구성된 라인업 가운데 광프렙 부스터와 톤프렙 부스터 등 주요 제품은 출시 일주일도 채 되지 않아 품절됐다.",
-      "source_file": "temp/T-072/articles/a01.txt",
+      "source_file": "temp/T-077/articles/a01.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#J12 출시 11일 뒤 다이소몰 13개 품목 중 11개 일시 품절",
       "source": "https://www.ddaily.co.kr/page/view/2026011613593851724",
       "quote": "출시 11일이 지난 현재 다이소몰 내 13개 품목 중 11개가 일시 품절 상태다.",
-      "source_file": "temp/T-072/articles/a03.txt",
+      "source_file": "temp/T-077/articles/a03.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#J14 업계 '제2의 리들샷' 반응",
       "source": "https://www.sidae.com/article/2026011014102513015",
       "quote": "업계에서는 벌써부터 \"제2의 리들샷\"이 될 수 있다는 반응도 나온다.",
-      "source_file": "temp/T-072/articles/a01.txt",
+      "source_file": "temp/T-077/articles/a01.txt",
       "used_in": "⑧"
     },
     {
       "claim": "#J15 다이소 화장품 매출 2023년 약 85%, 2024년 약 144% 증가",
       "source": "https://biz.sbs.co.kr/amp/article/20000283998",
       "quote": "이에 힘입어 다이소 화장품 매출은 2023년 약 85%, 2024년 약 144% 증가했습니다.",
-      "source_file": "temp/T-072/articles/a00.txt",
+      "source_file": "temp/T-077/articles/a00.txt",
       "used_in": "⑧"
     }
   ],
   "ab_variant": "A",
-  "ab_condition": "말투 A/B(R-30b, DEC-054): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B"
+  "ab_condition": "말투 A/B(R-30b, DEC-059): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B"
 }

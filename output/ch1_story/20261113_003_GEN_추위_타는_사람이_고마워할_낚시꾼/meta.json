@@ -4,7 +4,7 @@
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-13T07:17:55.742537",
+  "created_at": "2026-11-15T20:54:23.925318",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "추위 타는 사람이 고마워할 낚시꾼",
@@ -234,5 +234,11 @@
       "start_sec": 200.6,
       "end_sec": 201.5
     }
-  ]
+  ],
+  "ab_test": {
+    "variant": "A",
+    "pair_folder": "20261115_006_GEN_거위털_사_들인_낚시꾼",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
 }

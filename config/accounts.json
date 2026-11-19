@@ -44,7 +44,42 @@
       "max_daily_upload": 2,
       "min_interval_hours": 6,
       "threshold_videos_count": 20,
-      "rules_file": "config/rules_ch1_story.md"
+      "rules_file": "config/rules_ch1_story.md",
+      "youtube": {
+        "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유.",
+        "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+        "handle": "@발견상점-h7j5m",
+        "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
+        "cdp_port": 9222,
+        "publish_times": [
+          "11:00",
+          "18:00"
+        ],
+        "metrics_source": "studio",
+        "affiliate": {
+          "link": null,
+          "disclosure": null
+        },
+        "setup": {
+          "profile_image": "assets/channels/ch1_story/channel_profile_800.png",
+          "banner_image": "assets/channels/ch1_story/banner.png",
+          "description": "https://link.coupang.com/a/iHn3JQ3TA4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n알고 보면 신기한 물건에는 숨은 탄생 이야기가 있습니다.\n발명 비하인드, 반전 역사, 의외의 탄생 배경을 짧게 보여 드려요.",
+          "country": "대한민국",
+          "keywords": [
+            "발견상점",
+            "발명 비하인드",
+            "신기한 물건",
+            "탄생 비화",
+            "반전 역사",
+            "쇼츠"
+          ],
+          "category": "엔터테인먼트",
+          "language": "한국어",
+          "links": []
+        },
+        "fixed_ab_order": true,
+        "coupang_partners_link": "https://link.coupang.com/a/iHn3JQ3TA4"
+      }
     },
     {
       "account_code": "ch2_pro",
@@ -58,7 +93,42 @@
       "max_daily_upload": 2,
       "min_interval_hours": 6,
       "threshold_videos_count": 20,
-      "rules_file": "config/rules_ch2_pro.md"
+      "rules_file": "config/rules_ch2_pro.md",
+      "youtube": {
+        "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유. ch2는 이 구글 계정의 기존 개인 채널(빈 채널)을 이름·핸들을 바꿔 씀(2026-11-15 사용자 지시).",
+        "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+        "handle": "@프로의비밀템",
+        "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
+        "cdp_port": 9222,
+        "publish_times": [
+          "11:00",
+          "18:00"
+        ],
+        "metrics_source": "studio",
+        "affiliate": {
+          "link": null,
+          "disclosure": null
+        },
+        "setup": {
+          "profile_image": "assets/channels/ch2_pro/channel_profile_800.png",
+          "banner_image": "assets/channels/ch2_pro/banner.png",
+          "description": "https://link.coupang.com/a/iHn3JQ3TA4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n요리사, 호텔 청소부, 인테리어 업자처럼 현장 프로들이 몰래 쓰는 물건이 있습니다.\n프로와 연예인의 살림 꿀템을 이유와 함께 짧게 알려 드려요.",
+          "country": "대한민국",
+          "keywords": [
+            "프로의비밀템",
+            "살림꿀팁",
+            "청소꿀템",
+            "주방템",
+            "연예인 애장템",
+            "쇼츠"
+          ],
+          "category": "엔터테인먼트",
+          "language": "한국어",
+          "links": []
+        },
+        "fixed_ab_order": true,
+        "coupang_partners_link": "https://link.coupang.com/a/iHn3JQ3TA4"
+      }
     },
     {
       "account_code": "ch3_fomo",
@@ -72,7 +142,42 @@
       "max_daily_upload": 2,
       "min_interval_hours": 6,
       "threshold_videos_count": 20,
-      "rules_file": "config/rules_ch3_fomo.md"
+      "rules_file": "config/rules_ch3_fomo.md",
+      "youtube": {
+        "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유.",
+        "channel_id": null,
+        "handle": null,
+        "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
+        "cdp_port": 9222,
+        "publish_times": [
+          "11:00",
+          "18:00"
+        ],
+        "metrics_source": "studio",
+        "affiliate": {
+          "link": null,
+          "disclosure": null
+        },
+        "setup": {
+          "profile_image": "assets/channels/ch3_fomo/channel_profile_800.png",
+          "banner_image": "assets/channels/ch3_fomo/banner.png",
+          "description": "https://link.coupang.com/a/iHn3JQ3TA4\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n지금 다들 난리 난 품절 대란템만 모았습니다.\n이슈템, 백화점 꿀템, 브랜드 화제템이 왜 품절됐는지 짧게 알려 드려요.",
+          "country": "대한민국",
+          "keywords": [
+            "품절대란템",
+            "품절대란",
+            "이슈템",
+            "백화점 꿀템",
+            "마트 추천템",
+            "쇼츠"
+          ],
+          "category": "엔터테인먼트",
+          "language": "한국어",
+          "links": []
+        },
+        "fixed_ab_order": true,
+        "coupang_partners_link": "https://link.coupang.com/a/iHn3JQ3TA4"
+      }
     },
     {
       "account_code": "ch4_mix",

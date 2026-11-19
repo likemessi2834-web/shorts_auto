@@ -27,26 +27,26 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
-      "text": "낚시하다 / 얼어 죽을 뻔한 / 남자가 있음 / 겨울 강에서 / 물고기를 잔뜩 잡고 / 덥다고 코트를 / 친구한테 맡김 /"
+      "text": "낚시하다 / 얼어 죽을 뻔한 / 남자? / 겨울 강에서 / 물고기를 잔뜩 잡고 / 덥다고 코트를 / 친구한테 맡겼어 /"
     },
     {
       "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
-      "text": "근데 물고기 45킬로를 / 메고 절벽을 오르는데 / 땀에 젖은 셔츠가 / 그대로 얼어붙음 / 꼭대기에서 나무에 기대 / 선 채로 잠들어 버림 / 겨우 깨서 총을 세 번 쏴 / 친구 덕에 살았음 /"
+      "text": "근데 물고기 45킬로를 / 메고 절벽을 오르는데 / 땀에 젖은 셔츠가 / 그대로 얼어붙음 / 꼭대기에서 나무에 기대 / 선 채로 잠들어 버렸어 / 겨우 깨서 총을 세 번 쏴 / 친구 덕에 살았는데 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
-      "text": "그때 떠오른 게 / 삼촌이 해 준 / 러시아 군인 얘기였음 / 깃털 채운 코트로 / 만주 겨울을 / 버텼다는 거 / 그래서 거위털을 사다가 / 누빈 재킷을 만들었음 / 털이 한쪽으로 안 쏠리게 / 마름모로 누빈 이 옷이 / 1940년에 미국 첫 / 다운재킷 특허를 받음 /"
+      "text": "그때 떠오른 게 / 삼촌이 해 준 / 러시아 군인 얘기 / 깃털 채운 코트로 / 만주 겨울을 / 버텼다는 거 / 그래서 거위털을 사다가 / 누빈 재킷을 만들었음 / 털이 한쪽으로 안 쏠리게 / 마름모로 누빈 이 옷이 / 1940년에 미국 첫 / 다운재킷 특허를 받았어 /"
     },
     {
       "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
-      "text": "올겨울엔 이 패딩 입고 / 낚시 한번 / 가 봐야겠음 /"
+      "text": "올겨울엔 이 패딩 입고 / 낚시 한번 / 가 봐야지 /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자?",
       "display_text": "낚시하다",
       "tts_text": "낚시하다",
       "highlight_word": "낚시하다",
@@ -57,7 +57,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자?",
       "display_text": "얼어 죽을 뻔한",
       "tts_text": "얼어 죽을 뻔한",
       "highlight_word": "죽을",
@@ -68,10 +68,10 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자가 있음",
-      "display_text": "남자가 있음",
-      "tts_text": "남자가 있음",
-      "highlight_word": "남자가",
+      "full_sentence_tts": "낚시하다 얼어 죽을 뻔한 남자?",
+      "display_text": "남자?",
+      "tts_text": "남자?",
+      "highlight_word": "남자",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "Eddie Bauer archival portrait"
@@ -79,7 +79,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡겼어",
       "display_text": "겨울 강에서",
       "tts_text": "겨울 강에서",
       "highlight_word": "겨울",
@@ -90,7 +90,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡겼어",
       "display_text": "물고기를 잔뜩 잡고",
       "tts_text": "물고기를 잔뜩 잡고",
       "highlight_word": "잔뜩",
@@ -101,7 +101,7 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡겼어",
       "display_text": "덥다고 코트를",
       "tts_text": "덥다고 코트를",
       "highlight_word": "코트를",
@@ -112,10 +112,10 @@
     {
       "stage": "1단계: 후킹 - 인물 서사(낚시하다 얼어 죽을 뻔한 남자) (0~15%)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김",
-      "display_text": "친구한테 맡김",
-      "tts_text": "친구한테 맡김",
-      "highlight_word": "맡김",
+      "full_sentence_tts": "겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡겼어",
+      "display_text": "친구한테 맡겼어",
+      "tts_text": "친구한테 맡겼어",
+      "highlight_word": "맡겼어",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
       "visual_query": "two people hiking out with gear"
@@ -167,7 +167,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
       "sentence_group_id": "2단계_3",
-      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버림",
+      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버렸어",
       "display_text": "꼭대기에서 나무에 기대",
       "tts_text": "꼭대기에서 나무에 기대",
       "highlight_word": "나무에",
@@ -178,9 +178,9 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
       "sentence_group_id": "2단계_3",
-      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버림",
-      "display_text": "선 채로 잠들어 버림",
-      "tts_text": "선 채로 잠들어 버림",
+      "full_sentence_tts": "꼭대기에서 나무에 기대 선 채로 잠들어 버렸어",
+      "display_text": "선 채로 잠들어 버렸어",
+      "tts_text": "선 채로 잠들어 버렸어",
       "highlight_word": "잠들어",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
@@ -189,7 +189,7 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
       "sentence_group_id": "2단계_4",
-      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았음",
+      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았는데",
       "display_text": "겨우 깨서 총을 세 번 쏴",
       "tts_text": "겨우 깨서 총을 세 번 쏴",
       "highlight_word": "세",
@@ -200,10 +200,10 @@
     {
       "stage": "2단계: 전환/반전 - '근데' 코트 벗고 오른 절벽에서 젖은 셔츠가 얼어붙음 (15~45%)",
       "sentence_group_id": "2단계_4",
-      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았음",
-      "display_text": "친구 덕에 살았음",
-      "tts_text": "친구 덕에 살았음",
-      "highlight_word": "살았음",
+      "full_sentence_tts": "겨우 깨서 총을 세 번 쏴 친구 덕에 살았는데",
+      "display_text": "친구 덕에 살았는데",
+      "tts_text": "친구 덕에 살았는데",
+      "highlight_word": "살았는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 전환/반전 장면",
       "visual_query": "archival photo of fishing partners"
@@ -211,7 +211,7 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_5",
-      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기",
       "display_text": "그때 떠오른 게",
       "tts_text": "그때 떠오른 게",
       "highlight_word": "떠오른",
@@ -222,7 +222,7 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_5",
-      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기",
       "display_text": "삼촌이 해 준",
       "tts_text": "삼촌이 해 준",
       "highlight_word": "삼촌이",
@@ -233,9 +233,9 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_5",
-      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음",
-      "display_text": "러시아 군인 얘기였음",
-      "tts_text": "러시아 군인 얘기였음",
+      "full_sentence_tts": "그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기",
+      "display_text": "러시아 군인 얘기",
+      "tts_text": "러시아 군인 얘기",
       "highlight_word": "러시아",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
@@ -299,7 +299,7 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어",
       "display_text": "털이 한쪽으로 안 쏠리게",
       "tts_text": "털이 한쪽으로 안 쏠리게",
       "highlight_word": "쏠리게",
@@ -310,7 +310,7 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어",
       "display_text": "마름모로 누빈 이 옷이",
       "tts_text": "마름모로 누빈 이 옷이",
       "highlight_word": "마름모로",
@@ -321,7 +321,7 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어",
       "display_text": "1940년에 미국 첫",
       "tts_text": "1940년에 미국 첫",
       "highlight_word": "1940년에",
@@ -332,9 +332,9 @@
     {
       "stage": "3단계: 핵심 정보 - 삼촌의 러시아 군인 얘기 → 거위털 누빈 재킷 → 마름모 누빔 1940년 미국 첫 다운재킷 특허 (45~90%)",
       "sentence_group_id": "3단계_8",
-      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
-      "display_text": "다운재킷 특허를 받음",
-      "tts_text": "다운재킷 특허를 받음",
+      "full_sentence_tts": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어",
+      "display_text": "다운재킷 특허를 받았어",
+      "tts_text": "다운재킷 특허를 받았어",
       "highlight_word": "특허를",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 증거·원리 클로즈업",
@@ -343,7 +343,7 @@
     {
       "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야지",
       "display_text": "올겨울엔 이 패딩 입고",
       "tts_text": "올겨울엔 이 패딩 입고",
       "highlight_word": "패딩",
@@ -354,7 +354,7 @@
     {
       "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야지",
       "display_text": "낚시 한번",
       "tts_text": "낚시 한번",
       "highlight_word": "낚시",
@@ -365,23 +365,23 @@
     {
       "stage": "4단계: 감정 착지 - 1인칭 다짐(⑥, 영상 속 패딩을 가리킴) + 훅 회수(낚시)",
       "sentence_group_id": "4단계_9",
-      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
-      "display_text": "가 봐야겠음",
-      "tts_text": "가 봐야겠음",
-      "highlight_word": "봐야겠음",
+      "full_sentence_tts": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야지",
+      "display_text": "가 봐야지",
+      "tts_text": "가 봐야지",
+      "highlight_word": "봐야지",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏁 4단계: 착지 장면",
       "visual_query": "walking into the forest in quilted jacket"
     }
   ],
-  "clean_tts_text": "낚시하다 얼어 죽을 뻔한 남자가 있음. 겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡김. 근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음. 꼭대기에서 나무에 기대 선 채로 잠들어 버림. 겨우 깨서 총을 세 번 쏴 친구 덕에 살았음. 그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기였음. 깃털 채운 코트로 만주 겨울을 버텼다는 거. 그래서 거위털을 사다가 누빈 재킷을 만들었음. 털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음. 올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+  "clean_tts_text": "낚시하다 얼어 죽을 뻔한 남자? 겨울 강에서 물고기를 잔뜩 잡고 덥다고 코트를 친구한테 맡겼어. 근데 물고기 45킬로를 메고 절벽을 오르는데 땀에 젖은 셔츠가 그대로 얼어붙음. 꼭대기에서 나무에 기대 선 채로 잠들어 버렸어. 겨우 깨서 총을 세 번 쏴 친구 덕에 살았는데. 그때 떠오른 게 삼촌이 해 준 러시아 군인 얘기. 깃털 채운 코트로 만주 겨울을 버텼다는 거. 그래서 거위털을 사다가 누빈 재킷을 만들었음. 털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어. 올겨울엔 이 패딩 입고 낚시 한번 가 봐야지.",
   "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 주인공은 미국 시애틀의 아웃도어 사업가 에디 바우어(Eddie Bauer)예요. 회사 블로그는 이 일을 1935년 1월, 2011년 회사 보도자료는 1936년 겨울로 적어서 연도는 자료마다 달라요.\n- 처음 이름은 '블리자드 프루프(눈보라 막는) 재킷'이었고, 동네 재봉사에게 샘플을 맡겨 만들었대요. 나중에 '스카이라이너'로 이름을 바꿨어요(Eddie Bauer 공식 블로그).\n- 특허는 미국 디자인 특허 D119,122(1940)예요(Wikipedia).\n- 2차대전 때는 다운 비행복(B-9 파카)을 약 5만 벌 만들었대요(Wikipedia).\n\n🎬 영상 출처(유튜브): Catch Magazine, Eddie Bauer/First Ascent, nombski, KWWL 7, News 5 Cleveland, zak & blue, wwi4, EBSDocumentary (EBS 다큐), Huckberry",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "덥다고 코트를 친구한테 맡김 / 근데 … 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "quoted_evidence": "덥다고 코트를 친구한테 맡겼어 / 근데 … 땀에 젖은 셔츠가 그대로 얼어붙음",
       "matched_trigger_words": [
         "근데",
         "얼어붙음"
@@ -392,7 +392,7 @@
       "label": "Trust (신뢰)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받음",
+      "quoted_evidence": "털이 한쪽으로 안 쏠리게 마름모로 누빈 이 옷이 1940년에 미국 첫 다운재킷 특허를 받았어",
       "matched_trigger_words": [
         "1940년",
         "특허",
@@ -415,7 +415,7 @@
       "label": "Relatability (공감)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "덥다고 코트를 친구한테 맡김 / 땀에 젖은 셔츠가 그대로 얼어붙음",
+      "quoted_evidence": "덥다고 코트를 친구한테 맡겼어 / 땀에 젖은 셔츠가 그대로 얼어붙음",
       "matched_trigger_words": [
         "덥다고",
         "땀에"
@@ -426,7 +426,7 @@
       "label": "Yearning (욕구)",
       "passed": true,
       "status_badge": "🟢 통과",
-      "quoted_evidence": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야겠음",
+      "quoted_evidence": "올겨울엔 이 패딩 입고 낚시 한번 가 봐야지",
       "matched_trigger_words": [
         "패딩",
         "봐야겠음"

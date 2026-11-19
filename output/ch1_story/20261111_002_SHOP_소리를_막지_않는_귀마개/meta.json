@@ -4,7 +4,7 @@
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "SHOP",
   "status": "ready_for_review",
-  "created_at": "2026-11-12T18:24:26.127868",
+  "created_at": "2026-11-15T20:26:00.665934",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "소리를 막지 않는 귀마개",
@@ -263,5 +263,11 @@
         "reason": "T-034 L-SCR-001: 마무리 멘트 \"이거부터\"가 가리키는 제품이 화면에 보이도록 교체"
       }
     }
-  ]
+  ],
+  "ab_test": {
+    "variant": "A",
+    "pair_folder": "20261115_001_SHOP_귀_울림_때문에_생긴_귀마개",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
 }

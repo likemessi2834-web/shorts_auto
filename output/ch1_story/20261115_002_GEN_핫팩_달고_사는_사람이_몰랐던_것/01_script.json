@@ -1,0 +1,520 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "product_name": "일회용 철가루 핫팩 (일본 롯데 '호카론' 1978)",
+  "upload_short_title": "핫팩 달고 사는 사람이 몰랐던 것",
+  "selected_banner_title": "겨울마다 핫팩 달고 사는 사람",
+  "banner_highlight_word": "핫팩",
+  "selected_formula": "④ 이유형 공식",
+  "selection_reason": "ch1 컨셉(원리·탄생 비하인드)에서 누구나 한 번쯤 궁금했던 '뜯기 전엔 왜 차갑지?'를 그대로 묻는 ④ 이유형을 골랐다. ① 상식 파괴 제목('녹이 슬어야 뜨거워지는 핫팩')은 2단계 반전(녹)을 화면 위 배너에서 미리 말해 버려서 업로드 제목(⑦)으로만 쓰고, 배너는 답을 숨기는 ④로 했다.",
+  "title_candidates": [
+    {
+      "title": "녹이 슬어야 뜨거워지는 핫팩",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "'녹=망가짐'과 '따뜻함'을 붙인 역설. 원리는 LG사이언스랜드 영상으로 확인. 배너로 쓰면 2단계 반전을 미리 말해 버림 → 업로드 제목(⑦)으로 씀."
+    },
+    {
+      "title": "핫팩이 뜯기 전엔 차가운 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "(추천·선택) 누구나 본 장면을 묻고 답은 숨긴다. 답(공기를 다 써서 멈춤)은 롯데 연구원 인터뷰로 확인."
+    },
+    {
+      "title": "핫팩 회사 연구원이 알려준 보관법",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "출처 있는 내부자 발언(롯데 연구원, 주간 ASCII 2013). 다만 보관 팁은 '잠깐'이라 제목 크기에 비해 약함."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 이유 질문 (0~15%)",
+      "text": "겨울마다 핫팩 / 달고 사는 사람? / 배터리도 없이 / 봉지만 뜯으면 뜨끈해지는데 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "text": "정작 안에 든 건 / 철가루랑 숯가루 / 소금이랑 물 조금 / 핫팩은 이 철가루가 / 녹이 슬면서 / 뜨거워지는 거였어 / 1978년 일본 롯데가 / 이걸 호카론으로 내놨는데 / 만들어도 모자랄 만큼 / 팔렸다고 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "text": "철은 녹이 슬 때 / 원래 열이 나는데 / 너무 느려서 / 못 느낄 뿐임 / 그걸 가루로 잘게 부수고 / 소금까지 섞어서 / 속도를 확 올린 거야 / 그럼 뜯기 전엔 / 왜 안 뜨거울까? / 밀봉한 봉지 속 공기를 / 반응이 다 써버려서 / 멈춰 있는 거 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득으로 끝냄(③) (88~100%)",
+      "text": "그래서 쓰다 만 핫팩은 / 지퍼백에 넣어 두면 잠깐 / 아껴 둘 수 있다고 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 이유 질문 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "겨울마다 핫팩 달고 사는 사람?",
+      "display_text": "겨울마다 핫팩",
+      "tts_text": "겨울마다 핫팩",
+      "highlight_word": "핫팩",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "hand tearing open a disposable hand warmer outer pouch"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "겨울마다 핫팩 달고 사는 사람?",
+      "display_text": "달고 사는 사람?",
+      "tts_text": "달고 사는 사람?",
+      "highlight_word": "달고",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "sealed hand warmer packets lying still, nothing happening"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "배터리도 없이 봉지만 뜯으면 뜨끈해지는데",
+      "display_text": "배터리도 없이",
+      "tts_text": "배터리도 없이",
+      "highlight_word": "배터리도",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "plain hand warmer pad held in a hand, no wires or battery"
+    },
+    {
+      "stage": "1단계: 후킹 - 이유 질문 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "배터리도 없이 봉지만 뜯으면 뜨끈해지는데",
+      "display_text": "봉지만 뜯으면 뜨끈해지는데",
+      "tts_text": "봉지만 뜯으면 뜨끈해지는데",
+      "highlight_word": "뜨끈해지는데",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "person warming hands with an opened hand warmer in cold weather"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "정작 안에 든 건 철가루랑 숯가루 소금이랑 물 조금",
+      "display_text": "정작 안에 든 건",
+      "tts_text": "정작 안에 든 건",
+      "highlight_word": "정작",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "hand warmer cut open, dark powder spilling out"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "정작 안에 든 건 철가루랑 숯가루 소금이랑 물 조금",
+      "display_text": "철가루랑 숯가루",
+      "tts_text": "철가루랑 숯가루",
+      "highlight_word": "철가루랑",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "iron powder and activated carbon being mixed in a factory hopper"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "정작 안에 든 건 철가루랑 숯가루 소금이랑 물 조금",
+      "display_text": "소금이랑 물 조금",
+      "tts_text": "소금이랑 물 조금",
+      "highlight_word": "소금이랑",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "salt and water added to the hand warmer mix in a factory"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "핫팩은 이 철가루가 녹이 슬면서 뜨거워지는 거였어",
+      "display_text": "핫팩은 이 철가루가",
+      "tts_text": "핫팩은 이 철가루가",
+      "highlight_word": "철가루가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "close-up of black iron powder from a hand warmer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "핫팩은 이 철가루가 녹이 슬면서 뜨거워지는 거였어",
+      "display_text": "녹이 슬면서",
+      "tts_text": "녹이 슬면서",
+      "highlight_word": "녹이",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "used hand warmer powder turned rusty brown next to fresh black powder"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "핫팩은 이 철가루가 녹이 슬면서 뜨거워지는 거였어",
+      "display_text": "뜨거워지는 거였어",
+      "tts_text": "뜨거워지는 거였어",
+      "highlight_word": "뜨거워지는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "thermometer reading rising on a hand warmer"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "1978년 일본 롯데가 이걸 호카론으로 내놨는데 만들어도 모자랄 만큼 팔렸다고",
+      "display_text": "1978년 일본 롯데가",
+      "tts_text": "1978년 일본 롯데가",
+      "highlight_word": "1978년",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "Lotte Hokaron hand warmer package from the official commercial"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "1978년 일본 롯데가 이걸 호카론으로 내놨는데 만들어도 모자랄 만큼 팔렸다고",
+      "display_text": "이걸 호카론으로 내놨는데",
+      "tts_text": "이걸 호카론으로 내놨는데",
+      "highlight_word": "호카론으로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "Hokaron hand warmer product shot from Lotte commercial"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "1978년 일본 롯데가 이걸 호카론으로 내놨는데 만들어도 모자랄 만큼 팔렸다고",
+      "display_text": "만들어도 모자랄 만큼",
+      "tts_text": "만들어도 모자랄 만큼",
+      "highlight_word": "모자랄",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "fast hand warmer packaging line in a factory"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 정체 공개 + 탄생 비하인드 (15~45%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "1978년 일본 롯데가 이걸 호카론으로 내놨는데 만들어도 모자랄 만큼 팔렸다고",
+      "display_text": "팔렸다고",
+      "tts_text": "팔렸다고",
+      "highlight_word": "팔렸다고",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: '근데' 반전 & 정체 공개",
+      "visual_query": "stacks of boxed hand warmers coming off the line"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임",
+      "display_text": "철은 녹이 슬 때",
+      "tts_text": "철은 녹이 슬 때",
+      "highlight_word": "녹이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "steel wool slowly rusting, orange rust forming"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임",
+      "display_text": "원래 열이 나는데",
+      "tts_text": "원래 열이 나는데",
+      "highlight_word": "열이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "animation: iron combining with oxygen and water releasing heat"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임",
+      "display_text": "너무 느려서",
+      "tts_text": "너무 느려서",
+      "highlight_word": "느려서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "rusty old iron object, slow rust"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임",
+      "display_text": "못 느낄 뿐임",
+      "tts_text": "못 느낄 뿐임",
+      "highlight_word": "못",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "hand touching a rusty iron surface that feels cold"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그걸 가루로 잘게 부수고 소금까지 섞어서 속도를 확 올린 거야",
+      "display_text": "그걸 가루로 잘게 부수고",
+      "tts_text": "그걸 가루로 잘게 부수고",
+      "highlight_word": "가루로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "fine iron powder poured, large surface area"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그걸 가루로 잘게 부수고 소금까지 섞어서 속도를 확 올린 거야",
+      "display_text": "소금까지 섞어서",
+      "tts_text": "소금까지 섞어서",
+      "highlight_word": "소금까지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "salt being mixed into iron powder"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그걸 가루로 잘게 부수고 소금까지 섞어서 속도를 확 올린 거야",
+      "display_text": "속도를 확 올린 거야",
+      "tts_text": "속도를 확 올린 거야",
+      "highlight_word": "속도를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "animation of fast oxidation in a hand warmer"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그럼 뜯기 전엔 왜 안 뜨거울까?",
+      "display_text": "그럼 뜯기 전엔",
+      "tts_text": "그럼 뜯기 전엔",
+      "highlight_word": "뜯기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "sealed hand warmer outer packaging close-up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그럼 뜯기 전엔 왜 안 뜨거울까?",
+      "display_text": "왜 안 뜨거울까?",
+      "tts_text": "왜 안 뜨거울까?",
+      "highlight_word": "안",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "hand warmer packets being sealed on the packaging machine"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "밀봉한 봉지 속 공기를 반응이 다 써버려서 멈춰 있는 거",
+      "display_text": "밀봉한 봉지 속 공기를",
+      "tts_text": "밀봉한 봉지 속 공기를",
+      "highlight_word": "밀봉한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "airtight outer pouch being heat sealed in the factory"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "밀봉한 봉지 속 공기를 반응이 다 써버려서 멈춰 있는 거",
+      "display_text": "반응이 다 써버려서",
+      "tts_text": "반응이 다 써버려서",
+      "highlight_word": "다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "sealed pouches moving on a conveyor"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 산화 원리 + 재꺾기(뜯기 전엔 왜) (45~88%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "밀봉한 봉지 속 공기를 반응이 다 써버려서 멈춰 있는 거",
+      "display_text": "멈춰 있는 거",
+      "tts_text": "멈춰 있는 거",
+      "highlight_word": "멈춰",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 원리 초근접 (빠른 컷 전환)",
+      "visual_query": "finished sealed hand warmers stacked, idle"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득으로 끝냄(③) (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 쓰다 만 핫팩은 지퍼백에 넣어 두면 잠깐 아껴 둘 수 있다고",
+      "display_text": "그래서 쓰다 만 핫팩은",
+      "tts_text": "그래서 쓰다 만 핫팩은",
+      "highlight_word": "쓰다 만",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "a half-used hand warmer in a hand"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득으로 끝냄(③) (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 쓰다 만 핫팩은 지퍼백에 넣어 두면 잠깐 아껴 둘 수 있다고",
+      "display_text": "지퍼백에 넣어 두면 잠깐",
+      "tts_text": "지퍼백에 넣어 두면 잠깐",
+      "highlight_word": "지퍼백에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "putting a used hand warmer into a ziplock bag and sealing it"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보·이득으로 끝냄(③) (88~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 쓰다 만 핫팩은 지퍼백에 넣어 두면 잠깐 아껴 둘 수 있다고",
+      "display_text": "아껴 둘 수 있다고",
+      "tts_text": "아껴 둘 수 있다고",
+      "highlight_word": "아껴",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 정보 마무리",
+      "visual_query": "sealed ziplock bag with a hand warmer inside"
+    }
+  ],
+  "clean_tts_text": "겨울마다 핫팩 달고 사는 사람? 배터리도 없이 봉지만 뜯으면 뜨끈해지는데. 정작 안에 든 건 철가루랑 숯가루 소금이랑 물 조금. 핫팩은 이 철가루가 녹이 슬면서 뜨거워지는 거였어. 1978년 일본 롯데가 이걸 호카론으로 내놨는데 만들어도 모자랄 만큼 팔렸다고. 철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임. 그걸 가루로 잘게 부수고 소금까지 섞어서 속도를 확 올린 거야. 그럼 뜯기 전엔 왜 안 뜨거울까? 밀봉한 봉지 속 공기를 반응이 다 써버려서 멈춰 있는 거. 그래서 쓰다 만 핫팩은 지퍼백에 넣어 두면 잠깐 아껴 둘 수 있다고.",
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 호카론을 만든 일본 롯데의 연구원 인터뷰(2013년 일본 주간 ASCII)에 따르면, 지금 기본형은 뜯고 20분 안에 40℃를 넘고 53~64℃ 사이로 20시간쯤 간다고 해요.\n- 같은 연구원은 철가루를 녹슬게 해서 열을 내는 방식의 뿌리를 굳이 꼽자면 1950년쯤 한국전쟁 때 미군이 쓰던 수통 손난로라고 했어요.\n- 지퍼백 보관은 '잠깐' 멈추는 방법이에요. 오래 두는 방법은 아니래요.\n- 누르면 '똑딱' 하고 굳는 손난로는 원리가 달라요. 철이 아니라 액체가 결정으로 굳으면서 열을 내요(LG사이언스랜드).\n\n🎬 영상 출처(유튜브): 깨알, LG사이언스랜드, 소탐대실(Sotam), 채널26, 롯데 공식 채널(ホカロン CM), HOTTIME, opentech, Factory Monster, Average Insanity",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "정작 안에 든 건 철가루랑 숯가루 소금이랑 물 조금 / 핫팩은 이 철가루가 녹이 슬면서 뜨거워지는 거였어",
+      "matched_trigger_words": [
+        "근데",
+        "녹이 슬면서"
+      ],
+      "explanation": "'배터리도 없는데 뜨끈해짐'(뭔가 특별한 장치가 있을 것 같은 통념)을 '근데'로 꺾고, 열의 정체가 '녹'이라는 반전으로 뒤집는다."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "철은 녹이 슬 때 원래 열이 나는데 너무 느려서 못 느낄 뿐임 / 밀봉한 봉지 속 공기를 반응이 다 써버려서 멈춰 있는 거",
+      "matched_trigger_words": [
+        "녹이 슬 때",
+        "가루로",
+        "소금까지",
+        "밀봉한"
+      ],
+      "explanation": "원리는 LG사이언스랜드 공식 영상, 뜯기 전 상태와 보관법은 롯데 연구원 인터뷰(주간 ASCII 2013), 성분은 국내 핫팩 공장 영상 자막·위키백과로 확인한 것만 썼다."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "그래서 쓰다 만 핫팩은 지퍼백에 넣어 두면 잠깐 아껴 둘 수 있다고",
+      "matched_trigger_words": [
+        "쓰다 만 핫팩",
+        "지퍼백"
+      ],
+      "explanation": "집에 있는 지퍼백으로 오늘 바로 해 볼 수 있는 팁으로 끝난다. 가격은 쓰지 않았다(R-03)."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "겨울마다 핫팩 달고 사는 사람? / 배터리도 없이 봉지만 뜯으면 뜨끈해지는데",
+      "matched_trigger_words": [
+        "뜯기 전엔",
+        "봉지만 뜯으면"
+      ],
+      "explanation": "겨울마다 누구나 뜯어 본 핫팩의 순간을 그대로 짚는다."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "잠깐 아껴 둘 수 있다고",
+      "matched_trigger_words": [
+        "아껴 둘 수"
+      ],
+      "explanation": "마무리 ③ 정보·이득: '해 보고 싶다'를 남긴다. 1인칭 다짐은 쓰지 않았다(바로 앞 ch1 영상이 ⑥). 고정댓글에 온도·한국전쟁 뿌리 등 TMI. 지퍼백 효과가 '잠깐'이라 욕구 크기는 중간."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "핫팩 원리",
+      "핫팩 만드는 과정",
+      "핫팩 철가루 녹",
+      "핫팩 지퍼백 보관"
+    ],
+    "en": [
+      "hand warmer how it works",
+      "inside a hand warmer iron powder",
+      "hand warmer factory",
+      "rusting steel wool heat"
+    ],
+    "zh": [
+      "暖宝宝 原理 铁粉",
+      "暖宝宝 生产 过程",
+      "暖宝宝 拆开 实验"
+    ]
+  },
+  "hashtags": [
+    "핫팩",
+    "손난로",
+    "과학상식",
+    "발명비하인드"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "형식 근거 레퍼런스(방구석 48PbLQ5az6k '물감을 전혀 묻힐 수 없는 붓', 원리형)는 제품 소개 쪽이다. 이번엔 파는 물건이 아니라 '뜯기 전엔 차갑고 뜯으면 뜨거운' 이유를 원리(녹·산화)와 탄생(1978 호카론)으로 풀고, 사용 팁(지퍼백)으로 끝냈다. 같은 소재 경쟁 영상(신기한제조과정 IOPO7uPzmJs '핫팩은 왜 뜯기 전에는 뜨겁지 않을까?')은 대본을 보지 않았고 클립 소스로만 검토했다.",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 핫팩 안에는 철분·활성탄·소금 등이 들어간다",
+      "source": "https://www.youtube.com/watch?v=KIuZgOgozxk (Factory Monster, 한국 핫팩 공장, 자막) ; https://en.wikipedia.org/wiki/Hand_warmer",
+      "quote": "핫팩은 철분,활성탄,소금 등이 배합되어 만들어진다 / Air-activated hand warmers contain cellulose, iron powder, activated carbon, vermiculite (which holds water) and salt."
+    },
+    {
+      "claim": "#2 물이 소량 들어 있다",
+      "source": "https://www.youtube.com/watch?v=qodbmiQQkKk (LG사이언스랜드 '손난로의 발열원리')",
+      "quote": "흔드는 손난로에는 철가루와 소량의 물 등이 들어 있습니다"
+    },
+    {
+      "claim": "#3 철이 산소·물과 결합해 녹이 스는 산화에서 열이 나온다",
+      "source": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "quote": "철이 공기 중의 산소, 물과 결합하면 녹이 슬기 시작하는데 이를 산화라 합니다 … 낮은 에너지만큼을 열로 방출하게 됩니다"
+    },
+    {
+      "claim": "#4 녹슬 때 열이 나지만 속도가 매우 느려 체감하기 힘들다",
+      "source": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "quote": "그 속도가 매우 느리기 때문에 녹을 때 열이 난다는 사실은 체감하기 힘들죠. 손난로는 이러한 산화의 속도를 빠르게 만든 제품"
+    },
+    {
+      "claim": "#5 가루는 산소와 닿는 표면적이 커 산화가 빠르고, 소금이 산화를 돕는다",
+      "source": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "quote": "가루 형태는 산소와 접촉하는 표면적이 커 산화가 빠르게 일어납니다. 손난로 안에는 산화에 필요한 소량의 물 그리고 산화를 돕는 소금 등이 들어 있고"
+    },
+    {
+      "claim": "#6 1978년(2월) 일본 롯데가 일회용 카이로 '호카론' 발매, 발매 초기 생산이 못 따라갈 만큼 대히트",
+      "source": "https://weekly.ascii.jp/elem/000/002/619/2619888/ (주간 ASCII 2013-12-06, 롯데 중앙연구소 연구원 인터뷰)",
+      "quote": "昭和53年（1978年）にロッテが使い捨てカイロ『ホカロン』を発売！ / 発売当初は生産が間に合わないほどの大ヒットだったらしいです"
+    },
+    {
+      "claim": "#7 공장에서 섞어 밀봉한 뒤 봉지 속 공기를 다 써서 반응이 멈춘 상태, 뜯어 공기가 들어가면 다시 반응",
+      "source": "https://weekly.ascii.jp/elem/000/002/619/2619888/",
+      "quote": "すべてのホカロンは工場で原材料を混合させてパッケージに密封。その後、パッケージ内の空気を使いつくして反応がストップしている状態です。なので、封を切り空気が入ることで科学反応が再びはじまり"
+    },
+    {
+      "claim": "#8 쓰던 핫팩을 지퍼백 등에 넣으면 일시적으로 반응을 멈춰 잠깐 보관할 수 있다",
+      "source": "https://weekly.ascii.jp/elem/000/002/619/2619888/",
+      "quote": "使用中のホカロンをジップロックなどに入れておくことで、一時的にホカロンの反応を止めることができ、少しの間なら保存すること可能"
+    },
+    {
+      "claim": "(고정댓글) 현재 기본형: 개봉 후 20분 안에 40℃ 이상, 53~64℃로 20시간 유지",
+      "source": "https://weekly.ascii.jp/elem/000/002/619/2619888/",
+      "quote": "現在のスタンダードタイプは開封して、20分以内に40℃以上になり、53℃から64℃の間で20時間維持しているのだそうです"
+    },
+    {
+      "claim": "(고정댓글) 연구원이 꼽은 뿌리: 1950년쯤 한국전쟁 때 미군 수통 카이로",
+      "source": "https://weekly.ascii.jp/elem/000/002/619/2619888/",
+      "quote": "鉄粉を酸化させて発熱させるホカロン誕生のルーツをあえてあげるならば、1950年ごろに朝鮮戦争で戦っていた、アメリカ軍の水筒を使ったカイロですね"
+    },
+    {
+      "claim": "(고정댓글) 똑딱이 손난로는 아세트산나트륨 과포화 용액이 굳으며 열을 냄",
+      "source": "https://www.youtube.com/watch?v=qodbmiQQkKk",
+      "quote": "똑딱이 손난로 안에 들어 있는 물질은 아세트산 나트륨 과포화 용액 … 액체 상태가 빠르게 고체로 변하면서 열을 방출"
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261112_001_GEN_녹이_슬어야_뜨거워지는_핫팩",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목만 다름, DEC-053 ④)",
+    "source": "temp/T-073/scripts (T-073 말투 개편, T-072 B 문구)",
+    "task": "T-074"
+  }
+}

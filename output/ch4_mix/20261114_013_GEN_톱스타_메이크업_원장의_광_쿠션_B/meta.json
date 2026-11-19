@@ -6,7 +6,7 @@
  "status": "rendered",
  "created_at": "2026-11-14T16:47:09",
  "ab_variant": "B",
- "ab_condition": "말투 A/B(R-30b, DEC-054): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B",
+ "ab_condition": "말투 A/B(R-30b, DEC-059): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B",
  "osmu_captions": {
   "youtube_shorts": {
    "title": "톱스타 메이크업 원장의 광 쿠션",
@@ -21,7 +21,7 @@
  "applied_rules": [
   "RULE-CH4_MIX-001",
   "DEC-051",
-  "DEC-054",
+  "DEC-059",
   "FB-010",
   "L-SCR-004",
   "L-SCR-007"
@@ -163,7 +163,7 @@
    "start_sec": null,
    "end_sec": null,
    "product_no": "1072799",
-   "image_file": "temp/T-072/daiso/3YvHZ8nywzzpPubkGFCe1072799_00_023YvHZ8nywzzpPubkGFCe.jpg"
+   "image_file": "temp/T-077/daiso/3YvHZ8nywzzpPubkGFCe1072799_00_023YvHZ8nywzzpPubkGFCe.jpg"
   },
   {
    "slot": 17,
@@ -261,7 +261,7 @@
    "start_sec": null,
    "end_sec": null,
    "product_no": "1072799",
-   "image_file": "temp/T-072/daiso/XKtPIn2jT4fxiXhQ1efJ1072799_00_00XKtPIn2jT4fxiXhQ1efJ.jpg"
+   "image_file": "temp/T-077/daiso/XKtPIn2jT4fxiXhQ1efJ1072799_00_00XKtPIn2jT4fxiXhQ1efJ.jpg"
   }
  ]
 }

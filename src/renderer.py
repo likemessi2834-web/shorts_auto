@@ -219,6 +219,17 @@ def _draw_banner(draw: ImageDraw.ImageDraw, ban: Dict[str, Any], banner_title: s
         )
 
 
+def caption_y(cp: Dict[str, Any], caption_pos: str = "") -> int:
+    """Ink top Y of a single-mode caption (T-076b): positions[caption_pos or default_pos], else the fixed `y`."""
+    pos = cp.get("positions")
+    if not pos:
+        return cp["y"]
+    key = caption_pos or cp["default_pos"]
+    if key not in pos:
+        raise ValueError(f"caption_pos {key!r} not in layout caption.positions {sorted(pos)}")
+    return pos[key]
+
+
 def create_overlay_png_for_caption(
     out_png: Path,
     layout_id: str,
@@ -231,9 +242,12 @@ def create_overlay_png_for_caption(
     caption_png: Optional[Path] = None,
     prev_stacked_highlight: str = "",
     source_text: str = "",
+    caption_pos: str = "",
 ) -> Tuple[int, int, int, int, Optional[Tuple[int, int]]]:
     """
     Generates a 1080x1920 RGBA overlay from the layout spec in config/layouts.json (single source of truth).
+    T-076b: single-mode layouts with `caption.positions` take the caption ink top from positions[caption_pos]
+    (slot field `caption_pos` in 03_timeline.json; empty -> `default_pos`). Layouts without `positions` use `y`.
     Text never enters the deadzones (T-060 Shorts+Reels common): top 0..288, bottom Y 1248..1920, sides X<65 / X>=1015,
     right icons X 880..1080 (Y 850..1650). Positions come from layouts.json; qa_check.py verifies them.
     Dynamic caption: one line per row (never wrapped); stack2 layouts stack at most 2 rows.
@@ -331,7 +345,7 @@ def create_overlay_png_for_caption(
         else:
             cap_line(caption_text, cp["y_single"], cp["font"] + cp.get("single_font_bonus", 2))
     else:
-        cap_line(caption_text, cp["y"], cp["font"])
+        cap_line(caption_text, caption_y(cp, caption_pos), cp["font"])
 
     img.save(out_png)
     cap_center = None
@@ -522,6 +536,7 @@ def render_final_short(
             caption_png=caption_png,
             prev_stacked_highlight=stacked_prev_hl,
             source_text=(scenes[idx % len(scenes)].get("source_channel") or "") if scenes else "",
+            caption_pos=(scenes[idx % len(scenes)].get("caption_pos") or "") if scenes else "",
         )
 
         # Pick corresponding scene clip

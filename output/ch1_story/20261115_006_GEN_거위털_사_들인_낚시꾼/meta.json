@@ -1,0 +1,244 @@
+{
+  "prod_id": "20261115_006_GEN_거위털_사_들인_낚시꾼",
+  "account_code": "ch1_story",
+  "ref_video_id": "yf_OrRKPkLI",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-15T20:56:38.629156",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "거위털 사 들인 낚시꾼",
+      "description": "낚시꾼이 거위털을 사 들인 이유\n#패딩 #다운재킷 #발명비하인드 #탄생비화 #쇼츠",
+      "pinned_comment": "💡 영상에 못 담은 비하인드\n- 주인공은 미국 시애틀의 아웃도어 사업가 에디 바우어(Eddie Bauer)예요. 회사 블로그는 이 일을 1935년 1월, 2011년 회사 보도자료는 1936년 겨울로 적어서 연도는 자료마다 달라요.\n- 처음 이름은 '블리자드 프루프(눈보라 막는) 재킷'이었고, 동네 재봉사에게 샘플을 맡겨 만들었대요. 나중에 '스카이라이너'로 이름을 바꿨어요(Eddie Bauer 공식 블로그).\n- 특허는 미국 디자인 특허 D119,122(1940)예요(Wikipedia).\n- 2차대전 때는 다운 비행복(B-9 파카)을 약 5만 벌 만들었대요(Wikipedia).\n\n🎬 영상 출처(유튜브): Catch Magazine, Eddie Bauer/First Ascent, nombski, KWWL 7, News 5 Cleveland, zak & blue, wwi4, EBSDocumentary (EBS 다큐), Huckberry"
+    },
+    "instagram_reels": "낚시꾼이 거위털을 사 들인 이유\n#패딩 #다운재킷 #발명비하인드 #탄생비화 #릴스",
+    "tiktok": "낚시꾼이 거위털을 사 들인 이유\n#패딩 #다운재킷 #발명비하인드 #탄생비화",
+    "threads": "낚시꾼이 거위털을 사 들인 이유",
+    "naver_clip": "낚시꾼이 거위털을 사 들인 이유\n#패딩 #다운재킷 #발명비하인드 #탄생비화"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 5.0,
+      "end_sec": 5.68
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 143.0,
+      "end_sec": 143.96
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=4pmfTJ2v8kA",
+      "start_sec": 21.0,
+      "end_sec": 21.82
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 132.0,
+      "end_sec": 132.85
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=4pmfTJ2v8kA",
+      "start_sec": 24.0,
+      "end_sec": 25.28
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 129.0,
+      "end_sec": 129.99
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 175.0,
+      "end_sec": 175.99
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 309.2,
+      "end_sec": 310.74
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XdlbAcIhhv4",
+      "start_sec": 1369.6,
+      "end_sec": 1371.0
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVzidz9bx4o",
+      "start_sec": 45.0,
+      "end_sec": 46.12
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=msQAmK6jVrI",
+      "start_sec": 30.0,
+      "end_sec": 31.12
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=_gR9URNoOCo",
+      "start_sec": 230.0,
+      "end_sec": 231.54
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=_gR9URNoOCo",
+      "start_sec": 250.6,
+      "end_sec": 251.85
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=_gR9URNoOCo",
+      "start_sec": 244.0,
+      "end_sec": 245.48
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=4pmfTJ2v8kA",
+      "start_sec": 79.9,
+      "end_sec": 81.07
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=4pmfTJ2v8kA",
+      "start_sec": 73.1,
+      "end_sec": 74.05
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=78dMTSkYXtI",
+      "start_sec": 10.0,
+      "end_sec": 10.81
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=78dMTSkYXtI",
+      "start_sec": 206.0,
+      "end_sec": 207.36
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=78dMTSkYXtI",
+      "start_sec": 200.6,
+      "end_sec": 201.72
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=78dMTSkYXtI",
+      "start_sec": 118.0,
+      "end_sec": 118.83
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=78dMTSkYXtI",
+      "start_sec": 122.2,
+      "end_sec": 123.03
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UOyYpit_BiU",
+      "start_sec": 48.0,
+      "end_sec": 49.46
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UOyYpit_BiU",
+      "start_sec": 796.0,
+      "end_sec": 797.33
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=UOyYpit_BiU",
+      "start_sec": 734.5,
+      "end_sec": 736.04
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=4pmfTJ2v8kA",
+      "start_sec": 26.6,
+      "end_sec": 28.0
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vU6mFM4h5sw",
+      "start_sec": 76.1,
+      "end_sec": 77.5
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vU6mFM4h5sw",
+      "start_sec": 91.0,
+      "end_sec": 92.41
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vU6mFM4h5sw",
+      "start_sec": 144.1,
+      "end_sec": 145.63
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=trZJ4GZ1qqs",
+      "start_sec": 247.1,
+      "end_sec": 247.85
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=vU6mFM4h5sw",
+      "start_sec": 200.6,
+      "end_sec": 201.5
+    }
+  ],
+  "ab_test": {
+    "variant": "B",
+    "pair_folder": "20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼",
+    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
+    "task": "T-074"
+  }
+}

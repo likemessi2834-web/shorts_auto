@@ -368,7 +368,8 @@ def cmd_publish(acc: dict, page, args, log: Log):
     dirs = [Path(args.a), Path(args.b)]
     files = [Path(args.file_a) if args.file_a else dirs[0] / "final.mp4",
              Path(args.file_b) if args.file_b else dirs[1] / "final.mp4"]
-    order = [0, 1] if day.toordinal() % 2 == 0 else [1, 0]  # alternate which variant goes first
+    # alternate which variant goes first, unless the account fixes A=first time, B=second (user 2026-11-15 for ch1~3)
+    order = [0, 1] if (yt.get("fixed_ab_order") or day.toordinal() % 2 == 0) else [1, 0]
     slots = {order[0]: t1, order[1]: t2}
     plan = []
     for i in (0, 1):
