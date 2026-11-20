@@ -1,0 +1,526 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "product_name": "카펫·러그에 스며든 커피 얼룩 처리 — 과산화수소 (고은언니 한고은 채널, 화학자 이광렬 교수 출연 2026-05-14 영상)",
+  "upload_short_title": "커피 쏟고 세제부터 찾는 사람",
+  "selected_banner_title": "러그에 커피 쏟고\n세제부터 찾는 사람",
+  "banner_highlight_word": "세제부터",
+  "selected_formula": "③ 감정 타겟팅 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. 바로 앞 ch2 영상(005)이 ① 역설, 004가 ② 비밀 누설이라 ③ 감정 타겟팅. 화학자 발언 '강력한 세제가 있어야 된다 생각하겠지만 더 중요한 건 오염물을 덜어내야 한다'(05:06~05:12)와 화면 팁 '커피를 흘렸을 때는 과산화수소부터 찾자'(05:35)가 '세제부터'를 뒤집는다. 마무리는 005(② 펀치라인+훅 회수)·004(⑥)·003(⑦+훅 회수)와 다른 ③ 정보·이득, 훅 회수 없음.",
+  "title_candidates": [
+    {
+      "title": "러그에 커피 쏟고 세제부터 찾는 사람",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "05:06~05:12 '강력한 세제가 있어야 된다 … 그것보다 더 중요한 거는 오염물을 덜어내야 한다', 05:35 팁 '커피를 흘렸을 때는 과산화수소부터 찾자'"
+    },
+    {
+      "title": "화학자가 커피 얼룩에 먼저 찾는 것",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "05:35 팁 카드. ②는 ch2에서 자주 썼고(004 등) 정체 은폐가 004와 겹침"
+    },
+    {
+      "title": "스며든 러그 얼룩 포기 안 해도 되는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "04:58~05:01 '얼룩이 이미 스며들었다? (그때부터는 포기)' → '그때 과산화수소 쓰면 돼요'. 답이 '과산화수소' 한 단어라 이유형 약속이 약함"
+    }
+  ],
+  "pinned_comment_tmi": "📌 영상 속 러그 얼룩 처리 (화학자 이광렬 교수 × 한고은)\n· 국물을 흘리면 얼른 물에 적신 수건을 덮고, 퐁퐁 거품으로 문지르는 게 한고은 방식 → 교수님: 응급대처는 잘했다\n· 강한 세제보다 중요한 건 오염물을 덜어내는 것. 바로 흡수시켰다면 그때 이미 95%는 해결\n· 이미 스며든 커피 얼룩은 과산화수소로 아주 쉽게 해결된다고 함\n· 원본에서 과산화수소의 농도·양·쓰는 순서는 따로 설명하지 않음\n⚠ 과산화수소는 색 있는 러그를 탈색시킬 수 있어요. 안 보이는 곳에 먼저 시험하고, 다른 세제와 섞지 마세요.\n\n🎬 영상에 못 담은 비하인드\n· 카펫 물청소는 3개월에 한 번 정도, 평소엔 청소기만 잘 돌려도 충분하다고 함. 전문가를 부르는 건 1~2년 간격도 충분\n· 한고은은 \"과산화수소를 이렇게 쓰는 건지 몰랐어요\"라고 함\n\n⚠️ 같은 영상 속 경고: 락스와 산성 세제(구연산·식초 등)는 절대 섞지 말 것. 염소 기체가 나와 위험하다고 함\n\n📹 클립 출처: 고은언니 한고은 「살림고수 한고은도 기절초풍한 화학자의 '찐 청소 비법' 공개 (이광렬 교수)」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 화학자 이광렬 교수는 / 그 응급처치는 / 아주 잘한 거라고 함 … 더 중요한 건 / 오염물을 덜어내는 거라서",
+      "matched_trigger_words": [
+        "근데",
+        "더 중요한"
+      ],
+      "explanation": "포기했다는 얼룩 이야기를 '응급처치는 잘했다, 바로 흡수시킨 순간 95% 해결'로 뒤집고, 3단계에서 '근데 커피라면 과산화수소'로 한 번 더 새 사실"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "이미 95%는 / 해결된 거라고 함",
+      "matched_trigger_words": [
+        "화학자",
+        "95%"
+      ],
+      "explanation": "화학자 본인 발언 화면(자막 '응급대처는 잘했어요~', '오염물을 덜어내야 한다', '95%는 해결했다!', '과산화수소로 아주 쉽게 해결할 수 있어요')"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "🟡",
+      "quoted_evidence": "커피를 흘리면 / 과산화수소부터 / 찾으라는 거",
+      "matched_trigger_words": [
+        "과산화수소"
+      ],
+      "explanation": "집 러그·카펫, 준비물은 과산화수소 한 가지. 다만 농도·방법은 원본에 없어 약하게 통과"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "한번 스며들면 / 그때부턴 포기라고 함",
+      "matched_trigger_words": [
+        "포기"
+      ],
+      "explanation": "러그에 국물·커피 흘려 본 사람 누구나 겪는 '이미 스며들어 포기'"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "그래서 교수님 팁은 / 커피를 흘리면 / 과산화수소부터 / 찾으라는 거",
+      "matched_trigger_words": [
+        "팁",
+        "부터"
+      ],
+      "explanation": "③ 정보·이득: 따라 할 한 가지(과산화수소부터)를 남김 + 고정댓글에 요약·경고"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "카펫 커피 얼룩",
+      "러그 얼룩 제거",
+      "과산화수소 얼룩"
+    ],
+    "en": [
+      "carpet coffee stain hydrogen peroxide",
+      "rug stain removal how it works"
+    ],
+    "zh": [
+      "地毯 咖啡渍 过氧化氢",
+      "地毯 污渍 清洁 演示"
+    ]
+  },
+  "hashtags": [
+    "러그얼룩",
+    "카펫청소",
+    "커피얼룩",
+    "과산화수소",
+    "한고은",
+    "살림팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "원본(고은언니 한고은 gT81zE6V_vA)은 화학자 이광렬 교수와 집 곳곳을 도는 26분 청소 토크이고 카펫 얼룩은 1분 남짓(04:30~05:37). 계획표 근거 레퍼런스 안나픽 itYwQVyuCcc(한고은 냉장고)·살림토끼 8Ed-7lqdznc(세제 원리)는 사용법 나열형. 우리는 '한고은도 포기했던 얼룩'(인물 서사)으로 열고, 화학자의 '응급처치는 잘했다·오염물 덜어내기가 먼저(95%)'로 꺾은 뒤, 스며든 커피는 과산화수소라는 정보로 끝냄. 마무리는 앞 ch2 영상(005 ② 펀치라인+훅 회수, 004 ⑥, 003 ⑦+훅 회수)과 다른 ③ 정보·이득, 훅 회수 없음.",
+  "fact_sources": [
+    {
+      "claim": "화학자 이광렬 교수 출연",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=2",
+      "quote": "00:02~00:04 화면 '청소는 화학으로 살림 마법사 이광렬 화학자님!' / 설명란 '천재 화학자 이광렬 교수님을 모셨습니다'"
+    },
+    {
+      "claim": "국물을 흘리면 젖은 수건을 덮고 퐁퐁 거품으로 문지름",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=276",
+      "quote": "04:36~04:38 '라면 국물 떨어뜨리고' '김칫국물 떨어지고' / 04:46~04:56 '흘렸으면 일단 뛰어서' '얼른 수건을 물에 적셔요' '그다음에 딱 덮어요' '그다음에 퐁퐁을 해서' '필사적으로 문질러요!'"
+    },
+    {
+      "claim": "한번 스며들면 그때부터는 포기",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=297",
+      "quote": "04:57~05:00 화면 '그러나' '얼룩이 이미 스며들었다?' '(그때부터는 포기)' / 05:20 '그러면 저는 그건 어떻게 못 해'"
+    },
+    {
+      "claim": "화학자: 응급처치는 잘했다",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=302",
+      "quote": "05:02~05:05 화면 '응급대처는 잘했어요~' (음성 '지금 하신 게 무지무지 잘한 거예요')"
+    },
+    {
+      "claim": "강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 것",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=306",
+      "quote": "05:06~05:12 화면 '청소를 할 때' '강력한 세제가 있어야 된다' '이런 생각을 하겠지만' '그것보다 더 중요한 거는' '오염물을 덜어내야 한다'"
+    },
+    {
+      "claim": "바로 흡수시킨 그때 이미 95%는 해결",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=313",
+      "quote": "05:13~05:16 화면 '아까 뿌리고 흡수시켰죠?' '이미 그때' '95%는 해결했다!'"
+    },
+    {
+      "claim": "스며든 얼룩은 주변 털을 모아 살짝 숨겨도 위에서 보면 티가 남",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=317",
+      "quote": "05:17~05:28 '그런데 카펫 안에 벌써' '얼룩이 스몄어요' '그러면 저는 그건 어떻게 못 해' '[주변 털들을 모으기 신공]' '살짝 숨긴다' '그래도 이렇게 위에서 보면' '이렇게 살짝 보이잖아요' '(결국 못 지운 범행 흔적..)'"
+    },
+    {
+      "claim": "커피 얼룩은 과산화수소로 아주 쉽게 해결",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=329",
+      "quote": "05:29~05:33 화면 '그런데 커피 같은 경우에는' '과산화수소로 아주 쉽게 해결할 수 있어요' / 05:00 '그때 과산화수소 쓰면 돼요'"
+    },
+    {
+      "claim": "교수님 팁: 커피를 흘렸을 때는 과산화수소부터 찾자",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=335",
+      "quote": "05:35~05:37 화면 메모 '<교수님 꿀 TIP> 커피를 흘렸을 때는 과산화수소부터 찾자' / 자막 '과산화수소를 이렇게 쓰는 건지 몰랐어요'"
+    },
+    {
+      "claim": "(고정댓글) 카펫 물청소 주기·전문가 간격",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=229",
+      "quote": "03:51~04:18 '3개월마다 청소하신다고 그러면 굉장히 잘하시는 거' '전문가까지 부르는 것은 … 1~2년 간격도 충분' '(물청소는) 어떤 주기로 하면 좋을까요?' '3개월 정도' '그럼 그 정도면 충분해요'"
+    },
+    {
+      "claim": "(고정댓글 경고) 락스와 산성 물질을 섞으면 염소 기체",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=899",
+      "quote": "14:59~16:02 '락스하고 그 산성 물질을 섞어 주면 … 섞으시면 안 됩니다' '락스하고 구연산 같이 섞으면 염소 기체가 나와요' '락스랑 식초 안 돼요. 락스랑 구연산 안 돼요' (설명란 챕터 '14:43 락스와 구연산을 절대 섞으면 안 되는 이유')"
+    },
+    {
+      "claim": "한고은은 과산화수소를 이렇게 쓰는 건지 몰랐다고 함",
+      "source": "https://www.youtube.com/watch?v=gT81zE6V_vA&t=334",
+      "quote": "05:34 화면 박힌 자막 '몰랐어요'(거실, 교수에게 말하는 한고은) → 05:35~05:37 박힌 자막 '과산화수소를 이렇게 쓰는 건지 몰랐어요'(한고은 클로즈업, 옆에 메모 '<교수님 꿀 TIP> 커피를 흘렸을 때는 과산화수소부터 찾자'). T-069에서 원본 구간 파일(268~345초)의 프레임으로 확인"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(한고은도 포기한 얼룩)",
+      "text": "한고은도 포기했던 / 러그에 스며든 얼룩 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "text": "근데 화학자 이광렬 교수는 / 커피 얼룩이라면 / 과산화수소로 / 아주 쉽게 해결된다고 함 / 한고은은 국물을 흘리면 / 젖은 수건을 덮고 / 퐁퐁 거품으로 문지른다는데 / 교수는 그 응급처치도 / 아주 잘한 거라고 함 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "text": "얼룩엔 강한 세제가 / 필요할 것 같지만 / 더 중요한 건 / 오염물을 덜어내는 거라서 / 바로 흡수시킨 그 순간 / 이미 95%는 / 해결된 거라고 함 / 다만 벌써 스며든 건 / 주변 털을 모아 / 숨겨 봐도 / 위에서 보면 / 티가 난다고 함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "text": "그래서 커피를 흘렸을 땐 / 과산화수소부터 / 찾으라는 게 / 교수님 팁임 / 한고은도 과산화수소를 / 이렇게 쓰는 건지 / 몰랐다고 함 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물 서사(한고은도 포기한 얼룩)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "한고은도 포기했던 러그에 스며든 얼룩",
+      "display_text": "한고은도 포기했던",
+      "tts_text": "한고은도 포기했던",
+      "highlight_word": "포기했던",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "Han Go-eun says she can't do anything about it"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물 서사(한고은도 포기한 얼룩)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "한고은도 포기했던 러그에 스며든 얼룩",
+      "display_text": "러그에 스며든 얼룩",
+      "tts_text": "러그에 스며든 얼룩",
+      "highlight_word": "얼룩",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "close-up of stain left on beige carpet"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 화학자 이광렬 교수는 커피 얼룩이라면 과산화수소로 아주 쉽게 해결된다고 함",
+      "display_text": "근데 화학자 이광렬 교수는",
+      "tts_text": "근데 화학자 이광렬 교수는",
+      "highlight_word": "화학자",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "chemist Lee Kwang-ryeol arrives, name caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 화학자 이광렬 교수는 커피 얼룩이라면 과산화수소로 아주 쉽게 해결된다고 함",
+      "display_text": "커피 얼룩이라면",
+      "tts_text": "커피 얼룩이라면",
+      "highlight_word": "커피 얼룩",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "professor: but for coffee"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 화학자 이광렬 교수는 커피 얼룩이라면 과산화수소로 아주 쉽게 해결된다고 함",
+      "display_text": "과산화수소로",
+      "tts_text": "과산화수소로",
+      "highlight_word": "과산화수소",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "caption hydrogen peroxide solves easily"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 화학자 이광렬 교수는 커피 얼룩이라면 과산화수소로 아주 쉽게 해결된다고 함",
+      "display_text": "아주 쉽게 해결된다고 함",
+      "tts_text": "아주 쉽게 해결된다고 함",
+      "highlight_word": "아주 쉽게",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "caption hydrogen peroxide solves easily"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "한고은은 국물을 흘리면 젖은 수건을 덮고 퐁퐁 거품으로 문지른다는데",
+      "display_text": "한고은은 국물을 흘리면",
+      "tts_text": "한고은은 국물을 흘리면",
+      "highlight_word": "국물을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "graphic rug with kimchi soup spill"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "한고은은 국물을 흘리면 젖은 수건을 덮고 퐁퐁 거품으로 문지른다는데",
+      "display_text": "젖은 수건을 덮고",
+      "tts_text": "젖은 수건을 덮고",
+      "highlight_word": "젖은 수건",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "graphic towel laid on carpet"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "한고은은 국물을 흘리면 젖은 수건을 덮고 퐁퐁 거품으로 문지른다는데",
+      "display_text": "퐁퐁 거품으로 문지른다는데",
+      "tts_text": "퐁퐁 거품으로 문지른다는데",
+      "highlight_word": "문지른다는데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "caption scrub desperately"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "교수는 그 응급처치도 아주 잘한 거라고 함",
+      "display_text": "교수는 그 응급처치도",
+      "tts_text": "교수는 그 응급처치도",
+      "highlight_word": "응급처치도",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "caption first aid was good"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "교수는 그 응급처치도 아주 잘한 거라고 함",
+      "display_text": "아주 잘한 거라고 함",
+      "tts_text": "아주 잘한 거라고 함",
+      "highlight_word": "잘한 거",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "professor praising, Han V sign"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "얼룩엔 강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 거라서",
+      "display_text": "얼룩엔 강한 세제가",
+      "tts_text": "얼룩엔 강한 세제가",
+      "highlight_word": "강한 세제",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption need strong detergent"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "얼룩엔 강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 거라서",
+      "display_text": "필요할 것 같지만",
+      "tts_text": "필요할 것 같지만",
+      "highlight_word": "같지만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption people think so"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "얼룩엔 강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 거라서",
+      "display_text": "더 중요한 건",
+      "tts_text": "더 중요한 건",
+      "highlight_word": "더 중요한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption more important"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "얼룩엔 강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 거라서",
+      "display_text": "오염물을 덜어내는 거라서",
+      "tts_text": "오염물을 덜어내는 거라서",
+      "highlight_word": "덜어내는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption remove the contaminant"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "바로 흡수시킨 그 순간 이미 구십오 퍼센트는 해결된 거라고 함",
+      "display_text": "바로 흡수시킨 그 순간",
+      "tts_text": "바로 흡수시킨 그 순간",
+      "highlight_word": "흡수시킨",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption absorbed it earlier"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "바로 흡수시킨 그 순간 이미 구십오 퍼센트는 해결된 거라고 함",
+      "display_text": "이미 95%는",
+      "tts_text": "이미 구십오 퍼센트는",
+      "highlight_word": "95%는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption 95 percent solved"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "바로 흡수시킨 그 순간 이미 구십오 퍼센트는 해결된 거라고 함",
+      "display_text": "해결된 거라고 함",
+      "tts_text": "해결된 거라고 함",
+      "highlight_word": "해결된",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption 95 percent solved"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함",
+      "display_text": "다만 벌써 스며든 건",
+      "tts_text": "다만 벌써 스며든 건",
+      "highlight_word": "스며든",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption stain soaked in"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함",
+      "display_text": "주변 털을 모아",
+      "tts_text": "주변 털을 모아",
+      "highlight_word": "털을 모아",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "Han gathers carpet pile gesture"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함",
+      "display_text": "숨겨 봐도",
+      "tts_text": "숨겨 봐도",
+      "highlight_word": "숨겨",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption hide it slightly"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함",
+      "display_text": "위에서 보면",
+      "tts_text": "위에서 보면",
+      "highlight_word": "위에서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption seen from above"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함",
+      "display_text": "티가 난다고 함",
+      "tts_text": "티가 난다고 함",
+      "highlight_word": "티가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔬 3단계: 시연 장면",
+      "visual_query": "caption you can see it a bit"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 커피를 흘렸을 땐 과산화수소부터 찾으라는 게 교수님 팁임",
+      "display_text": "그래서 커피를 흘렸을 땐",
+      "tts_text": "그래서 커피를 흘렸을 땐",
+      "highlight_word": "커피를",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "tip card: when coffee spilled"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 커피를 흘렸을 땐 과산화수소부터 찾으라는 게 교수님 팁임",
+      "display_text": "과산화수소부터",
+      "tts_text": "과산화수소부터",
+      "highlight_word": "과산화수소부터",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "tip card: hydrogen peroxide first"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 커피를 흘렸을 땐 과산화수소부터 찾으라는 게 교수님 팁임",
+      "display_text": "찾으라는 게",
+      "tts_text": "찾으라는 게",
+      "highlight_word": "찾으라는",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "tip card"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그래서 커피를 흘렸을 땐 과산화수소부터 찾으라는 게 교수님 팁임",
+      "display_text": "교수님 팁임",
+      "tts_text": "교수님 팁임",
+      "highlight_word": "교수님 팁",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "caption use hydrogen peroxide then"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "한고은도 과산화수소를 이렇게 쓰는 건지 몰랐다고 함",
+      "display_text": "한고은도 과산화수소를",
+      "tts_text": "한고은도 과산화수소를",
+      "highlight_word": "과산화수소를",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "Han Go-eun close-up, caption: didn't know hydrogen peroxide was used like this"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "한고은도 과산화수소를 이렇게 쓰는 건지 몰랐다고 함",
+      "display_text": "이렇게 쓰는 건지",
+      "tts_text": "이렇게 쓰는 건지",
+      "highlight_word": "이렇게",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "Han Go-eun close-up, caption: didn't know hydrogen peroxide was used like this"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "full_sentence_tts": "한고은도 과산화수소를 이렇게 쓰는 건지 몰랐다고 함",
+      "display_text": "몰랐다고 함",
+      "tts_text": "몰랐다고 함",
+      "highlight_word": "몰랐다고",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🏠 4단계: 실사용 & 마무리",
+      "visual_query": "Han tells the professor, caption: I didn't know"
+    }
+  ],
+  "clean_tts_text": "한고은도 포기했던 러그에 스며든 얼룩. 근데 화학자 이광렬 교수는 커피 얼룩이라면 과산화수소로 아주 쉽게 해결된다고 함. 한고은은 국물을 흘리면 젖은 수건을 덮고 퐁퐁 거품으로 문지른다는데. 교수는 그 응급처치도 아주 잘한 거라고 함. 얼룩엔 강한 세제가 필요할 것 같지만 더 중요한 건 오염물을 덜어내는 거라서. 바로 흡수시킨 그 순간 이미 구십오 퍼센트는 해결된 거라고 함. 다만 벌써 스며든 건 주변 털을 모아 숨겨 봐도 위에서 보면 티가 난다고 함. 그래서 커피를 흘렸을 땐 과산화수소부터 찾으라는 게 교수님 팁임. 한고은도 과산화수소를 이렇게 쓰는 건지 몰랐다고 함",
+  "ab_variant": "B",
+  "ab_pair_a": "20261113_008_GEN_커피_쏟고_세제부터_찾는_사람",
+  "ab_condition": "대본 본문만 다름(첫 문장·② 배너·⑦ 제목은 A와 같음, DEC-048 ⑤). 답(과산화수소)을 2단계에서 먼저 말하고, 마무리는 한고은 반응 전언.",
+  "upload_description": "러그에 쏟은 커피 얼룩, 화학자는 과산화수소부터 찾으라고 함\n#러그얼룩 #카펫청소 #커피얼룩 #과산화수소 #한고은 #살림팁 #쇼츠"
+}
