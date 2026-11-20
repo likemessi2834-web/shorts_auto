@@ -231,7 +231,7 @@ R-12의 ①~④ 번호는 그대로 두고, 레퍼런스에서 나온 ⑤~⑬을
 | ① 한 줄 평 | 썰 14/17 | ①a 감탄 "~네/~구나"(eovc_8qt8VE, 8ofbeYrFZI4 외 다수) · ①b 세상 평 "결국 ○○가 이기는구나"(BXrtm_7Pp64, MUPk8KnmOz4) | 7 |
 | ② 펀치라인 | 재연 7/9 | ②a 비유(3PjbfXC9boU, waGJPjxFHkk, 원정상) · ②b 결과 한 줄 반전(jN_6iRkuXiY, yHnZ8-P1_XY) | 8 |
 | ③ 정보·이득 | 썰 4, 목록 2 | ③a 의외 쓰임(0F_sEhCE6Qw, K16U2iEXlI0) · ③b 가격·이득 전언(ILIiqCJAOSI, nt6WIGFmILE) | 11 |
-| ④ CTA | 목록 3, 1인칭 2, 팁 1 | 저장·공유(8dYQP002YHo, TR5XMJORBAI) · 댓글 요청(8Ed-7lqdznc, 누네띠네 2) | 2 |
+| ④ CTA | 목록 3, 1인칭 2, 팁 1 | 저장·공유(8dYQP002YHo, TR5XMJORBAI) · 댓글 요청(8Ed-7lqdznc, 누네띠네 2) · 하위 모양 **댓글 키워드 요청**("나도/양말/하트 남겨주세요" — 생활·청소 6편/2채널 + 비교군 1, `learning/categories/생활·청소.md`) | 2 |
 | ⑤ 인물 발언 | 인물 2, 레시피 2 | 말 중간 끝(Yu1YYz57WXI, DjWwcMST5fo) | 2 |
 | ⑥ 결심 | 썰 SHOP 3 | 긍정(SwZAL9OJzsI, m-nLVw-F_TQ) · 부정형(0RNLKf4QEqw, imXE66id-uo) | 2 |
 | ⑦ 질문 | 썰B 3(따봉 2) | 당위 질문 "뭐가 맞는 걸까"(7_soEhA06ok, 3jzyfx4sLdo) | 3 |
