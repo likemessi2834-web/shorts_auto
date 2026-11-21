@@ -1,6 +1,7 @@
 {
-  "voice_preset": "edge_hyunsu_ml_+32%",
-  "total_duration_sec": 42.48,
+  "voice_preset": "edge_hyunsu_ml_+32%_wordboundary",
+  "total_duration_sec": 45.72,
+  "voice_note": "T-094 FB-039: 문장 안 쉼 보존(앞뒤만 다듬음, 끝 0.04초 페이드), 문장 사이 0.18초, 자막 = edge-tts 단어 경계 시각",
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +10,8 @@
       "display_text": "노르웨이에서 제일",
       "highlight_word": "노르웨이에서",
       "start_sec": 0.0,
-      "end_sec": 1.06,
-      "duration_sec": 1.06
+      "end_sec": 1.07,
+      "duration_sec": 1.07
     },
     {
       "index": 1,
@@ -18,9 +19,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "많이 팔린 의자가",
       "highlight_word": "많이",
-      "start_sec": 1.06,
-      "end_sec": 1.99,
-      "duration_sec": 0.93
+      "start_sec": 1.07,
+      "end_sec": 1.9,
+      "duration_sec": 0.83
     },
     {
       "index": 2,
@@ -28,9 +29,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "아기 의자?",
       "highlight_word": "아기",
-      "start_sec": 1.99,
-      "end_sec": 2.65,
-      "duration_sec": 0.66
+      "start_sec": 1.9,
+      "end_sec": 2.84,
+      "duration_sec": 0.94
     },
     {
       "index": 3,
@@ -38,9 +39,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "1972년 노르웨이",
       "highlight_word": "1972년",
-      "start_sec": 2.65,
-      "end_sec": 3.98,
-      "duration_sec": 1.33
+      "start_sec": 2.84,
+      "end_sec": 4.21,
+      "duration_sec": 1.37
     },
     {
       "index": 4,
@@ -48,9 +49,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "디자이너 피터 옵스빅의",
       "highlight_word": "피터 옵스빅",
-      "start_sec": 3.98,
-      "end_sec": 5.19,
-      "duration_sec": 1.21
+      "start_sec": 4.21,
+      "end_sec": 5.2,
+      "duration_sec": 0.99
     },
     {
       "index": 5,
@@ -58,9 +59,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "아들 토르는",
       "highlight_word": "토르는",
-      "start_sec": 5.19,
-      "end_sec": 5.8,
-      "duration_sec": 0.61
+      "start_sec": 5.2,
+      "end_sec": 5.79,
+      "duration_sec": 0.59
     },
     {
       "index": 6,
@@ -68,9 +69,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "아기 의자엔 너무 컸고",
       "highlight_word": "너무 컸고",
-      "start_sec": 5.8,
-      "end_sec": 6.89,
-      "duration_sec": 1.09
+      "start_sec": 5.79,
+      "end_sec": 6.98,
+      "duration_sec": 1.19
     },
     {
       "index": 7,
@@ -78,9 +79,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "어른 의자엔 너무 작았음",
       "highlight_word": "너무 작았음",
-      "start_sec": 6.89,
-      "end_sec": 8.1,
-      "duration_sec": 1.21
+      "start_sec": 6.98,
+      "end_sec": 8.66,
+      "duration_sec": 1.68
     },
     {
       "index": 8,
@@ -88,9 +89,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "그래서 가족 식탁에",
       "highlight_word": "가족 식탁에",
-      "start_sec": 8.1,
-      "end_sec": 9.25,
-      "duration_sec": 1.15
+      "start_sec": 8.66,
+      "end_sec": 9.69,
+      "duration_sec": 1.03
     },
     {
       "index": 9,
@@ -98,9 +99,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "같은 높이로 앉을",
       "highlight_word": "같은 높이로",
-      "start_sec": 9.25,
-      "end_sec": 10.25,
-      "duration_sec": 1.0
+      "start_sec": 9.69,
+      "end_sec": 10.85,
+      "duration_sec": 1.15
     },
     {
       "index": 10,
@@ -108,9 +109,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "자리가 없었던 거",
       "highlight_word": "자리가",
-      "start_sec": 10.25,
-      "end_sec": 11.25,
-      "duration_sec": 1.0
+      "start_sec": 10.85,
+      "end_sec": 12.05,
+      "duration_sec": 1.21
     },
     {
       "index": 11,
@@ -118,9 +119,9 @@
       "sentence_group_id": "1단계_3",
       "display_text": "옵스빅은",
       "highlight_word": "옵스빅은",
-      "start_sec": 11.25,
-      "end_sec": 11.75,
-      "duration_sec": 0.5
+      "start_sec": 12.05,
+      "end_sec": 12.78,
+      "duration_sec": 0.73
     },
     {
       "index": 12,
@@ -128,9 +129,9 @@
       "sentence_group_id": "1단계_3",
       "display_text": "나무 옆판 두 개 사이에",
       "highlight_word": "옆판 두 개",
-      "start_sec": 11.75,
-      "end_sec": 12.87,
-      "duration_sec": 1.12
+      "start_sec": 12.78,
+      "end_sec": 13.76,
+      "duration_sec": 0.98
     },
     {
       "index": 13,
@@ -138,9 +139,9 @@
       "sentence_group_id": "1단계_3",
       "display_text": "앉는 판과 발판을 끼우고",
       "highlight_word": "발판을",
-      "start_sec": 12.87,
-      "end_sec": 14.11,
-      "duration_sec": 1.24
+      "start_sec": 13.76,
+      "end_sec": 15.08,
+      "duration_sec": 1.32
     },
     {
       "index": 14,
@@ -148,9 +149,9 @@
       "sentence_group_id": "1단계_3",
       "display_text": "아이가 크는 만큼",
       "highlight_word": "크는 만큼",
-      "start_sec": 14.11,
-      "end_sec": 14.98,
-      "duration_sec": 0.87
+      "start_sec": 15.08,
+      "end_sec": 15.88,
+      "duration_sec": 0.8
     },
     {
       "index": 15,
@@ -158,9 +159,9 @@
       "sentence_group_id": "1단계_3",
       "display_text": "높이를 옮겨 달게 만들었어",
       "highlight_word": "옮겨 달게",
-      "start_sec": 14.98,
-      "end_sec": 16.34,
-      "duration_sec": 1.36
+      "start_sec": 15.88,
+      "end_sec": 17.48,
+      "duration_sec": 1.6
     },
     {
       "index": 16,
@@ -168,9 +169,9 @@
       "sentence_group_id": "1단계_4",
       "display_text": "회사가 꼽는 핵심은",
       "highlight_word": "핵심은",
-      "start_sec": 16.34,
-      "end_sec": 17.36,
-      "duration_sec": 1.02
+      "start_sec": 17.48,
+      "end_sec": 18.49,
+      "duration_sec": 1.01
     },
     {
       "index": 17,
@@ -178,9 +179,9 @@
       "sentence_group_id": "1단계_4",
       "display_text": "발판인데",
       "highlight_word": "발판인데",
-      "start_sec": 17.36,
-      "end_sec": 17.87,
-      "duration_sec": 0.51
+      "start_sec": 18.49,
+      "end_sec": 19.09,
+      "duration_sec": 0.6
     },
     {
       "index": 18,
@@ -188,9 +189,9 @@
       "sentence_group_id": "1단계_4",
       "display_text": "바닥을 아이 쪽으로",
       "highlight_word": "바닥을",
-      "start_sec": 17.87,
-      "end_sec": 18.89,
-      "duration_sec": 1.02
+      "start_sec": 19.09,
+      "end_sec": 20.15,
+      "duration_sec": 1.06
     },
     {
       "index": 19,
@@ -198,9 +199,9 @@
       "sentence_group_id": "1단계_4",
       "display_text": "올려 주는 거라고",
       "highlight_word": "올려",
-      "start_sec": 18.89,
-      "end_sec": 19.79,
-      "duration_sec": 0.9
+      "start_sec": 20.15,
+      "end_sec": 21.27,
+      "duration_sec": 1.12
     },
     {
       "index": 20,
@@ -208,9 +209,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "근데 첫 박람회에서",
       "highlight_word": "첫 박람회에서",
-      "start_sec": 19.79,
-      "end_sec": 21.15,
-      "duration_sec": 1.36
+      "start_sec": 21.27,
+      "end_sec": 22.4,
+      "duration_sec": 1.14
     },
     {
       "index": 21,
@@ -218,9 +219,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "팔린 건 딱 세 개",
       "highlight_word": "딱 세 개",
-      "start_sec": 21.15,
-      "end_sec": 22.17,
-      "duration_sec": 1.02
+      "start_sec": 22.4,
+      "end_sec": 23.83,
+      "duration_sec": 1.42
     },
     {
       "index": 22,
@@ -228,9 +229,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "회사 안에서도",
       "highlight_word": "회사 안에서도",
-      "start_sec": 22.17,
-      "end_sec": 22.95,
-      "duration_sec": 0.78
+      "start_sec": 23.83,
+      "end_sec": 24.74,
+      "duration_sec": 0.92
     },
     {
       "index": 23,
@@ -238,9 +239,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "반대가 있었다는데",
       "highlight_word": "반대가",
-      "start_sec": 22.95,
-      "end_sec": 23.99,
-      "duration_sec": 1.04
+      "start_sec": 24.74,
+      "end_sec": 25.63,
+      "duration_sec": 0.88
     },
     {
       "index": 24,
@@ -248,9 +249,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "판을 바꾼 건",
       "highlight_word": "판을",
-      "start_sec": 23.99,
-      "end_sec": 24.64,
-      "duration_sec": 0.65
+      "start_sec": 25.63,
+      "end_sec": 26.36,
+      "duration_sec": 0.74
     },
     {
       "index": 25,
@@ -258,9 +259,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "앉는 자세를 다룬",
       "highlight_word": "앉는 자세를",
-      "start_sec": 24.64,
-      "end_sec": 25.55,
-      "duration_sec": 0.91
+      "start_sec": 26.36,
+      "end_sec": 27.35,
+      "duration_sec": 0.99
     },
     {
       "index": 26,
@@ -268,9 +269,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "노르웨이 방송이었음",
       "highlight_word": "방송이었음",
-      "start_sec": 25.55,
-      "end_sec": 26.74,
-      "duration_sec": 1.19
+      "start_sec": 27.35,
+      "end_sec": 28.82,
+      "duration_sec": 1.46
     },
     {
       "index": 27,
@@ -278,9 +279,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "회사 쪽 설명으론",
       "highlight_word": "회사 쪽",
-      "start_sec": 26.74,
-      "end_sec": 27.68,
-      "duration_sec": 0.94
+      "start_sec": 28.82,
+      "end_sec": 29.77,
+      "duration_sec": 0.95
     },
     {
       "index": 28,
@@ -288,9 +289,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "지금까지",
       "highlight_word": "지금까지",
-      "start_sec": 27.68,
-      "end_sec": 28.22,
-      "duration_sec": 0.54
+      "start_sec": 29.77,
+      "end_sec": 30.36,
+      "duration_sec": 0.59
     },
     {
       "index": 29,
@@ -298,9 +299,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "1,500만 개 넘게",
       "highlight_word": "1,500만 개",
-      "start_sec": 28.22,
-      "end_sec": 29.16,
-      "duration_sec": 0.94
+      "start_sec": 30.36,
+      "end_sec": 31.18,
+      "duration_sec": 0.82
     },
     {
       "index": 30,
@@ -308,9 +309,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "팔렸고",
       "highlight_word": "팔렸고",
-      "start_sec": 29.16,
-      "end_sec": 29.56,
-      "duration_sec": 0.4
+      "start_sec": 31.18,
+      "end_sec": 31.68,
+      "duration_sec": 0.5
     },
     {
       "index": 31,
@@ -318,9 +319,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "퐁피두 센터",
       "highlight_word": "퐁피두",
-      "start_sec": 29.56,
-      "end_sec": 30.23,
-      "duration_sec": 0.67
+      "start_sec": 31.68,
+      "end_sec": 32.39,
+      "duration_sec": 0.71
     },
     {
       "index": 32,
@@ -328,9 +329,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "디자인 소장품에도",
       "highlight_word": "소장품에도",
-      "start_sec": 30.23,
-      "end_sec": 31.3,
-      "duration_sec": 1.07
+      "start_sec": 32.39,
+      "end_sec": 33.26,
+      "duration_sec": 0.87
     },
     {
       "index": 33,
@@ -338,9 +339,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "들어갔어",
       "highlight_word": "들어갔어",
-      "start_sec": 31.3,
-      "end_sec": 31.84,
-      "duration_sec": 0.54
+      "start_sec": 33.26,
+      "end_sec": 34.13,
+      "duration_sec": 0.87
     },
     {
       "index": 34,
@@ -348,9 +349,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "심지어 뉴욕 미술관엔",
       "highlight_word": "심지어",
-      "start_sec": 31.84,
-      "end_sec": 33.02,
-      "duration_sec": 1.18
+      "start_sec": 34.13,
+      "end_sec": 35.48,
+      "duration_sec": 1.35
     },
     {
       "index": 35,
@@ -358,9 +359,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "어른이 올라앉는",
       "highlight_word": "어른이",
-      "start_sec": 33.02,
-      "end_sec": 33.94,
-      "duration_sec": 0.92
+      "start_sec": 35.48,
+      "end_sec": 36.3,
+      "duration_sec": 0.82
     },
     {
       "index": 36,
@@ -368,9 +369,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "거대한 버전까지 놓였는데",
       "highlight_word": "거대한",
-      "start_sec": 33.94,
-      "end_sec": 35.38,
-      "duration_sec": 1.44
+      "start_sec": 36.3,
+      "end_sec": 37.97,
+      "duration_sec": 1.67
     },
     {
       "index": 37,
@@ -378,9 +379,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "어른도 한번",
       "highlight_word": "어른도",
-      "start_sec": 35.38,
-      "end_sec": 36.08,
-      "duration_sec": 0.7
+      "start_sec": 37.97,
+      "end_sec": 38.79,
+      "duration_sec": 0.83
     },
     {
       "index": 38,
@@ -388,9 +389,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "세 살 아이 눈높이를",
       "highlight_word": "세 살",
-      "start_sec": 36.08,
-      "end_sec": 37.21,
-      "duration_sec": 1.13
+      "start_sec": 38.79,
+      "end_sec": 39.89,
+      "duration_sec": 1.1
     },
     {
       "index": 39,
@@ -398,9 +399,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "직접 느껴 보라는",
       "highlight_word": "직접",
-      "start_sec": 37.21,
-      "end_sec": 38.2,
-      "duration_sec": 0.99
+      "start_sec": 39.89,
+      "end_sec": 40.72,
+      "duration_sec": 0.83
     },
     {
       "index": 40,
@@ -408,9 +409,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "거였다고",
       "highlight_word": "거였다고",
-      "start_sec": 38.2,
-      "end_sec": 38.76,
-      "duration_sec": 0.56
+      "start_sec": 40.72,
+      "end_sec": 41.61,
+      "duration_sec": 0.89
     },
     {
       "index": 41,
@@ -418,8 +419,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "아들 자리 하나",
       "highlight_word": "아들 자리",
-      "start_sec": 38.76,
-      "end_sec": 39.56,
+      "start_sec": 41.61,
+      "end_sec": 42.41,
       "duration_sec": 0.8
     },
     {
@@ -428,9 +429,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "만들려던 의자가",
       "highlight_word": "의자가",
-      "start_sec": 39.56,
-      "end_sec": 40.49,
-      "duration_sec": 0.93
+      "start_sec": 42.41,
+      "end_sec": 43.27,
+      "duration_sec": 0.87
     },
     {
       "index": 43,
@@ -438,9 +439,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "어른까지 세 살 눈높이로",
       "highlight_word": "세 살",
-      "start_sec": 40.49,
-      "end_sec": 41.82,
-      "duration_sec": 1.33
+      "start_sec": 43.27,
+      "end_sec": 44.69,
+      "duration_sec": 1.42
     },
     {
       "index": 44,
@@ -448,12 +449,11 @@
       "sentence_group_id": "4단계_0",
       "display_text": "앉혀 버린 거",
       "highlight_word": "앉혀",
-      "start_sec": 41.82,
-      "end_sec": 42.48,
-      "duration_sec": 0.66
+      "start_sec": 44.69,
+      "end_sec": 45.72,
+      "duration_sec": 1.02
     }
   ],
-  "voice_note": "T-094 말투 수정: ko-KR-HyunsuMultilingualNeural +32% +0Hz(InJoon은 의문문 끝이 -4.6반음 내려감 → 현수 +4.7반음 올라감). 8번 문장은 합성 텍스트 끝에 ?를 붙여 \"~놓였는데\" 끝을 내리지 않음(자막 그대로)",
   "sfx_events": [
     {
       "time_sec": 0.02,
@@ -461,227 +461,227 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 1.06,
+      "time_sec": 1.07,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 1.99,
+      "time_sec": 1.9,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('아기 의자?')"
     },
     {
-      "time_sec": 2.65,
+      "time_sec": 2.84,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('1972년 노르웨이')"
     },
     {
-      "time_sec": 3.98,
+      "time_sec": 4.21,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('디자이너 피터 옵스')"
     },
     {
-      "time_sec": 5.19,
+      "time_sec": 5.2,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('아들 토르는')"
     },
     {
-      "time_sec": 5.8,
+      "time_sec": 5.79,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('아기 의자엔 너무 ')"
     },
     {
-      "time_sec": 6.89,
+      "time_sec": 6.98,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('어른 의자엔 너무 ')"
     },
     {
-      "time_sec": 8.1,
+      "time_sec": 8.66,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('그래서 가족 식탁에')"
     },
     {
-      "time_sec": 9.25,
+      "time_sec": 9.69,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('같은 높이로 앉을')"
     },
     {
-      "time_sec": 10.25,
+      "time_sec": 10.85,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('자리가 없었던 거')"
     },
     {
-      "time_sec": 11.25,
+      "time_sec": 12.05,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('옵스빅은')"
     },
     {
-      "time_sec": 11.75,
+      "time_sec": 12.78,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('나무 옆판 두 개 ')"
     },
     {
-      "time_sec": 12.87,
+      "time_sec": 13.76,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('앉는 판과 발판을 ')"
     },
     {
-      "time_sec": 14.11,
+      "time_sec": 15.08,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('아이가 크는 만큼')"
     },
     {
-      "time_sec": 14.98,
+      "time_sec": 15.88,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('높이를 옮겨 달게 ')"
     },
     {
-      "time_sec": 16.34,
+      "time_sec": 17.48,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('회사가 꼽는 핵심은')"
     },
     {
-      "time_sec": 17.36,
+      "time_sec": 18.49,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('발판인데')"
     },
     {
-      "time_sec": 17.87,
+      "time_sec": 19.09,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('바닥을 아이 쪽으로')"
     },
     {
-      "time_sec": 18.89,
+      "time_sec": 20.15,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('올려 주는 거라고')"
     },
     {
-      "time_sec": 19.75,
+      "time_sec": 21.23,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('근데 첫 박람회에서') 모멘텀 전환 후시(Whoosh)"
     },
     {
-      "time_sec": 19.79,
+      "time_sec": 21.27,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('근데 첫 박람회에서')"
     },
     {
-      "time_sec": 21.15,
+      "time_sec": 22.4,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('팔린 건 딱 세 개')"
     },
     {
-      "time_sec": 22.17,
+      "time_sec": 23.83,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('회사 안에서도')"
     },
     {
-      "time_sec": 22.95,
+      "time_sec": 24.74,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('반대가 있었다는데')"
     },
     {
-      "time_sec": 23.99,
+      "time_sec": 25.63,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('판을 바꾼 건')"
     },
     {
-      "time_sec": 24.64,
+      "time_sec": 26.36,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('앉는 자세를 다룬')"
     },
     {
-      "time_sec": 25.55,
+      "time_sec": 27.35,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('노르웨이 방송이었음')"
     },
     {
-      "time_sec": 26.74,
+      "time_sec": 28.82,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('회사 쪽 설명으론')"
     },
     {
-      "time_sec": 27.68,
+      "time_sec": 29.77,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('지금까지')"
     },
     {
-      "time_sec": 28.22,
+      "time_sec": 30.36,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('1,500만 개 넘')"
     },
     {
-      "time_sec": 29.16,
+      "time_sec": 31.18,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('팔렸고')"
     },
     {
-      "time_sec": 29.56,
+      "time_sec": 31.68,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('퐁피두 센터')"
     },
     {
-      "time_sec": 30.23,
+      "time_sec": 32.39,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('디자인 소장품에도')"
     },
     {
-      "time_sec": 31.3,
+      "time_sec": 33.26,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('들어갔어')"
     },
     {
-      "time_sec": 31.84,
+      "time_sec": 34.13,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('심지어 뉴욕 미술관')"
     },
     {
-      "time_sec": 33.02,
+      "time_sec": 35.48,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('어른이 올라앉는')"
     },
     {
-      "time_sec": 33.94,
+      "time_sec": 36.3,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('거대한 버전까지 놓')"
     },
     {
-      "time_sec": 35.38,
+      "time_sec": 37.97,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('어른도 한번')"
     },
     {
-      "time_sec": 36.08,
+      "time_sec": 38.79,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('세 살 아이 눈높이')"
     },
     {
-      "time_sec": 37.21,
+      "time_sec": 39.89,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('직접 느껴 보라는')"
     },
     {
-      "time_sec": 38.2,
+      "time_sec": 40.72,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('거였다고')"
     },
     {
-      "time_sec": 38.76,
+      "time_sec": 41.61,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('아들 자리 하나')"
     },
     {
-      "time_sec": 39.56,
+      "time_sec": 42.41,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('만들려던 의자가')"
     },
     {
-      "time_sec": 40.49,
+      "time_sec": 43.27,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('어른까지 세 살 눈')"
     },
     {
-      "time_sec": 41.82,
+      "time_sec": 44.69,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('앉혀 버린 거')"
     }
