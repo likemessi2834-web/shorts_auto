@@ -4,7 +4,7 @@
 
 | ID | 날짜 | 발견 | 근거 위치 | 상태 |
 |---|---|---|---|---|
-| FND-023 | 2026-11-21 | 레퍼런스 표의 채널 이름 별칭 4쌍: yong yum recipes = 하람키친, Health Recipes Box = 다이어트 레시피 택배, Spring_butler = 봄집사, living alone = 자취남(같은 채널의 영어 표시명). 채널 수는 DB `channel_id`로 세야 한다. T-087 v2의 레시피-d "2채널"은 실제 1채널(T-087 2단계). |
+| FND-023 | 2026-11-21 | 레퍼런스 표의 채널 이름 별칭 4쌍: yong yum recipes = 하람키친, Health Recipes Box = 다이어트 레시피 택배, Spring_butler = 봄집사, living alone = 자취남(같은 채널의 영어 표시명). 채널 수는 DB `channel_id`로 세야 한다. T-087 v2의 레시피-d "2채널"은 실제 1채널. | `learning/evidence/T-087/skeletons_v3.md` | 반영(v3는 channel_id 기준) |
 | FND-001 | 2026-11-11 | (D-01) 대본을 고정 문장 틀로 쓴다("딱 3초 만에", "수만 명의", "몇천 원에서 만 원대로" 반복). scriptwriter docstring에는 "Gemini를 호출한다"고 적혀 있지만 호출 코드가 없다. | `src/scriptwriter.py:31,502,506` | 열림 |
 | FND-002 | 2026-11-11 | (D-02) 유튜브 롱폼을 먼저 찾고, 틱톡·샤오홍슈는 부족할 때만 쓴다. 로그인이나 캡차에 막히면 WARN만 남기고 건너뛴다. docstring에는 순서가 반대로 적혀 있다. | `src/clip_matcher.py:193-252` | 열림 |
 | FND-003 | 2026-11-11 | (D-03) 모든 영상에서 25초~1분15초 구간만 받고, 고정된 8구간으로 자른다. 자막에 장면을 붙이는 것은 `i % len` 순번이다. ch1 004 영상의 8프레임 중 4개가 같은 컷이었다. | `src/clip_matcher.py:324,338`, `src/pipeline.py:139-149` | 열림 |
