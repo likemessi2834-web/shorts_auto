@@ -1,0 +1,1 @@
+{"audio_breaks": [], "caption_changes": {"fps": 4, "static_text": [], "events": [{"t": 0.0, "lines": ["눈을 빨리 깜빡일수록", "고양이가 빨리 걷는대ㅋㅋ", "지금 따라 하는 우리:"], "y": [0.148, 0.175, 0.579], "chars": 29}], "count": 1, "intervals": [], "interval_median": null, "chars_median": 29.0, "lines_median": 3.0, "empty_sec": 0}, "video_cuts": []}
