@@ -835,6 +835,28 @@ def _first_cut_after(clip: Path, t0: float):
     return None
 
 
+def _add_source_audio(clip: Path, url: str, start: float) -> Path:
+    """T-100 (DEC-071 ②, R-40b): a slot with `keep_audio` plays the source's own sound, so mux the source audio
+    (same start, same length as the video-only clip) into `<clip>_a.mp4`. Idempotent; returns the clip to use
+    (the original video-only clip if the audio could not be fetched)."""
+    out = clip.with_name(clip.stem + "_a.mp4")
+    if out.exists() and out.stat().st_size > 5_000:
+        return out
+    res = subprocess.run([str(YTDLP_EXE), "-g", "-f", "ba[ext=m4a]/ba", "--no-playlist", "--no-warnings", url],
+                         capture_output=True, text=True, encoding="utf-8", errors="ignore", timeout=90)
+    aurl = next((l for l in res.stdout.splitlines() if l.startswith("http")), None)
+    if not aurl:
+        _log("WARN][클립", f"원음 오디오 주소 실패 {url}")
+        return clip
+    tmp = out.with_suffix(".tmp.mp4")
+    subprocess.run([str(FFMPEG_EXE), "-y", "-i", str(clip), "-ss", str(start), "-i", aurl, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmp)], capture_output=True, timeout=180)
+    if tmp.exists() and tmp.stat().st_size > 5_000:
+        tmp.replace(out)
+        return out
+    return clip
+
+
 def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]:
     """DEC-051 (T-071): re-cut every selected scene of an existing video at the source aspect (height 1080, no square
     crop, no shrink+blur 'fit'), from the same source_url and the same start/end recorded in 03_timeline.json, then
@@ -880,6 +902,8 @@ def recut_selected_clips(output_dir: Path, temp_job_dir: Path) -> Dict[str, Any]
                                     "-vf", f"tpad=stop_mode=clone:stop_duration={want}", "-t", str(want), *enc,
                                     str(out)], capture_output=True, timeout=180)
                     raw.unlink()
+        if sc.get("keep_audio") and out.exists() and out.stat().st_size > 5_000:
+            out = _add_source_audio(out, url, s)
         if out.exists() and out.stat().st_size > 5_000:
             sc["selected_clip_path"] = str(out)
             sc["selected_scene_id"] = out.stem

@@ -193,6 +193,8 @@ def main() -> int:
     layout_id = timeline.get("layout_id") or get_channel_layout(timeline.get("account_code", ""))["layout_id"]
     spec = get_layout_spec(layout_id)
     sp = spec.get("opening_spotlight")
+    if timeline.get("opening_dim", True) is False:
+        sp = None  # T-100: dim card switched off for this video (renderer opening_dim) -> no opening sync to check
     captions = words.get("aligned_captions", [])
     open_secs = (sp["max_sec"] + 0.5) if sp else 0.0
 

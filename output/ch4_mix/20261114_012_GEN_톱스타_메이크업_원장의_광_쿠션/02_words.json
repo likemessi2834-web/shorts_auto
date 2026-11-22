@@ -1,0 +1,448 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 28.32,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_0",
+      "display_text": "톱스타 화장 맡던",
+      "highlight_word": "톱스타",
+      "start_sec": 0.0,
+      "end_sec": 1.0,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_0",
+      "display_text": "사람의 다이소 쿠션",
+      "highlight_word": "다이소",
+      "start_sec": 1.0,
+      "end_sec": 2.15,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "투명 메이크업으로 유명한",
+      "highlight_word": "투명",
+      "start_sec": 2.15,
+      "end_sec": 3.54,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "정샘물 브랜드가",
+      "highlight_word": "정샘물",
+      "start_sec": 3.54,
+      "end_sec": 4.43,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "비싼 라인 노하우로",
+      "highlight_word": "노하우로",
+      "start_sec": 4.43,
+      "end_sec": 5.44,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "성분이랑 발색을 맞췄다는데",
+      "highlight_word": "발색을",
+      "start_sec": 5.44,
+      "end_sec": 6.96,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "올해 1월 나오자마자",
+      "highlight_word": "1월",
+      "start_sec": 6.96,
+      "end_sec": 8.1,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "품절됐고",
+      "highlight_word": "품절됐고",
+      "start_sec": 8.1,
+      "end_sec": 8.61,
+      "duration_sec": 0.51
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "재입고 물량도",
+      "highlight_word": "재입고",
+      "start_sec": 8.61,
+      "end_sec": 9.37,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "display_text": "3시간을 못 버텼어",
+      "highlight_word": "3시간을",
+      "start_sec": 9.37,
+      "end_sec": 10.38,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이걸",
+      "highlight_word": "근데",
+      "start_sec": 10.38,
+      "end_sec": 10.96,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "잡티 가리려고 사면",
+      "highlight_word": "잡티",
+      "start_sec": 10.96,
+      "end_sec": 12.13,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "실망하기 쉬움",
+      "highlight_word": "실망하기",
+      "start_sec": 12.13,
+      "end_sec": 13.01,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "잡티를 덮는 게 아니라",
+      "highlight_word": "아니라",
+      "start_sec": 13.01,
+      "end_sec": 14.19,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "피부에 얇은 윤기랑 광을",
+      "highlight_word": "광을",
+      "start_sec": 14.19,
+      "end_sec": 15.51,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "더하는 데 특화된",
+      "highlight_word": "특화된",
+      "start_sec": 15.51,
+      "end_sec": 16.43,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "쿠션이라서",
+      "highlight_word": "쿠션이라서",
+      "start_sec": 16.43,
+      "end_sec": 17.09,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "포인트는",
+      "highlight_word": "포인트는",
+      "start_sec": 17.09,
+      "end_sec": 17.61,
+      "duration_sec": 0.52
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "베이스를 다 끝내고",
+      "highlight_word": "베이스를",
+      "start_sec": 17.61,
+      "end_sec": 18.65,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "맨 마지막에",
+      "highlight_word": "마지막에",
+      "start_sec": 18.65,
+      "end_sec": 19.3,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "광대나 콧대에만",
+      "highlight_word": "광대나",
+      "start_sec": 19.3,
+      "end_sec": 20.21,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "조금씩 톡톡",
+      "highlight_word": "톡톡",
+      "start_sec": 20.21,
+      "end_sec": 20.86,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "display_text": "두드리는 거",
+      "highlight_word": "두드리는",
+      "start_sec": 20.86,
+      "end_sec": 21.53,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "display_text": "한 번에 많이 바르면",
+      "highlight_word": "많이",
+      "start_sec": 21.53,
+      "end_sec": 22.61,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "display_text": "광이 아니라",
+      "highlight_word": "광이",
+      "start_sec": 22.61,
+      "end_sec": 23.29,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "display_text": "유분처럼 보일 수 있으니까",
+      "highlight_word": "유분처럼",
+      "start_sec": 23.29,
+      "end_sec": 24.78,
+      "duration_sec": 1.49
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "display_text": "양은 딱 조금만 쓰면 돼",
+      "highlight_word": "조금만",
+      "start_sec": 24.78,
+      "end_sec": 25.99,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "헷갈리면 저장해 두고",
+      "highlight_word": "저장해",
+      "start_sec": 25.99,
+      "end_sec": 27.16,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "화장 마지막에 꺼내 봐",
+      "highlight_word": "마지막에",
+      "start_sec": 27.16,
+      "end_sec": 28.32,
+      "duration_sec": 1.16
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.0,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('투명 메이크업으로 ')"
+    },
+    {
+      "time_sec": 3.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('정샘물 브랜드가')"
+    },
+    {
+      "time_sec": 4.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('비싼 라인 노하우로')"
+    },
+    {
+      "time_sec": 5.44,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('성분이랑 발색을 맞')"
+    },
+    {
+      "time_sec": 6.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('올해 1월 나오자마')"
+    },
+    {
+      "time_sec": 8.1,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('품절됐고')"
+    },
+    {
+      "time_sec": 8.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('재입고 물량도')"
+    },
+    {
+      "time_sec": 9.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('3시간을 못 버텼어')"
+    },
+    {
+      "time_sec": 10.34,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이걸') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 10.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이걸')"
+    },
+    {
+      "time_sec": 10.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('잡티 가리려고 사면')"
+    },
+    {
+      "time_sec": 12.13,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('실망하기 쉬움')"
+    },
+    {
+      "time_sec": 13.01,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('잡티를 덮는 게 아')"
+    },
+    {
+      "time_sec": 14.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('피부에 얇은 윤기랑')"
+    },
+    {
+      "time_sec": 15.51,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('더하는 데 특화된')"
+    },
+    {
+      "time_sec": 16.43,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('쿠션이라서')"
+    },
+    {
+      "time_sec": 17.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('포인트는')"
+    },
+    {
+      "time_sec": 17.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('베이스를 다 끝내고')"
+    },
+    {
+      "time_sec": 18.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('맨 마지막에')"
+    },
+    {
+      "time_sec": 19.3,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('광대나 콧대에만')"
+    },
+    {
+      "time_sec": 20.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('조금씩 톡톡')"
+    },
+    {
+      "time_sec": 20.86,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('두드리는 거')"
+    },
+    {
+      "time_sec": 21.53,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한 번에 많이 바르')"
+    },
+    {
+      "time_sec": 22.61,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('광이 아니라')"
+    },
+    {
+      "time_sec": 23.29,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('유분처럼 보일 수 ')"
+    },
+    {
+      "time_sec": 24.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('양은 딱 조금만 쓰')"
+    },
+    {
+      "time_sec": 25.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('헷갈리면 저장해 두')"
+    },
+    {
+      "time_sec": 27.16,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('화장 마지막에 꺼내')"
+    }
+  ]
+}
