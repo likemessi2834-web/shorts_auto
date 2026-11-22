@@ -1,0 +1,463 @@
+{
+  "voice_preset": "jihoon_energetic",
+  "total_duration_sec": 31.9,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 인물 서사(한고은도 포기한 얼룩)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "한고은도 포기했던",
+      "highlight_word": "포기했던",
+      "start_sec": 0.0,
+      "end_sec": 1.08,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 인물 서사(한고은도 포기한 얼룩)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "러그에 스며든 얼룩",
+      "highlight_word": "얼룩",
+      "start_sec": 1.08,
+      "end_sec": 2.16,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 2,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 화학자 이광렬 교수는",
+      "highlight_word": "화학자",
+      "start_sec": 2.16,
+      "end_sec": 3.67,
+      "duration_sec": 1.51
+    },
+    {
+      "index": 3,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "커피 얼룩이라면",
+      "highlight_word": "커피 얼룩",
+      "start_sec": 3.67,
+      "end_sec": 4.63,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "과산화수소로",
+      "highlight_word": "과산화수소",
+      "start_sec": 4.63,
+      "end_sec": 5.45,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "아주 쉽게 해결된다고 함",
+      "highlight_word": "아주 쉽게",
+      "start_sec": 5.45,
+      "end_sec": 6.82,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "display_text": "한고은은 국물을 흘리면",
+      "highlight_word": "국물을",
+      "start_sec": 6.82,
+      "end_sec": 8.15,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "display_text": "젖은 수건을 덮고",
+      "highlight_word": "젖은 수건",
+      "start_sec": 8.15,
+      "end_sec": 9.08,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_1",
+      "display_text": "퐁퐁 거품으로 문지른다는데",
+      "highlight_word": "문지른다는데",
+      "start_sec": 9.08,
+      "end_sec": 10.68,
+      "duration_sec": 1.6
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_2",
+      "display_text": "교수는 그 응급처치도",
+      "highlight_word": "응급처치도",
+      "start_sec": 10.68,
+      "end_sec": 11.99,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 답 먼저(커피 얼룩은 과산화수소) + 응급처치는 잘한 것",
+      "sentence_group_id": "2단계_2",
+      "display_text": "아주 잘한 거라고 함",
+      "highlight_word": "잘한 거",
+      "start_sec": 11.99,
+      "end_sec": 13.15,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "display_text": "얼룩엔 강한 세제가",
+      "highlight_word": "강한 세제",
+      "start_sec": 13.15,
+      "end_sec": 14.23,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "display_text": "필요할 것 같지만",
+      "highlight_word": "같지만",
+      "start_sec": 14.23,
+      "end_sec": 15.17,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "display_text": "더 중요한 건",
+      "highlight_word": "더 중요한",
+      "start_sec": 15.17,
+      "end_sec": 15.84,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_0",
+      "display_text": "오염물을 덜어내는 거라서",
+      "highlight_word": "덜어내는",
+      "start_sec": 15.84,
+      "end_sec": 17.32,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바로 흡수시킨 그 순간",
+      "highlight_word": "흡수시킨",
+      "start_sec": 17.32,
+      "end_sec": 18.63,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이미 95%는",
+      "highlight_word": "95%는",
+      "start_sec": 18.63,
+      "end_sec": 19.94,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_1",
+      "display_text": "해결된 거라고 함",
+      "highlight_word": "해결된",
+      "start_sec": 19.94,
+      "end_sec": 20.96,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "display_text": "다만 벌써 스며든 건",
+      "highlight_word": "스며든",
+      "start_sec": 20.96,
+      "end_sec": 22.09,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "display_text": "주변 털을 모아",
+      "highlight_word": "털을 모아",
+      "start_sec": 22.09,
+      "end_sec": 22.94,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "display_text": "숨겨 봐도",
+      "highlight_word": "숨겨",
+      "start_sec": 22.94,
+      "end_sec": 23.51,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "display_text": "위에서 보면",
+      "highlight_word": "위에서",
+      "start_sec": 23.51,
+      "end_sec": 24.22,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 세제보다 덜어내기(95%) + 스며든 얼룩은 숨겨도 티가 남",
+      "sentence_group_id": "3단계_2",
+      "display_text": "티가 난다고 함",
+      "highlight_word": "티가",
+      "start_sec": 24.22,
+      "end_sec": 25.06,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그래서 커피를 흘렸을 땐",
+      "highlight_word": "커피를",
+      "start_sec": 25.06,
+      "end_sec": 26.48,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "과산화수소부터",
+      "highlight_word": "과산화수소부터",
+      "start_sec": 26.48,
+      "end_sec": 27.48,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "찾으라는 게",
+      "highlight_word": "찾으라는",
+      "start_sec": 27.48,
+      "end_sec": 28.19,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "교수님 팁임",
+      "highlight_word": "교수님 팁",
+      "start_sec": 28.19,
+      "end_sec": 28.9,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "display_text": "한고은도 과산화수소를",
+      "highlight_word": "과산화수소를",
+      "start_sec": 28.9,
+      "end_sec": 30.26,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "display_text": "이렇게 쓰는 건지",
+      "highlight_word": "이렇게",
+      "start_sec": 30.26,
+      "end_sec": 31.21,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 교수님 팁 전언(③) + 한고은 반응(⑤ 전언)으로 훅 회수",
+      "sentence_group_id": "4단계_1",
+      "display_text": "몰랐다고 함",
+      "highlight_word": "몰랐다고",
+      "start_sec": 31.21,
+      "end_sec": 31.9,
+      "duration_sec": 0.69
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.08,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.12,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 화학자 이광렬') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 2.16,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 화학자 이광렬')"
+    },
+    {
+      "time_sec": 3.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('커피 얼룩이라면')"
+    },
+    {
+      "time_sec": 4.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('과산화수소로')"
+    },
+    {
+      "time_sec": 5.45,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아주 쉽게 해결된다')"
+    },
+    {
+      "time_sec": 6.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한고은은 국물을 흘')"
+    },
+    {
+      "time_sec": 8.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('젖은 수건을 덮고')"
+    },
+    {
+      "time_sec": 9.08,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('퐁퐁 거품으로 문지')"
+    },
+    {
+      "time_sec": 10.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('교수는 그 응급처치')"
+    },
+    {
+      "time_sec": 11.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('아주 잘한 거라고 ')"
+    },
+    {
+      "time_sec": 13.15,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('얼룩엔 강한 세제가')"
+    },
+    {
+      "time_sec": 14.23,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('필요할 것 같지만')"
+    },
+    {
+      "time_sec": 15.17,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('더 중요한 건')"
+    },
+    {
+      "time_sec": 15.84,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('오염물을 덜어내는 ')"
+    },
+    {
+      "time_sec": 17.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바로 흡수시킨 그 ')"
+    },
+    {
+      "time_sec": 18.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이미 95%는')"
+    },
+    {
+      "time_sec": 19.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('해결된 거라고 함')"
+    },
+    {
+      "time_sec": 20.96,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다만 벌써 스며든 ')"
+    },
+    {
+      "time_sec": 22.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('주변 털을 모아')"
+    },
+    {
+      "time_sec": 22.94,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('숨겨 봐도')"
+    },
+    {
+      "time_sec": 23.51,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('위에서 보면')"
+    },
+    {
+      "time_sec": 24.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('티가 난다고 함')"
+    },
+    {
+      "time_sec": 25.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그래서 커피를 흘렸')"
+    },
+    {
+      "time_sec": 26.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('과산화수소부터')"
+    },
+    {
+      "time_sec": 27.48,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('찾으라는 게')"
+    },
+    {
+      "time_sec": 28.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('교수님 팁임')"
+    },
+    {
+      "time_sec": 28.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한고은도 과산화수소')"
+    },
+    {
+      "time_sec": 30.26,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이렇게 쓰는 건지')"
+    },
+    {
+      "time_sec": 31.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('몰랐다고 함')"
+    }
+  ]
+}
