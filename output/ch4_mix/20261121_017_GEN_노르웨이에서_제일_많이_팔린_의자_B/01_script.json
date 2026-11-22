@@ -33,20 +33,36 @@
       "text": "노르웨이에서 제일 / 많이 팔린 의자가 / 아기 의자라고? /"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "text": "1972년 노르웨이 / 디자이너 피터 옵스빅의 / 아들 토르는 / 아기 의자엔 너무 컸고 / 어른 의자엔 너무 작았음 / 그래서 가족 식탁에 / 같은 높이로 앉을 / 자리가 없었던 거 / 옵스빅은 / 나무 옆판 두 개 사이에 / 앉는 판과 발판을 끼우고 / 아이가 크는 만큼 / 높이를 옮겨 달게 만들었어 / 회사가 꼽는 핵심은 / 발판인데 / 바닥을 아이 쪽으로 / 올려 주는 거라고 /"
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
+      "text": "옆판에 홈이 / 여러 줄 파여 있고 / 거기에 판 두 개만 / 끼우는 의자인데 /"
     },
     {
-      "stage": "2단계: 꺾기 - 벽①: 첫 박람회 세 개",
-      "text": "근데 첫 박람회에서 / 팔린 건 딱 세 개 /"
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "text": "위 판은 앉는 자리 / 아래 판은 발판이라 / 아이가 크면 / 판 높이만 / 옮겨 달면 됨 /"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "text": "회사 안에서도 / 반대가 있었다는데 / 판을 바꾼 건 / 앉는 자세를 다룬 / 노르웨이 방송이었음 / 회사 쪽 설명으론 / 지금까지 / 1,500만 개 넘게 / 팔렸고 / 퐁피두 센터 / 디자인 소장품에도 / 들어갔어 / 심지어 뉴욕 미술관엔 / 어른이 올라앉는 / 거대한 버전까지 놓였는데 / 어른도 한번 / 세 살 아이 눈높이를 / 직접 느껴 보라는 / 거였다고 /"
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
+      "text": "디자이너 옵스빅이 / 아들 다리가 / 허공에 달랑거리는 걸 / 보고 만든 거 /"
     },
     {
-      "stage": "4단계: 끝 - 펀치라인(②, '어른까지 세 살로 앉혀 버린 거') + 훅 회수",
-      "text": "아들 자리 하나 / 만들려던 의자가 / 어른까지 세 살 눈높이로 / 앉혀 버린 거 /"
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "text": "근데 제일 많이 / 팔린 이 의자는 / 제일 많이 베껴진 / 의자이기도 함 /"
+    },
+    {
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
+      "text": "그래서 스토케는 / 수십 년 동안 / 베낀 의자를 / 법으로 막아 왔고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
+      "text": "미국 유아용품 / 매장 리뷰어는 / 이렇게까지 말함 /"
+    },
+    {
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "text": "이제 아이든 / 어른이든 앉아요 / 저희 사무실 / 책상에도 있는데 / 직원들이 많이 앉아요 / 정말 편하거든요 /"
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
+      "text": "아기 의자로 사서 / 어른까지 앉는 의자 / 여러분 집에도 / 있음? /"
     }
   ],
   "caption_chunks": [
@@ -58,8 +74,7 @@
       "tts_text": "노르웨이에서 제일",
       "highlight_word": "노르웨이에서",
       "visual_stage_tag": "hook_impact",
-      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
-      "visual_query": "row of colorful Tripp Trapp chairs, Stokke official showroom or factory"
+      "visual_query": "Tripp Trapp chair"
     },
     {
       "stage": "1단계: 앞 - 훅 결과 먼저(F2-8b, 노르웨이에서 제일 많이 팔린 의자)",
@@ -67,10 +82,9 @@
       "full_sentence_tts": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?",
       "display_text": "많이 팔린 의자가",
       "tts_text": "많이 팔린 의자가",
-      "highlight_word": "많이",
+      "highlight_word": "팔린",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Stokke Tripp Trapp factory production line, official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
       "stage": "1단계: 앞 - 훅 결과 먼저(F2-8b, 노르웨이에서 제일 많이 팔린 의자)",
@@ -78,476 +92,362 @@
       "full_sentence_tts": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?",
       "display_text": "아기 의자라고?",
       "tts_text": "아기 의자라고?",
-      "highlight_word": "아기",
+      "highlight_word": "아기 의자라고?",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "baby sitting in Tripp Trapp at table, Stokke official commercial, wide shot"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음",
-      "display_text": "1972년 노르웨이",
-      "tts_text": "천구백칠십이 년 노르웨이",
-      "highlight_word": "1972년",
+      "full_sentence_tts": "옆판에 홈이 여러 줄 파여 있고 거기에 판 두 개만 끼우는 의자인데",
+      "display_text": "옆판에 홈이",
+      "tts_text": "옆판에 홈이",
+      "highlight_word": "홈이",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "1970s Norway archive footage, Stokke 50 years film"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음",
-      "display_text": "디자이너 피터 옵스빅의",
-      "tts_text": "디자이너 피터 옵스빅의",
-      "highlight_word": "피터 옵스빅",
+      "full_sentence_tts": "옆판에 홈이 여러 줄 파여 있고 거기에 판 두 개만 끼우는 의자인데",
+      "display_text": "여러 줄 파여 있고",
+      "tts_text": "여러 줄 파여 있고",
+      "highlight_word": "여러 줄",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Peter Opsvik designer portrait, Stokke official interview"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음",
-      "display_text": "아들 토르는",
-      "tts_text": "아들 토르는",
-      "highlight_word": "토르는",
+      "full_sentence_tts": "옆판에 홈이 여러 줄 파여 있고 거기에 판 두 개만 끼우는 의자인데",
+      "display_text": "거기에 판 두 개만",
+      "tts_text": "거기에 판 두 개만",
+      "highlight_word": "두 개만",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Peter Opsvik son Tor archive photo, Stokke official (only if officially published)"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음",
-      "display_text": "아기 의자엔 너무 컸고",
-      "tts_text": "아기 의자엔 너무 컸고",
-      "highlight_word": "너무 컸고",
+      "full_sentence_tts": "옆판에 홈이 여러 줄 파여 있고 거기에 판 두 개만 끼우는 의자인데",
+      "display_text": "끼우는 의자인데",
+      "tts_text": "끼우는 의자인데",
+      "highlight_word": "끼우는",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "toddler in old-style baby high chair, archive"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음",
-      "display_text": "어른 의자엔 너무 작았음",
-      "tts_text": "어른 의자엔 너무 작았음",
-      "highlight_word": "너무 작았음",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "child on adult chair chin at table edge, Stokke official commercial"
-    },
-    {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
       "sentence_group_id": "1단계_2",
-      "full_sentence_tts": "그래서 가족 식탁에 같은 높이로 앉을 자리가 없었던 거",
-      "display_text": "그래서 가족 식탁에",
-      "tts_text": "그래서 가족 식탁에",
-      "highlight_word": "가족 식탁에",
+      "full_sentence_tts": "위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨",
+      "display_text": "위 판은 앉는 자리",
+      "tts_text": "위 판은 앉는 자리",
+      "highlight_word": "앉는 자리",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "family dinner table wide shot, child lower than adults"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
       "sentence_group_id": "1단계_2",
-      "full_sentence_tts": "그래서 가족 식탁에 같은 높이로 앉을 자리가 없었던 거",
-      "display_text": "같은 높이로 앉을",
-      "tts_text": "같은 높이로 앉을",
-      "highlight_word": "같은 높이로",
+      "full_sentence_tts": "위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨",
+      "display_text": "아래 판은 발판이라",
+      "tts_text": "아래 판은 발판이라",
+      "highlight_word": "발판",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "child and parents eye level at table, Stokke official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
       "sentence_group_id": "1단계_2",
-      "full_sentence_tts": "그래서 가족 식탁에 같은 높이로 앉을 자리가 없었던 거",
-      "display_text": "자리가 없었던 거",
-      "tts_text": "자리가 없었던 거",
-      "highlight_word": "자리가",
+      "full_sentence_tts": "위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨",
+      "display_text": "아이가 크면",
+      "tts_text": "아이가 크면",
+      "highlight_word": "크면",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "empty spot at family table, Stokke official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨",
+      "display_text": "판 높이만",
+      "tts_text": "판 높이만",
+      "highlight_word": "높이만",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "Tripp Trapp chair"
+    },
+    {
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨",
+      "display_text": "옮겨 달면 됨",
+      "tts_text": "옮겨 달면 됨",
+      "highlight_word": "옮겨",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "Tripp Trapp chair"
+    },
+    {
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
       "sentence_group_id": "1단계_3",
-      "full_sentence_tts": "옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어",
-      "display_text": "옵스빅은",
-      "tts_text": "옵스빅은",
-      "highlight_word": "옵스빅은",
+      "full_sentence_tts": "디자이너 옵스빅이 아들 다리가 허공에 달랑거리는 걸 보고 만든 거",
+      "display_text": "디자이너 옵스빅이",
+      "tts_text": "디자이너 옵스빅이",
+      "highlight_word": "옵스빅",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Peter Opsvik sketching or assembling chair, Stokke official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
       "sentence_group_id": "1단계_3",
-      "full_sentence_tts": "옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어",
-      "display_text": "나무 옆판 두 개 사이에",
-      "tts_text": "나무 옆판 두 개 사이에",
-      "highlight_word": "옆판 두 개",
+      "full_sentence_tts": "디자이너 옵스빅이 아들 다리가 허공에 달랑거리는 걸 보고 만든 거",
+      "display_text": "아들 다리가",
+      "tts_text": "아들 다리가",
+      "highlight_word": "다리가",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Tripp Trapp two side pieces close-up, assembly, Stokke official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
       "sentence_group_id": "1단계_3",
-      "full_sentence_tts": "옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어",
-      "display_text": "앉는 판과 발판을 끼우고",
-      "tts_text": "앉는 판과 발판을 끼우고",
-      "highlight_word": "발판을",
+      "full_sentence_tts": "디자이너 옵스빅이 아들 다리가 허공에 달랑거리는 걸 보고 만든 거",
+      "display_text": "허공에 달랑거리는 걸",
+      "tts_text": "허공에 달랑거리는 걸",
+      "highlight_word": "달랑거리는",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "sliding seat plate and footplate into grooves, Stokke assembly video"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
       "sentence_group_id": "1단계_3",
-      "full_sentence_tts": "옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어",
-      "display_text": "아이가 크는 만큼",
-      "tts_text": "아이가 크는 만큼",
-      "highlight_word": "크는 만큼",
+      "full_sentence_tts": "디자이너 옵스빅이 아들 다리가 허공에 달랑거리는 걸 보고 만든 거",
+      "display_text": "보고 만든 거",
+      "tts_text": "보고 만든 거",
+      "highlight_word": "만든 거",
       "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "same chair from baby to child to adult, Stokke official grows-with-child film"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_3",
-      "full_sentence_tts": "옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어",
-      "display_text": "높이를 옮겨 달게 만들었어",
-      "tts_text": "높이를 옮겨 달게 만들었어",
-      "highlight_word": "옮겨 달게",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "adjusting seat height grooves Tripp Trapp, official how-to"
-    },
-    {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_4",
-      "full_sentence_tts": "회사가 꼽는 핵심은 발판인데 바닥을 아이 쪽으로 올려 주는 거라고",
-      "display_text": "회사가 꼽는 핵심은",
-      "tts_text": "회사가 꼽는 핵심은",
-      "highlight_word": "핵심은",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "Tripp Trapp footplate close-up, child feet resting, Stokke official"
-    },
-    {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_4",
-      "full_sentence_tts": "회사가 꼽는 핵심은 발판인데 바닥을 아이 쪽으로 올려 주는 거라고",
-      "display_text": "발판인데",
-      "tts_text": "발판인데",
-      "highlight_word": "발판인데",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "child feet on footplate close-up, official"
-    },
-    {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_4",
-      "full_sentence_tts": "회사가 꼽는 핵심은 발판인데 바닥을 아이 쪽으로 올려 주는 거라고",
-      "display_text": "바닥을 아이 쪽으로",
-      "tts_text": "바닥을 아이 쪽으로",
-      "highlight_word": "바닥을",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "footplate raised to child height, official"
-    },
-    {
-      "stage": "1단계: 앞 - 배경·동기(아들 자리 없음) + 만든 의자",
-      "sentence_group_id": "1단계_4",
-      "full_sentence_tts": "회사가 꼽는 핵심은 발판인데 바닥을 아이 쪽으로 올려 주는 거라고",
-      "display_text": "올려 주는 거라고",
-      "tts_text": "올려 주는 거라고",
-      "highlight_word": "올려",
-      "visual_stage_tag": "hook_problem",
-      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
-      "visual_query": "child sitting upright feet supported, official"
-    },
-    {
-      "stage": "2단계: 꺾기 - 벽①: 첫 박람회 세 개",
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 첫 박람회에서 팔린 건 딱 세 개",
-      "display_text": "근데 첫 박람회에서",
-      "tts_text": "근데 첫 박람회에서",
-      "highlight_word": "첫 박람회에서",
+      "full_sentence_tts": "근데 제일 많이 팔린 이 의자는 제일 많이 베껴진 의자이기도 함",
+      "display_text": "근데 제일 많이",
+      "tts_text": "근데 제일 많이",
+      "highlight_word": "근데",
       "visual_stage_tag": "pivot_reveal",
-      "visual_stage_label": "🔄 2단계: 반전 장면",
-      "visual_query": "1970s furniture fair archive photo, Norway"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "2단계: 꺾기 - 벽①: 첫 박람회 세 개",
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "근데 첫 박람회에서 팔린 건 딱 세 개",
-      "display_text": "팔린 건 딱 세 개",
-      "tts_text": "팔린 건 딱 세 개",
-      "highlight_word": "딱 세 개",
+      "full_sentence_tts": "근데 제일 많이 팔린 이 의자는 제일 많이 베껴진 의자이기도 함",
+      "display_text": "팔린 이 의자는",
+      "tts_text": "팔린 이 의자는",
+      "highlight_word": "팔린",
       "visual_stage_tag": "pivot_reveal",
-      "visual_stage_label": "🔄 2단계: 반전 장면",
-      "visual_query": "three chairs only, archive or museum exhibit text"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 제일 많이 팔린 이 의자는 제일 많이 베껴진 의자이기도 함",
+      "display_text": "제일 많이 베껴진",
+      "tts_text": "제일 많이 베껴진",
+      "highlight_word": "베껴진",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "Tripp Trapp chair"
+    },
+    {
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 제일 많이 팔린 이 의자는 제일 많이 베껴진 의자이기도 함",
+      "display_text": "의자이기도 함",
+      "tts_text": "의자이기도 함",
+      "highlight_word": "의자",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "Tripp Trapp chair"
+    },
+    {
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음",
-      "display_text": "회사 안에서도",
-      "tts_text": "회사 안에서도",
-      "highlight_word": "회사 안에서도",
+      "full_sentence_tts": "그래서 스토케는 수십 년 동안 베낀 의자를 법으로 막아 왔고",
+      "display_text": "그래서 스토케는",
+      "tts_text": "그래서 스토케는",
+      "highlight_word": "스토케는",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "Stokke factory Ålesund archive"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음",
-      "display_text": "반대가 있었다는데",
-      "tts_text": "반대가 있었다는데",
-      "highlight_word": "반대가",
+      "full_sentence_tts": "그래서 스토케는 수십 년 동안 베낀 의자를 법으로 막아 왔고",
+      "display_text": "수십 년 동안",
+      "tts_text": "수십 년 동안",
+      "highlight_word": "수십 년",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "Stokke 1970s archive photo"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음",
-      "display_text": "판을 바꾼 건",
-      "tts_text": "판을 바꾼 건",
-      "highlight_word": "판을",
+      "full_sentence_tts": "그래서 스토케는 수십 년 동안 베낀 의자를 법으로 막아 왔고",
+      "display_text": "베낀 의자를",
+      "tts_text": "베낀 의자를",
+      "highlight_word": "베낀",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "old television set 1970s, NRK archive"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음",
-      "display_text": "앉는 자세를 다룬",
-      "tts_text": "앉는 자세를 다룬",
-      "highlight_word": "앉는 자세를",
+      "full_sentence_tts": "그래서 스토케는 수십 년 동안 베낀 의자를 법으로 막아 왔고",
+      "display_text": "법으로 막아 왔고",
+      "tts_text": "법으로 막아 왔고",
+      "highlight_word": "법으로",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "NRK archive consumer programme on sitting posture, Tripp Trapp"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음",
-      "display_text": "노르웨이 방송이었음",
-      "tts_text": "노르웨이 방송이었음",
-      "highlight_word": "방송이었음",
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "미국 유아용품 매장 리뷰어는 이렇게까지 말함",
+      "display_text": "미국 유아용품",
+      "tts_text": "미국 유아용품",
+      "highlight_word": "미국",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "NRK archive broadcast Tripp Trapp 1970s, Norwegian homes"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "회사 쪽 설명으론",
-      "tts_text": "회사 쪽 설명으론",
-      "highlight_word": "회사 쪽",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "Stokke 50 years anniversary film, many chairs"
+      "full_sentence_tts": "미국 유아용품 매장 리뷰어는 이렇게까지 말함",
+      "display_text": "매장 리뷰어는",
+      "tts_text": "매장 리뷰어는",
+      "highlight_word": "리뷰어",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "지금까지",
-      "tts_text": "지금까지",
-      "highlight_word": "지금까지",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "colorful Tripp Trapp lineup, Stokke official"
+      "full_sentence_tts": "미국 유아용품 매장 리뷰어는 이렇게까지 말함",
+      "display_text": "이렇게까지 말함",
+      "tts_text": "이렇게까지 말함",
+      "highlight_word": "이렇게까지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "1,500만 개 넘게",
-      "tts_text": "천오백만 개 넘게",
-      "highlight_word": "1,500만 개",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "capture: centrepompidou.fr 'focus on the tripp trapp' sales sentence"
-    },
-    {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "팔렸고",
-      "tts_text": "팔렸고",
-      "highlight_word": "팔렸고",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "Stokke factory production, official"
-    },
-    {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "퐁피두 센터",
-      "tts_text": "퐁피두 센터",
-      "highlight_word": "퐁피두",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "Centre Pompidou building exterior, official"
-    },
-    {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "디자인 소장품에도",
-      "tts_text": "디자인 소장품에도",
-      "highlight_word": "소장품에도",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "Centre Pompidou 'The Childhood of Design' 2024, Tripp Trapp on display"
-    },
-    {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어",
-      "display_text": "들어갔어",
-      "tts_text": "들어갔어",
-      "highlight_word": "들어갔어",
-      "visual_stage_tag": "proof_still_zoom",
-      "visual_stage_label": "🖼 3단계: 자료 화면 확대",
-      "visual_query": "capture: centrepompidou.fr magazine article title"
-    },
-    {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "심지어 뉴욕 미술관엔 어른이 올라앉는 거대한 버전까지 놓였는데",
-      "display_text": "심지어 뉴욕 미술관엔",
-      "tts_text": "심지어 뉴욕 미술관엔",
-      "highlight_word": "심지어",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "이제 아이든",
+      "tts_text": "이제 아이든",
+      "highlight_word": "아이든",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "giant Maxi Tripp Trapp at MoMA Century of the Child 2012"
+      "visual_query": "Tripp Trapp chair",
+      "original_audio_sec": 12.95,
+      "original_audio_starts": [
+        0,
+        2.5,
+        4.55,
+        6.0,
+        8.2,
+        11.9
+      ]
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "심지어 뉴욕 미술관엔 어른이 올라앉는 거대한 버전까지 놓였는데",
-      "display_text": "어른이 올라앉는",
-      "tts_text": "어른이 올라앉는",
-      "highlight_word": "어른이",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "어른이든 앉아요",
+      "tts_text": "어른이든 앉아요",
+      "highlight_word": "어른이든",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "adults climbing onto oversized chair, MoMA video"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "심지어 뉴욕 미술관엔 어른이 올라앉는 거대한 버전까지 놓였는데",
-      "display_text": "거대한 버전까지 놓였는데",
-      "tts_text": "거대한 버전까지 놓였는데",
-      "highlight_word": "거대한",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "저희 사무실",
+      "tts_text": "저희 사무실",
+      "highlight_word": "사무실",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "MoMA multimedia video 227/1143 Maxi set"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "어른도 한번 세 살 아이 눈높이를 직접 느껴 보라는 거였다고",
-      "display_text": "어른도 한번",
-      "tts_text": "어른도 한번",
-      "highlight_word": "어른도",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "책상에도 있는데",
+      "tts_text": "책상에도 있는데",
+      "highlight_word": "책상",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "adults sitting on giant chair, MoMA"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "어른도 한번 세 살 아이 눈높이를 직접 느껴 보라는 거였다고",
-      "display_text": "세 살 아이 눈높이를",
-      "tts_text": "세 살 아이 눈높이를",
-      "highlight_word": "세 살",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "직원들이 많이 앉아요",
+      "tts_text": "직원들이 많이 앉아요",
+      "highlight_word": "직원들이",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "low angle view from giant chair, MoMA"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "어른도 한번 세 살 아이 눈높이를 직접 느껴 보라는 거였다고",
-      "display_text": "직접 느껴 보라는",
-      "tts_text": "직접 느껴 보라는",
-      "highlight_word": "직접",
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "이제 아이든 어른이든 앉아요 저희 사무실 책상에도 있는데 직원들이 많이 앉아요 정말 편하거든요",
+      "display_text": "정말 편하거든요",
+      "tts_text": "정말 편하거든요",
+      "highlight_word": "편하거든요",
       "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "adult feet dangling on giant chair, MoMA"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "3단계: 본문 - 판 키우기(회사 안 반대) → 방송으로 반전 → 피크(판매·퐁피두) → 덤(거대 버전)",
-      "sentence_group_id": "3단계_3",
-      "full_sentence_tts": "어른도 한번 세 살 아이 눈높이를 직접 느껴 보라는 거였다고",
-      "display_text": "거였다고",
-      "tts_text": "거였다고",
-      "highlight_word": "거였다고",
-      "visual_stage_tag": "proof_closeup",
-      "visual_stage_label": "🔍 3단계: 증거 클로즈업",
-      "visual_query": "MoMA gallery label capture"
-    },
-    {
-      "stage": "4단계: 끝 - 펀치라인(②, '어른까지 세 살로 앉혀 버린 거') + 훅 회수",
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "아들 자리 하나 만들려던 의자가 어른까지 세 살 눈높이로 앉혀 버린 거",
-      "display_text": "아들 자리 하나",
-      "tts_text": "아들 자리 하나",
-      "highlight_word": "아들 자리",
+      "full_sentence_tts": "아기 의자로 사서 어른까지 앉는 의자 여러분 집에도 있음?",
+      "display_text": "아기 의자로 사서",
+      "tts_text": "아기 의자로 사서",
+      "highlight_word": "아기 의자",
       "visual_stage_tag": "landing_use",
-      "visual_stage_label": "🎯 4단계: 마무리 장면",
-      "visual_query": "child in Tripp Trapp at family table smiling, Stokke official, wide"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "4단계: 끝 - 펀치라인(②, '어른까지 세 살로 앉혀 버린 거') + 훅 회수",
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "아들 자리 하나 만들려던 의자가 어른까지 세 살 눈높이로 앉혀 버린 거",
-      "display_text": "만들려던 의자가",
-      "tts_text": "만들려던 의자가",
-      "highlight_word": "의자가",
+      "full_sentence_tts": "아기 의자로 사서 어른까지 앉는 의자 여러분 집에도 있음?",
+      "display_text": "어른까지 앉는 의자",
+      "tts_text": "어른까지 앉는 의자",
+      "highlight_word": "어른까지",
       "visual_stage_tag": "landing_use",
-      "visual_stage_label": "🎯 4단계: 마무리 장면",
-      "visual_query": "Tripp Trapp at table, family meal, official"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "4단계: 끝 - 펀치라인(②, '어른까지 세 살로 앉혀 버린 거') + 훅 회수",
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "아들 자리 하나 만들려던 의자가 어른까지 세 살 눈높이로 앉혀 버린 거",
-      "display_text": "어른까지 세 살 눈높이로",
-      "tts_text": "어른까지 세 살 눈높이로",
-      "highlight_word": "세 살",
+      "full_sentence_tts": "아기 의자로 사서 어른까지 앉는 의자 여러분 집에도 있음?",
+      "display_text": "여러분 집에도",
+      "tts_text": "여러분 집에도",
+      "highlight_word": "여러분 집",
       "visual_stage_tag": "landing_use",
-      "visual_stage_label": "🎯 4단계: 마무리 장면",
-      "visual_query": "adult on giant Maxi chair, MoMA"
+      "visual_query": "Tripp Trapp chair"
     },
     {
-      "stage": "4단계: 끝 - 펀치라인(②, '어른까지 세 살로 앉혀 버린 거') + 훅 회수",
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "아들 자리 하나 만들려던 의자가 어른까지 세 살 눈높이로 앉혀 버린 거",
-      "display_text": "앉혀 버린 거",
-      "tts_text": "앉혀 버린 거",
-      "highlight_word": "앉혀",
+      "full_sentence_tts": "아기 의자로 사서 어른까지 앉는 의자 여러분 집에도 있음?",
+      "display_text": "있음?",
+      "tts_text": "있음?",
+      "highlight_word": "있음?",
       "visual_stage_tag": "landing_use",
-      "visual_stage_label": "🎯 4단계: 마무리 장면",
-      "visual_query": "giant chair wide shot, MoMA"
+      "visual_query": "Tripp Trapp chair"
     }
   ],
-  "clean_tts_text": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?. 천구백칠십이 년 노르웨이 디자이너 피터 옵스빅의 아들 토르는 아기 의자엔 너무 컸고 어른 의자엔 너무 작았음. 그래서 가족 식탁에 같은 높이로 앉을 자리가 없었던 거. 옵스빅은 나무 옆판 두 개 사이에 앉는 판과 발판을 끼우고 아이가 크는 만큼 높이를 옮겨 달게 만들었어. 회사가 꼽는 핵심은 발판인데 바닥을 아이 쪽으로 올려 주는 거라고. 근데 첫 박람회에서 팔린 건 딱 세 개. 회사 안에서도 반대가 있었다는데 판을 바꾼 건 앉는 자세를 다룬 노르웨이 방송이었음. 회사 쪽 설명으론 지금까지 천오백만 개 넘게 팔렸고 퐁피두 센터 디자인 소장품에도 들어갔어. 심지어 뉴욕 미술관엔 어른이 올라앉는 거대한 버전까지 놓였는데. 어른도 한번 세 살 아이 눈높이를 직접 느껴 보라는 거였다고. 아들 자리 하나 만들려던 의자가 어른까지 세 살 눈높이로 앉혀 버린 거",
-  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 노르웨이 디자이너 피터 옵스빅(Peter Opsvik)이 1972년 스토케(Stokke)와 내놓은 '트립트랩(Tripp Trapp)' 의자예요 (퐁피두 센터 매거진, MoMA 소장 기록)\n· 아들 이름은 자료마다 Tor(위키백과·스토케)와 Thor(MoMA)로 달라요\n· 누적 판매는 시점·출처마다 달라요: MoMA 2012년 글 700만 개 넘게, 위키백과 2016년 기준 1,000만 개 넘게, 퐁피두 센터 글 1,500만 개 넘게(회사 쪽 수치)\n· 처음 방송 계기는 노르웨이 가구 박물관(Vitimusea) 설명으론 NRK 소비자 프로그램, 위키백과에선 1974년 TV 뉴스예요\n· 옵스빅은 \"'식탁 둘레의 삶', 아이와 어른이 어울리는 가치를 강하게 믿는다\"고 말했어요 (스토케 인터뷰 'Still Setting the Standard')\n· 거대한 'Maxi' 버전은 2012년 뉴욕 현대미술관(MoMA) 전시 'Century of the Child'에 나왔어요\n📹 클립 출처(유튜브 공식 채널): Stokke AS",
+  "clean_tts_text": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?. 옆판에 홈이 여러 줄 파여 있고 거기에 판 두 개만 끼우는 의자인데. 위 판은 앉는 자리 아래 판은 발판이라 아이가 크면 판 높이만 옮겨 달면 됨. 디자이너 옵스빅이 아들 다리가 허공에 달랑거리는 걸 보고 만든 거. 근데 제일 많이 팔린 이 의자는 제일 많이 베껴진 의자이기도 함. 그래서 스토케는 수십 년 동안 베낀 의자를 법으로 막아 왔고. 미국 유아용품 매장 리뷰어는 이렇게까지 말함. 아기 의자로 사서 어른까지 앉는 의자 여러분 집에도 있음?",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 노르웨이 디자이너 피터 옵스빅(Peter Opsvik)이 1972년 스토케(Stokke)와 내놓은 '트립트랩(Tripp Trapp)' 의자예요\n· 노르웨이 백과사전(SNL)은 1,500만 개로 '노르웨이에서 가장 많이 팔린 의자'이자 '가장 많이 베껴진 의자'라고 적고 있어요\n· 같은 글에 따르면 스토케는 수십 년 동안 불법 생산을 법으로 막아 왔대요\n· 튼튼한 나무 구조라 여러 세대 아이가 물려 쓰는 경우도 드물지 않다고 해요 (SNL)\n· 원음은 미국 유아용품 매장 Magic Beans 리뷰 영상(The Baby Gear Guy)에서 가져왔어요",
   "viral_checklist": {
     "S_Surprise": {
       "label": "Surprise (반전)",
@@ -633,59 +533,17 @@
     "유아의자",
     "하이체어",
     "육아",
-    "탄생비화"
+    "디자인"
   ],
-  "upload_description": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고? 스토케 트립트랩 이야기\n#스토케 #트립트랩 #유아의자 #하이체어 #육아 #탄생비화 #쇼츠",
+  "upload_description": "노르웨이에서 제일 많이 팔린 의자가 아기 의자라고? 제일 많이 베껴진 의자이기도 한 스토케 트립트랩\n#스토케 #트립트랩 #유아의자 #하이체어 #육아 #디자인 #쇼츠",
   "bgm_mood": "warm_curious",
-  "angle_diff_note": "육아 소재군 상위 30편엔 탄생 썰이 0편(대부분 가족 장면·원음 조언·외국 제품 원본). 우리는 ch1형 탄생 썰(F3-썰B 판 키우기)로 '아들 자리 → 박람회 세 개 → 방송 → 1,500만·퐁피두 → 어른용 거대 버전'. 효능(자세·발달)·안전·가격은 말하지 않음. 1인칭·지어낸 지인 없음. 마무리 ② 펀치라인은 ch4 최근 3편(013 ④·014/015 ①)과 다름",
+  "angle_diff_note": "DEC-069: A(아들 자리 → 박람회 세 개 → 방송 → 1,500만·퐁피두 → 어른용 거대 버전, 브랜드 공식 영상 3편)와 본문·클립을 다르게. B = 결과 훅 → 구조를 보여 주기(홈·판 두 개, 조립 영상) → 동기 한 줄 → 꺾기 '제일 많이 팔린 = 제일 많이 베껴진'(SNL) → 법으로 막음 → 미국 매장 리뷰어 원음(어른도 앉음, R-40b 첫 사용) → 질문 꼬리. 효능·안전·가격·무게 한도 말하지 않음. 소송 사건명은 원문 확인 못 해 넣지 않음(DEC-007).",
   "fact_sources": [
     {
       "claim": "#F1 Peter Opsvik가 1972년 Stokke를 위해 디자인한 의자",
       "source": "https://www.centrepompidou.fr/en/magazine/article/focus-on-the-tripp-trapp-highchair",
       "quote": "(search summary) designed in 1972 for Stokke / MoMA collection: Peter Opsvik. Tripp Trapp Chair. 1972–1973 (https://www.moma.org/collection/works/150067)",
       "used_in": "s02"
-    },
-    {
-      "claim": "#F2 아들(Tor/Thor)이 아기 의자엔 너무 크고 어른 의자엔 너무 작아 가족 식탁에 맞는 높이로 앉을 의자가 없었음",
-      "source": "https://www.moma.org/explore/inside_out/2012/08/15/thanks-to-thor-the-story-of-tripp-trapp/",
-      "quote": "(search summary) Thor ... He was too big for a high chair, but too small for an adult chair / Wikipedia: 'noticed that his son Tor had no chair that could position him at the correct height at the family dinner table' (https://en.wikipedia.org/wiki/Tripp_Trapp)",
-      "used_in": "s01 s02 s03"
-    },
-    {
-      "claim": "#F3 옆판 두 개 + 앉는 판·발판, 아이 크기에 맞춰 높이 조절(자라는 의자)",
-      "source": "https://www.stokke.com/USA/en-us/ct/blog/stokke-stories-learn-about-tripp-trapp/tripp-trapp-50-years.html",
-      "quote": "(search summary) two V-shaped wooden pieces joined by a pair of platforms, one that serves as a seat and the other a footrest / MoMA: 'an adjustable high chair meant for use at any age'",
-      "used_in": "s04"
-    },
-    {
-      "claim": "#F4 회사가 꼽는 핵심 아이디어는 발판 — 바닥을 아이에게 가져다줌",
-      "source": "https://www.stokke.com/USA/en-us/ct/blog/stokke-stories-learn-about-tripp-trapp/tripp-trapp-50-years.html",
-      "quote": "(search summary) Its footplate was a central idea: it brings the floor to the child.",
-      "used_in": "s05"
-    },
-    {
-      "claim": "#F5 1972년 박람회에서 언론 관심에도 세 개만 팔림",
-      "source": "https://www.vitimusea.no/en/utstillingar/children-in-the-highchair",
-      "quote": "(search summary) three chairs were sold over the course of the fair, including one to Husfliden / sales were poor despite media attention",
-      "used_in": "s06"
-    },
-    {
-      "claim": "#F6 Stokke 안의 반대에도 1972년 생산 시작",
-      "source": "https://www.vitimusea.no/en/utstillingar/children-in-the-highchair",
-      "quote": "(search summary) Production began in 1972 despite internal opposition at Stokke",
-      "used_in": "s07"
-    },
-    {
-      "claim": "#F7 NRK 소비자 프로그램(앉는·일하는 자세 시리즈)에 나온 뒤 노르웨이 전역이 알아봄 / 위키: 처음엔 안 팔리다 1974년 노르웨이 TV 뉴스 뒤 관심",
-      "source": "https://www.vitimusea.no/en/utstillingar/children-in-the-highchair",
-      "quote": "(search summary) consumer program on NRK television ... led to people all over Norway noticing the chair; Lasse Thorseth was making an NRK series on sitting and working positions / Wikipedia: 'did not sell well in the beginning, but a news segment on Norwegian television in 1974 sparked an interest'",
-      "used_in": "s07"
-    },
-    {
-      "claim": "#F8 누적 판매 1,500만 개 넘음(회사 쪽 수치, 퐁피두 'reportedly'). 다른 시점 수치: MoMA 2012 700만+, 위키 2016 1,000만+, Dwell 1,200만+",
-      "source": "https://www.centrepompidou.fr/en/magazine/article/focus-on-the-tripp-trapp-highchair",
-      "quote": "(search summary) more than 15 million Tripp Trapp chairs have reportedly been sold worldwide / SNL: 'med sine 15 millioner eksemplarer' (https://snl.no/Tripp_Trapp)",
-      "used_in": "s09"
     },
     {
       "claim": "#F9 노르웨이에서 가장 많이 팔린 의자(B 훅)",
@@ -710,8 +568,29 @@
       "source": "https://www.stokke.com/en-gr/newsroom/stokke-news/still-setting-the-standard.html",
       "quote": "\"I am a strong believer in the values of 'life around the table' and to allow children and adults to interact.\"",
       "used_in": "⑧"
+    },
+    {
+      "claim": "#B1 옆판 대각선에 홈이 여러 줄, 두 판(위 = 앉는 판, 아래 = 발판)을 원하는 높이에 끼움, 아이가 크면 간단히 옮김",
+      "source": "https://snl.no/Tripp_Trapp",
+      "quote": "I diagonalen er flere freste spor der to plater plasseres i ønsket høyde. Den øvre platen fungerer som sete, mens den nedre er fotplate ... kan med enkle håndgrep forandres etter hvert som barnet blir større."
+    },
+    {
+      "claim": "#B2 아들이 다리를 받침 없이 허공에 흔드는 걸 보고 착안",
+      "source": "https://snl.no/Tripp_Trapp",
+      "quote": "Ideen til Tripp Trapp kom etter at han sett seg lei på at sønnen slang med beina i løse luften, uten noen form for støtte."
+    },
+    {
+      "claim": "#B3 1,500만 개로 노르웨이에서 가장 많이 팔린 의자이자 가장 많이 베껴진 의자, Stokke가 수십 년 불법 생산을 법으로 막아 옴",
+      "source": "https://snl.no/Tripp_Trapp",
+      "quote": "I dag er Tripp Trapp, med sine 15 millioner eksemplarer, Norges mest solgte stol. Samtidig er stolen den mest kopierte. Produsenten Stokke AS har i flere tiår gått rettens vei for å stoppe all ulovlig produksjon."
+    },
+    {
+      "claim": "#B4 원음: 미국 유아용품 매장(Magic Beans) 리뷰어 '아이든 어른이든… 사무실 책상에도 있고 직원들이 많이 앉는다, 정말 편해서'",
+      "source": "https://www.youtube.com/watch?v=UByoKpOuUe8",
+      "quote": "now you have both these seats ready to go for a child or an adult so we actually have trip traps at the desks at the magic beans offices and many employees sit at trip traps because they're really really comfortable (자동 자막 3:36~3:52)"
     }
   ],
   "ab_variant": "B",
-  "ab_condition": "A/B(DEC-053 ④): ② 배너·⑦ 업로드 제목·첫 문장(훅)만 다름 — A 인물 서사(F2-2, '아들이 앉을 의자가 없어서 아빠가 만든 의자') / B 결과·반응 먼저(F2-8b, '노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?'). 본문·클립·⑧·해시태그 같음(설명란 첫 줄은 제목 따라감). 짝: A 20261121_016_GEN_아들_때문에_아빠가_만든_의자 / B 20261121_017_GEN_노르웨이에서_제일_많이_팔린_의자_B"
+  "ab_condition": "A/B(DEC-053 ④): ② 배너·⑦ 업로드 제목·첫 문장(훅)만 다름 — A 인물 서사(F2-2, '아들이 앉을 의자가 없어서 아빠가 만든 의자') / B 결과·반응 먼저(F2-8b, '노르웨이에서 제일 많이 팔린 의자가 아기 의자라고?'). 본문·클립·⑧·해시태그 같음(설명란 첫 줄은 제목 따라감). 짝: A 20261121_016_GEN_아들_때문에_아빠가_만든_의자 / B 20261121_017_GEN_노르웨이에서_제일_많이_팔린_의자_B",
+  "topic_group": "육아"
 }

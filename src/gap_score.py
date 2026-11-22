@@ -49,7 +49,9 @@ def _ref_rows() -> List[Dict[str, Any]]:
                 a = EV / "T-089" / d / "audio" / f"{r['id']}.json"
                 if a.exists():
                     j = json.loads(a.read_text(encoding="utf-8"))
-                    x.update(lufs=j.get("lufs"), lra=j.get("lra"), first_sec_db=(j.get("first_sec") or {}).get("rms_db"),
+                    fs_db = (j.get("first_sec") or {}).get("rms_db")
+                    x.update(lufs=j.get("lufs"), lra=j.get("lra"),
+                             first_sec_rel=(round(fs_db - j["lufs"], 1) if fs_db is not None and j.get("lufs") is not None else None),
                              cps=(j.get("breath") or {}).get("cps_mean"), cps_first3=(j.get("breath") or {}).get("cps_first3s"))
                 b = EV / "T-089" / d / "breaks" / f"{r['id']}.json"
                 if b.exists():
@@ -105,8 +107,8 @@ def measure_ours(out_dir: Path) -> Dict[str, Any]:
     x: Dict[str, Any] = {"dur": round(dur, 2)}
     x["lufs"], x["lra"] = _loudness(mp4)
     y = _audio_mono(mp4)
-    if len(y):
-        x["first_sec_db"] = round(float(20 * np.log10(np.sqrt(np.mean(y[:22050] ** 2)) + 1e-9)), 1)
+    if len(y) and x.get("lufs") is not None:
+        x["first_sec_rel"] = round(float(20 * np.log10(np.sqrt(np.mean(y[:22050] ** 2)) + 1e-9)) - x["lufs"], 1)
     narr = [c for c in caps if not c.get("original_audio")]
     t_speech = sum(c["end_sec"] - c["start_sec"] for c in narr)
     if t_speech:
@@ -138,7 +140,7 @@ ITEMS = [  # key, 이름, 근거 finding/자료
     ("lufs", "소리 크기 LUFS", "FD-0021"), ("lra", "소리 크기 폭 LRA", "T-089"),
     ("bgm_on_speech", "말 밑 배경음 깔림(비율)", "FD-0021 · 우리 값=섞기 전 성분"),
     ("bgm_under_db", "말 밑 배경음 세기(dB, 말 대비)", "FD-0021 · 우리 값=섞기 전 성분"),
-    ("first_sec_db", "0~1초 소리 dB", "T-089 first_sec"),
+    ("first_sec_rel", "0~1초 소리 − 전체 LUFS(dB)", "T-089 first_sec · FD-0030"),
     ("cps", "말 속도(한글 글자/초)", "T-089 breath · 우리=자막 시각"),
     ("cps_first3", "앞 3초 말 속도", "T-089 breath"),
     ("cap_per10", "자막 바뀜 /10초", "T-089 breaks(OCR) · 우리=자막 청크"),
