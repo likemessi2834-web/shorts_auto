@@ -28,6 +28,10 @@ description: 쇼핑(SHOP)·일반(GENERAL) 쇼츠 대본 후보를 만든다. �
 
 재료를 모으기 전에 한다. 카드가 "이런 소재에서 레퍼런스가 어떤 원본·화면을 썼나"를 알려 주므로, 2절에서 무엇을 찾을지(원본 육성·손 시연·설정 화면 캡처 등)가 먼저 정해진다. **카드는 규칙·채점표가 아니다.** 카드의 빈도·가설을 그대로 규칙으로 옮기지 않는다(L-SCR-012). 카드와 다르면 **DEC > rules.md > formulas.md > 카드** 순서로 따른다.
 
+0. **소재 고르기 (DEC-071 ④⑤, 소재를 사용자가 정하지 않았을 때 · 정했으면 0-2만)**
+   - 0-1 **골고루**: `python src/topic_rotation.py <계정>`으로 그 계정 최근 6편의 소재군을 본다. 바로 앞 2편과 같은 소재군은 피하고, 추천 후보(덜 쓴 소재군) 중에서 고른다. 계정 성격(ch1 썰·ch2 꿀팁·ch3 품절)은 **말하는 방식**이고 소재군은 **물건 쪽**이라 둘은 따로 돈다 — 예: ch1 썰 형식으로 육아·반려·패션 물건 이야기. 지금(2026-11-22) ch1은 기업·인물 사건 6/6, ch2는 생활·청소 5/6, ch3은 음식 4/6으로 쏠려 있다. 소재군마다 상위 수준이 다르다(FD-0029) — 덜 쓴 소재군 중 상위 수준이 높은 쪽을 먼저 본다.
+   - 0-2 **보여 줄 수 있는 소재 먼저**(FD-0026, H-가설): 후보가 여럿이면 **화면으로 증명되는 것**(시연·전후·변화·실물 반응·원본 육성/현장 소리·갈등 장면)이 있는 소재를 먼저 고른다. 말로만 설명되는 소재(분위기·상징 컷밖에 없음)는 뒤로. 2-1 ③에서 피크 자리에 둘 증거 화면이 없으면 소재를 바꾸는 것도 선택지다. 원본 소리째 쓸 구간(R-40b, DEC-066 20초 상한)이 있으면 소재 요약에 적는다. 브랜드 공식·광고 영상만으로 채워지는 소재는 피한다(FD-0027).
+   - 고른 소재군은 `01_script.json`의 `topic_group`에 적는다(4절) — 다음 순환 점검이 읽는다.
 1. **소재군 정하기** — `docs/shortform-taxonomy.md` 9-10의 12개(뷰티·음식·생활·청소·기업·인물 사건·테크·육아·패션·건강·반려·연예·역사·사회·자동차 + 기타) 중 하나. 경계(9-10 경계 메모, 사용자 승인):
    - 남성 그루밍(면도·제모) → **뷰티**
    - 건강기능식품(올리브영 기획 포함) → **건강**(카드 없음, 아래 3)
@@ -158,6 +162,8 @@ description: 쇼핑(SHOP)·일반(GENERAL) 쇼츠 대본 후보를 만든다. �
    - `viral_checklist`: 승인 대본처럼 `S_Surprise`~`Y_Yearning`, 각 `label`·`passed`·`status_badge`·`quoted_evidence`·`matched_trigger_words`·`explanation`
    - `pinned_comment_tmi`: "영상에 못 담은 비하인드" 3~6줄. 사실표의 확인된 것만. 수수료 문구·구매 안내는 쓰지 않는다(`has_affiliate`가 true면 파이프라인이 붙임, DEC-032).
    - `search_keywords`: `ko` 필수, `en`(영문 제품명 + review/demo/how it works), `zh`(브랜드명보다 기능명 + 开箱/测评/演示) — [강의 C]
+   - **원음 구간**(R-40b, DEC-066, T-100): 원본 소리째 들려줄 문장은 그 문장 묶음(sentence_group) 첫 청크에 `original_audio_sec`(원음 길이, 20초 이하)과 있으면 `original_audio_starts`(묶음 시작부터 각 청크 자막이 바뀌는 초, 청크 수만큼)를 넣는다. 청크의 `display_text`·`tts_text`·`full_sentence_tts`는 원음을 옮긴 자막(외국어면 우리말 번역)으로 채운다 — 이 묶음은 내레이션을 만들지 않고 그 길이만큼 비워 둔다. 클립 쪽은 그 칸 슬롯에 `keep_audio: true`(클립을 소리째 자르고, 렌더가 원음을 내레이션 크기에 맞춰 넣음).
+   - `topic_group`: 1-1에서 정한 소재군 이름(예: "육아", DEC-071 ④ 순환 점검용)
    - `fact_sources`(claim·source·quote, 댓글이면 comment_id·comment_position), `angle_diff_note`, `has_affiliate`(사용자가 말한 경우만 true)
 3. 저장: `temp/<작업ID>/01_script.json`. `output/` 정본은 직접 만들거나 덮어쓰지 않는다(파이프라인이 `--script`로 받아 복사함).
 4. 검증(PowerShell, 프로젝트 폴더에서. `python`이 안 잡히면 `C:\Users\korea\AppData\Local\Programs\Python\Python312\python.exe`):
