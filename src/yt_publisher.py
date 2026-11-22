@@ -469,6 +469,7 @@ def comment_one(page, out_dir: Path, log: Log):
 
 # ---------------------------------------------------------------- collect
 WINDOWS = [("24h", 24), ("72h", 72), ("7d", 168)]
+WINDOW_LATE_H = {"24h": 12, "72h": 24, "7d": 48}  # how late a window may still be recorded (T-097)
 
 
 def ensure_metric_columns(con):
@@ -483,7 +484,8 @@ def ensure_metric_columns(con):
             con.execute("INSERT INTO performance_metrics SELECT * FROM performance_metrics_old")
             con.execute("DROP TABLE performance_metrics_old")
     have = {r[1] for r in con.execute("PRAGMA table_info(performance_metrics)")}
-    for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT")):
+    for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT"),
+                     ("watch_hours", "REAL"), ("views_48h", "INTEGER"), ("age_h", "REAL")):
         if col not in have:
             con.execute(f"ALTER TABLE performance_metrics ADD COLUMN {col} {typ}")
 
@@ -500,13 +502,45 @@ def num(text: str, label: str):
     return v * {"천": 1e3, "만": 1e4}.get(m.group(2), 1)
 
 
+def parse_studio_overview(t: str) -> dict:
+    """T-097: read the Shorts analytics overview by its line layout (the old `num(t, "조회수")` grabbed the
+    first "조회수" on the page — inside a notice banner — and returned None for every video).
+    Layout (2026-11): ... 더보기 / 조회수 / <value> ... 시청 시간(단위: 시간) / <h> / 구독자 수 / <n> /
+    48시간 조회수 / <n> ... <p>% / 계속 시청함 ... 좋아요 / 게시 이후 / <n>."""
+    import re
+    L = [x.strip().strip("\u200e\u2068\u2069") for x in t.splitlines() if x.strip()]
+
+    def val(s):
+        m = re.fullmatch(r"([\d,.]+)\s*(천|만)?(%)?", s)
+        if not m:
+            return None
+        v = float(m.group(1).replace(",", ""))
+        return v * {"천": 1e3, "만": 1e4}.get(m.group(2), 1)
+
+    def after(label, start=0, skip=("게시 이후", "7일", "28일", "48시간")):
+        for i in range(start, len(L)):
+            if L[i] == label:
+                for x in L[i + 1:i + 4]:
+                    if x in skip:
+                        continue
+                    return val(x)
+                return None
+        return None
+
+    k = L.index("주요 측정항목") if "주요 측정항목" in L else 0
+    stayed = None
+    if "계속 시청함" in L:
+        stayed = val(L[L.index("계속 시청함") - 1])
+    return {"views": after("조회수", k), "watch_hours": after("시청 시간(단위: 시간)", k),
+            "subs_gained": after("구독자 수", k), "views_48h": after("48시간 조회수", k),
+            "viewed_pct": stayed, "avg_view_duration_pct": None, "likes": after("좋아요", k)}
+
+
 def studio_metrics(page, vid: str) -> dict:
     page.goto(f"https://studio.youtube.com/video/{vid}/analytics/tab-overview/period-default")
     page.wait_for_timeout(10000)
     t = page.locator("body").inner_text()
-    return {"views": num(t, "조회수"), "viewed_pct": num(t, "본 시청자"),
-            "avg_view_duration_pct": num(t, "평균 조회율"), "subs_gained": num(t, "구독자"),
-            "likes": num(t, "좋아요"), "raw": t[:4000]}
+    return {**parse_studio_overview(t), "raw": t[:4000]}
 
 
 def cmd_collect(acc: dict, page, args, log: Log):
@@ -524,8 +558,10 @@ def cmd_collect(acc: dict, page, args, log: Log):
         if not y.get("video_id") or not y.get("publish_at"):
             continue
         age_h = (now - dt.datetime.fromisoformat(y["publish_at"])).total_seconds() / 3600
-        due = [w for w, h in WINDOWS if age_h >= h and not con.execute(
-            "SELECT 1 FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w)).fetchone()]
+        # T-097: a window is filled only when collected near it (late runs used to copy today's numbers into
+        # 24h/72h/7d). Every run also refreshes one 'manual' row = latest snapshot, with age_h.
+        due = [w for w, h in WINDOWS if h <= age_h <= h + WINDOW_LATE_H.get(w, 24) and not con.execute(
+            "SELECT 1 FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w)).fetchone()] + ["manual"]
         if not due:
             continue
         r = studio_metrics(page, y["video_id"])
@@ -533,9 +569,11 @@ def cmd_collect(acc: dict, page, args, log: Log):
             for w in due:
                 con.execute("DELETE FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w))
                 con.execute("INSERT INTO performance_metrics (prod_id, check_window, views, likes, avg_view_duration_pct,"
-                            " viewed_pct, subs_gained, source, raw, checked_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                            " viewed_pct, subs_gained, watch_hours, views_48h, age_h, source, raw, checked_at)"
+                            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             (d.name, w, r["views"], r["likes"], r["avg_view_duration_pct"], r["viewed_pct"],
-                             r["subs_gained"], "studio", r["raw"], now.isoformat(timespec="seconds")))
+                             r["subs_gained"], r["watch_hours"], r["views_48h"], round(age_h, 1), "studio", r["raw"],
+                             now.isoformat(timespec="seconds")))
         log("metrics saved", dir=d.name, windows=due, views=r["views"], viewed_pct=r["viewed_pct"])
     con.close()
 
