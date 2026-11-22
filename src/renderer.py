@@ -467,7 +467,10 @@ def render_final_short(
     # T-026 opening dim card: covers [0, sec) of the timeline, then disappears in one frame (hard step).
     spot_spec = get_layout_spec(layout_id).get("opening_spotlight") or {}
     opening_png = temp_render_dir / "opening_card.png"
-    opening_sec = float(spot_spec.get("sec", 0)) if create_opening_card_png(
+    # T-100 (DEC-071 실험): timeline_data["opening_dim"] = false turns the dim card off for this video
+    # (FD-0022: our frame-0 band was darker than the references). Default keeps the layout's card.
+    use_dim = timeline_data.get("opening_dim", True) is not False
+    opening_sec = float(spot_spec.get("sec", 0)) if use_dim and create_opening_card_png(
         opening_png, layout_id, banner_title, banner_hl_word,
         strip_text=script_data.get("opening_strip_text", "")) else 0.0
     if opening_sec and spot_spec.get("end_at") == "first_sentence_end" and captions:
@@ -708,10 +711,27 @@ def render_final_short(
     # Build Contextual SFX (5 narrative contexts) + Ducked Rhythmic BGM (-23dB) mix from 02_audio.wav
     if audio_wav.exists():
         mixed_audio_wav = temp_render_dir / "mixed_sfx_bgm.wav"
+        # T-100 (DEC-071): real background music from assets/bgm (CC BY 4.0, credit in the description).
+        # Choice: timeline_data["bgm"]["track"] (catalog key) or "none"; default = layout audio.bgm_default.
+        bgm_wav = None
+        audio_spec = get_layout_spec(layout_id).get("audio") or {}
+        bgm_key = ((timeline_data.get("bgm") or {}).get("track") or audio_spec.get("bgm_default") or "").strip()
+        if bgm_key and bgm_key != "none":
+            cat = json.loads((ROOT_DIR / "assets" / "bgm" / "catalog.json").read_text(encoding="utf-8"))
+            tr = cat["tracks"].get(bgm_key)
+            if not tr:
+                raise ValueError(f"배경음악 '{bgm_key}'가 assets/bgm/catalog.json에 없습니다.")
+            bgm_wav = temp_render_dir / "bgm.wav"
+            subprocess.run([str(FFMPEG_EXE), "-y", "-i", str(ROOT_DIR / tr["file"]), "-ac", "1", "-ar", "44100",
+                            "-c:a", "pcm_s16le", str(bgm_wav)], capture_output=True)
         sfx_events = build_contextual_sfx_and_bgm_mix(
             audio_wav, captions, mixed_audio_wav,
             caption_tick=bool(get_layout_spec(layout_id)["caption"].get("tick_sfx")),
+            bgm_wav=bgm_wav,
+            bgm_under_db=float(audio_spec.get("bgm_under_db", -18.0)),
+            bgm_gap_db=float(audio_spec.get("bgm_gap_db", -10.0)),
         )
+        words_data["bgm"] = {"track": bgm_key or "none", "under_db": audio_spec.get("bgm_under_db", -18.0)}
         words_data["sfx_events"] = sfx_events
         (output_dir / "02_words.json").write_text(
             json.dumps(words_data, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -727,10 +747,15 @@ def render_final_short(
                 str(audio_input_for_mux),
                 "-c:v",
                 "copy",
+                "-af",
+                # T-100 (DEC-071, FD-0021): loudness like the references (median -14 LUFS; ours was -19.8)
+                f"loudnorm=I={audio_spec.get('target_lufs', -14)}:TP=-1:LRA=11",
                 "-c:a",
                 "aac",
                 "-b:a",
                 "192k",
+                "-ar",
+                "44100",
                 "-shortest",
                 str(final_mp4),
             ],

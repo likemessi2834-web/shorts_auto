@@ -65,6 +65,23 @@ def load_affiliate_texts(script_data: Dict[str, Any], timeline_data: Optional[Di
     return cfg["disclosures"][partner], cfg["purchase_guide"]
 
 
+def bgm_credit(timeline_data: Optional[Dict[str, Any]]) -> str:
+    """Credit text of the background track the renderer will use (timeline bgm.track, else layout audio.bgm_default)."""
+    if not timeline_data:
+        return ""
+    key = ((timeline_data.get("bgm") or {}).get("track") or "").strip()
+    if not key:
+        try:
+            spec = json.loads((Path(__file__).resolve().parent.parent / "config" / "layouts.json").read_text(encoding="utf-8"))
+            key = ((spec["layouts"].get(timeline_data.get("layout_id", ""), {}).get("audio") or {}).get("bgm_default") or "")
+        except Exception:
+            key = ""
+    if not key or key == "none":
+        return ""
+    cat = json.loads((Path(__file__).resolve().parent.parent / "assets" / "bgm" / "catalog.json").read_text(encoding="utf-8"))
+    return (cat["tracks"].get(key) or {}).get("credit", "")
+
+
 def build_osmu_captions(script_data: Dict[str, Any], timeline_data: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     """
     meta.json 플랫폼별 문구 (T-007). 대본의 `upload_description` / `platform_captions` / `hashtags`가
@@ -91,6 +108,10 @@ def build_osmu_captions(script_data: Dict[str, Any], timeline_data: Optional[Dic
         disclosure, guide = affiliate
         desc = f"{disclosure}\n{desc}"
         pinned = f"{guide}\n{disclosure}\n\n{pinned}"
+    # T-100 (DEC-071): background music is CC BY 4.0 (incompetech) — its credit must be in the description.
+    credit = bgm_credit(timeline_data)
+    if credit and credit not in desc:
+        desc = f"{desc}\n\n🎵 {credit}"
     platform = script_data.get("platform_captions") or {}
     return {
         "youtube_shorts": {
