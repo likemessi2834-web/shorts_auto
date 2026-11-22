@@ -966,5 +966,9 @@
       "selection_method": "claude_manual",
       "selection_note": "같은 의자에 어른이 앉음 (연속 샷)"
     }
-  ]
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "reason": "탄생 썰·1972 옛날 이야기 → 회상 분위기(T-100)"
+  }
 }
