@@ -3,7 +3,7 @@
   "account_code": "ch4_mix",
   "ref_video_id": "",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "scheduled",
   "created_at": "2026-11-22T11:08:38.865512",
   "osmu_captions": {
     "youtube_shorts": {
@@ -289,5 +289,11 @@
       "start_sec": 42.61,
       "end_sec": 43.28
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "-7BUEWlZ9Ok",
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-23T13:00:00+09:00",
+    "url": "https://youtube.com/shorts/-7BUEWlZ9Ok"
+  }
 }
