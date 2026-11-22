@@ -1,0 +1,372 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 31.25,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "QR코드 모서리에",
+      "highlight_word": "모서리에",
+      "start_sec": 0.0,
+      "end_sec": 1.01,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "네모가 세 개",
+      "highlight_word": "세 개",
+      "start_sec": 1.01,
+      "end_sec": 1.72,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "있는 이유?",
+      "highlight_word": "이유?",
+      "start_sec": 1.72,
+      "end_sec": 2.52,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "이 네모 세 개가",
+      "highlight_word": "네모",
+      "start_sec": 2.52,
+      "end_sec": 3.43,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "위치 표시인데",
+      "highlight_word": "위치 표시",
+      "start_sec": 3.43,
+      "end_sec": 4.15,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "카메라가 이걸",
+      "highlight_word": "카메라가",
+      "start_sec": 4.15,
+      "end_sec": 5.06,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "제일 먼저 찾아서",
+      "highlight_word": "먼저",
+      "start_sec": 5.06,
+      "end_sec": 5.84,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "코드가 어디 있고",
+      "highlight_word": "어디",
+      "start_sec": 5.84,
+      "end_sec": 6.71,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "어느 쪽으로",
+      "highlight_word": "어느 쪽",
+      "start_sec": 6.71,
+      "end_sec": 7.23,
+      "duration_sec": 0.52
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "돌아가 있는지",
+      "highlight_word": "돌아가",
+      "start_sec": 7.23,
+      "end_sec": 7.78,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 정체: 위치 표시",
+      "sentence_group_id": "1단계_1",
+      "display_text": "알아냄",
+      "highlight_word": "알아냄",
+      "start_sec": 7.78,
+      "end_sec": 8.54,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 그래서",
+      "sentence_group_id": "1단계_2",
+      "display_text": "그래서 비스듬히",
+      "highlight_word": "비스듬히",
+      "start_sec": 8.54,
+      "end_sec": 9.43,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 그래서",
+      "sentence_group_id": "1단계_2",
+      "display_text": "찍어도",
+      "highlight_word": "찍어도",
+      "start_sec": 9.43,
+      "end_sec": 9.93,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 13,
+      "stage": "1단계: 앞 - 그래서",
+      "sentence_group_id": "1단계_2",
+      "display_text": "바로 읽히는 거",
+      "highlight_word": "바로",
+      "start_sec": 9.93,
+      "end_sec": 11.1,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 왜 하필 네모",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 왜 하필",
+      "highlight_word": "하필",
+      "start_sec": 11.1,
+      "end_sec": 12.23,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 왜 하필 네모",
+      "sentence_group_id": "2단계_0",
+      "display_text": "네모였을까?",
+      "highlight_word": "네모",
+      "start_sec": 12.23,
+      "end_sec": 13.23,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 원인: 서류에 안 나오는 모양",
+      "sentence_group_id": "3단계_0",
+      "display_text": "만든 회사 설명으론",
+      "highlight_word": "설명으론",
+      "start_sec": 13.23,
+      "end_sec": 14.45,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 원인: 서류에 안 나오는 모양",
+      "sentence_group_id": "3단계_0",
+      "display_text": "서류 같은 데",
+      "highlight_word": "서류",
+      "start_sec": 14.45,
+      "end_sec": 15.12,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 원인: 서류에 안 나오는 모양",
+      "sentence_group_id": "3단계_0",
+      "display_text": "제일 안 나올 것 같은",
+      "highlight_word": "안 나올",
+      "start_sec": 15.12,
+      "end_sec": 16.23,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 원인: 서류에 안 나오는 모양",
+      "sentence_group_id": "3단계_0",
+      "display_text": "모양이라서였음",
+      "highlight_word": "모양",
+      "start_sec": 16.23,
+      "end_sec": 17.44,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "심지어 네모 속",
+      "highlight_word": "심지어",
+      "start_sec": 17.44,
+      "end_sec": 18.37,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "검은 줄 흰 줄 비율은",
+      "highlight_word": "비율",
+      "start_sec": 18.37,
+      "end_sec": 19.35,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "전단지 잡지 상자",
+      "highlight_word": "전단지",
+      "start_sec": 19.35,
+      "end_sec": 20.4,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "인쇄물을 며칠씩",
+      "highlight_word": "며칠씩",
+      "start_sec": 20.4,
+      "end_sec": 21.26,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "하루 종일 뒤져서",
+      "highlight_word": "뒤져서",
+      "start_sec": 21.26,
+      "end_sec": 21.96,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "제일 안 쓰이는",
+      "highlight_word": "안 쓰이는",
+      "start_sec": 21.96,
+      "end_sec": 22.89,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "1:1:3:1:1로",
+      "highlight_word": "1:1:3:1:1",
+      "start_sec": 22.89,
+      "end_sec": 24.13,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 피크: 인쇄물 조사로 정한 비율",
+      "sentence_group_id": "3단계_1",
+      "display_text": "정한 거",
+      "highlight_word": "정한 거",
+      "start_sec": 24.13,
+      "end_sec": 24.94,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 덤: 열 배 빠름",
+      "sentence_group_id": "3단계_2",
+      "display_text": "덕분에 다른 코드보다",
+      "highlight_word": "덕분에",
+      "start_sec": 24.94,
+      "end_sec": 26.33,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 덤: 열 배 빠름",
+      "sentence_group_id": "3단계_2",
+      "display_text": "열 배 넘게",
+      "highlight_word": "열 배",
+      "start_sec": 26.33,
+      "end_sec": 27.0,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 30,
+      "stage": "3단계: 본문 - 덤: 열 배 빠름",
+      "sentence_group_id": "3단계_2",
+      "display_text": "빨리 읽혔다고",
+      "highlight_word": "빨리",
+      "start_sec": 27.0,
+      "end_sec": 28.15,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 한 줄 평(⑨ 평판·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "대충 찍는 그 네모",
+      "highlight_word": "그 네모",
+      "start_sec": 28.15,
+      "end_sec": 29.35,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 한 줄 평(⑨ 평판·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "전단지 뒤져서",
+      "highlight_word": "전단지",
+      "start_sec": 29.35,
+      "end_sec": 30.22,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 33,
+      "stage": "4단계: 끝 - 한 줄 평(⑨ 평판·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "나온 거였음",
+      "highlight_word": "나온 거",
+      "start_sec": 30.22,
+      "end_sec": 31.25,
+      "duration_sec": 1.03
+    }
+  ],
+  "bgm": {
+    "track": "thinking_music",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.01,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 11.06,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 왜 하필') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.869,
+    "bgm_under_db": -19.1
+  }
+}

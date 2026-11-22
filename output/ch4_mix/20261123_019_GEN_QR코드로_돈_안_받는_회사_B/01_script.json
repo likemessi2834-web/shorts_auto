@@ -1,0 +1,485 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "QR코드(덴소웨이브, 1994)",
+  "upload_short_title": "QR코드로 돈 안 받는 회사",
+  "selected_banner_title": "QR코드로 돈 안 받는 회사",
+  "banner_highlight_word": "돈 안 받는",
+  "selected_formula": "F2-8g 놀란 되묻기(T-101) / F3-썰B 기업 결정",
+  "selection_reason": "결과(무료)를 먼저 놀라서 묻고, 공장용 → 공개 결정 → 어디에나",
+  "title_candidates": [
+    {
+      "title": "QR코드 모서리에 네모가 세 개인 이유",
+      "formula": "F1 이유형(F2-4와 같은 뜻)",
+      "rationale": "(A) 화면에 보이는 것을 바로 묻는 이유 질문, 보여 주기 쉬움"
+    },
+    {
+      "title": "QR코드로 돈 안 받는 회사",
+      "formula": "F1-⑤b 결과 한 줄",
+      "rationale": "(B) 놀란 되묻기 훅(F2-8g, T-101)과 같은 뜻"
+    },
+    {
+      "title": "전단지를 며칠 뒤져서 만든 네모",
+      "formula": "F1 과정 한 줄",
+      "rationale": "버림: 피크를 제목에서 미리 씀"
+    }
+  ],
+  "topic_group": "테크",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "text": "아니 QR코드 / 만든 회사가 / 돈을 안 받는다고? /"
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "text": "QR코드는 1994년 / 일본 자동차 부품 회사 / 덴소 쪽에서 / 공장용으로 / 만든 코드였음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "text": "정보는 훨씬 많이 / 담으면서 / 다른 코드보다 / 열 배 넘게 / 빨리 읽혔는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "text": "근데 회사는 / 특허를 갖고도 / 그 권리를 / 안 쓰겠다고 / 선언해 버림 /"
+    },
+    {
+      "stage": "3단계: 본문 - 규격 공개",
+      "text": "규격까지 / 다 공개해서 / 누구나 공짜로 / 쓰게 했고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "text": "회사 설명으론 / 처음 만들 때부터 / 최대한 많은 사람이 / 쓰게 하려는 / 개발자들 뜻이었다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "text": "그렇게 공장을 / 빠져나와서 / 지금은 티켓이랑 / 광고에도 / 다 붙어 있는 거 /"
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "text": "여러분은 오늘 / QR코드 몇 번 / 찍었음? /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 QR코드 만든 회사가 돈을 안 받는다고?",
+      "display_text": "아니 QR코드",
+      "tts_text": "아니 QR코드",
+      "highlight_word": "QR코드",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 QR코드 만든 회사가 돈을 안 받는다고?",
+      "display_text": "만든 회사가",
+      "tts_text": "만든 회사가",
+      "highlight_word": "만든 회사",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 QR코드 만든 회사가 돈을 안 받는다고?",
+      "display_text": "돈을 안 받는다고?",
+      "tts_text": "돈을 안 받는다고?",
+      "highlight_word": "안 받는다고?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음",
+      "display_text": "QR코드는 1994년",
+      "tts_text": "QR코드는 천구백구십사 년",
+      "highlight_word": "1994년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음",
+      "display_text": "일본 자동차 부품 회사",
+      "tts_text": "일본 자동차 부품 회사",
+      "highlight_word": "자동차 부품",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음",
+      "display_text": "덴소 쪽에서",
+      "tts_text": "덴소 쪽에서",
+      "highlight_word": "덴소",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음",
+      "display_text": "공장용으로",
+      "tts_text": "공장용으로",
+      "highlight_word": "공장용",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 배경: 공장용 코드",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음",
+      "display_text": "만든 코드였음",
+      "tts_text": "만든 코드였음",
+      "highlight_word": "코드",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데",
+      "display_text": "정보는 훨씬 많이",
+      "tts_text": "정보는 훨씬 많이",
+      "highlight_word": "많이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데",
+      "display_text": "담으면서",
+      "tts_text": "담으면서",
+      "highlight_word": "담으면서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데",
+      "display_text": "다른 코드보다",
+      "tts_text": "다른 코드보다",
+      "highlight_word": "다른 코드",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데",
+      "display_text": "열 배 넘게",
+      "tts_text": "열 배 넘게",
+      "highlight_word": "열 배",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 장점",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데",
+      "display_text": "빨리 읽혔는데",
+      "tts_text": "빨리 읽혔는데",
+      "highlight_word": "빨리",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림",
+      "display_text": "근데 회사는",
+      "tts_text": "근데 회사는",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림",
+      "display_text": "특허를 갖고도",
+      "tts_text": "특허를 갖고도",
+      "highlight_word": "특허",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림",
+      "display_text": "그 권리를",
+      "tts_text": "그 권리를",
+      "highlight_word": "권리",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림",
+      "display_text": "안 쓰겠다고",
+      "tts_text": "안 쓰겠다고",
+      "highlight_word": "안 쓰겠다고",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 특허를 안 씀",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림",
+      "display_text": "선언해 버림",
+      "tts_text": "선언해 버림",
+      "highlight_word": "선언",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 규격 공개",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "규격까지 다 공개해서 누구나 공짜로 쓰게 했고",
+      "display_text": "규격까지",
+      "tts_text": "규격까지",
+      "highlight_word": "규격",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 규격 공개",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "규격까지 다 공개해서 누구나 공짜로 쓰게 했고",
+      "display_text": "다 공개해서",
+      "tts_text": "다 공개해서",
+      "highlight_word": "공개",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 규격 공개",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "규격까지 다 공개해서 누구나 공짜로 쓰게 했고",
+      "display_text": "누구나 공짜로",
+      "tts_text": "누구나 공짜로",
+      "highlight_word": "공짜로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 규격 공개",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "규격까지 다 공개해서 누구나 공짜로 쓰게 했고",
+      "display_text": "쓰게 했고",
+      "tts_text": "쓰게 했고",
+      "highlight_word": "쓰게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고",
+      "display_text": "회사 설명으론",
+      "tts_text": "회사 설명으론",
+      "highlight_word": "설명으론",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고",
+      "display_text": "처음 만들 때부터",
+      "tts_text": "처음 만들 때부터",
+      "highlight_word": "처음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고",
+      "display_text": "최대한 많은 사람이",
+      "tts_text": "최대한 많은 사람이",
+      "highlight_word": "많은 사람",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고",
+      "display_text": "쓰게 하려는",
+      "tts_text": "쓰게 하려는",
+      "highlight_word": "쓰게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유: 개발자 뜻",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고",
+      "display_text": "개발자들 뜻이었다고",
+      "tts_text": "개발자들 뜻이었다고",
+      "highlight_word": "뜻",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거",
+      "display_text": "그렇게 공장을",
+      "tts_text": "그렇게 공장을",
+      "highlight_word": "공장",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거",
+      "display_text": "빠져나와서",
+      "tts_text": "빠져나와서",
+      "highlight_word": "빠져나와서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거",
+      "display_text": "지금은 티켓이랑",
+      "tts_text": "지금은 티켓이랑",
+      "highlight_word": "티켓",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거",
+      "display_text": "광고에도",
+      "tts_text": "광고에도",
+      "highlight_word": "광고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 공장 밖으로",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거",
+      "display_text": "다 붙어 있는 거",
+      "tts_text": "다 붙어 있는 거",
+      "highlight_word": "다 붙어",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 오늘 QR코드 몇 번 찍었음?",
+      "display_text": "여러분은 오늘",
+      "tts_text": "여러분은 오늘",
+      "highlight_word": "오늘",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 오늘 QR코드 몇 번 찍었음?",
+      "display_text": "QR코드 몇 번",
+      "tts_text": "QR코드 몇 번",
+      "highlight_word": "몇 번",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 오늘 QR코드 몇 번 찍었음?",
+      "display_text": "찍었음?",
+      "tts_text": "찍었음?",
+      "highlight_word": "찍었음?",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "아니 QR코드 만든 회사가 돈을 안 받는다고?. QR코드는 천구백구십사 년 일본 자동차 부품 회사 덴소 쪽에서 공장용으로 만든 코드였음. 정보는 훨씬 많이 담으면서 다른 코드보다 열 배 넘게 빨리 읽혔는데. 근데 회사는 특허를 갖고도 그 권리를 안 쓰겠다고 선언해 버림. 규격까지 다 공개해서 누구나 공짜로 쓰게 했고. 회사 설명으론 처음 만들 때부터 최대한 많은 사람이 쓰게 하려는 개발자들 뜻이었다고. 그렇게 공장을 빠져나와서 지금은 티켓이랑 광고에도 다 붙어 있는 거. 여러분은 오늘 QR코드 몇 번 찍었음?",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· QR은 'Quick Response(빠른 응답)'의 줄임말이에요 (덴소웨이브 QR 공식 사이트)\n· 1994년 일본 덴소웨이브(당시 자동차 부품 회사 덴소의 한 부서)가 발표했고, 개발을 이끈 사람은 하라 마사히로예요\n· 2014년 유럽특허청 '유럽 발명가상'에서 QR 개발팀이 대중상을 받았어요\n· 특허권은 회사가 갖고 있지만 '행사하지 않겠다'고 밝혀서 누구나 자유롭게 쓸 수 있어요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "QR코드 원리",
+      "QR코드 모서리",
+      "QR코드 개발"
+    ],
+    "en": [
+      "QR code finder pattern",
+      "QR code history Denso Wave"
+    ],
+    "zh": [
+      "二维码 定位图案"
+    ]
+  },
+  "hashtags": [
+    "QR코드",
+    "덴소웨이브",
+    "발명",
+    "테크상식",
+    "IT",
+    "속사정"
+  ],
+  "upload_description": "전 세계가 쓰는 QR코드, 만든 회사는 왜 돈을 안 받을까\n#QR코드 #덴소웨이브 #발명 #테크상식 #IT #속사정 #쇼츠",
+  "angle_diff_note": "특허를 쥐고도 안 쓴 결정. A는 모서리 모양의 이유",
+  "fact_sources": [
+    {
+      "claim": "#Q1 1994년 덴소웨이브(당시 덴소의 한 부서)가 QR코드 발표, QR = quick response(빠른 읽기)",
+      "source": "https://www.qrcode.com/en/history/",
+      "quote": "In 1994, DENSO WAVE (then a division of DENSO CORPORATION) announced the release of its QR Code. The QR in the name stands for quick response"
+    },
+    {
+      "claim": "#Q2 세 모서리의 위치 표시(position detection pattern)로 스캐너가 코드 위치를 알아 빠르게 읽음, 각도와 상관없이 방향 판단",
+      "source": "https://www.denso-wave.com/en/technology/vol1.html",
+      "quote": "a position detection pattern, located at three corners of each code, was created ... a scanner could accurately recognize the code and thereby read it at high speed / (history) orientation of their code could be determined regardless of the angle of scanning"
+    },
+    {
+      "claim": "#Q3 네모를 고른 이유: 업무 서류 등에 가장 나타나기 어려운 모양",
+      "source": "https://www.qrcode.com/en/history/",
+      "quote": "it was the pattern least likely to appear on various business forms and the like"
+    },
+    {
+      "claim": "#Q4 전단지·잡지·골판지 상자 인쇄물을 며칠 동안 하루 종일 조사해 가장 안 쓰이는 흑백 비율 1:1:3:1:1을 찾음",
+      "source": "https://www.qrcode.com/en/history/",
+      "quote": "an exhaustive survey of the ratio of white to black areas in pictures and symbols printed on fliers, magazines, cardboard boxes ... all day long for days on end ... This ratio was 1:1:3:1:1"
+    },
+    {
+      "claim": "#Q5 많은 정보를 담고 다른 코드보다 10배 넘게 빨리 읽힘",
+      "source": "https://www.qrcode.com/en/history/",
+      "quote": "This code could not only hold a great deal of information, but it could also be read more than 10 times faster than other codes."
+    },
+    {
+      "claim": "#Q6 특허권은 갖되 행사하지 않겠다고 선언, 규격 공개로 누구나 자유롭게 사용 — 개발 초기부터 많은 사람이 쓰게 하려는 개발자 뜻",
+      "source": "https://www.qrcode.com/en/history/",
+      "quote": "make the specifications of the QR Code publicly available so that anyone could use it freely. Although DENSO WAVE would retain the patent rights to the QR Code, it declared that it would not exercise them. This policy was in place from the very beginning ... honoring the developers' intent"
+    },
+    {
+      "claim": "#Q7 처음 목표는 제조업, 지금은 티켓·광고 등에도 쓰임",
+      "source": "https://www.denso-wave.com/en/technology/vol1.html",
+      "quote": "being used not only in manufacturing industry, the initially targeted field, but also for various uses, including on tickets and advertisements"
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 이유 질문 vs B 놀란 되묻기(T-101 8g 첫 시험)"
+}
