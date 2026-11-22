@@ -472,6 +472,16 @@ WINDOWS = [("24h", 24), ("72h", 72), ("7d", 168)]
 
 
 def ensure_metric_columns(con):
+    # T-097 K-48: the original CHECK allowed only '24h','7d','manual', so inserting '72h' failed and rolled back
+    # the whole collect transaction (7d values too) — performance_metrics stayed empty. Rebuild the table once
+    # with '72h' allowed, keeping every column and row (idempotent: skipped when '72h' is already allowed).
+    sql = (con.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='performance_metrics'").fetchone() or [""])[0]
+    if sql and "'72h'" not in sql and "'24h', '7d'" in sql:
+        with con:
+            con.execute("ALTER TABLE performance_metrics RENAME TO performance_metrics_old")
+            con.execute(sql.replace("'24h', '7d'", "'24h', '72h', '7d'"))
+            con.execute("INSERT INTO performance_metrics SELECT * FROM performance_metrics_old")
+            con.execute("DROP TABLE performance_metrics_old")
     have = {r[1] for r in con.execute("PRAGMA table_info(performance_metrics)")}
     for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT")):
         if col not in have:
