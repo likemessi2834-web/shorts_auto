@@ -966,5 +966,9 @@
       "selection_method": "claude_manual",
       "selection_note": "같은 의자에 어른이 앉음 (연속 샷)"
     }
-  ]
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "why": "1972년 회상·탄생 썰, 따뜻한 회고"
+  }
 }

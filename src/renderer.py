@@ -497,7 +497,7 @@ def render_final_short(
     prev_disp = ""
     prev_hl = ""
     stack_step = 0
-    orig_segments: List[Tuple[float, str]] = []  # T-100 R-40b: (start_sec, wav) of slots that keep the clip's sound
+    orig_runs: List[Dict[str, Any]] = []  # T-100 R-40b: runs of slots that keep the clip's own sound
 
     for idx, cap in enumerate(captions):
         dur = max(round(cap["end_sec"] - cap["start_sec"], 2), 0.5)
@@ -560,13 +560,12 @@ def render_final_short(
         sc_now = scenes[idx % len(scenes)] if scenes else {}
         if scene_clip and (sc_now.get("keep_audio") or cap.get("original_audio")):
             # T-100 (DEC-071 ②, R-40b): this slot plays the clip's own sound (speaker/현장 소리). The narration track is
-            # silent here (tts_sync original_audio_sec); the clip audio is cut with the same seek as the picture.
-            o_wav = temp_render_dir / f"orig_{idx:03d}.wav"
-            subprocess.run([str(FFMPEG_EXE), "-y", *(["-ss", str(cont_off)] if cont_off > 0 else []), "-i", str(scene_clip),
-                            "-t", str(dur), "-vn", "-ac", "1", "-ar", "44100", "-c:a", "pcm_s16le", str(o_wav)],
-                           capture_output=True)
-            if o_wav.is_file():
-                orig_segments.append((float(cap["start_sec"]), str(o_wav)))
+            # silent here (tts_sync original_audio_sec); the clip audio uses the same seek as the picture. Consecutive
+            # slots on one clip (continuous shot) form ONE run, so the sound is cut and leveled once (no seams).
+            if same_prev and orig_runs and orig_runs[-1]["clip"] == str(scene_clip):
+                orig_runs[-1]["dur"] = round(orig_runs[-1]["dur"] + dur, 3)
+            else:
+                orig_runs.append({"start": float(cap["start_sec"]), "clip": str(scene_clip), "off": cont_off, "dur": dur})
 
         if scene_clip:
             # Mid-video Dynamic Framing Variation (prevents monotonous flat playback!):
@@ -697,6 +696,14 @@ def render_final_short(
         if seg_mp4.exists():
             segment_files.append(f"file '{str(seg_mp4.resolve()).replace(chr(92), '/')}'")
 
+    orig_segments: List[Tuple[float, str]] = []
+    for k, run in enumerate(orig_runs):
+        o_wav = temp_render_dir / f"orig_{k:03d}.wav"
+        subprocess.run([str(FFMPEG_EXE), "-y", *(["-ss", str(run["off"])] if run["off"] > 0 else []), "-i", run["clip"],
+                        "-t", str(run["dur"]), "-vn", "-ac", "1", "-ar", "44100", "-c:a", "pcm_s16le", str(o_wav)],
+                       capture_output=True)
+        if o_wav.is_file():
+            orig_segments.append((run["start"], str(o_wav)))
     concat_txt = temp_render_dir / "concat_v.txt"
     concat_txt.write_text("\n".join(segment_files), encoding="utf-8")
     merged_v = temp_render_dir / "merged_v.mp4"
