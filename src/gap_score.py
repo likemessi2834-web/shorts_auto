@@ -22,7 +22,9 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 EV = ROOT / "learning" / "evidence"
-FFMPEG = "ffmpeg"
+# same binary as the renderer (bin/ffmpeg.exe on the Windows PC); falls back to PATH elsewhere (Mac/cloud)
+_BIN = ROOT / "bin" / "ffmpeg.exe"
+FFMPEG = str(_BIN) if _BIN.is_file() and _BIN.stat().st_size > 1_000_000 else "ffmpeg"
 CAT_DIR = {"패션": "fashion", "육아": "kids", "반려동물": "pet", "뷰티": "beauty", "기업·인물 사건": "biz",
            "음식": "food", "생활·청소": "life", "테크": "tech"}
 HANGUL = re.compile(r"[가-힣]")
