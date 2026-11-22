@@ -497,6 +497,7 @@ def render_final_short(
     prev_disp = ""
     prev_hl = ""
     stack_step = 0
+    orig_segments: List[Tuple[float, str]] = []  # T-100 R-40b: (start_sec, wav) of slots that keep the clip's sound
 
     for idx, cap in enumerate(captions):
         dur = max(round(cap["end_sec"] - cap["start_sec"], 2), 0.5)
@@ -556,6 +557,16 @@ def render_final_short(
             scene_clip = p
 
         seg_mp4 = temp_render_dir / f"seg_{idx:03d}.mp4"
+        sc_now = scenes[idx % len(scenes)] if scenes else {}
+        if scene_clip and (sc_now.get("keep_audio") or cap.get("original_audio")):
+            # T-100 (DEC-071 ②, R-40b): this slot plays the clip's own sound (speaker/현장 소리). The narration track is
+            # silent here (tts_sync original_audio_sec); the clip audio is cut with the same seek as the picture.
+            o_wav = temp_render_dir / f"orig_{idx:03d}.wav"
+            subprocess.run([str(FFMPEG_EXE), "-y", *(["-ss", str(cont_off)] if cont_off > 0 else []), "-i", str(scene_clip),
+                            "-t", str(dur), "-vn", "-ac", "1", "-ar", "44100", "-c:a", "pcm_s16le", str(o_wav)],
+                           capture_output=True)
+            if o_wav.is_file():
+                orig_segments.append((float(cap["start_sec"]), str(o_wav)))
 
         if scene_clip:
             # Mid-video Dynamic Framing Variation (prevents monotonous flat playback!):
@@ -730,9 +741,13 @@ def render_final_short(
             bgm_wav=bgm_wav,
             bgm_under_db=float(audio_spec.get("bgm_under_db", -18.0)),
             bgm_gap_db=float(audio_spec.get("bgm_gap_db", -10.0)),
+            orig_segments=orig_segments,
         )
         words_data["bgm"] = {"track": bgm_key or "none", "under_db": audio_spec.get("bgm_under_db", -18.0)}
         words_data["sfx_events"] = sfx_events
+        words_data["original_audio_slots"] = [round(t, 2) for t, _ in orig_segments]
+        from sfx_engine import LAST_MIX_STATS
+        words_data["mix_stats"] = dict(LAST_MIX_STATS)
         (output_dir / "02_words.json").write_text(
             json.dumps(words_data, ensure_ascii=False, indent=2), encoding="utf-8"
         )

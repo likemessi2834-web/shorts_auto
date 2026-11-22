@@ -92,6 +92,51 @@ def _ducked_music(music: np.ndarray, voice: np.ndarray, under_db: float, gap_db:
     return m * gain
 
 
+def _place_original_audio(voice: np.ndarray, segments: Any) -> np.ndarray:
+    """T-100 (DEC-071 ②, R-40b): put the clips' own sound into the silent original-audio slots of the voice track.
+    Each segment = (start_sec, wav_path). Level: the segment's loud frames (p95, 20ms) are matched to the narration's
+    loud level so the speaker sounds as present as the narrator; gain capped at +12 dB. 30 ms fades at both ends."""
+    out = voice.copy()
+    hop = SAMPLE_RATE // 50
+    def p95_db(x: np.ndarray) -> float:
+        fr = [np.sqrt(np.mean(x[i:i + hop] ** 2)) + 1e-9 for i in range(0, max(len(x) - hop, 1), hop)]
+        return float(20 * np.log10(np.percentile(fr, 95))) if fr else -90.0
+    v_loud = p95_db(voice[np.abs(voice) > 1e-4]) if np.any(np.abs(voice) > 1e-4) else -20.0
+    for start_s, path in segments:
+        seg = _read_mono(Path(path))
+        i0 = int(float(start_s) * SAMPLE_RATE)
+        if len(seg) == 0 or i0 >= len(out):
+            continue
+        seg = seg[: len(out) - i0]
+        g = 10 ** (min(v_loud - p95_db(seg), 12.0) / 20)
+        seg = seg * g
+        f = min(len(seg) // 2, int(0.03 * SAMPLE_RATE))
+        if f > 0:
+            seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
+        out[i0:i0 + len(seg)] += seg.astype(np.float32)
+    return out
+
+
+LAST_MIX_STATS: Dict[str, Any] = {}
+
+
+def _mix_stats(voice: np.ndarray, music: np.ndarray) -> Dict[str, Any]:
+    """T-100 gap scorecard: music under speech, measured on the separate stems before mixing (the references were
+    measured after demucs separation, T-095: nonvocal_on_during_speech / under_speech_db_median). Speaking = voice
+    frame above its p95 - 25 dB; music 'on' = within 35 dB of the voice in that frame."""
+    hop = SAMPLE_RATE // 50
+    n = min(len(voice), len(music)) // hop
+    if n == 0:
+        return {}
+    v = np.array([20 * np.log10(np.sqrt(np.mean(voice[i * hop:(i + 1) * hop] ** 2)) + 1e-9) for i in range(n)])
+    m = np.array([20 * np.log10(np.sqrt(np.mean(music[i * hop:(i + 1) * hop] ** 2)) + 1e-9) for i in range(n)])
+    sp = v > np.percentile(v, 95) - 25
+    if not sp.any():
+        return {}
+    d = m[sp] - v[sp]
+    return {"bgm_on_speech": round(float(np.mean(d > -35)), 3), "bgm_under_db": round(float(np.median(d)), 1)}
+
+
 def build_contextual_sfx_and_bgm_mix(
     voice_wav: Path,
     aligned_captions: List[Dict[str, Any]],
@@ -100,6 +145,7 @@ def build_contextual_sfx_and_bgm_mix(
     bgm_wav: Any = None,
     bgm_under_db: float = -18.0,
     bgm_gap_db: float = -10.0,
+    orig_segments: Any = None,
 ) -> List[Dict[str, Any]]:
     """
     Reads `voice_wav` (44.1kHz mono PCM), overlays contextual SFX events at exact semantic timestamps
@@ -125,6 +171,8 @@ def build_contextual_sfx_and_bgm_mix(
 
     total_samples = len(audio)
     total_sec = total_samples / float(framerate)
+    if orig_segments:
+        audio = _place_original_audio(audio, orig_segments)
 
     # 1. Subtle rhythmic BGM bed (-23dB = amp ~0.065) so video never feels dead or flat
     t_all = np.linspace(0, total_sec, total_samples, endpoint=False, dtype=np.float32)
@@ -142,6 +190,8 @@ def build_contextual_sfx_and_bgm_mix(
 
     sfx_track = np.zeros(total_samples, dtype=np.float32)
     sfx_events: List[Dict[str, Any]] = []
+    global LAST_MIX_STATS
+    LAST_MIX_STATS = _mix_stats(audio, bgm_bed)
 
     def _overlay(sig: np.ndarray, start_s: float, event_type: str, reason: str) -> None:
         idx = max(0, int(start_s * framerate))

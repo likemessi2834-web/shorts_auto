@@ -391,6 +391,35 @@ def generate_tts_and_align_chunks(
 
     for g_idx, g_chunks in enumerate(groups):
         full_tts = group_texts[g_idx]
+        orig_sec = float(g_chunks[0].get("original_audio_sec") or 0)
+        if orig_sec > 0:
+            # T-100 (DEC-071 ②, R-40b, DEC-066 20s cap): original-audio group. No narration: the voice track gets
+            # silence of the clip's length and the renderer plays the slot's own sound there (timeline keep_audio).
+            # Chunks are the transcription captions, spread by `original_audio_starts` (sec from group start) when
+            # given, else by text length.
+            orig_sec = min(orig_sec, 20.0)
+            sil_wav = temp_audio_dir / f"sent_{g_idx:03d}.wav"
+            subprocess.run([str(FFMPEG_EXE), "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t",
+                            f"{orig_sec:.3f}", "-c:a", "pcm_s16le", str(sil_wav)], capture_output=True)
+            starts = g_chunks[0].get("original_audio_starts")
+            if not (isinstance(starts, list) and len(starts) == len(g_chunks)):
+                w = [max(len((c.get("display_text") or "").replace(" ", "")), 1) for c in g_chunks]
+                acc, starts = 0.0, []
+                for x in w:
+                    starts.append(round(orig_sec * acc / sum(w), 2)); acc += x
+            for c_i, ch in enumerate(g_chunks):
+                st = round(current_time + float(starts[c_i]), 2)
+                en = round(current_time + (float(starts[c_i + 1]) if c_i + 1 < len(g_chunks) else orig_sec), 2)
+                aligned_chunks.append({
+                    "index": global_idx, "stage": ch.get("stage", ""),
+                    "sentence_group_id": ch.get("sentence_group_id", f"g_{g_idx}"),
+                    "display_text": ch.get("display_text", ""), "highlight_word": ch.get("highlight_word", ""),
+                    "start_sec": st, "end_sec": en, "duration_sec": round(en - st, 2), "original_audio": True,
+                })
+                global_idx += 1
+            current_time = round(current_time + orig_sec, 2)
+            concat_lines.append(f"file '{str(sil_wav.resolve()).replace(chr(92), '/')}'")
+            continue
         if not full_tts:
             continue
 
