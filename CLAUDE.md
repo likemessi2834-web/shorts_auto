@@ -4,6 +4,7 @@
 
 ## 0. 운영 문서 (세션 시작 시 먼저 읽기)
 
+- **세션 시작 시 최신 학습 받기(T-102, 모든 기기)**: 작업 전에 `git pull --ff-only`로 클라우드 `main`을 받는다(학습·비교 결과·규칙·도구가 이 저장소로 공유됨). 실패하면(로컬 변경 등) 사용자에게 알리고, 받지 못한 채로 제작하지 않는다. 새 영상 제작 때 자동으로 반영되는 것: 대본 스킬(`.claude/skills/shorts-scriptwriter/` — 소재 순환·보여 주기·원음·훅 변형), 학습 정본 `learning/findings.tsv`, 자가 개선 루프 `docs/rsi_loop.md`, 소리 기본값(`config/layouts.json` audio·`assets/bgm/` 무료 곡), 렌더·검수·갭 점수표(`src/renderer.py`·`qa_check.py`·`gap_score.py`). 새 영상은 렌더 뒤 `python src/gap_score.py <폴더>`와 `qa_check`를 돌리고, 대본 전 `python src/topic_rotation.py <계정>`으로 소재군을 고른다.
 - **다른 사용자도 쓴다(FB-032)**: 주로 새 영상 피드백·업로드 지시. 용어를 섞어 쓸 수 있으니 애매하면 ①~⑨ 번호와 쉬운 말로 되묻고, 쉽고 자세히 설명한다. 안내문 `docs/사용_안내.md`.
 
 - `docs/decisions.md` (DEC-): 확정된 결정. **이 문서가 아래 본문이나 스킬 문서와 충돌하면 DEC가 우선한다.**
@@ -15,6 +16,7 @@
 - 버전 관리: 로컬 git 저장소(`main`). 비밀값·영상·temp는 `.gitignore`로 제외한다. 레퍼런스 DB는 비공개 원격 저장소에 함께 저장한다(DEC-040). 정본만 커밋하고 이력은 git으로 남긴다.
 - `docs/handoff/`: 하위 에이전트 인계 노트(작업이 끝나면 삭제). `00_인계_클로드앱세션.md`는 원본 기록이다.
 - `.claude/skills/youtube-publisher/`: 유튜브 채널 설정·A/B 예약 게시·고정댓글·성과 수집(DEC-049). 업로드하는 PC에서 실행.
+- `docs/rsi_loop.md`: 자가 개선 루프(DEC-070) — 갭 분석 → 가설 → 반영 → 만들기 전 점검 → 성과 → 되돌아보기. 제작·학습 작업은 이 루프의 한 단계로 한다.
 - `docs/clip_guide.md`: 클립 선택 참고 — 상위 레퍼런스가 소스를 어떤 영상에서 어떻게 썼는지(맥락 안내, 규칙 아님, T-081). 클립·화면 작업 인계에 `docs/lessons/visual.md`와 함께 넣는다.
 - `docs/lessons/` (L-): 사용자가 지적하고 Claude가 인정한 실수, 그리고 **Claude가 검수 중 스스로 발견한 고칠 점**(발견 즉시 기록). **종류별 파일**로 관리하고, 하위 에이전트 인계 노트의 '읽을 것'에 작업 종류에 맞는 파일을 **반드시** 넣는다.
   - `script.md` (L-SCR): 대본 작성·검수

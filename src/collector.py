@@ -168,7 +168,9 @@ def hangul_ratio(text: str) -> float:
 
 # ---------------------------------------------------------------- 쇼핑 판정 (C-05, 정본)
 # 설명란 또는 고정댓글 칸에 쇼핑 링크·구매 안내·수수료 고지 문구가 있으면 SHOP. learning/samples/_measure 40개와 40/40 일치.
-C05_WORDS = ["링크", "스티커", "쿠팡", "제휴", "수수료", "파트너스", "좌측이미지", "이미지 클릭", "이미지클릭",
+# 2026-11-20 보정(T-084 테크 카드, 사용자 승인): "스티커"는 구매 안내 꼴일 때만("스티커 클릭", "노란 스티커", "영상 속 스티커에 있어요" 등),
+# "구독" 줄의 주소(예: 구독 단축 링크 goo.gl)는 쇼핑 링크로 세지 않는다. _measure 67개 판정 그대로, DB 34편이 SHOP → GENERAL.
+C05_WORDS = ["링크", "쿠팡", "제휴", "수수료", "파트너스", "좌측이미지", "이미지 클릭", "이미지클릭",
              "구매 가능", "구매가능", "구매하", "구매 링크"]
 SOCIAL = ["youtube.com", "youtu.be", "instagram.com", "tiktok.com", "facebook.com", "twitter.com", "x.com",
           "threads.net", "discord.gg", "chzzk", "soop", "twitch", "cafe.naver.com"]
@@ -180,9 +182,14 @@ def extract_urls(text: str) -> List[str]:
     return [u for u in re.findall(_URL_RE, text or "") if not any(s in u.lower() for s in SOCIAL)]
 
 
+_STICKER_RE = re.compile(r"스티커.{0,15}(클릭|누르|눌러|터치|확인)|(노란|쇼핑|상품|왼쪽|좌측|하단|화면|영상).{0,8}스티커|스티커에\s*있")
+
+
 def _evidence(text: str) -> List[str]:
     hits = [w for w in C05_WORDS if w in text]
-    if extract_urls(text):
+    if _STICKER_RE.search(text or ""):
+        hits.append("스티커(구매 안내)")
+    if [u for line in (text or "").split("\n") if "구독" not in line for u in extract_urls(line)]:
         hits.append("쇼핑 링크 주소")
     return hits
 

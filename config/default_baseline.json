@@ -7,11 +7,7 @@
   "video_specs": {
     "width": 1080,
     "height": 1920,
-    "fps": 30,
-    "target_duration_sec": {
-      "SHOP": {"min": 22.0, "optimal": 27.0, "max": 35.0},
-      "GENERAL": {"min": 18.0, "optimal": 38.0, "max": 52.0}
-    }
+    "fps": 30
   },
   "script_structure": {
     "beats": [

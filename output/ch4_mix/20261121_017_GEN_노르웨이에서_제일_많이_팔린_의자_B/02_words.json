@@ -1,0 +1,410 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 41.55,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8b, 노르웨이에서 제일 많이 팔린 의자)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "노르웨이에서 제일",
+      "highlight_word": "노르웨이에서",
+      "start_sec": 0.0,
+      "end_sec": 1.03,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8b, 노르웨이에서 제일 많이 팔린 의자)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "많이 팔린 의자가",
+      "highlight_word": "팔린",
+      "start_sec": 1.03,
+      "end_sec": 1.89,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8b, 노르웨이에서 제일 많이 팔린 의자)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "아기 의자라고?",
+      "highlight_word": "아기 의자라고?",
+      "start_sec": 1.89,
+      "end_sec": 2.95,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "옆판에 홈이",
+      "highlight_word": "홈이",
+      "start_sec": 2.95,
+      "end_sec": 3.68,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "여러 줄 파여 있고",
+      "highlight_word": "여러 줄",
+      "start_sec": 3.68,
+      "end_sec": 4.45,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "거기에 판 두 개만",
+      "highlight_word": "두 개만",
+      "start_sec": 4.45,
+      "end_sec": 5.48,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 보여 주기: 구조(홈 + 판 두 개)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "끼우는 의자인데",
+      "highlight_word": "끼우는",
+      "start_sec": 5.48,
+      "end_sec": 6.61,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "display_text": "위 판은 앉는 자리",
+      "highlight_word": "앉는 자리",
+      "start_sec": 6.61,
+      "end_sec": 7.55,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "display_text": "아래 판은 발판이라",
+      "highlight_word": "발판",
+      "start_sec": 7.55,
+      "end_sec": 8.81,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "display_text": "아이가 크면",
+      "highlight_word": "크면",
+      "start_sec": 8.81,
+      "end_sec": 9.46,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "display_text": "판 높이만",
+      "highlight_word": "높이만",
+      "start_sec": 9.46,
+      "end_sec": 9.96,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 보여 주기: 크면 판만 옮김",
+      "sentence_group_id": "1단계_2",
+      "display_text": "옮겨 달면 됨",
+      "highlight_word": "옮겨",
+      "start_sec": 9.96,
+      "end_sec": 10.99,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
+      "sentence_group_id": "1단계_3",
+      "display_text": "디자이너 옵스빅이",
+      "highlight_word": "옵스빅",
+      "start_sec": 10.99,
+      "end_sec": 12.01,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 13,
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
+      "sentence_group_id": "1단계_3",
+      "display_text": "아들 다리가",
+      "highlight_word": "다리가",
+      "start_sec": 12.01,
+      "end_sec": 12.64,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 14,
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
+      "sentence_group_id": "1단계_3",
+      "display_text": "허공에 달랑거리는 걸",
+      "highlight_word": "달랑거리는",
+      "start_sec": 12.64,
+      "end_sec": 13.81,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 15,
+      "stage": "1단계: 앞 - 동기 한 줄(아들 다리)",
+      "sentence_group_id": "1단계_3",
+      "display_text": "보고 만든 거",
+      "highlight_word": "만든 거",
+      "start_sec": 13.81,
+      "end_sec": 14.83,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 제일 많이",
+      "highlight_word": "근데",
+      "start_sec": 14.83,
+      "end_sec": 15.76,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "display_text": "팔린 이 의자는",
+      "highlight_word": "팔린",
+      "start_sec": 15.76,
+      "end_sec": 16.61,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 18,
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "display_text": "제일 많이 베껴진",
+      "highlight_word": "베껴진",
+      "start_sec": 16.61,
+      "end_sec": 17.64,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 19,
+      "stage": "2단계: 꺾기 - 제일 많이 팔린 = 제일 많이 베껴진",
+      "sentence_group_id": "2단계_0",
+      "display_text": "의자이기도 함",
+      "highlight_word": "의자",
+      "start_sec": 17.64,
+      "end_sec": 18.71,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그래서 스토케는",
+      "highlight_word": "스토케는",
+      "start_sec": 18.71,
+      "end_sec": 19.66,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
+      "sentence_group_id": "3단계_0",
+      "display_text": "수십 년 동안",
+      "highlight_word": "수십 년",
+      "start_sec": 19.66,
+      "end_sec": 20.32,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
+      "sentence_group_id": "3단계_0",
+      "display_text": "베낀 의자를",
+      "highlight_word": "베낀",
+      "start_sec": 20.32,
+      "end_sec": 20.97,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 갈등: 수십 년 법으로 막음",
+      "sentence_group_id": "3단계_0",
+      "display_text": "법으로 막아 왔고",
+      "highlight_word": "법으로",
+      "start_sec": 20.97,
+      "end_sec": 22.21,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "미국 유아용품",
+      "highlight_word": "미국",
+      "start_sec": 22.21,
+      "end_sec": 23.16,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "매장 리뷰어는",
+      "highlight_word": "리뷰어",
+      "start_sec": 23.16,
+      "end_sec": 23.97,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 원음 예고(미국 매장 리뷰어)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이렇게까지 말함",
+      "highlight_word": "이렇게까지",
+      "start_sec": 23.97,
+      "end_sec": 25.17,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "이제 아이든",
+      "highlight_word": "아이든",
+      "start_sec": 25.17,
+      "end_sec": 27.67,
+      "duration_sec": 2.5,
+      "original_audio": true
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "어른이든 앉아요",
+      "highlight_word": "어른이든",
+      "start_sec": 27.67,
+      "end_sec": 29.72,
+      "duration_sec": 2.05,
+      "original_audio": true
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "저희 사무실",
+      "highlight_word": "사무실",
+      "start_sec": 29.72,
+      "end_sec": 31.17,
+      "duration_sec": 1.45,
+      "original_audio": true
+    },
+    {
+      "index": 30,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "책상에도 있는데",
+      "highlight_word": "책상",
+      "start_sec": 31.17,
+      "end_sec": 33.37,
+      "duration_sec": 2.2,
+      "original_audio": true
+    },
+    {
+      "index": 31,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "직원들이 많이 앉아요",
+      "highlight_word": "직원들이",
+      "start_sec": 33.37,
+      "end_sec": 37.07,
+      "duration_sec": 3.7,
+      "original_audio": true
+    },
+    {
+      "index": 32,
+      "stage": "3단계: 본문 - 원음(리뷰어 육성): 어른도 앉음",
+      "sentence_group_id": "3단계_2",
+      "display_text": "정말 편하거든요",
+      "highlight_word": "편하거든요",
+      "start_sec": 37.07,
+      "end_sec": 38.12,
+      "duration_sec": 1.05,
+      "original_audio": true
+    },
+    {
+      "index": 33,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "아기 의자로 사서",
+      "highlight_word": "아기 의자",
+      "start_sec": 38.12,
+      "end_sec": 39.2,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 34,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "어른까지 앉는 의자",
+      "highlight_word": "어른까지",
+      "start_sec": 39.2,
+      "end_sec": 40.27,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 35,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여러분 집에도",
+      "highlight_word": "여러분 집",
+      "start_sec": 40.27,
+      "end_sec": 40.88,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 36,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧ 시청자 질문, 훅 회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "있음?",
+      "highlight_word": "있음?",
+      "start_sec": 40.88,
+      "end_sec": 41.55,
+      "duration_sec": 0.67
+    }
+  ],
+  "bgm": {
+    "track": "sneaky_snitch",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.03,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 14.79,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 제일 많이') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [
+    25.17
+  ],
+  "mix_stats": {
+    "bgm_on_speech": 0.988,
+    "bgm_under_db": -16.3
+  }
+}

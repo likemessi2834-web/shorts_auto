@@ -22,6 +22,13 @@ VOICE_PRESETS = {
         "pitch": "+4Hz",
         "description": "힘 있고 속도감 있게 몰아치는 남성 쇼츠 특화 보이스 (1.2배속 프리셋)",
     },
+    # FB-037/039 (T-094): InJoon reads questions with a falling end (-4.6 semitones measured); Hyunsu rises (+4.7).
+    "hyunsu_ml": {
+        "voice": "ko-KR-HyunsuMultilingualNeural",
+        "rate": "+40%",
+        "pitch": "+0Hz",
+        "description": "의문문 끝이 올라가는 남성 보이스(T-094 측정). 쉼 보존 정렬과 함께 약 7.0글자/초",
+    },
     "sunhi_bright": {
         "voice": "ko-KR-SunHiNeural",
         "rate": "+20%",
@@ -217,8 +224,17 @@ async def _synthesize_chunk(text: str, voice: str, rate: str, pitch: str, out_mp
     last_err = None
     for attempt in range(4):
         try:
-            communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
-            await communicate.save(str(out_mp3))
+            communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch, boundary="WordBoundary")
+            audio = bytearray()
+            words: List[Dict[str, Any]] = []
+            async for part in communicate.stream():
+                if part["type"] == "audio":
+                    audio += part["data"]
+                elif part["type"] == "WordBoundary":
+                    words.append({"text": part["text"], "start": part["offset"] / 1e7,
+                                  "end": (part["offset"] + part["duration"]) / 1e7})
+            out_mp3.write_bytes(bytes(audio))
+            out_mp3.with_suffix(".words.json").write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
             return
         except Exception as e:
             last_err = e
@@ -233,6 +249,93 @@ def format_srt_time(seconds: float) -> str:
     m = (int(seconds) // 60) % 60
     h = int(seconds) // 3600
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+EDGE_SENT_GAP = 0.18      # pause after each sentence (s)
+EDGE_FIRST_SENT_MAX = 2.95  # first sentence + its gap must fit the opening dim card (qa_check, max 3.0s)
+
+
+def _edge_sentence_wav(raw_mp3: Path, words: List[Dict[str, Any]], chunk_texts: List[str], out_wav: Path,
+                       gap: Any) -> Tuple[float, Any]:
+    """FB-039: lead/tail trim + long-pause shortening for one edge-tts sentence. Writes out_wav (44.1kHz mono,
+    sentence + trailing gap). Returns (duration incl. gap, chunk start times or None when word boundaries
+    do not match the chunks). gap=None means the first sentence (gap clamped so it ends by EDGE_FIRST_SENT_MAX)."""
+    import wave
+    import numpy as np
+
+    sr = 44100
+    raw = subprocess.run([str(FFMPEG_EXE), "-loglevel", "error", "-i", str(raw_mp3), "-ac", "1", "-ar", str(sr),
+                          "-f", "s16le", "-"], capture_output=True).stdout
+    y = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    words = [w for w in words if any(ch.isalnum() for ch in w.get("text", ""))]
+    hop = sr // 100
+    db = 20 * np.log10(np.array([np.sqrt(np.mean(y[i:i + hop] ** 2)) + 1e-9 for i in range(0, len(y), hop)]))
+    top = float(db.max()) if len(db) else 0.0
+    if words:
+        s0 = max(words[0]["start"] - 0.04, 0.0)
+        k = int(words[-1]["end"] * 100)
+    else:
+        loud = np.where(db > top - 40)[0]
+        s0 = max(loud[0] / 100 - 0.04, 0.0) if len(loud) else 0.0
+        k = int(loud[-1]) if len(loud) else len(db) - 1
+    while k < len(db) - 1 and db[k] > top - 45:
+        k += 1
+    e0 = min(k / 100 + 0.10, len(y) / sr)
+    seg = y[int(s0 * sr):int(e0 * sr)].copy()
+    nf = min(int(0.04 * sr), len(seg))
+    if nf:
+        seg[-nf:] *= np.linspace(1, 0, nf)
+    sdb = db[int(s0 * 100):int(e0 * 100)]
+    runs, i = [], 0
+    while i < len(sdb):
+        if sdb[i] < top - 40:
+            j = i
+            while j < len(sdb) and sdb[j] < top - 40:
+                j += 1
+            if (j - i) / 100 > 0.25 and i > 0 and j < len(sdb):
+                runs.append((i / 100, j / 100))
+            i = j
+        else:
+            i += 1
+    cuts = []
+    xf = int(0.015 * sr)
+    for a, b in reversed(runs):
+        ca, cb = a + 0.1, b - 0.1
+        ia, ib = int(ca * sr), int(cb * sr)
+        if ib - ia <= 2 * xf:
+            continue
+        mid = seg[ia - xf:ia] * np.linspace(1, 0, xf) + seg[ib - xf:ib] * np.linspace(0, 1, xf)
+        seg = np.concatenate([seg[:ia - xf], mid, seg[ib:]])
+        cuts.append((ca, cb - ca))
+
+    def nt(t: float) -> float:
+        return t - sum(L for c0, L in cuts if t >= c0 + L) - sum(t - c0 for c0, L in cuts if c0 <= t < c0 + L)
+
+    seg_len = len(seg) / sr
+    g = EDGE_SENT_GAP if gap is not None else max(0.05, min(EDGE_SENT_GAP, EDGE_FIRST_SENT_MAX - seg_len))
+    full = np.concatenate([seg, np.zeros(int(g * sr), np.float32)])
+    with wave.open(str(out_wav), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes((np.clip(full, -1, 1) * 32767).astype(np.int16).tobytes())
+    total = round(len(full) / sr, 2)
+    counts = [len((t or "").split()) for t in chunk_texts]
+    if not words or sum(counts) != len(words):
+        return total, None
+    starts, wi = [], 0
+    for n in counts:
+        starts.append(round(nt(words[wi]["start"] - s0), 2))
+        wi += n
+    starts[0] = 0.0
+    # the renderer stretches slots under 0.5s, so move boundaries inside the sentence to keep each >= 0.5s
+    ends = starts[1:] + [total]
+    for c in range(len(starts) - 1):
+        if ends[c] - starts[c] < 0.5:
+            ends[c] = round(starts[c] + 0.5, 2)
+            starts[c + 1] = ends[c]
+    return total, starts
+
 
 
 def generate_tts_and_align_chunks(
@@ -288,6 +391,35 @@ def generate_tts_and_align_chunks(
 
     for g_idx, g_chunks in enumerate(groups):
         full_tts = group_texts[g_idx]
+        orig_sec = float(g_chunks[0].get("original_audio_sec") or 0)
+        if orig_sec > 0:
+            # T-100 (DEC-071 ②, R-40b, DEC-066 20s cap): original-audio group. No narration: the voice track gets
+            # silence of the clip's length and the renderer plays the slot's own sound there (timeline keep_audio).
+            # Chunks are the transcription captions, spread by `original_audio_starts` (sec from group start) when
+            # given, else by text length.
+            orig_sec = min(orig_sec, 20.0)
+            sil_wav = temp_audio_dir / f"sent_{g_idx:03d}.wav"
+            subprocess.run([str(FFMPEG_EXE), "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t",
+                            f"{orig_sec:.3f}", "-c:a", "pcm_s16le", str(sil_wav)], capture_output=True)
+            starts = g_chunks[0].get("original_audio_starts")
+            if not (isinstance(starts, list) and len(starts) == len(g_chunks)):
+                w = [max(len((c.get("display_text") or "").replace(" ", "")), 1) for c in g_chunks]
+                acc, starts = 0.0, []
+                for x in w:
+                    starts.append(round(orig_sec * acc / sum(w), 2)); acc += x
+            for c_i, ch in enumerate(g_chunks):
+                st = round(current_time + float(starts[c_i]), 2)
+                en = round(current_time + (float(starts[c_i + 1]) if c_i + 1 < len(g_chunks) else orig_sec), 2)
+                aligned_chunks.append({
+                    "index": global_idx, "stage": ch.get("stage", ""),
+                    "sentence_group_id": ch.get("sentence_group_id", f"g_{g_idx}"),
+                    "display_text": ch.get("display_text", ""), "highlight_word": ch.get("highlight_word", ""),
+                    "start_sec": st, "end_sec": en, "duration_sec": round(en - st, 2), "original_audio": True,
+                })
+                global_idx += 1
+            current_time = round(current_time + orig_sec, 2)
+            concat_lines.append(f"file '{str(sil_wav.resolve()).replace(chr(92), '/')}'")
+            continue
         if not full_tts:
             continue
 
@@ -337,43 +469,26 @@ def generate_tts_and_align_chunks(
             )
         )
 
-        # Remove leading/trailing silence AND compress any internal breath pause > 0.14s inside the sentence
-        subprocess.run(
-            [
-                str(FFMPEG_EXE),
-                "-y",
-                "-i",
-                str(raw_mp3),
-                "-af",
-                "silenceremove=start_periods=1:start_silence=0.03:start_threshold=-40dB:stop_periods=-1:stop_silence=0.12:stop_threshold=-42dB",
-                "-ar",
-                "44100",
-                "-ac",
-                "1",
-                str(trimmed_wav),
-            ],
-            capture_output=True,
-        )
-
-        sent_dur = get_audio_duration(trimmed_wav)
-        if sent_dur <= 0.15:
-            sent_dur = max(get_audio_duration(raw_mp3), 0.9)
-            subprocess.run(
-                [str(FFMPEG_EXE), "-y", "-i", str(raw_mp3), "-ar", "44100", "-ac", "1", str(trimmed_wav)],
-                capture_output=True,
-            )
-
-        # Distribute `sent_dur` across `g_chunks` proportionally to spoken syllable count
-        weights = [max(len(c.get("tts_text", "").replace(" ", "")), 1) for c in g_chunks]
-        total_w = sum(weights)
-        acc_dur = 0.0
+        # FB-039 (T-094): keep the natural pauses inside a sentence. Old silenceremove(stop_periods=-1) cut every
+        # internal pause to ~0.1s and clipped sentence tails, which sounded choppy. Now: trim only lead/tail
+        # (tail decays to -45dB + 0.1s, 0.04s fade), shorten only pauses > 0.25s to 0.2s (15ms crossfade),
+        # add EDGE_SENT_GAP after each sentence, and time chunks by edge-tts word boundaries when available.
+        words_path = raw_mp3.with_suffix(".words.json")
+        words = json.loads(words_path.read_text(encoding="utf-8")) if words_path.is_file() else []
+        gap = EDGE_SENT_GAP if g_idx else None
+        sent_dur, chunk_starts = _edge_sentence_wav(raw_mp3, words, [c.get("tts_text", "") or c.get("display_text", "") for c in g_chunks], trimmed_wav, gap)
 
         for c_i, ch in enumerate(g_chunks):
-            if c_i == len(g_chunks) - 1:
-                c_dur = max(round(sent_dur - acc_dur, 2), 0.25)
+            if chunk_starts is not None:
+                st = chunk_starts[c_i]
+                en = chunk_starts[c_i + 1] if c_i + 1 < len(g_chunks) else sent_dur
+                c_dur = round(en - st, 2)
             else:
-                c_dur = max(round(sent_dur * (weights[c_i] / total_w), 2), 0.25)
-                acc_dur += c_dur
+                weights = [max(len(c.get("tts_text", "").replace(" ", "")), 1) for c in g_chunks]
+                if c_i == len(g_chunks) - 1:
+                    c_dur = max(round(sent_dur - sum(round(sent_dur * w / sum(weights), 2) for w in weights[:-1]), 2), 0.25)
+                else:
+                    c_dur = max(round(sent_dur * (weights[c_i] / sum(weights)), 2), 0.25)
 
             start_sec = round(current_time, 2)
             end_sec = round(current_time + c_dur, 2)
