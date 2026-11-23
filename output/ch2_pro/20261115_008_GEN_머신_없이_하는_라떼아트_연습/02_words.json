@@ -1,0 +1,313 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 33.81,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "라떼아트 하고 싶은데",
+      "highlight_word": "라떼아트",
+      "start_sec": 0.0,
+      "end_sec": 1.13,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "머신 없는 사람?",
+      "highlight_word": "머신",
+      "start_sec": 1.13,
+      "end_sec": 2.36,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "라떼아트 연습엔",
+      "highlight_word": "연습엔",
+      "start_sec": 2.36,
+      "end_sec": 3.3,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "커피 머신이 꼭",
+      "highlight_word": "머신이",
+      "start_sec": 3.3,
+      "end_sec": 4.15,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 정체 은폐(머신 대신 쓰는 이거)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "있어야 하는 줄 알았는데",
+      "highlight_word": "알았는데",
+      "start_sec": 4.15,
+      "end_sec": 5.64,
+      "duration_sec": 1.49
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_0",
+      "display_text": "라떼아트 챔피언",
+      "highlight_word": "챔피언",
+      "start_sec": 5.64,
+      "end_sec": 6.6,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_0",
+      "display_text": "이지유 바리스타는",
+      "highlight_word": "이지유",
+      "start_sec": 6.6,
+      "end_sec": 7.56,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_0",
+      "display_text": "커피 우리는",
+      "highlight_word": "우리는",
+      "start_sec": 7.56,
+      "end_sec": 8.37,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_0",
+      "display_text": "프렌치프레스로 거품을 냄",
+      "highlight_word": "프렌치프레스로",
+      "start_sec": 8.37,
+      "end_sec": 10.2,
+      "duration_sec": 1.83
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_1",
+      "display_text": "누르는 거름망이",
+      "highlight_word": "거름망이",
+      "start_sec": 10.2,
+      "end_sec": 11.21,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_1",
+      "display_text": "스팀 노즐 역할을",
+      "highlight_word": "노즐",
+      "start_sec": 11.21,
+      "end_sec": 12.16,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 커피 우리는 프렌치프레스",
+      "sentence_group_id": "2단계_1",
+      "display_text": "대신하는 거",
+      "highlight_word": "대신하는",
+      "start_sec": 12.16,
+      "end_sec": 13.1,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_0",
+      "display_text": "우유를 전자레인지에",
+      "highlight_word": "전자레인지에",
+      "start_sec": 13.1,
+      "end_sec": 14.28,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_0",
+      "display_text": "1분 30초 데우고",
+      "highlight_word": "1분",
+      "start_sec": 14.28,
+      "end_sec": 15.64,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_0",
+      "display_text": "여덟 번 펌프질해서",
+      "highlight_word": "여덟",
+      "start_sec": 15.64,
+      "end_sec": 16.79,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_0",
+      "display_text": "공기를 넣어 주기",
+      "highlight_word": "공기를",
+      "start_sec": 16.79,
+      "end_sec": 18.08,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_1",
+      "display_text": "거름망을 가운데까지 내려서",
+      "highlight_word": "가운데까지",
+      "start_sec": 18.08,
+      "end_sec": 19.62,
+      "duration_sec": 1.54
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_1",
+      "display_text": "빠르게 위아래로 치면",
+      "highlight_word": "빠르게",
+      "start_sec": 19.62,
+      "end_sec": 20.76,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_1",
+      "display_text": "광택 나는 거품이 되네",
+      "highlight_word": "광택",
+      "start_sec": 20.76,
+      "end_sec": 22.36,
+      "duration_sec": 1.6
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_2",
+      "display_text": "에스프레소 대신",
+      "highlight_word": "에스프레소",
+      "start_sec": 22.36,
+      "end_sec": 23.33,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_2",
+      "display_text": "초코 파우더를 뿌려서",
+      "highlight_word": "초코",
+      "start_sec": 23.33,
+      "end_sec": 24.62,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그림 연습을 함",
+      "highlight_word": "그림",
+      "start_sec": 24.62,
+      "end_sec": 25.97,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그림이 안 나오면",
+      "highlight_word": "안",
+      "start_sec": 25.97,
+      "end_sec": 26.86,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_3",
+      "display_text": "두세 번만 더 펌프질해서",
+      "highlight_word": "두세",
+      "start_sec": 26.86,
+      "end_sec": 28.41,
+      "duration_sec": 1.55
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_3",
+      "display_text": "한 번 데운 우유로",
+      "highlight_word": "한",
+      "start_sec": 28.41,
+      "end_sec": 29.41,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 펌프질 순서와 반복 연습",
+      "sentence_group_id": "3단계_3",
+      "display_text": "열 번 넘게 그린대",
+      "highlight_word": "열",
+      "start_sec": 29.41,
+      "end_sec": 30.96,
+      "duration_sec": 1.55
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 1인칭 결심(부정형)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "이제 프렌치프레스로",
+      "highlight_word": "프렌치프레스로",
+      "start_sec": 30.96,
+      "end_sec": 32.11,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 1인칭 결심(부정형)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "커피만 내리진 않을 거야",
+      "highlight_word": "커피만",
+      "start_sec": 32.11,
+      "end_sec": 33.81,
+      "duration_sec": 1.7
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.13,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 5.6,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('라떼아트 챔피언') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.988,
+    "bgm_under_db": -15.5
+  }
+}
