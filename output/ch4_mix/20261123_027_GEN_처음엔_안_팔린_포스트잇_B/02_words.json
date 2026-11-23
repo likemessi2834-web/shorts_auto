@@ -1,0 +1,322 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 27.67,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "아니 포스트잇이",
+      "highlight_word": "포스트잇",
+      "start_sec": 0.0,
+      "end_sec": 1.06,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "처음엔",
+      "highlight_word": "처음엔",
+      "start_sec": 1.06,
+      "end_sec": 1.56,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "안 팔렸다고?",
+      "highlight_word": "안 팔렸다고?",
+      "start_sec": 1.56,
+      "end_sec": 2.44,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 시험 판매",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1977년 3M은",
+      "highlight_word": "1977년",
+      "start_sec": 2.44,
+      "end_sec": 3.91,
+      "duration_sec": 1.47
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 시험 판매",
+      "sentence_group_id": "1단계_1",
+      "display_text": "프레스 앤 필이란 이름으로",
+      "highlight_word": "프레스 앤 필",
+      "start_sec": 3.91,
+      "end_sec": 5.12,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 시험 판매",
+      "sentence_group_id": "1단계_1",
+      "display_text": "네 도시에서",
+      "highlight_word": "네 도시",
+      "start_sec": 5.12,
+      "end_sec": 5.79,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 시험 판매",
+      "sentence_group_id": "1단계_1",
+      "display_text": "시험 판매를 했는데",
+      "highlight_word": "시험 판매",
+      "start_sec": 5.79,
+      "end_sec": 7.04,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 결과",
+      "sentence_group_id": "1단계_2",
+      "display_text": "결과가",
+      "highlight_word": "결과",
+      "start_sec": 7.04,
+      "end_sec": 7.65,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 결과",
+      "sentence_group_id": "1단계_2",
+      "display_text": "실망스러웠음",
+      "highlight_word": "실망스러웠음",
+      "start_sec": 7.65,
+      "end_sec": 8.94,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 이름 바꾸기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그래서 다음 해",
+      "highlight_word": "다음 해",
+      "start_sec": 8.94,
+      "end_sec": 9.86,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 이름 바꾸기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "이름을 포스트잇으로",
+      "highlight_word": "포스트잇",
+      "start_sec": 9.86,
+      "end_sec": 10.79,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 이름 바꾸기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "바꾸고",
+      "highlight_word": "바꾸고",
+      "start_sec": 10.79,
+      "end_sec": 11.62,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 무료 샘플",
+      "sentence_group_id": "3단계_0",
+      "display_text": "아이다호주 보이시의",
+      "highlight_word": "보이시",
+      "start_sec": 11.62,
+      "end_sec": 12.74,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 무료 샘플",
+      "sentence_group_id": "3단계_0",
+      "display_text": "사무실들에",
+      "highlight_word": "사무실",
+      "start_sec": 12.74,
+      "end_sec": 13.3,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 무료 샘플",
+      "sentence_group_id": "3단계_0",
+      "display_text": "공짜 샘플을",
+      "highlight_word": "공짜 샘플",
+      "start_sec": 13.3,
+      "end_sec": 14.12,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 무료 샘플",
+      "sentence_group_id": "3단계_0",
+      "display_text": "쫙 뿌렸더니",
+      "highlight_word": "뿌렸더니",
+      "start_sec": 14.12,
+      "end_sec": 15.1,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_1",
+      "display_text": "받아 본 사람 중",
+      "highlight_word": "받아 본",
+      "start_sec": 15.1,
+      "end_sec": 16.1,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_1",
+      "display_text": "90% 넘게가",
+      "highlight_word": "90%",
+      "start_sec": 16.1,
+      "end_sec": 17.14,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_1",
+      "display_text": "사겠다고 답함",
+      "highlight_word": "사겠다고",
+      "start_sec": 17.14,
+      "end_sec": 18.35,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 출시",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그렇게 1980년",
+      "highlight_word": "1980년",
+      "start_sec": 18.35,
+      "end_sec": 19.72,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 출시",
+      "sentence_group_id": "3단계_2",
+      "display_text": "미국 전국에",
+      "highlight_word": "전국",
+      "start_sec": 19.72,
+      "end_sec": 20.46,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 출시",
+      "sentence_group_id": "3단계_2",
+      "display_text": "출시됐고",
+      "highlight_word": "출시",
+      "start_sec": 20.46,
+      "end_sec": 21.42,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "display_text": "지금은 미국에서",
+      "highlight_word": "미국",
+      "start_sec": 21.42,
+      "end_sec": 22.39,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "display_text": "제일 많이 팔리는",
+      "highlight_word": "제일 많이",
+      "start_sec": 22.39,
+      "end_sec": 23.22,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "display_text": "사무용품 다섯 개",
+      "highlight_word": "다섯 개",
+      "start_sec": 23.22,
+      "end_sec": 24.15,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "display_text": "안에 든다고",
+      "highlight_word": "안에",
+      "start_sec": 24.15,
+      "end_sec": 25.11,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여러분 책상엔",
+      "highlight_word": "책상",
+      "start_sec": 25.11,
+      "end_sec": 26.05,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "포스트잇",
+      "highlight_word": "포스트잇",
+      "start_sec": 26.05,
+      "end_sec": 26.55,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "몇 장 붙어 있음?",
+      "highlight_word": "몇 장",
+      "start_sec": 26.55,
+      "end_sec": 27.67,
+      "duration_sec": 1.12
+    }
+  ],
+  "bgm": {
+    "track": "inspired",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.06,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 8.9,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('그래서 다음 해') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.998,
+    "bgm_under_db": -15.7
+  }
+}
