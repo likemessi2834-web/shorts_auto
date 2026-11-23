@@ -473,6 +473,10 @@ def ensure_channel(page, handle: str, log: Log):
     page.goto("https://www.youtube.com/channel_switcher")
     page.wait_for_timeout(6000)
     row = page.locator("ytd-account-item-renderer, ytd-channel-switcher-page-renderer a, [role=link]").filter(has_text=handle)
+    try:
+        row.first.wait_for(state="attached", timeout=20000)  # the list renders late after verification prompts
+    except Exception:
+        pass
     if not row.count():
         raise SystemExit(f"채널 전환 실패: {handle}이(가) 채널 목록에 없습니다.")
     js_click(row.first)
@@ -480,7 +484,7 @@ def ensure_channel(page, handle: str, log: Log):
     log("channel selected", handle=handle)
 
 
-def comment_one(page, out_dir: Path, log: Log):
+def comment_one(page, out_dir: Path, log: Log, handle: str = ""):
     v = video_meta(out_dir)
     vid = v["meta"].get("youtube", {}).get("video_id")
     if not vid:
@@ -493,6 +497,8 @@ def comment_one(page, out_dir: Path, log: Log):
     js_click(page.locator("ytd-reel-video-renderer[is-active] button[aria-label*='댓글'], button[aria-label*='댓글']:visible").first)
     page.wait_for_timeout(6000)
     mine = page.locator("ytd-comment-view-model").filter(has_text=mark)
+    if handle:  # only our comment from the owner channel counts (ch1/ch2 share a Google account)
+        mine = mine.filter(has_text=handle)
     if not mine.count():
         page.locator("#simplebox-placeholder:visible").first.click()
         page.wait_for_timeout(1500)
@@ -520,8 +526,9 @@ def comment_one(page, out_dir: Path, log: Log):
     page.wait_for_timeout(2000)
     if page.get_by_text("고급 기능 이용하기").count():
         page.get_by_role("button", name="취소").last.click()
-        raise NeedsUser("댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. "
-                        "Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요.")
+        raise NeedsUser("댓글 고정에는 YouTube Studio '고급 기능'(3단계)이 필요합니다. 휴대폰 인증은 '중급 기능'까지만 "
+                        "열어 줍니다(2026-11-23 확인). Studio > 설정 > 채널 > 기능 사용 자격 요건 > 3. 고급 기능에서 "
+                        "사용 설정(동영상 인증 또는 신분증)을 한 뒤 comment를 다시 실행하세요.")
     cf = page.locator("#confirm-button:visible").first
     if cf.count():
         cf.click()
@@ -675,7 +682,7 @@ def main():
         elif args.command == "comment":
             if acc["youtube"].get("handle"):
                 ensure_channel(page, acc["youtube"]["handle"], log)
-            comment_one(page, Path(args.dir), log)
+            comment_one(page, Path(args.dir), log, acc["youtube"].get("handle") or "")
         else:
             cmd_collect(acc, page, args, log)
         log("done")
