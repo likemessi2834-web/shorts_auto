@@ -1,0 +1,292 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 25.26,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "고양이가 개다래에",
+      "highlight_word": "개다래",
+      "start_sec": 0.0,
+      "end_sec": 1.14,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "얼굴을 비비는",
+      "highlight_word": "비비는",
+      "start_sec": 1.14,
+      "end_sec": 1.89,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "진짜 이유?",
+      "highlight_word": "진짜 이유?",
+      "start_sec": 1.89,
+      "end_sec": 2.85,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 통념",
+      "sentence_group_id": "1단계_1",
+      "display_text": "다들 취해서",
+      "highlight_word": "취해서",
+      "start_sec": 2.85,
+      "end_sec": 3.67,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 통념",
+      "sentence_group_id": "1단계_1",
+      "display_text": "그런 줄 알지만",
+      "highlight_word": "알지만",
+      "start_sec": 3.67,
+      "end_sec": 4.86,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "display_text": "모기를 쫓는",
+      "highlight_word": "모기",
+      "start_sec": 4.86,
+      "end_sec": 5.6,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "display_text": "행동일 수 있다는",
+      "highlight_word": "행동",
+      "start_sec": 5.6,
+      "end_sec": 6.45,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "display_text": "연구가 나왔음",
+      "highlight_word": "연구",
+      "start_sec": 6.45,
+      "end_sec": 7.66,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "display_text": "2021년",
+      "highlight_word": "2021년",
+      "start_sec": 7.66,
+      "end_sec": 8.68,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "display_text": "일본 이와테대 연구팀이",
+      "highlight_word": "이와테대",
+      "start_sec": 8.68,
+      "end_sec": 9.91,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "display_text": "개다래 속 성분",
+      "highlight_word": "성분",
+      "start_sec": 9.91,
+      "end_sec": 10.92,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "display_text": "네페타락톨을",
+      "highlight_word": "네페타락톨",
+      "start_sec": 10.92,
+      "end_sec": 11.55,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "display_text": "콕 집어냈는데",
+      "highlight_word": "집어냈는데",
+      "start_sec": 11.55,
+      "end_sec": 12.64,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "display_text": "고양이가 몸을 비비면",
+      "highlight_word": "비비면",
+      "start_sec": 12.64,
+      "end_sec": 13.95,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이 성분이",
+      "highlight_word": "성분",
+      "start_sec": 13.95,
+      "end_sec": 14.5,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "display_text": "털에 그대로 묻고",
+      "highlight_word": "털에",
+      "start_sec": 14.5,
+      "end_sec": 15.8,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그렇게 비빈 고양이한텐",
+      "highlight_word": "비빈",
+      "start_sec": 15.8,
+      "end_sec": 17.11,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "모기가 훨씬",
+      "highlight_word": "모기",
+      "start_sec": 17.11,
+      "end_sec": 17.94,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "덜 앉았다고",
+      "highlight_word": "덜 앉았다고",
+      "start_sec": 17.94,
+      "end_sec": 18.96,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "display_text": "게다가 냄새를 맡고",
+      "highlight_word": "냄새",
+      "start_sec": 18.96,
+      "end_sec": 20.11,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "display_text": "5분 뒤엔",
+      "highlight_word": "5분",
+      "start_sec": 20.11,
+      "end_sec": 20.77,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "display_text": "엔도르핀도",
+      "highlight_word": "엔도르핀",
+      "start_sec": 20.77,
+      "end_sec": 21.47,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "display_text": "올라가 있었음",
+      "highlight_word": "올라가",
+      "start_sec": 21.47,
+      "end_sec": 22.56,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "취한 게 아니라",
+      "highlight_word": "취한 게",
+      "start_sec": 22.56,
+      "end_sec": 23.48,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "모기약 바르던",
+      "highlight_word": "모기약",
+      "start_sec": 23.48,
+      "end_sec": 24.28,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "거였을지도",
+      "highlight_word": "거였을지도",
+      "start_sec": 24.28,
+      "end_sec": 25.26,
+      "duration_sec": 0.98
+    }
+  ],
+  "bgm": {
+    "track": "investigations",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.14,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 4.82,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('모기를 쫓는') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.822,
+    "bgm_under_db": -19.4
+  }
+}

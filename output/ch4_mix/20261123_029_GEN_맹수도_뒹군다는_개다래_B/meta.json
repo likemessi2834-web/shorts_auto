@@ -1,0 +1,189 @@
+{
+  "prod_id": "20261123_029_GEN_맹수도_뒹군다는_개다래_B",
+  "account_code": "ch4_mix",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-23T07:50:53.426988",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "맹수도 뒹군다는 개다래",
+      "description": "표범·재규어 같은 맹수도 개다래 냄새에 반응했다는 실험\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정 #쇼츠\n\n🎵 \"Fluffing a Duck\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 연구는 일본 이와테대 미야자키 마사오 교수팀이 2021년 과학 학술지 Science Advances에 발표했어요\n· 실험에 쓴 모기는 흰줄숲모기(Aedes albopictus)였어요\n· 연구진은 네페타락톨을 사람용 모기 기피제로 쓸 가능성도 언급했어요\n· 개다래·캣닢을 줄 땐 양과 횟수를 조절하고, 걱정되면 수의사와 상담하세요"
+    },
+    "instagram_reels": "맹수도 뒹군다는 개다래\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정 #릴스",
+    "tiktok": "맹수도 뒹군다는 개다래\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정",
+    "threads": "맹수도 뒹군다는 개다래",
+    "naver_clip": "맹수도 뒹군다는 개다래\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정"
+  },
+  "applied_rules": [
+    "RULE-CH4_MIX-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 80.0,
+      "end_sec": 80.87
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 80.87,
+      "end_sec": 81.62
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 81.62,
+      "end_sec": 82.56
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 64.5,
+      "end_sec": 65.97
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 65.97,
+      "end_sec": 67.11
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 67.11,
+      "end_sec": 68.17
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 68.0,
+      "end_sec": 69.47
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 69.47,
+      "end_sec": 70.46
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 70.46,
+      "end_sec": 71.8
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 71.8,
+      "end_sec": 73.25
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
+      "start_sec": 99.5,
+      "end_sec": 100.58
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
+      "start_sec": 100.58,
+      "end_sec": 101.99
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 128.5,
+      "end_sec": 129.77
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 129.77,
+      "end_sec": 131.29
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
+      "start_sec": 117.5,
+      "end_sec": 118.85
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
+      "start_sec": 118.85,
+      "end_sec": 119.5
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
+      "start_sec": 119.5,
+      "end_sec": 120.48
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 204.5,
+      "end_sec": 205.88
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 205.88,
+      "end_sec": 206.66
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
+      "start_sec": 206.66,
+      "end_sec": 207.68
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LaHy7Jf-D8",
+      "start_sec": 185.5,
+      "end_sec": 186.57
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LaHy7Jf-D8",
+      "start_sec": 186.57,
+      "end_sec": 187.22
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LaHy7Jf-D8",
+      "start_sec": 187.22,
+      "end_sec": 188.06
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "3M 포스트잇",
+  "upload_short_title": "포스트잇이 노란색인 이유",
+  "selected_banner_title": "포스트잇이 노란색인 이유",
+  "banner_highlight_word": "노란색",
+  "selected_formula": "F2-4 이유 질문(답 먼저) / F3-썰B 탄생",
+  "selection_reason": "보이는 색의 이유를 바로 답하고 탄생 사연으로 이어 감",
+  "title_candidates": [
+    {
+      "title": "포스트잇이 노란색인 이유",
+      "formula": "F1 이유형",
+      "rationale": "(A) 보이는 색의 이유"
+    },
+    {
+      "title": "처음엔 안 팔린 포스트잇",
+      "formula": "F1 실패 먼저",
+      "rationale": "(B) 놀란 되묻기 → 판매 반전"
+    },
+    {
+      "title": "찬송가 책갈피에서 나온 포스트잇",
+      "formula": "F1 계기 한 줄",
+      "rationale": "버림: A 본문에 포함"
+    }
+  ],
+  "topic_group": "기업·인물 사건",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "text": "포스트잇이 / 노란색인 이유? /"
+    },
+    {
+      "stage": "1단계: 앞 - 답 먼저",
+      "text": "옆 실험실에 남아 있던 / 종이가 / 노란색이라서였음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "text": "시작은 3M 연구원 / 스펜서 실버가 만든 / 접착제였는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 못 쓰는 접착제",
+      "text": "착 붙긴 하는데 / 일반 테이프엔 / 못 쓰는 접착제였음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "text": "그러다 1974년 / 동료 아트 프라이가 / 교회 성가대에서 / 찬송가 책갈피가 / 자꾸 빠지는 게 / 짜증 나서 /"
+    },
+    {
+      "stage": "3단계: 본문 - 시제품",
+      "text": "그 접착제를 바른 / 책갈피를 만들었고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 메모",
+      "text": "상사랑 그걸로 / 메모를 주고받다 보니 / 쓸모가 보였다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "text": "못 쓰는 접착제랑 / 남는 종이로 / 포스트잇이 나온 거 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "포스트잇이 노란색인 이유?",
+      "display_text": "포스트잇이",
+      "tts_text": "포스트잇이",
+      "highlight_word": "포스트잇",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "포스트잇이 노란색인 이유?",
+      "display_text": "노란색인 이유?",
+      "tts_text": "노란색인 이유?",
+      "highlight_word": "노란색",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 답 먼저",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "옆 실험실에 남아 있던 종이가 노란색이라서였음",
+      "display_text": "옆 실험실에 남아 있던",
+      "tts_text": "옆 실험실에 남아 있던",
+      "highlight_word": "옆 실험실",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 답 먼저",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "옆 실험실에 남아 있던 종이가 노란색이라서였음",
+      "display_text": "종이가",
+      "tts_text": "종이가",
+      "highlight_word": "종이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 답 먼저",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "옆 실험실에 남아 있던 종이가 노란색이라서였음",
+      "display_text": "노란색이라서였음",
+      "tts_text": "노란색이라서였음",
+      "highlight_word": "노란색이라서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "시작은 쓰리엠 연구원 스펜서 실버가 만든 접착제였는데",
+      "display_text": "시작은 3M 연구원",
+      "tts_text": "시작은 쓰리엠 연구원",
+      "highlight_word": "3M",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "시작은 쓰리엠 연구원 스펜서 실버가 만든 접착제였는데",
+      "display_text": "스펜서 실버가 만든",
+      "tts_text": "스펜서 실버가 만든",
+      "highlight_word": "스펜서 실버",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "시작은 쓰리엠 연구원 스펜서 실버가 만든 접착제였는데",
+      "display_text": "접착제였는데",
+      "tts_text": "접착제였는데",
+      "highlight_word": "접착제",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 못 쓰는 접착제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "착 붙긴 하는데 일반 테이프엔 못 쓰는 접착제였음",
+      "display_text": "착 붙긴 하는데",
+      "tts_text": "착 붙긴 하는데",
+      "highlight_word": "착 붙긴",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 못 쓰는 접착제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "착 붙긴 하는데 일반 테이프엔 못 쓰는 접착제였음",
+      "display_text": "일반 테이프엔",
+      "tts_text": "일반 테이프엔",
+      "highlight_word": "테이프",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 못 쓰는 접착제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "착 붙긴 하는데 일반 테이프엔 못 쓰는 접착제였음",
+      "display_text": "못 쓰는 접착제였음",
+      "tts_text": "못 쓰는 접착제였음",
+      "highlight_word": "못 쓰는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "그러다 1974년",
+      "tts_text": "그러다 천구백칠십사 년",
+      "highlight_word": "1974년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "동료 아트 프라이가",
+      "tts_text": "동료 아트 프라이가",
+      "highlight_word": "아트 프라이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "교회 성가대에서",
+      "tts_text": "교회 성가대에서",
+      "highlight_word": "성가대",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "찬송가 책갈피가",
+      "tts_text": "찬송가 책갈피가",
+      "highlight_word": "책갈피",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "자꾸 빠지는 게",
+      "tts_text": "자꾸 빠지는 게",
+      "highlight_word": "빠지는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 책갈피",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서",
+      "display_text": "짜증 나서",
+      "tts_text": "짜증 나서",
+      "highlight_word": "짜증",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 시제품",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 접착제를 바른 책갈피를 만들었고",
+      "display_text": "그 접착제를 바른",
+      "tts_text": "그 접착제를 바른",
+      "highlight_word": "바른",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 시제품",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 접착제를 바른 책갈피를 만들었고",
+      "display_text": "책갈피를 만들었고",
+      "tts_text": "책갈피를 만들었고",
+      "highlight_word": "책갈피",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 메모",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "상사랑 그걸로 메모를 주고받다 보니 쓸모가 보였다고",
+      "display_text": "상사랑 그걸로",
+      "tts_text": "상사랑 그걸로",
+      "highlight_word": "상사",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 메모",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "상사랑 그걸로 메모를 주고받다 보니 쓸모가 보였다고",
+      "display_text": "메모를 주고받다 보니",
+      "tts_text": "메모를 주고받다 보니",
+      "highlight_word": "메모",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 메모",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "상사랑 그걸로 메모를 주고받다 보니 쓸모가 보였다고",
+      "display_text": "쓸모가 보였다고",
+      "tts_text": "쓸모가 보였다고",
+      "highlight_word": "쓸모",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "못 쓰는 접착제랑 남는 종이로 포스트잇이 나온 거",
+      "display_text": "못 쓰는 접착제랑",
+      "tts_text": "못 쓰는 접착제랑",
+      "highlight_word": "접착제",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "못 쓰는 접착제랑 남는 종이로 포스트잇이 나온 거",
+      "display_text": "남는 종이로",
+      "tts_text": "남는 종이로",
+      "highlight_word": "남는 종이",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "못 쓰는 접착제랑 남는 종이로 포스트잇이 나온 거",
+      "display_text": "포스트잇이 나온 거",
+      "tts_text": "포스트잇이 나온 거",
+      "highlight_word": "포스트잇",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "포스트잇이 노란색인 이유?. 옆 실험실에 남아 있던 종이가 노란색이라서였음. 시작은 쓰리엠 연구원 스펜서 실버가 만든 접착제였는데. 착 붙긴 하는데 일반 테이프엔 못 쓰는 접착제였음. 그러다 천구백칠십사 년 동료 아트 프라이가 교회 성가대에서 찬송가 책갈피가 자꾸 빠지는 게 짜증 나서. 그 접착제를 바른 책갈피를 만들었고. 상사랑 그걸로 메모를 주고받다 보니 쓸모가 보였다고. 못 쓰는 접착제랑 남는 종이로 포스트잇이 나온 거",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 접착제를 만든 사람은 3M 화학자 스펜서 실버, 책갈피로 쓸 생각을 한 사람은 동료 아트 프라이예요 (미국 발명가 명예의 전당)\n· 아트 프라이는 3M의 '근무 시간 일부를 자기 프로젝트에 써도 되는' 제도를 이용해 아이디어를 키웠대요 (위키백과)\n· 처음 이름은 'Press 'n Peel'(누르고 떼기)이었어요\n· 처음 노란색은 옆 실험실에 있던 이면지 색에서 우연히 정해졌다고 해요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "포스트잇 역사",
+      "포스트잇 노란색 이유",
+      "3M 포스트잇"
+    ],
+    "en": [
+      "Post-it note history Art Fry",
+      "why are post-it notes yellow"
+    ],
+    "zh": [
+      "便利贴 发明"
+    ]
+  },
+  "hashtags": [
+    "포스트잇",
+    "3M",
+    "발명",
+    "사무용품",
+    "기업비하인드",
+    "속사정"
+  ],
+  "upload_description": "포스트잇이 노란 이유, 옆 실험실 종이 때문이었다\n#포스트잇 #3M #발명 #사무용품 #기업비하인드 #속사정 #쇼츠",
+  "angle_diff_note": "색의 우연 → 테이프로 못 쓰는 접착제 → 찬송가 책갈피 → 메모. B는 판매 실패와 무료 샘플",
+  "fact_sources": [
+    {
+      "claim": "#P1 처음 포스트잇의 카나리아 노란색은 우연 — 옆 실험실에 있던 이면지 색",
+      "source": "https://en.wikipedia.org/wiki/Post-it_Note",
+      "quote": "The original notes' canary yellow color was chosen by chance, from the color of the scrap paper available at the lab next door to the Post-it team."
+    },
+    {
+      "claim": "#P2 3M 선임 화학자 스펜서 실버가 만든 미세 알갱이 접착제 — 잘 붙고 오래가지만 일반 테이프에는 맞지 않음",
+      "source": "https://www.invent.org/blog/inventors/art-fry-post-it-notes",
+      "quote": "He'd developed an adhesive with microspheres that were both impressively sticky and long lasting, but he found that these microspheres wouldn't be suitable for normal tapes."
+    },
+    {
+      "claim": "#P3 1974년 아트 프라이가 교회 성가대에서 찬송가 책의 종이 책갈피가 자꾸 빠져 짜증 → 실버 접착제로 책갈피 시제품, 상사와 메모를 주고받으며 쓸모를 봄",
+      "source": "https://www.invent.org/blog/inventors/art-fry-post-it-notes",
+      "quote": "In 1974 ... While singing in his church choir, Fry was frustrated that the paper bookmark he used to keep his place in his hymnal repeatedly fell out ... As he began using these clever bookmarks to exchange notes with his supervisor, they began to see just how useful this potential product could be."
+    },
+    {
+      "claim": "#P4 1977년 네 도시에서 'Press 'n Peel'로 시험 판매 — 결과 실망스러움",
+      "source": "https://en.wikipedia.org/wiki/Post-it_Note",
+      "quote": "3M test marketed the product as a \"Press 'n Peel\" in stores in four cities in 1977, but results were disappointing."
+    },
+    {
+      "claim": "#P5 다음 해 '보이시 블리츠' — 이름을 Post-it Note로 바꾸고 아이다호주 보이시 사무실에 무료 샘플, 받은 사람 90% 넘게 사겠다고 답함",
+      "source": "https://en.wikipedia.org/wiki/Post-it_Note",
+      "quote": "A year later, 3M launched a massive marketing campaign known as the Boise Blitz. This campaign involved renaming the product to \"Post-it Note\" and giving out free samples to offices in Boise, Idaho ... more than 90 percent of those who received free samples indicated they would buy the product."
+    },
+    {
+      "claim": "#P6 1980년 미국 전국 출시, 미국에서 가장 많이 팔리는 사무용품 다섯 가지 중 하나",
+      "source": "https://www.invent.org/blog/inventors/art-fry-post-it-notes",
+      "quote": "The product was introduced throughout the U.S. in 1980, and repositionable notes have since become one of the five bestselling office products in the country."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 이유 질문 vs B 놀란 되묻기"
+}
