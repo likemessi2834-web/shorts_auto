@@ -1,0 +1,225 @@
+{
+ "_doc": "구글 드라이브 shorts_auto/clip_library/ 보관 클립 목록(FB-027, DEC-048 ⑧). 파일 이름 = <원본영상ID>_<시작초>-<끝초>.mp4, 시각은 원본 영상 기준. 쓰기 전에 caution을 본다.",
+ "clips": [
+  {
+   "file": "ANqK2Wezb28_10.30-14.10.mp4",
+   "drive_file_id": "1VdTRj3G7or9bXe7is9cnlMCoroqkJ9Jj",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "source_channel": "MBN News",
+   "source_title": "국중박 굿즈, 또 대박났다…1,500명 대기한 '국새 키링' 순식간에 '완판' [포크뉴스]",
+   "start_sec": 10.3,
+   "end_sec": 14.1,
+   "tags": [
+    "긴 대기줄",
+    "오픈런",
+    "야외 인파",
+    "품절 대란"
+   ],
+   "reuse_note": "품절템·한정판·오픈런 소재의 '사람들이 줄 선' 상황 화면(먼 야외 줄 → 가까운 줄 2컷)",
+   "caution": "MBN 한글 자막 2줄 박힘(국새 키링 언급)·우상단 MBN 로고·국립중앙박물관 건물. 롱폼 보도라 사용 가능하나 자막 내용이 국새 키링이라 다른 소재에선 자막 뜻이 어긋남",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "ANqK2Wezb28_28.10-33.80.mp4",
+   "drive_file_id": "120i_GeNRQVAXvt5Wb7AW_GM5HbHlaLO9",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=ANqK2Wezb28",
+   "source_channel": "MBN News",
+   "source_title": "국중박 굿즈, 또 대박났다…1,500명 대기한 '국새 키링' 순식간에 '완판' [포크뉴스]",
+   "start_sec": 28.1,
+   "end_sec": 33.8,
+   "tags": [
+    "온라인 접속 대기",
+    "대기열 화면",
+    "품절",
+    "온라인 쇼핑"
+   ],
+   "reuse_note": "온라인 판매 오픈 직후 '서비스 접속 대기 중' 대기열 화면 — 품절템·티켓팅·한정판 소재",
+   "caution": "MBN 자막 2줄(1,500명 대기 언급)·MBN 로고, 배경에 국중박 쇼핑몰 페이지 흐리게 보임",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "u1N_i6NGhy0_51.30-54.60.mp4",
+   "drive_file_id": "1jnA7wlxZiaJU5KOhIhTQQedXTBt-07jc",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=u1N_i6NGhy0",
+   "source_channel": "KBS News",
+   "source_title": "외국인도 “재입고 언제?”…‘국새 키캡 키링’ 품절 대란 [잇슈 키워드] / KBS  2026.07.30.",
+   "start_sec": 51.3,
+   "end_sec": 54.6,
+   "tags": [
+    "실내 대기줄",
+    "인파",
+    "매장 오픈",
+    "줄서기"
+   ],
+   "reuse_note": "실내 로비에 줄 선 인파(걸어 들어가는 컷 → 위에서 본 줄 컷), 인기 매장·팝업 오픈 상황",
+   "caution": "좌하단 KBS '뉴스픽' 코너 로고·우상단 KBS 로고 작게. 국립중앙박물관 로비. 34.7초부터 다음 그래픽(파란 화면)이라 끝 넘기지 말 것",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "HVe9wqGPei4_242.00-245.10.mp4",
+   "drive_file_id": "1KdnazyZbhM74yMVAi5SeZdzQAXi-LzXK",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=HVe9wqGPei4",
+   "source_channel": "크랩 KLAB",
+   "source_title": "잘한다 잘한다 하니까 진짜 잘하네｜크랩",
+   "start_sec": 242.0,
+   "end_sec": 245.1,
+   "tags": [
+    "품절",
+    "SOLD OUT",
+    "품절 안내문",
+    "매장"
+   ],
+   "reuse_note": "매장의 '품절 SOLD OUT' 표찰 → '인기상품 품절/입고 안내' 게시물 2컷, 품절템 소재 어디든",
+   "caution": "크랩(KBS 디지털 편집물) 한글 자막 박힘·우상단 klab 로고. 국중박 굿즈 같은 소재에선 L-VIS-026(같은 소재 편집물 금지)에 걸리므로 다른 소재에만 쓸 것. 확신 낮음",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "nKrFE5uiW8M_23.80-30.90.mp4",
+   "drive_file_id": "1okpg_YTbIZzupjNqzEj1SIe2H7fa_tk6",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=nKrFE5uiW8M",
+   "source_channel": "뮷즈 MU:DS(국립박물관상품)",
+   "source_title": "[뮷즈 스토리]나에게 온 보물, 뮷즈가 되기까지 | 반가사유상 미니어처 편",
+   "start_sec": 23.8,
+   "end_sec": 30.9,
+   "tags": [
+    "3D 모델링",
+    "디자인 작업",
+    "제품 개발",
+    "태블릿 펜"
+   ],
+   "reuse_note": "태블릿 펜으로 3D 조각 모델링하는 손(3컷) — 제품·굿즈 개발 과정, 디자이너 작업 화면",
+   "caution": "공식 뮷즈 채널. 우하단 '3D 모델링 원형 설계' 작은 라벨·우상단 뮷즈 로고 작게. 화면 속 모델이 반가사유상이라 불상인 것이 보임",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "1x1-y_TP8-Q_5.20-11.20.mp4",
+   "drive_file_id": "1OcD4OhfFT_HPTzptrBA6AyLmpGyPYJyR",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=1x1-y_TP8-Q",
+   "source_channel": "British Pathé",
+   "source_title": "Typing Pool (1910-1920)",
+   "start_sec": 5.2,
+   "end_sec": 11.2,
+   "tags": [
+    "옛 사무실",
+    "타자기",
+    "1910년대",
+    "흑백 기록영상"
+   ],
+   "reuse_note": "타자수들이 줄지어 타자 치는 1910년대 사무실 — 발명 비화·옛날 회사·사무직 이야기 배경",
+   "caution": "우상단 British Pathé 수탉 로고 박힘. 흑백 무성",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "2N9RCQjPqh4_324.60-329.60.mp4",
+   "drive_file_id": "1zQNVVzAJzgbst0usyTDoLjrUaN6SbzsI",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=2N9RCQjPqh4",
+   "source_channel": "US National Archives",
+   "source_title": "A Step Saving Kitchen, 1949",
+   "start_sec": 324.6,
+   "end_sec": 329.6,
+   "tags": [
+    "옛 부엌",
+    "1940년대 주부",
+    "컬러 기록영상",
+    "살림"
+   ],
+   "reuse_note": "1949년 컬러 부엌에서 주부가 조리대 앞에서 일하는 장면 — 생활용품·주방템 발명 비화·살림 팁 배경",
+   "caution": "미국 국립기록관리청(공공 기록물). 박힌 글자·로고 없음. 2.95초에 컷이 있어 3.0부터",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "oI9UuJmuySo_81.00-89.20.mp4",
+   "drive_file_id": "1gxQaYtkBaQqg7Yb_lWeCQPW_CbPR9Q4p",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=oI9UuJmuySo",
+   "source_channel": "OVR",
+   "source_title": "Old Videos Restored | The Pharmacist (1946) | 4K-Restored In",
+   "start_sec": 81.0,
+   "end_sec": 89.2,
+   "tags": [
+    "옛 약국",
+    "DRUGS 간판",
+    "거리 풍경",
+    "1940년대 흑백"
+   ],
+   "reuse_note": "'DRUGS' 네온 간판 → 길모퉁이 약국 외관 — 약·생활용품·드럭스토어 브랜드 기원 이야기",
+   "caution": "OVR 복원 재업로드본(원본 1946 교육영화). 4:3 좌우 검은 띠, 상점 간판에 'Pharmacy' 글자. 축소 시트로만 봐서 원본 크기 워터마크는 미확인(L-VIS-030)",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "oI9UuJmuySo_257.20-262.80.mp4",
+   "drive_file_id": "1Lc_7aIc6cXUX6QFWSDsBIpemRzS-zkNb",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=oI9UuJmuySo",
+   "source_channel": "OVR",
+   "source_title": "Old Videos Restored | The Pharmacist (1946) | 4K-Restored In",
+   "start_sec": 257.2,
+   "end_sec": 262.8,
+   "tags": [
+    "약사",
+    "옛 약국 카운터",
+    "흑백",
+    "가게 주인"
+   ],
+   "reuse_note": "흰 가운 약사가 조제 카운터에서 일하는 모습 — 약·의약품 발명 비화, 옛 가게 장면",
+   "caution": "위 'PRESCRIPTIONS' 간판 일부 보임. OVR 재업로드본, 4:3 검은 띠. 원본 크기 워터마크 미확인",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "TLD0WDZ5UYM_93.60-99.10.mp4",
+   "drive_file_id": "1dyew-zGyRYkJRqg-Ih2AFaRQgh5SNZNK",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=TLD0WDZ5UYM",
+   "source_channel": "HowItsMade",
+   "source_title": "How Its Made: Adhesive Bandages",
+   "start_sec": 93.6,
+   "end_sec": 99.1,
+   "tags": [
+    "공장 자동화",
+    "생산 기계",
+    "롤 공정",
+    "제조 공정"
+   ],
+   "reuse_note": "파란 자동 생산 기계가 롤을 풀며 돌아가는 공정(전경 → 롤 근접) — 어떤 제품이든 '공장에서 대량 생산' 화면",
+   "caution": "우하단 Discovery 워터마크 흐리게. 'HowItsMade' 채널은 디스커버리 프로그램 재업로드로 보임(공식 여부 불확실). 소재가 밴드 원단이지만 화면만으로는 구분 안 됨",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  },
+  {
+   "file": "TLD0WDZ5UYM_49.00-54.30.mp4",
+   "drive_file_id": "1sJxZ3clW_TDWodvGa-6FKxZQiRMhNR43",
+   "status": "uploaded",
+   "source_url": "https://www.youtube.com/watch?v=TLD0WDZ5UYM",
+   "source_channel": "HowItsMade",
+   "source_title": "How Its Made: Adhesive Bandages",
+   "start_sec": 49.0,
+   "end_sec": 54.3,
+   "tags": [
+    "원단 롤",
+    "재단 기계",
+    "적재",
+    "공장"
+   ],
+   "reuse_note": "재단기에서 잘린 롤이 돌아가고 → 팔레트에 쌓인 롤을 직원이 정리 — 대량 생산·재고 적재 화면",
+   "caution": "우하단 Discovery 워터마크 흐리게. 8.2~8.4초 디졸브 포함, 11.25초부터 손 근접 컷이라 11.1에서 끝",
+   "from_task": "T-069",
+   "added": "2026-11-14"
+  }
+ ]
+}

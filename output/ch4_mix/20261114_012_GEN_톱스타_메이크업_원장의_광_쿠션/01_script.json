@@ -1,0 +1,562 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "product_name": "줌 바이 정샘물 글로시업 쿠션 — 다이소 전용 브랜드(메이크업 아티스트 정샘물 협업), 2026년 1월 5일 출시. 커버용이 아닌 광채 표현용 쿠션",
+  "upload_short_title": "톱스타 메이크업 원장의 광 쿠션",
+  "selected_banner_title": "톱스타 화장 맡던 사람의\n광 내는 쿠션",
+  "banner_highlight_word": "광",
+  "selected_formula": "② 비밀 누설 공식",
+  "selection_reason": "사용자 선택(2026-11-14): set1_jss_cushion.md 제목 #2 + 시안 2 그대로. 프로(톱스타 메이크업 담당, J4) 관점이라 ch2 페르소나·R-13 ch2 → ②에 맞고, '광 내는 쿠션'으로 방향을 먼저 잡은 뒤 2단계 '근데 이걸 잡티 가리려고 사면'(J7)이 커버 기대를 뒤집는다. 맥락 B(실용 팁·사용법) → 말투 A/B(R-30b, DEC-059). 레이아웃: LayoutC_CelebrityRecipe_ch4(ch2형 프로 꿀팁, config/rules_ch4_mix.md; ② 2줄·줄당 15자 이내 — 12자/6자).",
+  "planned_layout_id": "LayoutC_CelebrityRecipe_ch4",
+  "visual_source_policy": "공식·방송 영상만(JUNGSAEMMOOL·다이소 공식, MBC 등 방송, 공식 판매처 이미지). 리뷰 유튜버 영상 금지(사용자 2026-11-14)",
+  "title_candidates": [
+    {
+      "title": "잡티 가리려고 사면 실패하는 쿠션",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "쿠션 = 가리는 물건이라는 상식을 뒤집음(J6·J7). 시안 1 첫 문장과 같음 → 시안 2를 골라 버림"
+    },
+    {
+      "title": "톱스타 화장 맡던 사람의 광 내는 쿠션",
+      "formula": "② 비밀 누설 공식",
+      "rationale": "(추천·선택) 프로의 물건 관점(J4·J5), '광 내는'은 J6 근거. ⑦ '톱스타 메이크업 원장의 광 쿠션'. 쓰는 법을 정샘물 본인의 방법으로 읽히게 하지 않음(사용법 출처는 기사, R-16)"
+    },
+    {
+      "title": "품절 대란 쿠션이 잡티를 안 가리는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "품절(J2·J3)과 쓰임새 반전(J6)을 한 줄에. 버림"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "text": "톱스타 화장 맡던 / 사람의 다이소 쿠션 / 투명 메이크업으로 유명한 / 정샘물 브랜드가 / 비싼 라인 노하우로 / 성분이랑 발색을 맞췄다는데 / 올해 1월 나오자마자 / 품절됐고 / 재입고 물량도 / 3시간을 못 버텼어 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "text": "근데 이걸 / 잡티 가리려고 사면 / 실망하기 쉬움 / 잡티를 덮는 게 아니라 / 피부에 얇은 윤기랑 광을 / 더하는 데 특화된 / 쿠션이라서 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "text": "포인트는 / 베이스를 다 끝내고 / 맨 마지막에 / 광대나 콧대에만 / 조금씩 톡톡 / 두드리는 거 / 한 번에 많이 바르면 / 광이 아니라 / 유분처럼 보일 수 있으니까 / 양은 딱 조금만 쓰면 돼 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - CTA(④ 저장)",
+      "text": "헷갈리면 저장해 두고 / 화장 마지막에 꺼내 봐 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "톱스타 화장 맡던 사람의 다이소 쿠션",
+      "display_text": "톱스타 화장 맡던",
+      "tts_text": "톱스타 화장 맡던",
+      "highlight_word": "톱스타",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "makeup artist Jung Saem-mool doing a celebrity makeup, MBC broadcast"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "톱스타 화장 맡던 사람의 다이소 쿠션",
+      "display_text": "사람의 다이소 쿠션",
+      "tts_text": "사람의 다이소 쿠션",
+      "highlight_word": "다이소",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "Zoom by Jung Saem-mool glossy up cushion compact, dark product shot"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "투명 메이크업으로 유명한",
+      "tts_text": "투명 메이크업으로 유명한",
+      "highlight_word": "투명",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "clear dewy skin makeup demonstration, JUNGSAEMMOOL official"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "정샘물 브랜드가",
+      "tts_text": "정샘물 브랜드가",
+      "highlight_word": "정샘물",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "JUNGSAEMMOOL brand logo and products, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "비싼 라인 노하우로",
+      "tts_text": "비싼 라인 노하우로",
+      "highlight_word": "노하우로",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "JUNGSAEMMOOL premium cushion foundation official product film"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "성분이랑 발색을 맞췄다는데",
+      "tts_text": "성분이랑 발색을 맞췄다는데",
+      "highlight_word": "발색을",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "cushion foundation texture and shade close-up, official"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "올해 1월 나오자마자",
+      "tts_text": "올해 일월 나오자마자",
+      "highlight_word": "1월",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "Daiso cosmetics shelf, TV news report"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "품절됐고",
+      "tts_text": "품절됐고",
+      "highlight_word": "품절됐고",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "empty Daiso makeup shelf sold out, TV news report"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "재입고 물량도",
+      "tts_text": "재입고 물량도",
+      "highlight_word": "재입고",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "restocked Daiso cosmetics on shelf, TV news report"
+    },
+    {
+      "stage": "1단계: 후킹 - 인물·프로(톱스타 화장 맡던 사람의 쿠션) + 품절",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어",
+      "display_text": "3시간을 못 버텼어",
+      "tts_text": "세 시간을 못 버텼어",
+      "highlight_word": "3시간을",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
+      "visual_query": "sold out again within hours, TV news report"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이걸 잡티 가리려고 사면 실망하기 쉬움",
+      "display_text": "근데 이걸",
+      "tts_text": "근데 이걸",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "cushion puff pressed on whole face, official demo"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이걸 잡티 가리려고 사면 실망하기 쉬움",
+      "display_text": "잡티 가리려고 사면",
+      "tts_text": "잡티 가리려고 사면",
+      "highlight_word": "잡티",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "blemish on cheek close-up, official makeup tutorial"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이걸 잡티 가리려고 사면 실망하기 쉬움",
+      "display_text": "실망하기 쉬움",
+      "tts_text": "실망하기 쉬움",
+      "highlight_word": "실망하기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "blemish still visible after cushion, official demo"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "잡티를 덮는 게 아니라 피부에 얇은 윤기랑 광을 더하는 데 특화된 쿠션이라서",
+      "display_text": "잡티를 덮는 게 아니라",
+      "tts_text": "잡티를 덮는 게 아니라",
+      "highlight_word": "아니라",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "glossy skin with light reflection, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "잡티를 덮는 게 아니라 피부에 얇은 윤기랑 광을 더하는 데 특화된 쿠션이라서",
+      "display_text": "피부에 얇은 윤기랑 광을",
+      "tts_text": "피부에 얇은 윤기랑 광을",
+      "highlight_word": "광을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "dewy glowing cheek close-up, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "잡티를 덮는 게 아니라 피부에 얇은 윤기랑 광을 더하는 데 특화된 쿠션이라서",
+      "display_text": "더하는 데 특화된",
+      "tts_text": "더하는 데 특화된",
+      "highlight_word": "특화된",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "moist cushion formula on puff close-up, official"
+    },
+    {
+      "stage": "2단계: 전환/반전 - '근데' 프로 쿠션인데 커버용이 아님(광채용)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "잡티를 덮는 게 아니라 피부에 얇은 윤기랑 광을 더하는 데 특화된 쿠션이라서",
+      "display_text": "쿠션이라서",
+      "tts_text": "쿠션이라서",
+      "highlight_word": "쿠션이라서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 반전 장면",
+      "visual_query": "glossy up cushion compact opened, official product image"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "포인트는",
+      "tts_text": "포인트는",
+      "highlight_word": "포인트는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "makeup artist finishing base makeup, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "베이스를 다 끝내고",
+      "tts_text": "베이스를 다 끝내고",
+      "highlight_word": "베이스를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "face with base makeup completed, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "맨 마지막에",
+      "tts_text": "맨 마지막에",
+      "highlight_word": "마지막에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "final step of makeup, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "광대나 콧대에만",
+      "tts_text": "광대나 콧대에만",
+      "highlight_word": "광대나",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "pointing at cheekbone and nose bridge, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "조금씩 톡톡",
+      "tts_text": "조금씩 톡톡",
+      "highlight_word": "톡톡",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "puff tapping lightly on cheekbone, official makeup demo"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거",
+      "display_text": "두드리는 거",
+      "tts_text": "두드리는 거",
+      "highlight_word": "두드리는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "puff tapping on nose bridge, official makeup demo"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 번에 많이 바르면 광이 아니라 유분처럼 보일 수 있으니까 양은 딱 조금만 쓰면 돼",
+      "display_text": "한 번에 많이 바르면",
+      "tts_text": "한 번에 많이 바르면",
+      "highlight_word": "많이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "too much product on puff, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 번에 많이 바르면 광이 아니라 유분처럼 보일 수 있으니까 양은 딱 조금만 쓰면 돼",
+      "display_text": "광이 아니라",
+      "tts_text": "광이 아니라",
+      "highlight_word": "광이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "shiny skin close-up, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 번에 많이 바르면 광이 아니라 유분처럼 보일 수 있으니까 양은 딱 조금만 쓰면 돼",
+      "display_text": "유분처럼 보일 수 있으니까",
+      "tts_text": "유분처럼 보일 수 있으니까",
+      "highlight_word": "유분처럼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "greasy looking skin close-up, official"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 베이스 뒤 광대·콧대에만 톡톡 + 양은 조금",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 번에 많이 바르면 광이 아니라 유분처럼 보일 수 있으니까 양은 딱 조금만 쓰면 돼",
+      "display_text": "양은 딱 조금만 쓰면 돼",
+      "tts_text": "양은 딱 조금만 쓰면 돼",
+      "highlight_word": "조금만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "small amount of cushion on puff, official"
+    },
+    {
+      "stage": "4단계: 감정 착지 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "헷갈리면 저장해 두고 화장 마지막에 꺼내 봐",
+      "display_text": "헷갈리면 저장해 두고",
+      "tts_text": "헷갈리면 저장해 두고",
+      "highlight_word": "저장해",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "finished glowing makeup look, official"
+    },
+    {
+      "stage": "4단계: 감정 착지 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "헷갈리면 저장해 두고 화장 마지막에 꺼내 봐",
+      "display_text": "화장 마지막에 꺼내 봐",
+      "tts_text": "화장 마지막에 꺼내 봐",
+      "highlight_word": "마지막에",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "glossy up cushion product final shot, official"
+    }
+  ],
+  "clean_tts_text": "톱스타 화장 맡던 사람의 다이소 쿠션. 투명 메이크업으로 유명한 정샘물 브랜드가 비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 일월 나오자마자 품절됐고 재입고 물량도 세 시간을 못 버텼어. 근데 이걸 잡티 가리려고 사면 실망하기 쉬움. 잡티를 덮는 게 아니라 피부에 얇은 윤기랑 광을 더하는 데 특화된 쿠션이라서. 포인트는 베이스를 다 끝내고 맨 마지막에 광대나 콧대에만 조금씩 톡톡 두드리는 거. 한 번에 많이 바르면 광이 아니라 유분처럼 보일 수 있으니까 양은 딱 조금만 쓰면 돼. 헷갈리면 저장해 두고 화장 마지막에 꺼내 봐",
+  "opening_strip_text": "",
+  "pinned_comment_tmi": "📌 영상 속 쿠션: 줌 바이 정샘물 글로시업 쿠션 (다이소 전용 브랜드, 2026년 1월 5일 출시)\n· 다이소가 메이크업 아티스트 정샘물과 협업한 브랜드로, 라인업은 13종 (SBS Biz·시대, 2026.1)\n· 1월 10일 오전 기준 글로시업쿠션·광프렙부스터·메이크업픽서·스킨패드 등 8개 제품 판매 수량 소진 (SBS Biz)\n· 출시 11일 뒤 다이소몰 13개 품목 중 11개가 일시 품절 (디지털데일리, 2026.1.16)\n\n🎬 영상에 못 담은 비하인드\n· 정샘물 브랜드가 기획에 직접 참여해 고가 라인 노하우로 성분·발색을 조율했고, 용량·패키지는 줄였지만 내용물 핵심 기술은 유지한 게 흥행 이유로 꼽힘 (뉴스와, 2026.9.6)\n· 업계에선 '제2의 리들샷'이 될 수 있다는 반응도 나왔음 (시대)\n· 다이소 화장품 매출은 2023년 약 85%, 2024년 약 144% 늘었음 (SBS Biz)\n· 영상 속 쓰는 법(베이스 뒤 광대·콧대에 소량)은 뉴스와 기사 내용이에요. 브랜드 공식 사용법은 제품 안내를 확인하세요.\n\n📹 클립 출처: JUNGSAEMMOOL 공식 채널 · 채널A 뉴스 「‘5천 원’ 짜리 초저가 화장품 전쟁」 (2025.4, 대형마트 매장 화면) · MBC 「전지적 참견 시점」 (엠뚜루마뚜루) · 다이소몰 상품 사진 (줌 바이 정샘물 글로시업 쿠션)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "근데 이걸 / 잡티 가리려고 사면 / 실망하기 쉬움",
+      "matched_trigger_words": [
+        "근데",
+        "아니라"
+      ],
+      "explanation": "'톱스타 아티스트 쿠션이면 커버가 좋겠지'라는 기대를 뒤집고(J7), 커버용이 아니라 광채용이라는 사실(J6)로 이유를 댄다"
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "비싼 라인 노하우로 성분이랑 발색을 맞췄다는데 올해 1월 나오자마자 품절됐고 재입고 물량도 3시간을 못 버텼어",
+      "matched_trigger_words": [
+        "노하우",
+        "품절",
+        "3시간"
+      ],
+      "explanation": "전문가 근거(J4·J5) + 원리(J6) + 품절 증거(J2·J3), 모두 기사 원문"
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "베이스를 다 끝내고 / 맨 마지막에 / 광대나 콧대에만 / 조금씩 톡톡",
+      "matched_trigger_words": [
+        "마지막에",
+        "톡톡"
+      ],
+      "explanation": "하던 화장에 마지막 한 단계만 더함"
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "잡티 가리려고 사면",
+      "matched_trigger_words": [
+        "잡티"
+      ],
+      "explanation": "쿠션을 커버용으로 사는 흔한 기대를 짚음. 불편을 직접 말하지는 않음"
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "헷갈리면 저장해 두고 / 화장 마지막에 꺼내 봐",
+      "matched_trigger_words": [
+        "저장해",
+        "마지막에"
+      ],
+      "explanation": "④ CTA(저장): 따라 할 순서를 남김 + ⑧ TMI(품절 수치·흥행 이유)"
+    }
+  },
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "줌 바이 정샘물 글로시업 쿠션",
+      "다이소 정샘물 쿠션",
+      "정샘물 메이크업",
+      "다이소 화장품 품절"
+    ],
+    "en": [
+      "Zoom by Jung Saem Mool glossy up cushion",
+      "JUNGSAEMMOOL official makeup",
+      "glow cushion highlight cheekbone how to apply"
+    ],
+    "zh": [
+      "光泽气垫 使用方法",
+      "高光气垫 颧骨 上脸演示",
+      "韩国 大创 化妆品"
+    ]
+  },
+  "hashtags": [
+    "다이소",
+    "정샘물",
+    "줌바이정샘물",
+    "글로시업쿠션",
+    "다이소화장품",
+    "메이크업팁"
+  ],
+  "upload_description": "다이소 정샘물 글로시업 쿠션 쓰는 법\n#다이소 #정샘물 #줌바이정샘물 #글로시업쿠션 #다이소화장품 #메이크업팁 #쇼츠",
+  "bgm_mood": "light_bright",
+  "angle_diff_note": "같은 소재 롱폼 리뷰(scout.json)는 '살?말?', '5천 원 아끼세요'처럼 가격·구매 판정 각도. 우리는 가격·구매 판정을 빼고 '톱스타 메이크업 담당의 브랜드 → 품절 → 커버용 아님 → 마지막에 광대·콧대만' 쓰임새 각도. 사용법 출처는 뉴스와 기사(정샘물 본인 말로 돌리지 않음). 마무리 ④ CTA는 ch4 바로 앞 011·010·009(모두 ③ 정보, '~다고 함')와 다름.",
+  "fact_sources": [
+    {
+      "claim": "#J1 다이소가 메이크업 아티스트 정샘물과 협업한 다이소 전용 브랜드 '줌 바이 정샘물'",
+      "source": "https://biz.sbs.co.kr/amp/article/20000283998",
+      "quote": "다이소가 국내 유명 메이크업 아티스트 정샘물과 협업한 다이소 전용 브랜드 ‘줌 바이 정샘물’이 출시하자마자 품귀 현상이 일어났습니다.",
+      "source_file": "temp/T-077/articles/a00.txt",
+      "used_in": "s01 다이소 쿠션 / ⑧"
+    },
+    {
+      "claim": "#J2 1월 5일 출시 직후 동시 품절, 10일 오전 기준 글로시업쿠션 등 8개 제품 소진",
+      "source": "https://biz.sbs.co.kr/amp/article/20000283998",
+      "quote": "다이소가 지난 5일 선보인 정샘물 뷰티의 전용 브랜드 ‘줌 바이 정샘물’은 출시 직후부터 온라인과 오프라인에서 동시 품절이 이어지고 있습니다. / 어제 (10일) 오전 기준 글로시업쿠션, 광프렙부스터, 메이크업픽서, 스킨패드 등 8개 제품의 판매 수량이 모두 소진됐습니다.",
+      "source_file": "temp/T-077/articles/a00.txt",
+      "used_in": "s02 올해 1월 나오자마자 품절됐고 / ⑧"
+    },
+    {
+      "claim": "#J3 재입고 물량도 3시간이 채 안 돼 동나는 상황 반복",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "재입고 물량마저 3시간이 채 안 돼 동나는 상황이 반복됐다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s02 재입고 물량도 3시간을 못 버텼어"
+    },
+    {
+      "claim": "#J4 '투명 메이크업'을 유행시킨 메이크업 아티스트, 다수 톱스타의 메이크업 담당",
+      "source": "https://www.sidae.com/article/2026011014102513015",
+      "quote": "정샘물은 '투명 메이크업'을 유행시킨 국내 정상급 메이크업 아티스트로 배우 이승연·김태희·송혜교·전지현·고소영·탕웨이와 가수 이효리 등 다수 톱스타의 메이크업을 담당한 바 있다.",
+      "source_file": "temp/T-077/articles/a01.txt",
+      "used_in": "s01 톱스타 화장 맡던 사람 / s02 투명 메이크업으로 유명한"
+    },
+    {
+      "claim": "#J5 '투명 메이크업'으로 유명한 정샘물 원장의 브랜드가 기획에 참여, 고가 라인 노하우로 성분·발색 조율",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "저가 쿠션은 품질이 떨어질 것이라는 편견과 달리, 이 제품은 ‘투명 메이크업’으로 유명한 정샘물 원장의 브랜드가 직접 기획에 참여했다. / 고가 라인의 노하우를 바탕으로 성분과 발색을 조율한 것이다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s02 / ⑦ 원장 / ⑧"
+    },
+    {
+      "claim": "#J6 잡티·결점을 가리는 커버용이 아니라 얇은 윤기·광을 더하는 광채 표현용",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "이 쿠션은 피부의 잡티나 결점을 가리는 일반적인 커버용 제품이 아니다. / 피부에 얇은 윤기와 광을 더해주는 ‘광채 표현’에 특화된 제품이다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s04 / ② 광 내는 쿠션"
+    },
+    {
+      "claim": "#J7 커버력을 기대하고 사면 실망할 가능성이 큼",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "따라서 커버력을 기대하고 구매하면 실망할 가능성이 크다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s03 잡티 가리려고 사면 실망하기 쉬움"
+    },
+    {
+      "claim": "#J8 베이스 메이크업을 마친 뒤 광대·콧대처럼 입체감을 줄 부위에 소량씩 두드리는 마무리 단계용",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "베이스 메이크업을 마친 뒤, 광대나 콧대처럼 입체감을 주고 싶은 부위에 소량씩 두드려 은은한 윤기를 더하는 마무리 단계용으로 적합하다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s05"
+    },
+    {
+      "claim": "#J9 한 번에 많이 바르면 유분처럼 보일 수 있어 양 조절이 중요",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "광채 제품 특성상 한 번에 많은 양을 바르면 오히려 유분처럼 보일 수 있어 양 조절이 중요하다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "s06"
+    },
+    {
+      "claim": "#J10 용량·패키지는 간소화, 내용물 핵심 기술력은 유지(흥행 원인)",
+      "source": "https://www.news-wa.com/amp/life/lifeinfo/2026/09/03/20260903500053",
+      "quote": "물론 5,000원이라는 균일가 정책에 맞춰 용량과 패키지는 간소화됐다. / 하지만 내용물을 기획하는 핵심 기술력은 그대로 유지한 것이 흥행의 주요 원인으로 꼽힌다.",
+      "source_file": "temp/T-077/articles/a02.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#J11 라인업 총 13종",
+      "source": "https://www.sidae.com/article/2026011014102513015",
+      "quote": "총 13종으로 구성된 라인업 가운데 광프렙 부스터와 톤프렙 부스터 등 주요 제품은 출시 일주일도 채 되지 않아 품절됐다.",
+      "source_file": "temp/T-077/articles/a01.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#J12 출시 11일 뒤 다이소몰 13개 품목 중 11개 일시 품절",
+      "source": "https://www.ddaily.co.kr/page/view/2026011613593851724",
+      "quote": "출시 11일이 지난 현재 다이소몰 내 13개 품목 중 11개가 일시 품절 상태다.",
+      "source_file": "temp/T-077/articles/a03.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#J14 업계 '제2의 리들샷' 반응",
+      "source": "https://www.sidae.com/article/2026011014102513015",
+      "quote": "업계에서는 벌써부터 \"제2의 리들샷\"이 될 수 있다는 반응도 나온다.",
+      "source_file": "temp/T-077/articles/a01.txt",
+      "used_in": "⑧"
+    },
+    {
+      "claim": "#J15 다이소 화장품 매출 2023년 약 85%, 2024년 약 144% 증가",
+      "source": "https://biz.sbs.co.kr/amp/article/20000283998",
+      "quote": "이에 힘입어 다이소 화장품 매출은 2023년 약 85%, 2024년 약 144% 증가했습니다.",
+      "source_file": "temp/T-077/articles/a00.txt",
+      "used_in": "⑧"
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "말투 A/B(R-30b, DEC-059): A 반말 / B 해요체. 문장 끝 어절(끝맺음)만 다르고 사실·순서·문장 경계·청크 경계·제목(②⑦)·화면(visual_query)·⑧·설명란·해시태그는 같음. 짝: A 20261114_012_GEN_톱스타_메이크업_원장의_광_쿠션 / B 20261114_013_GEN_톱스타_메이크업_원장의_광_쿠션_B"
+}

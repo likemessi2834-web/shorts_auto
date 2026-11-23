@@ -231,6 +231,8 @@
   "youtube": {
     "video_id": "cWAtoG9L5Hc",
     "published_at": "2026-11-13T22:00+09:00 (예약)",
-    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA"
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-13T22:00:00+09:00",
+    "publish_at_note": "T-097: tasks.md T-069 공개 시각으로 채움(성과 수집용)"
   }
 }

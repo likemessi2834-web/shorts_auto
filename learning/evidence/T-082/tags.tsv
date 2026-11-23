@@ -1,0 +1,76 @@
+# T-082 손 태깅 [해석]. 근거: refs_view.txt(DB 제목, 첫 자막), T-079 skel_data.py 뼈대, hooks.md H-6.
+# 열: id | 제목 태그(F1, 여러 개 가능, 첫 것이 주 유형) | 훅 주 유형(F2) | 훅 하위 | 훅 문장(자막 판독, 오타 정리) | 끝모양(Q 물음표 명사구 / N 명사구 / S 서술 / V 출연자 음성)
+# F1: 1a 수식어 모순 1b 정체성 모순 1c 숫자 대비 / 2a 내부자 몰래 2b 유출·탈취 / 3a 대상+감정 동사 3b 넓은 호명+큰 동사 / 4 이유 / 5a 최후 5b 사건 결과 한 줄 5c 결과 숫자 / 6a N가지+이득·손실 6b 모음·리스트 / 7a 연예인 반응·사연 7b 연예인 비법·추천 7c 거물 호명+사건 7d 무명 인물 호칭 / 8 정체 숨김 / 9 경고·손실 / 10 이득 약속·해결 / 11 짧은 사건 선언 / 12 장소+구매 지시(X) / 13 퀴즈
+# F2: 1 공감형 불만 / 2 인물 서사 / 3 정체 은폐 / 4 이유 질문 / 5 내부자 비밀 / 6 상식 반대 / 7 실패의 대가 / 8 결과·반응 먼저 / 9 목록 약속 / 10 유명인·사건 호명 / 11 짧은 사건 선언 / 12 퀴즈 / 13 출연자 콜드 오픈 / X1 구매 지시 / X2 브랜드 고발
+0F_sEhCE6Qw	9	7	7b	모르고 샀다가 큰코다친다는 지우개	Q
+0RNLKf4QEqw	11	X2	X2	○○그램은 해명하라	S
+3PjbfXC9boU	5b	8	8b	탕수육 먹자마자 버림	S
+3jzyfx4sLdo	5b,8	8	8b	6년 만에 정체가 탄로 난 100만 고발 유튜버	Q
+5lAWl5xw9o8	4,3b	4	4b	한국에서 라면 팔기 어려운 이유	N
+5yHXwjNbaeA	12	X1	X1	여러분 다이소 가면 이거 무조건 사 오세요	S
+6L54wsmpBE8	3b	3	3a	미국의 참소스급 소스 이 정체	Q
+6bMVJkGUdj0	7c,8	3	3c	빌게이츠가 없애고 싶어 했던 한국 기업	N
+7_soEhA06ok	5a,7d	7	7c	본사 조리법을 따르지 않은 사장님의 최후	N
+7mvkxy428Ak	7a	10	10a	사나의 냉터뷰에서 박정민이 깜짝 놀란 사연은	Q
+8Ed-7lqdznc	10	1	1b	베구산 살림 3대장으로 유명하지만 사용법 너무 헷갈리죠	S
+8dYQP002YHo	4	4	4b	아이폰 쓰다가 갤럭시를 부러워한 이유	N
+8iEhEniPpjE	7d	2	2a	마케팅 천재가 만들었다는 티라미수	N
+8ofbeYrFZI4	3b,1b	6	6d	한국인이 걸린 저주	Q
+9uWBqcl2Zec	1b,3b	6	6b	한국은 못 만드는 초콜릿	Q
+BXrtm_7Pp64	4	4	4a	성수동 건물이 하루아침에 사라진 이유	Q
+ClEzbmmZOAc	1a,7d	6	6a	방 안에 반도체 공장을 차려 버린 고등학생	N
+DccCiUHghTw	10	8	8d	와 색깔 안 먹는 쿠션 그냥 처박아 두지 말고 딱 이렇게만 해 봐	S
+DjWwcMST5fo	11	8	8a	햄버거를 진짜 좋아하는데 이걸로 햄버거 배달 끊었어요	S
+E-UK1jMSsBs	12	X1	X1	여러분 다이소 가면 이거 무조건 사 오세요	S
+FrQqZ81KR7E	11	7	7d	제가 푸어카 그릴이 안 빠져서 색깔을 그냥 긁어내서 제거했었는데요	S
+HluEhh1YCZ4	1a,7b,10	6	6a	밤 12시에 먹고 자도 살 안 찌는 김완선 레시피가 있다고	S
+ILIiqCJAOSI	2b	5	5c	영업 기밀을 빼앗겨 버린 아웃백	N
+JoBO6dRuHrg	3a	8	8f	부모들 지갑 열어 버리는 식기	Q
+K16U2iEXlI0	1a	6	6a	일부러 맛없게 만든 초콜릿	Q
+KxcxOS7q_QM	11	11	11	주인이랑 잘 놀아주는 GPT	N
+LohogYg1dJI	6a	9	9a	저희 집 올 때마다 친구들이 꼭 물어봤던 음료 세 가지 추천드릴게요	S
+MUPk8KnmOz4	5b	8	8b	초코파이 이름을 빼앗긴 한국 기업의 묘수	N
+Q3EWZdaDGpE	12	X1	X1	여러분 다이소 가면 이거 무조건 사 오세요	S
+R1Ob3PHrPnk	12	X1	X1	와 여러분 다이소 가시면 이건 꼭 챙기세요	S
+REGFPBJsB3A	5b	10	10b	백종원이 실패하자 벌어진 나비효과	N
+RIJqur42YpI	5c,7d	8	8b	음료 한 모금으로 340억 번 한국인	N
+SwZAL9OJzsI	2b	5	5c	영업비밀 유출돼 버린 이삭	Q
+TR5XMJORBAI	2a	5	5a	삼성 직원도 숨기고 있는 갤럭시 꿀기능	N
+Tmr2rfcUH54	7c,11	6	6c	페이커한테 DM 옴 팔로워 1명	S
+Vhcte4OLmBg	7b,6a	13	13	다이소 제품 중에서 청소템들 한번 찐 리뷰	V
+W0qBPDuwnKI	7b	13	13	나도 이거 쿠팡에서 샀다	V
+Xi7ojfedMOY	9,1a	7	7b	유명한 보드게임인데 이걸 본다면 그 순간 바로 도망쳐야 돼	S
+YYb4KbViPdg	2a	5	5a	맥심 직원들만 몰래 먹는다는 믹스커피 존맛 레시피	Q
+Yu1YYz57WXI	7b,10	13	13	(남편 반응 클립) 오늘은 내가 진짜 초간단으로 하는 거 보여 줄게	V
+YxAfcBsUDXk	8,7a	13	13	실제 갖고 다니는 가방이라서	V
+ZBocuIM6x6w	8,3b	3	3a	우리나라 하이패스 도입을 가로막았던 범인의 충격적인 정체	N
+ZvjHIMXdPaY	7c,11	10	10c	지금 난리 난 전화번호 공개된 아이유	N
+aaio0VAIIU4	6b	9	9a	코스트코 가서 안 사 오면 반칙인 제품 TOP 5	N
+cq56xHGwarA	1b	6	6b	일본이 잘되기를 바랐던 독립운동가	N
+cuFx_0gAQ-U	5a,9	2	2b	얼마 전에 아이폰 17을 큰맘 먹고 구매했는데 며칠 뒤에 친구가 그걸 보더니	S
+dt34AMnw4Tg	2a,6a	5	5b	청소 업체에서 알려준 치트키 두 가지	N
+eovc_8qt8VE	2b	5	5c	결국 해킹당해 버린 비요뜨	Q
+fIsAjJ1hUoo	3a	8	8f	아이패드 매출 올려 버리는 케이스	Q
+iROWqeoRkiI	12	X1	X1	여러분 다이소 가면 이거 무조건 찾아보세요	S
+imXE66id-uo	10,1a	6	6a	평생 지우개가 필요 없는 노트	Q
+jN_6iRkuXiY	11	11	11	신입사원의 실수	N
+jt8ZneBs6-4	6a	9	9a	올리자마자 품절돼 버린 쿠팡 꿀템 세 가지	N
+lCMI9csboo0	6b	9	9a	나만 몰랐던 생활 꿀템 여섯 개	N
+lanUhKKBCmI	10,1a	1	1a	핸드폰은 배터리가 닳으면 선을 꽂아서 충전을 해야 하는데 오랜 시간이 걸린다는 단점이 있어서	S
+m-nLVw-F_TQ	3b	4	4a	감자칩 먹던 한국인들이 눈물을 흘린 이유	Q
+mZTlZdDCoIg	9,6a	9	9b	모르면 돈 왕창 깨지는 셀프 보수템 세 가지	N
+nt6WIGFmILE	7b	13	13	나의 뉴 슈즈	V
+o3ggfYk73wc	4,1b	4	4c	14시간이 아닌 20시간 금식해야 하는 이유가 있다고	S
+otI4dGlA3iI	13	12	12	까망베르 브리 치즈 차이점 아는 사람	Q
+pPMxSls7EYI	11	11	11	탈북할 때 보이는 표지판	N
+rLsT-E-tD8Y	10,6a	8	8c	다섯 가지 재료로 극락 가는 저속노화 샌드위치가 있다고	S
+rtfkQr2fs_0	7a,8	13	13	진짜 맛있어	V
+sdOM7F8IS2k	11	11	11	콘서트 금액에 실망한 팬	N
+smsRGsz7sq8	4,3b	4	4a	한국 디저트가 유독 살아남기 힘든 이유	Q
+uoWvLVpfhEg	10,8	7	7a	방충망 청소하실 때 물 뿌리고 그냥 걸레로 문질러 주면 여기 붙어 있는 먼지가 집안으로 다 들어옵니다	S
+v8EcbJcmqvU	4,1b	8	8b	이케아는 2022년에 이걸 만들고서 더 이상 가구회사가 아니게 됐어	S
+waGJPjxFHkk	11	11	11	무서운 GPT	N
+yHnZ8-P1_XY	11	11	11	카카오 면접에서 나온 레전드 답변	N
+yHo1dYdVfZ0	5b,1a	8	8b	이름이 외자라 탈락함	S
+yf_OrRKPkLI	10	4	4a	잘 들리는 귀마개가 업계 1황인 이유	Q
+z96hbxzM6UQ	6b	8	8d	와 진짜 이렇게까지 사용한다고	Q

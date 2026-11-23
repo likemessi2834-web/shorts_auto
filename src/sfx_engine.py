@@ -50,11 +50,102 @@ def _synth_ding(dur: float = 0.38, freq: float = 1318.5, amp: float = 0.20) -> n
     return (wave_sig * env * amp).astype(np.float32)
 
 
+def _read_mono(path: Path) -> np.ndarray:
+    with wave.open(str(path), "rb") as wf:
+        ch, sw = wf.getnchannels(), wf.getsampwidth()
+        raw = wf.readframes(wf.getnframes())
+    if sw != 2:
+        return np.zeros(0, dtype=np.float32)
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
+    return a.reshape(-1, ch).mean(axis=1) if ch > 1 else a
+
+
+def _ducked_music(music: np.ndarray, voice: np.ndarray, under_db: float, gap_db: float) -> np.ndarray:
+    """T-100 (DEC-071, FD-0021): real music bed under the narration like the references (music under speech:
+    reference median -17.7 dB vs voice; ours was -39 dB). Music level follows the voice: `under_db` below the
+    voice's loud level while it speaks, `gap_db` below it in pauses. Smooth gain (≈60ms attack, ≈350ms release)."""
+    n = len(voice)
+    if len(music) == 0 or n == 0:
+        return np.zeros(n, dtype=np.float32)
+    reps = int(np.ceil(n / len(music)))
+    m = np.tile(music, reps)[:n].astype(np.float32)
+    hop = SAMPLE_RATE // 50  # 20ms
+    nf = int(np.ceil(n / hop))
+    v_rms = np.array([np.sqrt(np.mean(voice[i * hop:(i + 1) * hop] ** 2)) + 1e-9 for i in range(nf)])
+    m_rms = np.array([np.sqrt(np.mean(m[i * hop:(i + 1) * hop] ** 2)) + 1e-9 for i in range(nf)])
+    v_db = 20 * np.log10(v_rms)
+    loud = np.percentile(v_db, 95)
+    speaking = v_db > loud - 25
+    m_ref = 20 * np.log10(np.percentile(m_rms, 75))  # music's own steady level
+    target = np.where(speaking, loud + under_db, loud + gap_db)
+    g_db = target - m_ref
+    out = np.empty(nf)
+    cur = g_db[0]
+    a_up, a_dn = 1 - np.exp(-1 / 17.5), 1 - np.exp(-1 / 3.0)  # release (gain up) slow, attack (gain down) fast
+    for i in range(nf):
+        k = a_dn if g_db[i] < cur else a_up
+        cur += (g_db[i] - cur) * k
+        out[i] = cur
+    gain = np.repeat(10 ** (out / 20), hop)[:n].astype(np.float32)
+    fade = min(n, int(1.2 * SAMPLE_RATE))
+    gain[-fade:] *= np.linspace(1, 0, fade, dtype=np.float32)
+    return m * gain
+
+
+def _place_original_audio(voice: np.ndarray, segments: Any) -> np.ndarray:
+    """T-100 (DEC-071 ②, R-40b): put the clips' own sound into the silent original-audio slots of the voice track.
+    Each segment = (start_sec, wav_path). Level: the segment's loud frames (p95, 20ms) are matched to the narration's
+    loud level so the speaker sounds as present as the narrator; gain capped at +12 dB. 30 ms fades at both ends."""
+    out = voice.copy()
+    hop = SAMPLE_RATE // 50
+    def p95_db(x: np.ndarray) -> float:
+        fr = [np.sqrt(np.mean(x[i:i + hop] ** 2)) + 1e-9 for i in range(0, max(len(x) - hop, 1), hop)]
+        return float(20 * np.log10(np.percentile(fr, 95))) if fr else -90.0
+    v_loud = p95_db(voice[np.abs(voice) > 1e-4]) if np.any(np.abs(voice) > 1e-4) else -20.0
+    for start_s, path in segments:
+        seg = _read_mono(Path(path))
+        i0 = int(float(start_s) * SAMPLE_RATE)
+        if len(seg) == 0 or i0 >= len(out):
+            continue
+        seg = seg[: len(out) - i0]
+        g = 10 ** (min(v_loud - p95_db(seg), 12.0) / 20)
+        seg = seg * g
+        f = min(len(seg) // 2, int(0.03 * SAMPLE_RATE))
+        if f > 0:
+            seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
+        out[i0:i0 + len(seg)] += seg.astype(np.float32)
+    return out
+
+
+LAST_MIX_STATS: Dict[str, Any] = {}
+
+
+def _mix_stats(voice: np.ndarray, music: np.ndarray) -> Dict[str, Any]:
+    """T-100 gap scorecard: music under speech, measured on the separate stems before mixing (the references were
+    measured after demucs separation, T-095: nonvocal_on_during_speech / under_speech_db_median). Speaking = voice
+    frame above its p95 - 25 dB; music 'on' = within 35 dB of the voice in that frame."""
+    hop = SAMPLE_RATE // 50
+    n = min(len(voice), len(music)) // hop
+    if n == 0:
+        return {}
+    v = np.array([20 * np.log10(np.sqrt(np.mean(voice[i * hop:(i + 1) * hop] ** 2)) + 1e-9) for i in range(n)])
+    m = np.array([20 * np.log10(np.sqrt(np.mean(music[i * hop:(i + 1) * hop] ** 2)) + 1e-9) for i in range(n)])
+    sp = v > np.percentile(v, 95) - 25
+    if not sp.any():
+        return {}
+    d = m[sp] - v[sp]
+    return {"bgm_on_speech": round(float(np.mean(d > -35)), 3), "bgm_under_db": round(float(np.median(d)), 1)}
+
+
 def build_contextual_sfx_and_bgm_mix(
     voice_wav: Path,
     aligned_captions: List[Dict[str, Any]],
     out_mixed_wav: Path,
     caption_tick: bool = False,
+    bgm_wav: Any = None,
+    bgm_under_db: float = -18.0,
+    bgm_gap_db: float = -10.0,
+    orig_segments: Any = None,
 ) -> List[Dict[str, Any]]:
     """
     Reads `voice_wav` (44.1kHz mono PCM), overlays contextual SFX events at exact semantic timestamps
@@ -80,6 +171,8 @@ def build_contextual_sfx_and_bgm_mix(
 
     total_samples = len(audio)
     total_sec = total_samples / float(framerate)
+    if orig_segments:
+        audio = _place_original_audio(audio, orig_segments)
 
     # 1. Subtle rhythmic BGM bed (-23dB = amp ~0.065) so video never feels dead or flat
     t_all = np.linspace(0, total_sec, total_samples, endpoint=False, dtype=np.float32)
@@ -91,9 +184,14 @@ def build_contextual_sfx_and_bgm_mix(
     bar_idx = ((t_all / (beat_period * 2)).astype(np.int32)) % 4
     freqs = np.choose(bar_idx, [261.63, 196.00, 220.00, 174.61]).astype(np.float32)
     bgm_bed = np.sin(2 * np.pi * freqs * t_all) * beat_env * 0.048
+    if bgm_wav is not None and Path(bgm_wav).is_file():
+        # T-100: a real track replaces the synthetic 124BPM sine pulse (which the references never had).
+        bgm_bed = _ducked_music(_read_mono(Path(bgm_wav)), audio, bgm_under_db, bgm_gap_db)
 
     sfx_track = np.zeros(total_samples, dtype=np.float32)
     sfx_events: List[Dict[str, Any]] = []
+    global LAST_MIX_STATS
+    LAST_MIX_STATS = _mix_stats(audio, bgm_bed)
 
     def _overlay(sig: np.ndarray, start_s: float, event_type: str, reason: str) -> None:
         idx = max(0, int(start_s * framerate))

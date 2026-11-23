@@ -1,6 +1,6 @@
 {
   "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 30.01,
+  "total_duration_sec": 30.0,
   "aligned_captions": [
     {
       "index": 0,
@@ -129,8 +129,8 @@
       "display_text": "처음엔 시큰둥했음",
       "highlight_word": "시큰둥했음",
       "start_sec": 12.57,
-      "end_sec": 13.67,
-      "duration_sec": 1.1
+      "end_sec": 13.66,
+      "duration_sec": 1.09
     },
     {
       "index": 13,
@@ -138,8 +138,8 @@
       "sentence_group_id": "2단계_2",
       "display_text": "그런데 딕슨이",
       "highlight_word": "딕슨이",
-      "start_sec": 13.67,
-      "end_sec": 14.43,
+      "start_sec": 13.66,
+      "end_sec": 14.42,
       "duration_sec": 0.76
     },
     {
@@ -148,8 +148,8 @@
       "sentence_group_id": "2단계_2",
       "display_text": "혼자서 자기 손에",
       "highlight_word": "혼자서",
-      "start_sec": 14.43,
-      "end_sec": 15.31,
+      "start_sec": 14.42,
+      "end_sec": 15.3,
       "duration_sec": 0.88
     },
     {
@@ -158,8 +158,8 @@
       "sentence_group_id": "2단계_2",
       "display_text": "붙여 보이자",
       "highlight_word": "붙여",
-      "start_sec": 15.31,
-      "end_sec": 15.94,
+      "start_sec": 15.3,
+      "end_sec": 15.93,
       "duration_sec": 0.63
     },
     {
@@ -168,8 +168,8 @@
       "sentence_group_id": "2단계_2",
       "display_text": "상품으로 만들기로 함",
       "highlight_word": "상품으로",
-      "start_sec": 15.94,
-      "end_sec": 17.07,
+      "start_sec": 15.93,
+      "end_sec": 17.06,
       "duration_sec": 1.13
     },
     {
@@ -178,8 +178,8 @@
       "sentence_group_id": "3단계_0",
       "display_text": "막상 1921년에",
       "highlight_word": "1921년에",
-      "start_sec": 17.07,
-      "end_sec": 18.23,
+      "start_sec": 17.06,
+      "end_sec": 18.22,
       "duration_sec": 1.16
     },
     {
@@ -188,8 +188,8 @@
       "sentence_group_id": "3단계_0",
       "display_text": "나온 첫 밴드에이드는",
       "highlight_word": "밴드에이드는",
-      "start_sec": 18.23,
-      "end_sec": 19.54,
+      "start_sec": 18.22,
+      "end_sec": 19.53,
       "duration_sec": 1.31
     },
     {
@@ -198,8 +198,8 @@
       "sentence_group_id": "3단계_0",
       "display_text": "잘 안 팔렸음",
       "highlight_word": "안",
-      "start_sec": 19.54,
-      "end_sec": 20.26,
+      "start_sec": 19.53,
+      "end_sec": 20.25,
       "duration_sec": 0.72
     },
     {
@@ -208,8 +208,8 @@
       "sentence_group_id": "3단계_1",
       "display_text": "사람들이 쓰는 법을",
       "highlight_word": "쓰는",
-      "start_sec": 20.26,
-      "end_sec": 21.45,
+      "start_sec": 20.25,
+      "end_sec": 21.44,
       "duration_sec": 1.19
     },
     {
@@ -218,8 +218,8 @@
       "sentence_group_id": "3단계_1",
       "display_text": "잘 몰랐음",
       "highlight_word": "몰랐음",
-      "start_sec": 21.45,
-      "end_sec": 22.05,
+      "start_sec": 21.44,
+      "end_sec": 22.04,
       "duration_sec": 0.6
     },
     {
@@ -228,8 +228,8 @@
       "sentence_group_id": "3단계_2",
       "display_text": "결국 보이스카우트에",
       "highlight_word": "보이스카우트에",
-      "start_sec": 22.05,
-      "end_sec": 23.31,
+      "start_sec": 22.04,
+      "end_sec": 23.3,
       "duration_sec": 1.26
     },
     {
@@ -238,8 +238,8 @@
       "sentence_group_id": "3단계_2",
       "display_text": "공짜로 나눠 주고",
       "highlight_word": "공짜로",
-      "start_sec": 23.31,
-      "end_sec": 24.29,
+      "start_sec": 23.3,
+      "end_sec": 24.28,
       "duration_sec": 0.98
     },
     {
@@ -248,8 +248,8 @@
       "sentence_group_id": "3단계_2",
       "display_text": "1924년엔",
       "highlight_word": "1924년엔",
-      "start_sec": 24.29,
-      "end_sec": 25.13,
+      "start_sec": 24.28,
+      "end_sec": 25.12,
       "duration_sec": 0.84
     },
     {
@@ -258,8 +258,8 @@
       "sentence_group_id": "3단계_2",
       "display_text": "기계로 찍어 내기 시작함",
       "highlight_word": "기계로",
-      "start_sec": 25.13,
-      "end_sec": 26.52,
+      "start_sec": 25.12,
+      "end_sec": 26.51,
       "duration_sec": 1.39
     },
     {
@@ -268,8 +268,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "솜 사던 딕슨은",
       "highlight_word": "딕슨은",
-      "start_sec": 26.52,
-      "end_sec": 27.36,
+      "start_sec": 26.51,
+      "end_sec": 27.35,
       "duration_sec": 0.84
     },
     {
@@ -278,8 +278,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "부사장까지 올랐으니",
       "highlight_word": "부사장까지",
-      "start_sec": 27.36,
-      "end_sec": 28.62,
+      "start_sec": 27.35,
+      "end_sec": 28.61,
       "duration_sec": 1.26
     },
     {
@@ -288,8 +288,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "제대로 붙은",
       "highlight_word": "붙은",
-      "start_sec": 28.62,
-      "end_sec": 29.32,
+      "start_sec": 28.61,
+      "end_sec": 29.31,
       "duration_sec": 0.7
     },
     {
@@ -298,8 +298,8 @@
       "sentence_group_id": "4단계_0",
       "display_text": "발명이었네",
       "highlight_word": "발명이었네",
-      "start_sec": 29.32,
-      "end_sec": 30.01,
+      "start_sec": 29.31,
+      "end_sec": 30.0,
       "duration_sec": 0.69
     }
   ],
@@ -375,87 +375,87 @@
       "context_reason": "자막/컷 전환 틱 ('처음엔 시큰둥했음')"
     },
     {
-      "time_sec": 13.67,
+      "time_sec": 13.66,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('그런데 딕슨이')"
     },
     {
-      "time_sec": 14.43,
+      "time_sec": 14.42,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('혼자서 자기 손에')"
     },
     {
-      "time_sec": 15.31,
+      "time_sec": 15.3,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('붙여 보이자')"
     },
     {
-      "time_sec": 15.94,
+      "time_sec": 15.93,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('상품으로 만들기로 ')"
     },
     {
-      "time_sec": 17.07,
+      "time_sec": 17.06,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('막상 1921년에')"
     },
     {
-      "time_sec": 18.23,
+      "time_sec": 18.22,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('나온 첫 밴드에이드')"
     },
     {
-      "time_sec": 19.54,
+      "time_sec": 19.53,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('잘 안 팔렸음')"
     },
     {
-      "time_sec": 20.26,
+      "time_sec": 20.25,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('사람들이 쓰는 법을')"
     },
     {
-      "time_sec": 21.45,
+      "time_sec": 21.44,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('잘 몰랐음')"
     },
     {
-      "time_sec": 22.05,
+      "time_sec": 22.04,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('결국 보이스카우트에')"
     },
     {
-      "time_sec": 23.31,
+      "time_sec": 23.3,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('공짜로 나눠 주고')"
     },
     {
-      "time_sec": 24.29,
+      "time_sec": 24.28,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('1924년엔')"
     },
     {
-      "time_sec": 25.13,
+      "time_sec": 25.12,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('기계로 찍어 내기 ')"
     },
     {
-      "time_sec": 26.52,
+      "time_sec": 26.51,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('솜 사던 딕슨은')"
     },
     {
-      "time_sec": 27.36,
+      "time_sec": 27.35,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('부사장까지 올랐으니')"
     },
     {
-      "time_sec": 28.62,
+      "time_sec": 28.61,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('제대로 붙은')"
     },
     {
-      "time_sec": 29.32,
+      "time_sec": 29.31,
       "sfx_type": "caption_tick",
       "context_reason": "자막/컷 전환 틱 ('발명이었네')"
     }
