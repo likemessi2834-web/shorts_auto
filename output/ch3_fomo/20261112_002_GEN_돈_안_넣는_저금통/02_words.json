@@ -1,6 +1,7 @@
 {
-  "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 31.9,
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch3",
+  "total_duration_sec": 33.79,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +10,8 @@
       "display_text": "돈 넣는 사람이 없는",
       "highlight_word": "없는",
       "start_sec": 0.0,
-      "end_sec": 1.17,
-      "duration_sec": 1.17
+      "end_sec": 1.09,
+      "duration_sec": 1.09
     },
     {
       "index": 1,
@@ -18,9 +19,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "저금통이 품절됨",
       "highlight_word": "품절됨",
-      "start_sec": 1.17,
-      "end_sec": 2.19,
-      "duration_sec": 1.02
+      "start_sec": 1.09,
+      "end_sec": 2.58,
+      "duration_sec": 1.49
     },
     {
       "index": 2,
@@ -28,9 +29,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "다이소 노란 별 모양",
       "highlight_word": "노란 별",
-      "start_sec": 2.19,
-      "end_sec": 3.28,
-      "duration_sec": 1.09
+      "start_sec": 2.58,
+      "end_sec": 3.65,
+      "duration_sec": 1.07
     },
     {
       "index": 3,
@@ -38,9 +39,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "저금통인데",
       "highlight_word": "저금통",
-      "start_sec": 3.28,
-      "end_sec": 3.96,
-      "duration_sec": 0.68
+      "start_sec": 3.65,
+      "end_sec": 4.32,
+      "duration_sec": 0.67
     },
     {
       "index": 4,
@@ -48,9 +49,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "일부 매장은",
       "highlight_word": "매장",
-      "start_sec": 3.96,
-      "end_sec": 4.64,
-      "duration_sec": 0.68
+      "start_sec": 4.32,
+      "end_sec": 4.96,
+      "duration_sec": 0.64
     },
     {
       "index": 5,
@@ -58,9 +59,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "들어오는 족족",
       "highlight_word": "족족",
-      "start_sec": 4.64,
-      "end_sec": 5.45,
-      "duration_sec": 0.81
+      "start_sec": 4.96,
+      "end_sec": 5.73,
+      "duration_sec": 0.77
     },
     {
       "index": 6,
@@ -68,9 +69,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "다 나간다고 함",
       "highlight_word": "다 나간다고",
-      "start_sec": 5.45,
-      "end_sec": 6.26,
-      "duration_sec": 0.81
+      "start_sec": 5.73,
+      "end_sec": 6.77,
+      "duration_sec": 1.04
     },
     {
       "index": 7,
@@ -78,9 +79,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "근데 사는 사람들은",
       "highlight_word": "근데",
-      "start_sec": 6.26,
-      "end_sec": 7.43,
-      "duration_sec": 1.17
+      "start_sec": 6.77,
+      "end_sec": 8.02,
+      "duration_sec": 1.25
     },
     {
       "index": 8,
@@ -88,9 +89,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "저금할 생각이 없음",
       "highlight_word": "없음",
-      "start_sec": 7.43,
-      "end_sec": 8.59,
-      "duration_sec": 1.16
+      "start_sec": 8.02,
+      "end_sec": 9.49,
+      "duration_sec": 1.47
     },
     {
       "index": 9,
@@ -98,8 +99,8 @@
       "sentence_group_id": "2단계_1",
       "display_text": "그려진 눈이랑 입을",
       "highlight_word": "눈이랑 입",
-      "start_sec": 8.59,
-      "end_sec": 9.71,
+      "start_sec": 9.49,
+      "end_sec": 10.61,
       "duration_sec": 1.12
     },
     {
@@ -108,9 +109,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "매직으로 덮고",
       "highlight_word": "매직",
-      "start_sec": 9.71,
-      "end_sec": 10.55,
-      "duration_sec": 0.84
+      "start_sec": 10.61,
+      "end_sec": 11.44,
+      "duration_sec": 0.83
     },
     {
       "index": 11,
@@ -118,9 +119,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "수정펜으로",
       "highlight_word": "수정펜",
-      "start_sec": 10.55,
-      "end_sec": 11.25,
-      "duration_sec": 0.7
+      "start_sec": 11.44,
+      "end_sec": 12.07,
+      "duration_sec": 0.63
     },
     {
       "index": 12,
@@ -128,9 +129,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "눈동자를 다시 그림",
       "highlight_word": "눈동자",
-      "start_sec": 11.25,
-      "end_sec": 12.36,
-      "duration_sec": 1.11
+      "start_sec": 12.07,
+      "end_sec": 13.5,
+      "duration_sec": 1.43
     },
     {
       "index": 13,
@@ -138,9 +139,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "그러면 극장판",
       "highlight_word": "극장판",
-      "start_sec": 12.36,
-      "end_sec": 13.3,
-      "duration_sec": 0.94
+      "start_sec": 13.5,
+      "end_sec": 14.38,
+      "duration_sec": 0.88
     },
     {
       "index": 14,
@@ -148,9 +149,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "치이카와 속",
       "highlight_word": "치이카와",
-      "start_sec": 13.3,
-      "end_sec": 14.09,
-      "duration_sec": 0.79
+      "start_sec": 14.38,
+      "end_sec": 15.13,
+      "duration_sec": 0.75
     },
     {
       "index": 15,
@@ -158,9 +159,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "별똥별 캐릭터로",
       "highlight_word": "별똥별",
-      "start_sec": 14.09,
-      "end_sec": 15.19,
-      "duration_sec": 1.1
+      "start_sec": 15.13,
+      "end_sec": 16.01,
+      "duration_sec": 0.88
     },
     {
       "index": 16,
@@ -168,9 +169,9 @@
       "sentence_group_id": "2단계_2",
       "display_text": "변신함",
       "highlight_word": "변신함",
-      "start_sec": 15.19,
-      "end_sec": 15.66,
-      "duration_sec": 0.47
+      "start_sec": 16.01,
+      "end_sec": 16.84,
+      "duration_sec": 0.83
     },
     {
       "index": 17,
@@ -178,9 +179,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "개봉하고 한 달이 지나도",
       "highlight_word": "한 달",
-      "start_sec": 15.66,
-      "end_sec": 17.01,
-      "duration_sec": 1.35
+      "start_sec": 16.84,
+      "end_sec": 18.16,
+      "duration_sec": 1.32
     },
     {
       "index": 18,
@@ -188,9 +189,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "공식 굿즈는",
       "highlight_word": "공식 굿즈",
-      "start_sec": 17.01,
-      "end_sec": 17.69,
-      "duration_sec": 0.68
+      "start_sec": 18.16,
+      "end_sec": 18.81,
+      "duration_sec": 0.65
     },
     {
       "index": 19,
@@ -198,9 +199,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "구하기 힘든데",
       "highlight_word": "힘든데",
-      "start_sec": 17.69,
-      "end_sec": 18.5,
-      "duration_sec": 0.81
+      "start_sec": 18.81,
+      "end_sec": 19.59,
+      "duration_sec": 0.78
     },
     {
       "index": 20,
@@ -208,9 +209,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "이건 펜만 있으면",
       "highlight_word": "펜만",
-      "start_sec": 18.5,
-      "end_sec": 19.45,
-      "duration_sec": 0.95
+      "start_sec": 19.59,
+      "end_sec": 20.51,
+      "duration_sec": 0.92
     },
     {
       "index": 21,
@@ -218,9 +219,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "만들 수 있음",
       "highlight_word": "만들 수",
-      "start_sec": 19.45,
-      "end_sec": 20.12,
-      "duration_sec": 0.67
+      "start_sec": 20.51,
+      "end_sec": 21.53,
+      "duration_sec": 1.02
     },
     {
       "index": 22,
@@ -228,9 +229,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "만들기 영상 하나가",
       "highlight_word": "영상",
-      "start_sec": 20.12,
-      "end_sec": 21.26,
-      "duration_sec": 1.14
+      "start_sec": 21.53,
+      "end_sec": 22.64,
+      "duration_sec": 1.11
     },
     {
       "index": 23,
@@ -238,9 +239,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "조회수 283만 회를",
       "highlight_word": "283만 회",
-      "start_sec": 21.26,
-      "end_sec": 22.83,
-      "duration_sec": 1.57
+      "start_sec": 22.64,
+      "end_sec": 23.95,
+      "duration_sec": 1.31
     },
     {
       "index": 24,
@@ -248,9 +249,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "넘겼고",
       "highlight_word": "",
-      "start_sec": 22.83,
-      "end_sec": 23.26,
-      "duration_sec": 0.43
+      "start_sec": 23.95,
+      "end_sec": 24.45,
+      "duration_sec": 0.5
     },
     {
       "index": 25,
@@ -258,9 +259,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "매출은 9월보다",
       "highlight_word": "매출",
-      "start_sec": 23.26,
-      "end_sec": 24.26,
-      "duration_sec": 1.0
+      "start_sec": 24.45,
+      "end_sec": 25.44,
+      "duration_sec": 0.99
     },
     {
       "index": 26,
@@ -268,9 +269,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "10월에 약 400%",
       "highlight_word": "400%",
-      "start_sec": 24.26,
-      "end_sec": 25.55,
-      "duration_sec": 1.29
+      "start_sec": 25.44,
+      "end_sec": 26.52,
+      "duration_sec": 1.08
     },
     {
       "index": 27,
@@ -278,9 +279,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "뛰었다고 함",
       "highlight_word": "뛰었다고",
-      "start_sec": 25.55,
-      "end_sec": 26.27,
-      "duration_sec": 0.72
+      "start_sec": 26.52,
+      "end_sec": 27.45,
+      "duration_sec": 0.93
     },
     {
       "index": 28,
@@ -288,9 +289,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "심지어 안에",
       "highlight_word": "심지어",
-      "start_sec": 26.27,
-      "end_sec": 26.92,
-      "duration_sec": 0.65
+      "start_sec": 27.45,
+      "end_sec": 28.15,
+      "duration_sec": 0.7
     },
     {
       "index": 29,
@@ -298,9 +299,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "조명을 넣어서",
       "highlight_word": "조명",
-      "start_sec": 26.92,
-      "end_sec": 27.69,
-      "duration_sec": 0.77
+      "start_sec": 28.15,
+      "end_sec": 28.93,
+      "duration_sec": 0.78
     },
     {
       "index": 30,
@@ -308,9 +309,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "무드등으로 쓰는",
       "highlight_word": "무드등",
-      "start_sec": 27.69,
-      "end_sec": 28.59,
-      "duration_sec": 0.9
+      "start_sec": 28.93,
+      "end_sec": 29.81,
+      "duration_sec": 0.88
     },
     {
       "index": 31,
@@ -318,9 +319,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "사람도 있음",
       "highlight_word": "",
-      "start_sec": 28.59,
-      "end_sec": 29.24,
-      "duration_sec": 0.65
+      "start_sec": 29.81,
+      "end_sec": 30.8,
+      "duration_sec": 0.99
     },
     {
       "index": 32,
@@ -328,9 +329,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "결국 돈 대신",
       "highlight_word": "돈 대신",
-      "start_sec": 29.24,
-      "end_sec": 29.94,
-      "duration_sec": 0.7
+      "start_sec": 30.8,
+      "end_sec": 31.64,
+      "duration_sec": 0.84
     },
     {
       "index": 33,
@@ -338,9 +339,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "덕심을 모으는",
       "highlight_word": "덕심",
-      "start_sec": 29.94,
-      "end_sec": 30.78,
-      "duration_sec": 0.84
+      "start_sec": 31.64,
+      "end_sec": 32.38,
+      "duration_sec": 0.74
     },
     {
       "index": 34,
@@ -348,11 +349,15 @@
       "sentence_group_id": "4단계_0",
       "display_text": "저금통이었던 거임",
       "highlight_word": "저금통",
-      "start_sec": 30.78,
-      "end_sec": 31.9,
-      "duration_sec": 1.12
+      "start_sec": 32.38,
+      "end_sec": 33.79,
+      "duration_sec": 1.41
     }
   ],
+  "bgm": {
+    "track": "cut_and_run",
+    "under_db": -18.0
+  },
   "sfx_events": [
     {
       "time_sec": 0.02,
@@ -360,179 +365,19 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 1.17,
+      "time_sec": 1.09,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 2.19,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('다이소 노란 별 모')"
-    },
-    {
-      "time_sec": 3.28,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('저금통인데')"
-    },
-    {
-      "time_sec": 3.96,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('일부 매장은')"
-    },
-    {
-      "time_sec": 4.64,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('들어오는 족족')"
-    },
-    {
-      "time_sec": 5.45,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('다 나간다고 함')"
-    },
-    {
-      "time_sec": 6.22,
+      "time_sec": 6.73,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('근데 사는 사람들은') 모멘텀 전환 후시(Whoosh)"
-    },
-    {
-      "time_sec": 6.26,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('근데 사는 사람들은')"
-    },
-    {
-      "time_sec": 7.43,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('저금할 생각이 없음')"
-    },
-    {
-      "time_sec": 8.59,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그려진 눈이랑 입을')"
-    },
-    {
-      "time_sec": 9.71,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('매직으로 덮고')"
-    },
-    {
-      "time_sec": 10.55,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('수정펜으로')"
-    },
-    {
-      "time_sec": 11.25,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('눈동자를 다시 그림')"
-    },
-    {
-      "time_sec": 12.36,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그러면 극장판')"
-    },
-    {
-      "time_sec": 13.3,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('치이카와 속')"
-    },
-    {
-      "time_sec": 14.09,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('별똥별 캐릭터로')"
-    },
-    {
-      "time_sec": 15.19,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('변신함')"
-    },
-    {
-      "time_sec": 15.66,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('개봉하고 한 달이 ')"
-    },
-    {
-      "time_sec": 17.01,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('공식 굿즈는')"
-    },
-    {
-      "time_sec": 17.69,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('구하기 힘든데')"
-    },
-    {
-      "time_sec": 18.5,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('이건 펜만 있으면')"
-    },
-    {
-      "time_sec": 19.45,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('만들 수 있음')"
-    },
-    {
-      "time_sec": 20.12,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('만들기 영상 하나가')"
-    },
-    {
-      "time_sec": 21.26,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('조회수 283만 회')"
-    },
-    {
-      "time_sec": 22.83,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('넘겼고')"
-    },
-    {
-      "time_sec": 23.26,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('매출은 9월보다')"
-    },
-    {
-      "time_sec": 24.26,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('10월에 약 400')"
-    },
-    {
-      "time_sec": 25.55,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('뛰었다고 함')"
-    },
-    {
-      "time_sec": 26.27,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('심지어 안에')"
-    },
-    {
-      "time_sec": 26.92,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('조명을 넣어서')"
-    },
-    {
-      "time_sec": 27.69,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('무드등으로 쓰는')"
-    },
-    {
-      "time_sec": 28.59,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('사람도 있음')"
-    },
-    {
-      "time_sec": 29.24,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('결국 돈 대신')"
-    },
-    {
-      "time_sec": 29.94,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('덕심을 모으는')"
-    },
-    {
-      "time_sec": 30.78,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('저금통이었던 거임')"
     }
-  ]
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.785,
+    "bgm_under_db": -18.5
+  }
 }

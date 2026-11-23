@@ -44,6 +44,17 @@
      "msg": "done"
     }
    ]
+  },
+  {
+   "started": "2026-11-23T21:37:58+09:00",
+   "steps": [
+    {
+     "t": "21:39:09",
+     "msg": "FAILED",
+     "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*='댓글']:visible\").first\n    - locator resolved to <button title=\"\" aria-label=\"댓글 보기\" aria-disabled=\"false\" class=\"ytSpecButtonShapeNextHost ytSpecButtonShapeNextTonal ytSpecButtonShapeNextMono ytSpecButtonShapeNextSizeL ytSpecButtonShapeNextIconButton ytSpecButtonShapeNextEnableBackdropFilterExperiment ytSpecButtonShapeNextMainstageIconSize ytSpecButtonShapeNextMainstagePadding\">…</button>\n  - attemptin",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch2_pro\\20261112_001_GEN_브라이언이_포기한_방충망_솔\\yt_publisher_fail.png"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,224 @@
+{
+  "prod_id": "20261115_008_GEN_머신_없이_하는_라떼아트_연습",
+  "account_code": "ch2_pro",
+  "ref_video_id": "AWUPekZETjs",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-23T21:33:28.854343",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "머신 없이 하는 라떼아트 연습",
+      "description": "커피 머신 없이 하는 라떼아트 연습\n#라떼아트 #홈카페 #프렌치프레스 #우유거품 #바리스타 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 머신 없는 라떼아트 연습법 (이지유 바리스타)\n· 머그잔에 우유를 담아 전자레인지에 1분 30초 데우기\n· 350ml 프렌치프레스에 붓고, 넘치지 않게 위를 잘 막은 채 8번 정도 펌프질로 공기 넣기\n· 거름망을 가운데쯤까지 내려 너무 느리지 않게 위아래로 치기(스팀의 롤링 작업 역할)\n· 컵에 초코 파우더를 뿌리면 에스프레소 역할 → 그 위에 그림 연습\n· 그림이 잘 안 나오면 프렌치프레스로 2~3번만 다시 공기 넣기. 처음부터 10번 넘게 넣으면 거품이 너무 두꺼워져 수습이 안 된다고 함\n\n🎬 영상에 못 담은 비하인드\n· 본인이 만든 방법은 아니지만 '너무 잘 쓰고 있는 방법'이라고 함(1부)\n· 프렌치프레스는 350ml가 보통 커피잔에 맞고, 너무 크면 우유가 바닥에 깔려 잘 안 섞인다고 함. 거름망이 바닥 가까이까지 내려가는 게 좋다고\n· 우유가 식으면 더는 안 만들어져서, 따뜻할 때 빠르게 연습하는 게 요령\n\n📹 클립 출처: 안스타 Ahnstar 「에스프레소 머신 없이 라떼아트를 마음껏 연습할 수 있는 비밀 (이지유 바리스타 2부)」, 「라떼아트 연습 우유값을 혁신적으로 아낄 수 있는 방법 (이지유 바리스타 1부)」"
+    },
+    "instagram_reels": "커피 머신 없이 하는 라떼아트 연습\n#라떼아트 #홈카페 #프렌치프레스 #우유거품 #바리스타 #릴스",
+    "tiktok": "커피 머신 없이 하는 라떼아트 연습\n#라떼아트 #홈카페 #프렌치프레스 #우유거품 #바리스타",
+    "threads": "커피 머신 없이 하는 라떼아트 연습",
+    "naver_clip": "커피 머신 없이 하는 라떼아트 연습\n#라떼아트 #홈카페 #프렌치프레스 #우유거품 #바리스타"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 147.5,
+      "end_sec": 148.66
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 148.66,
+      "end_sec": 149.81
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 4.0,
+      "end_sec": 4.93
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 37.8,
+      "end_sec": 38.46
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 40.25,
+      "end_sec": 41.58
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kp37iqcpSU0",
+      "start_sec": 67.6,
+      "end_sec": 68.75
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 129.0,
+      "end_sec": 130.02
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 63.85,
+      "end_sec": 64.49
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 274.49,
+      "end_sec": 275.9
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 275.9,
+      "end_sec": 276.8
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 276.8,
+      "end_sec": 277.7
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 277.7,
+      "end_sec": 278.46
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 60.8,
+      "end_sec": 62.01
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 50.0,
+      "end_sec": 51.07
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 83.0,
+      "end_sec": 84.07
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 84.07,
+      "end_sec": 84.75
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 91.4,
+      "end_sec": 93.02
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 93.02,
+      "end_sec": 94.23
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 101.95,
+      "end_sec": 103.03
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 109.5,
+      "end_sec": 110.46
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 110.46,
+      "end_sec": 111.7
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 120.5,
+      "end_sec": 121.32
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 219.3,
+      "end_sec": 220.27
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 238.1,
+      "end_sec": 239.49
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 196.0,
+      "end_sec": 196.97
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 232.95,
+      "end_sec": 234.21
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 331.2,
+      "end_sec": 332.39
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nQCyw-l1vw4",
+      "start_sec": 213.5,
+      "end_sec": 214.68
+    }
+  ]
+}
