@@ -55,6 +55,26 @@
      "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch2_pro\\20261112_002_GEN_드라이_맡기면_숨_죽는_패딩\\yt_publisher_fail.png"
     }
    ]
+  },
+  {
+   "started": "2026-11-23T22:36:37+09:00",
+   "steps": [
+    {
+     "t": "22:37:12",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "22:37:42",
+     "msg": "comment posted",
+     "video_id": "LueDuLsCFy4"
+    },
+    {
+     "t": "22:37:47",
+     "msg": "NEEDS USER",
+     "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
+    }
+   ]
   }
  ]
 }

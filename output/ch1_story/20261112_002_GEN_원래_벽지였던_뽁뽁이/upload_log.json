@@ -44,6 +44,38 @@
      "msg": "done"
     }
    ]
+  },
+  {
+   "started": "2026-11-23T21:21:46+09:00",
+   "steps": [
+    {
+     "t": "21:23:05",
+     "msg": "comment posted",
+     "video_id": "J68B8BZWj1w"
+    },
+    {
+     "t": "21:23:45",
+     "msg": "FAILED",
+     "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, yt-list-item-view-model:visible\").filter(has_text=\"고정\").first\n",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261112_002_GEN_원래_벽지였던_뽁뽁이\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T22:21:29+09:00",
+   "steps": [
+    {
+     "t": "22:21:59",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "22:22:49",
+     "msg": "FAILED",
+     "error": "Locator.evaluate: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, yt-list-item-view-model:visible\").filter(has_text=\"고정\").first\n",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261112_002_GEN_원래_벽지였던_뽁뽁이\\yt_publisher_fail.png"
+    }
+   ]
   }
  ]
 }
