@@ -1,0 +1,382 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 33.61,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "청바지 앞에 달린",
+      "highlight_word": "청바지",
+      "start_sec": 0.0,
+      "end_sec": 1.01,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 작은 주머니",
+      "highlight_word": "작은 주머니",
+      "start_sec": 1.01,
+      "end_sec": 1.9,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "뭐 넣는 덴지 앎?",
+      "highlight_word": "뭐 넣는",
+      "start_sec": 1.9,
+      "end_sec": 2.99,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "display_text": "동전 넣는 데 같지만",
+      "highlight_word": "동전",
+      "start_sec": 2.99,
+      "end_sec": 4.12,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "display_text": "원래 이름은",
+      "highlight_word": "원래 이름",
+      "start_sec": 4.12,
+      "end_sec": 4.91,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "display_text": "시계 주머니임",
+      "highlight_word": "시계 주머니",
+      "start_sec": 4.91,
+      "end_sec": 6.06,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 이유",
+      "sentence_group_id": "1단계_2",
+      "display_text": "1800년대 후반엔",
+      "highlight_word": "1800년대",
+      "start_sec": 6.06,
+      "end_sec": 7.22,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 이유",
+      "sentence_group_id": "1단계_2",
+      "display_text": "회중시계를",
+      "highlight_word": "회중시계",
+      "start_sec": 7.22,
+      "end_sec": 7.81,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 이유",
+      "sentence_group_id": "1단계_2",
+      "display_text": "흔히 갖고 다녀서",
+      "highlight_word": "흔히",
+      "start_sec": 7.81,
+      "end_sec": 8.84,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 이유",
+      "sentence_group_id": "1단계_2",
+      "display_text": "거기 넣으라고",
+      "highlight_word": "넣으라고",
+      "start_sec": 8.84,
+      "end_sec": 9.41,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 이유",
+      "sentence_group_id": "1단계_2",
+      "display_text": "만든 거라고",
+      "highlight_word": "만든 거",
+      "start_sec": 9.41,
+      "end_sec": 10.38,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 처음부터 있었다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이 주머니",
+      "highlight_word": "근데",
+      "start_sec": 10.38,
+      "end_sec": 11.5,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 처음부터 있었다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "청바지가 처음",
+      "highlight_word": "처음",
+      "start_sec": 11.5,
+      "end_sec": 12.36,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 처음부터 있었다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "생길 때부터 있었음",
+      "highlight_word": "생길 때부터",
+      "start_sec": 12.36,
+      "end_sec": 13.69,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "1873년",
+      "highlight_word": "1873년",
+      "start_sec": 13.69,
+      "end_sec": 14.9,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "리바이 스트라우스와",
+      "highlight_word": "리바이",
+      "start_sec": 14.9,
+      "end_sec": 15.79,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "재단사 제이콥 데이비스가",
+      "highlight_word": "제이콥",
+      "start_sec": 15.79,
+      "end_sec": 17.08,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "주머니 입구에",
+      "highlight_word": "입구",
+      "start_sec": 17.08,
+      "end_sec": 17.83,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "리벳을 박는 특허를",
+      "highlight_word": "리벳",
+      "start_sec": 17.83,
+      "end_sec": 18.61,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_0",
+      "display_text": "받았는데",
+      "highlight_word": "특허",
+      "start_sec": 18.61,
+      "end_sec": 19.44,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 주머니 넷",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그때 달린 주머니",
+      "highlight_word": "그때",
+      "start_sec": 19.44,
+      "end_sec": 20.44,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 주머니 넷",
+      "sentence_group_id": "3단계_1",
+      "display_text": "네 개 중 하나가",
+      "highlight_word": "네 개",
+      "start_sec": 20.44,
+      "end_sec": 21.17,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 주머니 넷",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바로 이 작은",
+      "highlight_word": "바로",
+      "start_sec": 21.17,
+      "end_sec": 22.02,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 주머니 넷",
+      "sentence_group_id": "3단계_1",
+      "display_text": "주머니였던 거",
+      "highlight_word": "주머니",
+      "start_sec": 22.02,
+      "end_sec": 23.1,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 리벳 역할",
+      "sentence_group_id": "3단계_2",
+      "display_text": "구리 리벳은",
+      "highlight_word": "구리 리벳",
+      "start_sec": 23.1,
+      "end_sec": 23.84,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 리벳 역할",
+      "sentence_group_id": "3단계_2",
+      "display_text": "주머니가 안 찢어지게",
+      "highlight_word": "안 찢어지게",
+      "start_sec": 23.84,
+      "end_sec": 25.03,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 리벳 역할",
+      "sentence_group_id": "3단계_2",
+      "display_text": "입구를 붙잡는",
+      "highlight_word": "붙잡는",
+      "start_sec": 25.03,
+      "end_sec": 25.7,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 리벳 역할",
+      "sentence_group_id": "3단계_2",
+      "display_text": "역할이었고",
+      "highlight_word": "역할",
+      "start_sec": 25.7,
+      "end_sec": 26.66,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 덤: 전쟁",
+      "sentence_group_id": "3단계_3",
+      "display_text": "2차 대전 땐",
+      "highlight_word": "2차 대전",
+      "start_sec": 26.66,
+      "end_sec": 27.49,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 덤: 전쟁",
+      "sentence_group_id": "3단계_3",
+      "display_text": "금속을 아끼려고",
+      "highlight_word": "금속",
+      "start_sec": 27.49,
+      "end_sec": 28.42,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 30,
+      "stage": "3단계: 본문 - 덤: 전쟁",
+      "sentence_group_id": "3단계_3",
+      "display_text": "이 주머니 리벳을",
+      "highlight_word": "리벳",
+      "start_sec": 28.42,
+      "end_sec": 29.27,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 31,
+      "stage": "3단계: 본문 - 덤: 전쟁",
+      "sentence_group_id": "3단계_3",
+      "display_text": "빼기도 했다고",
+      "highlight_word": "빼기도",
+      "start_sec": 29.27,
+      "end_sec": 30.27,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "시계는 사라졌는데",
+      "highlight_word": "사라졌는데",
+      "start_sec": 30.27,
+      "end_sec": 31.41,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 33,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "주머니만",
+      "highlight_word": "주머니만",
+      "start_sec": 31.41,
+      "end_sec": 31.99,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 34,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "150년 넘게 남은 거",
+      "highlight_word": "150년",
+      "start_sec": 31.99,
+      "end_sec": 33.61,
+      "duration_sec": 1.62
+    }
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.01,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 10.34,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이 주머니') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 1.0,
+    "bgm_under_db": -15.4
+  }
+}

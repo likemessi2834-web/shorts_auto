@@ -1,0 +1,410 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "리바이스 501 청바지 작은 주머니(워치 포켓)",
+  "upload_short_title": "다섯 번째 주머니가 아니라는 작은 주머니",
+  "selected_banner_title": "다섯 번째 주머니가 아니라는 작은 주머니",
+  "banner_highlight_word": "아니라는",
+  "selected_formula": "F2-8g 놀란 되묻기(T-101) / F3-썰A-h 정체 재정의",
+  "selection_reason": "흔한 별명(다섯 번째 주머니)을 회사 역사가 말로 뒤집음",
+  "title_candidates": [
+    {
+      "title": "청바지 작은 주머니의 원래 이름",
+      "formula": "F1 정체 한 줄",
+      "rationale": "(A) 보이는 물건의 정체를 묻는 이유형"
+    },
+    {
+      "title": "다섯 번째 주머니가 아니라는 작은 주머니",
+      "formula": "F1 상식 반대",
+      "rationale": "(B) 놀란 되묻기(F2-8g)와 같은 뜻"
+    },
+    {
+      "title": "전쟁 때 리벳을 뺀 청바지",
+      "formula": "F1 사건 한 줄",
+      "rationale": "버림: 덤을 제목에서 미리 씀"
+    }
+  ],
+  "topic_group": "패션",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "text": "아니 청바지 / 이 작은 주머니가 / 다섯 번째 주머니가 / 아니라고? /"
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "text": "1996년 리바이스 광고는 / 이 주머니를 / 1873년부터 / 모두가 놓친 / 다섯 번째 주머니라고 / 불렀는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 틀린 말",
+      "text": "근데 회사 역사가는 / 그게 틀린 말이라고 / 직접 밝힘 /"
+    },
+    {
+      "stage": "3단계: 본문 - 원래 설계",
+      "text": "작은 주머니는 / 1873년 첫 청바지부터 / 있던 시계 주머니고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 뒷주머니 하나",
+      "text": "그땐 뒷주머니가 / 딱 하나뿐이었음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크",
+      "text": "진짜 다섯 번째는 / 1901년에 생긴 / 왼쪽 뒷주머니라고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 덤",
+      "text": "그래서 회사는 / 그 뒷주머니를 / 공식 다섯 번째 / 주머니로 친다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "text": "여러분은 / 이 작은 주머니 / 써 본 적 있음? /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 청바지 이 작은 주머니가 다섯 번째 주머니가 아니라고?",
+      "display_text": "아니 청바지",
+      "tts_text": "아니 청바지",
+      "highlight_word": "청바지",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 청바지 이 작은 주머니가 다섯 번째 주머니가 아니라고?",
+      "display_text": "이 작은 주머니가",
+      "tts_text": "이 작은 주머니가",
+      "highlight_word": "작은 주머니",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 청바지 이 작은 주머니가 다섯 번째 주머니가 아니라고?",
+      "display_text": "다섯 번째 주머니가",
+      "tts_text": "다섯 번째 주머니가",
+      "highlight_word": "다섯 번째",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 청바지 이 작은 주머니가 다섯 번째 주머니가 아니라고?",
+      "display_text": "아니라고?",
+      "tts_text": "아니라고?",
+      "highlight_word": "아니라고?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "1996년 리바이스 광고는",
+      "tts_text": "천구백구십육 년 리바이스 광고는",
+      "highlight_word": "1996년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "이 주머니를",
+      "tts_text": "이 주머니를",
+      "highlight_word": "이 주머니",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "1873년부터",
+      "tts_text": "천팔백칠십삼 년부터",
+      "highlight_word": "1873년부터",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "모두가 놓친",
+      "tts_text": "모두가 놓친",
+      "highlight_word": "놓친",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "다섯 번째 주머니라고",
+      "tts_text": "다섯 번째 주머니라고",
+      "highlight_word": "다섯 번째",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 광고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데",
+      "display_text": "불렀는데",
+      "tts_text": "불렀는데",
+      "highlight_word": "불렀는데",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 틀린 말",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사 역사가는 그게 틀린 말이라고 직접 밝힘",
+      "display_text": "근데 회사 역사가는",
+      "tts_text": "근데 회사 역사가는",
+      "highlight_word": "역사가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 틀린 말",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사 역사가는 그게 틀린 말이라고 직접 밝힘",
+      "display_text": "그게 틀린 말이라고",
+      "tts_text": "그게 틀린 말이라고",
+      "highlight_word": "틀린 말",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 틀린 말",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 회사 역사가는 그게 틀린 말이라고 직접 밝힘",
+      "display_text": "직접 밝힘",
+      "tts_text": "직접 밝힘",
+      "highlight_word": "밝힘",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원래 설계",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "작은 주머니는 천팔백칠십삼 년 첫 청바지부터 있던 시계 주머니고",
+      "display_text": "작은 주머니는",
+      "tts_text": "작은 주머니는",
+      "highlight_word": "작은 주머니",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원래 설계",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "작은 주머니는 천팔백칠십삼 년 첫 청바지부터 있던 시계 주머니고",
+      "display_text": "1873년 첫 청바지부터",
+      "tts_text": "천팔백칠십삼 년 첫 청바지부터",
+      "highlight_word": "첫 청바지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원래 설계",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "작은 주머니는 천팔백칠십삼 년 첫 청바지부터 있던 시계 주머니고",
+      "display_text": "있던 시계 주머니고",
+      "tts_text": "있던 시계 주머니고",
+      "highlight_word": "시계 주머니",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 뒷주머니 하나",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그땐 뒷주머니가 딱 하나뿐이었음",
+      "display_text": "그땐 뒷주머니가",
+      "tts_text": "그땐 뒷주머니가",
+      "highlight_word": "뒷주머니",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 뒷주머니 하나",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그땐 뒷주머니가 딱 하나뿐이었음",
+      "display_text": "딱 하나뿐이었음",
+      "tts_text": "딱 하나뿐이었음",
+      "highlight_word": "하나뿐",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "진짜 다섯 번째는 천구백일 년에 생긴 왼쪽 뒷주머니라고",
+      "display_text": "진짜 다섯 번째는",
+      "tts_text": "진짜 다섯 번째는",
+      "highlight_word": "진짜",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "진짜 다섯 번째는 천구백일 년에 생긴 왼쪽 뒷주머니라고",
+      "display_text": "1901년에 생긴",
+      "tts_text": "천구백일 년에 생긴",
+      "highlight_word": "1901년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "진짜 다섯 번째는 천구백일 년에 생긴 왼쪽 뒷주머니라고",
+      "display_text": "왼쪽 뒷주머니라고",
+      "tts_text": "왼쪽 뒷주머니라고",
+      "highlight_word": "왼쪽 뒷주머니",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 회사는 그 뒷주머니를 공식 다섯 번째 주머니로 친다고",
+      "display_text": "그래서 회사는",
+      "tts_text": "그래서 회사는",
+      "highlight_word": "회사는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 회사는 그 뒷주머니를 공식 다섯 번째 주머니로 친다고",
+      "display_text": "그 뒷주머니를",
+      "tts_text": "그 뒷주머니를",
+      "highlight_word": "뒷주머니",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 회사는 그 뒷주머니를 공식 다섯 번째 주머니로 친다고",
+      "display_text": "공식 다섯 번째",
+      "tts_text": "공식 다섯 번째",
+      "highlight_word": "공식",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 회사는 그 뒷주머니를 공식 다섯 번째 주머니로 친다고",
+      "display_text": "주머니로 친다고",
+      "tts_text": "주머니로 친다고",
+      "highlight_word": "친다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 이 작은 주머니 써 본 적 있음?",
+      "display_text": "여러분은",
+      "tts_text": "여러분은",
+      "highlight_word": "여러분",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 이 작은 주머니 써 본 적 있음?",
+      "display_text": "이 작은 주머니",
+      "tts_text": "이 작은 주머니",
+      "highlight_word": "작은 주머니",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 이 작은 주머니 써 본 적 있음?",
+      "display_text": "써 본 적 있음?",
+      "tts_text": "써 본 적 있음?",
+      "highlight_word": "있음?",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "아니 청바지 이 작은 주머니가 다섯 번째 주머니가 아니라고?. 천구백구십육 년 리바이스 광고는 이 주머니를 천팔백칠십삼 년부터 모두가 놓친 다섯 번째 주머니라고 불렀는데. 근데 회사 역사가는 그게 틀린 말이라고 직접 밝힘. 작은 주머니는 천팔백칠십삼 년 첫 청바지부터 있던 시계 주머니고. 그땐 뒷주머니가 딱 하나뿐이었음. 진짜 다섯 번째는 천구백일 년에 생긴 왼쪽 뒷주머니라고. 그래서 회사는 그 뒷주머니를 공식 다섯 번째 주머니로 친다고. 여러분은 이 작은 주머니 써 본 적 있음?",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 청바지는 1873년 5월 20일 리바이 스트라우스와 재단사 제이콥 데이비스가 받은 '주머니 입구 고정' 특허에서 시작됐어요 (리바이스 공식 블로그)\n· 처음 청바지는 '웨이스트 오버올'이라고 불렸고 주머니가 네 개였어요\n· 뒷주머니의 활 모양 박음질은 '아큐에이트'라는 이름으로 상표 등록돼 있대요\n· 1937년부터는 뒷주머니 리벳을 천으로 덮었다고 해요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "청바지 작은 주머니",
+      "워치 포켓",
+      "리바이스 역사"
+    ],
+    "en": [
+      "jeans watch pocket",
+      "Levi's fifth pocket history"
+    ],
+    "zh": [
+      "牛仔裤 小口袋"
+    ]
+  },
+  "hashtags": [
+    "청바지",
+    "리바이스",
+    "워치포켓",
+    "패션상식",
+    "잡학",
+    "속사정"
+  ],
+  "upload_description": "청바지 작은 주머니는 다섯 번째 주머니가 아니다?\n#청바지 #리바이스 #워치포켓 #패션상식 #잡학 #속사정 #쇼츠",
+  "angle_diff_note": "다섯 번째 주머니 오해 → 진짜는 1901년 뒷주머니. A는 시계 주머니 정체",
+  "fact_sources": [
+    {
+      "claim": "#J1 1873년 리바이 스트라우스와 제이콥 데이비스가 미국 특허 139,121호 '주머니 입구 고정 개선' 받음",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2017/01/12/pockets-full-history/",
+      "quote": "In 1873, Levi Strauss & Co. and Jacob Davis received U.S. Patent No. 139,121 for Improvement in Fastening Pocket-Openings."
+    },
+    {
+      "claim": "#J2 첫 바지의 주머니 네 개 모두 리벳 — 앞 셋(오른쪽 큰 주머니 위 작은 주머니 포함), 뒤 하나; 구리 리벳은 주머니가 찢어지지 않게 입구를 튼튼하게",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2017/01/12/pockets-full-history/",
+      "quote": "There were four pockets on the original pants and all of them were riveted—three on the front, including a small pocket above the larger right pocket. There was also one riveted back pocket ... Copper rivets kept the pockets from ripping"
+    },
+    {
+      "claim": "#J3 작은 주머니 이름은 워치 포켓 — 1800년대 후반 흔히 지니던 회중시계를 넣으려던 것",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2017/01/12/pockets-full-history/",
+      "quote": "The small pocket on the right front side is called a watch pocket, since it was intended to store a pocket watch — a typical possession during the late 1800s."
+    },
+    {
+      "claim": "#J4 2차 세계대전 때 금속을 아끼려고 워치 포켓의 리벳을 뺌",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2017/01/12/pockets-full-history/",
+      "quote": "During World War II, we removed the rivets on the watch pocket to save metal needed for the war effort."
+    },
+    {
+      "claim": "#J5 1996년 리바이스 광고 'Pool Boy'가 작은 주머니를 '1873년부터 간과된 다섯 번째 주머니'라고 부름 — 회사 역사가는 틀린 말이라고 함(원래 설계의 일부)",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2021/05/03/the-story-behind-the-official-fifth-pocket/",
+      "quote": "The ad ends with a voice over, \"The Fifth Pocket, Overlooked Since 1873.\" ... There was just one problem: That tiny pocket is not the fifth pocket. In reality, that little pocket ... was part of the original design."
+    },
+    {
+      "claim": "#J6 처음엔 뒷주머니가 하나뿐, 1901년 두 번째 뒷주머니 추가 — 이것이 진짜 '다섯 번째 주머니'(뒤 왼쪽)",
+      "source": "https://web.archive.org/web/2024/https://www.levistrauss.com/2021/05/03/the-story-behind-the-official-fifth-pocket/",
+      "quote": "But there was also one — yes, just one — pocket on the back side of the overalls. This single back pocket design lasted for several decades until 1901, when we added a second back pocket ... the second back pocket — the real \"fifth pocket\""
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문 다름. 훅 A 이유 질문 vs B 놀란 되묻기"
+}
