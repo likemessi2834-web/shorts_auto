@@ -1,0 +1,302 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 25.61,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "아니 이 말랑한",
+      "highlight_word": "말랑한",
+      "start_sec": 0.0,
+      "end_sec": 1.09,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "매직블럭이",
+      "highlight_word": "매직블럭",
+      "start_sec": 1.09,
+      "end_sec": 1.67,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "사포라고?",
+      "highlight_word": "사포라고?",
+      "start_sec": 1.67,
+      "end_sec": 2.58,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 겉",
+      "sentence_group_id": "1단계_1",
+      "display_text": "손으로 누르면",
+      "highlight_word": "누르면",
+      "start_sec": 2.58,
+      "end_sec": 3.44,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 겉",
+      "sentence_group_id": "1단계_1",
+      "display_text": "폭신한데",
+      "highlight_word": "폭신한데",
+      "start_sec": 3.44,
+      "end_sec": 4.4,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 현미경",
+      "sentence_group_id": "1단계_2",
+      "display_text": "현미경으로 보면",
+      "highlight_word": "현미경",
+      "start_sec": 4.4,
+      "end_sec": 5.21,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 현미경",
+      "sentence_group_id": "1단계_2",
+      "display_text": "가는 줄이",
+      "highlight_word": "가는 줄",
+      "start_sec": 5.21,
+      "end_sec": 5.79,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 현미경",
+      "sentence_group_id": "1단계_2",
+      "display_text": "그물처럼 얽혀 있음",
+      "highlight_word": "그물",
+      "start_sec": 5.79,
+      "end_sec": 7.28,
+      "duration_sec": 1.49
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 줄이 단단",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이 줄 하나하나가",
+      "highlight_word": "줄 하나하나",
+      "start_sec": 7.28,
+      "end_sec": 8.71,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 줄이 단단",
+      "sentence_group_id": "2단계_0",
+      "display_text": "아주 단단한 재질이라",
+      "highlight_word": "단단한",
+      "start_sec": 8.71,
+      "end_sec": 10.39,
+      "duration_sec": 1.68
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 사포",
+      "sentence_group_id": "3단계_0",
+      "display_text": "문지르면",
+      "highlight_word": "문지르면",
+      "start_sec": 10.39,
+      "end_sec": 11.08,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 사포",
+      "sentence_group_id": "3단계_0",
+      "display_text": "아주 고운 사포처럼",
+      "highlight_word": "고운 사포",
+      "start_sec": 11.08,
+      "end_sec": 12.14,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 사포",
+      "sentence_group_id": "3단계_0",
+      "display_text": "작은 홈 속까지",
+      "highlight_word": "홈 속",
+      "start_sec": 12.14,
+      "end_sec": 12.97,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 사포",
+      "sentence_group_id": "3단계_0",
+      "display_text": "긁어 냄",
+      "highlight_word": "긁어",
+      "start_sec": 12.97,
+      "end_sec": 13.78,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 말랑한 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "말랑하게 느껴지는 건",
+      "highlight_word": "말랑하게",
+      "start_sec": 13.78,
+      "end_sec": 14.94,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 말랑한 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "거품끼리 이어진",
+      "highlight_word": "이어진",
+      "start_sec": 14.94,
+      "end_sec": 16.12,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 말랑한 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "구조 때문이라고",
+      "highlight_word": "구조",
+      "start_sec": 16.12,
+      "end_sec": 17.33,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그래서 닦을 때",
+      "highlight_word": "닦을 때",
+      "start_sec": 17.33,
+      "end_sec": 18.08,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "나오는 가루도",
+      "highlight_word": "가루",
+      "start_sec": 18.08,
+      "end_sec": 18.72,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "같이 때를 가는데",
+      "highlight_word": "때를",
+      "start_sec": 18.72,
+      "end_sec": 19.57,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "이 가루가",
+      "highlight_word": "이 가루",
+      "start_sec": 19.57,
+      "end_sec": 20.11,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "미세플라스틱이라",
+      "highlight_word": "미세플라스틱",
+      "start_sec": 20.11,
+      "end_sec": 20.97,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "오염원이 될 수 있다는",
+      "highlight_word": "오염원",
+      "start_sec": 20.97,
+      "end_sec": 21.94,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 덤: 가루",
+      "sentence_group_id": "3단계_2",
+      "display_text": "지적도 있음",
+      "highlight_word": "지적",
+      "start_sec": 21.94,
+      "end_sec": 22.91,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여러분은 매직블럭",
+      "highlight_word": "매직블럭",
+      "start_sec": 22.91,
+      "end_sec": 24.16,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "어디 닦을 때",
+      "highlight_word": "어디",
+      "start_sec": 24.16,
+      "end_sec": 24.71,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "쓰고 있음?",
+      "highlight_word": "쓰고 있음?",
+      "start_sec": 24.71,
+      "end_sec": 25.61,
+      "duration_sec": 0.9
+    }
+  ],
+  "bgm": {
+    "track": "investigations",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.09,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.24,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이 줄 하나하') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.847,
+    "bgm_under_db": -19.0
+  }
+}

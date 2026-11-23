@@ -1,0 +1,223 @@
+{
+  "prod_id": "20261123_025_GEN_매직블럭이_사포라고_B",
+  "account_code": "ch4_mix",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "scheduled",
+  "created_at": "2026-11-23T06:48:59.261100",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "매직블럭이 사포라고?",
+      "description": "말랑한 매직블럭이 사실은 아주 고운 사포?\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정 #쇼츠\n\n🎵 \"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 멜라민 폼은 1984년 독일 화학회사 BASF가 '바소텍트(Basotect)'라는 이름으로 처음 상업 생산했어요\n· BASF는 지금도 이 폼을 사무실·식당·공연장의 흡음재, 차량·배관 단열재로 팔고 있어요 (BASF 공식 페이지)\n· 고운 사포처럼 긁어내는 원리라, 광택 코팅이나 무른 표면은 긁힐 수 있으니 눈에 안 띄는 곳에 먼저 써 보세요\n· 닦을 때 나온 가루는 미세플라스틱이라 오염원이 될 수 있다는 지적도 있어요"
+    },
+    "instagram_reels": "매직블럭이 사포라고?\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정 #릴스",
+    "tiktok": "매직블럭이 사포라고?\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정",
+    "threads": "매직블럭이 사포라고?",
+    "naver_clip": "매직블럭이 사포라고?\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정"
+  },
+  "applied_rules": [
+    "RULE-CH4_MIX-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 4.5,
+      "end_sec": 5.59
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 5.59,
+      "end_sec": 6.17
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 6.17,
+      "end_sec": 7.08
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 16.5,
+      "end_sec": 17.36
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 17.36,
+      "end_sec": 18.32
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 55.0,
+      "end_sec": 55.81
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 55.81,
+      "end_sec": 56.39
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 56.39,
+      "end_sec": 57.88
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 75.0,
+      "end_sec": 76.43
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 76.43,
+      "end_sec": 78.11
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 25.5,
+      "end_sec": 26.19
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 26.19,
+      "end_sec": 27.25
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 27.25,
+      "end_sec": 28.08
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 28.08,
+      "end_sec": 28.89
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 102.5,
+      "end_sec": 103.66
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 103.66,
+      "end_sec": 104.84
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 104.84,
+      "end_sec": 106.05
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 28.5,
+      "end_sec": 29.25
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 29.25,
+      "end_sec": 29.89
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 29.89,
+      "end_sec": 30.74
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 30.74,
+      "end_sec": 31.28
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 87.5,
+      "end_sec": 88.36
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 88.36,
+      "end_sec": 89.33
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 89.33,
+      "end_sec": 90.3
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 39.5,
+      "end_sec": 40.75
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 40.75,
+      "end_sec": 41.3
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 41.3,
+      "end_sec": 42.2
+    }
+  ],
+  "youtube": {
+    "video_id": "eVoncmhyj44",
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-27T13:00:00+09:00",
+    "url": "https://youtube.com/shorts/eVoncmhyj44"
+  }
+}

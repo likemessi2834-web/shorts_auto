@@ -1,0 +1,405 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "멜라민 폼 스펀지(매직블럭)",
+  "upload_short_title": "매직블럭은 원래 방음재였다",
+  "selected_banner_title": "매직블럭은 원래 방음재였다",
+  "banner_highlight_word": "방음재",
+  "selected_formula": "F2-3 정체 은폐 → 공개 / F3-썰A-h 정체 재정의",
+  "selection_reason": "흔한 청소템의 첫 정체(건축 방음재)를 공식 영상으로 보여 줌",
+  "title_candidates": [
+    {
+      "title": "매직블럭은 원래 방음재였다",
+      "formula": "F1 정체 반전 한 줄",
+      "rationale": "(A) 정체 숨김·상식 반대"
+    },
+    {
+      "title": "매직블럭이 사포라고?",
+      "formula": "F1 놀란 되묻기",
+      "rationale": "(B) F2-8g와 같은 뜻"
+    },
+    {
+      "title": "현미경으로 본 매직블럭",
+      "formula": "F1 시연 한 줄",
+      "rationale": "버림: 약속이 약함"
+    }
+  ],
+  "topic_group": "생활·청소",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "text": "이 하얀 스펀지 / 원래는 / 청소용이 아니었음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "text": "매직블럭 재료인 / 멜라민 폼은 / 1984년 / 독일 화학회사 / BASF가 / 건물용으로 낸 거였음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 쓰임",
+      "text": "소리를 빨아들이는 / 방음재랑 / 열을 막는 / 단열재로 팔았고 /"
+    },
+    {
+      "stage": "1단계: 앞 - 지금도",
+      "text": "지금도 클럽 천장에 / 이렇게 매달려 있음 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 근데 왜 때가",
+      "text": "근데 이걸로 문지르면 / 왜 때가 지워질까? /"
+    },
+    {
+      "stage": "3단계: 본문 - 현미경",
+      "text": "현미경으로 보면 / 거품이 아니라 / 가는 줄이 얽힌 / 그물임 /"
+    },
+    {
+      "stage": "3단계: 본문 - 원리",
+      "text": "이 줄이 아주 단단해서 / 문지르면 고운 사포처럼 / 작은 홈 속 때까지 / 긁어낸다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "text": "벽에 붙이던 방음재로 / 싱크대를 / 닦고 있던 거 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "이 하얀 스펀지 원래는 청소용이 아니었음",
+      "display_text": "이 하얀 스펀지",
+      "tts_text": "이 하얀 스펀지",
+      "highlight_word": "하얀 스펀지",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "이 하얀 스펀지 원래는 청소용이 아니었음",
+      "display_text": "원래는",
+      "tts_text": "원래는",
+      "highlight_word": "원래는",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "이 하얀 스펀지 원래는 청소용이 아니었음",
+      "display_text": "청소용이 아니었음",
+      "tts_text": "청소용이 아니었음",
+      "highlight_word": "아니었음",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "매직블럭 재료인",
+      "tts_text": "매직블럭 재료인",
+      "highlight_word": "매직블럭",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "멜라민 폼은",
+      "tts_text": "멜라민 폼은",
+      "highlight_word": "멜라민 폼",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "1984년",
+      "tts_text": "천구백팔십사 년",
+      "highlight_word": "1984년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "독일 화학회사",
+      "tts_text": "독일 화학회사",
+      "highlight_word": "화학회사",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "BASF가",
+      "tts_text": "바스프가",
+      "highlight_word": "BASF",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음",
+      "display_text": "건물용으로 낸 거였음",
+      "tts_text": "건물용으로 낸 거였음",
+      "highlight_word": "건물용",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "소리를 빨아들이는 방음재랑 열을 막는 단열재로 팔았고",
+      "display_text": "소리를 빨아들이는",
+      "tts_text": "소리를 빨아들이는",
+      "highlight_word": "소리",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "소리를 빨아들이는 방음재랑 열을 막는 단열재로 팔았고",
+      "display_text": "방음재랑",
+      "tts_text": "방음재랑",
+      "highlight_word": "방음재",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "소리를 빨아들이는 방음재랑 열을 막는 단열재로 팔았고",
+      "display_text": "열을 막는",
+      "tts_text": "열을 막는",
+      "highlight_word": "열을",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "소리를 빨아들이는 방음재랑 열을 막는 단열재로 팔았고",
+      "display_text": "단열재로 팔았고",
+      "tts_text": "단열재로 팔았고",
+      "highlight_word": "단열재",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 지금도",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "지금도 클럽 천장에 이렇게 매달려 있음",
+      "display_text": "지금도 클럽 천장에",
+      "tts_text": "지금도 클럽 천장에",
+      "highlight_word": "클럽 천장",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 지금도",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "지금도 클럽 천장에 이렇게 매달려 있음",
+      "display_text": "이렇게 매달려 있음",
+      "tts_text": "이렇게 매달려 있음",
+      "highlight_word": "매달려",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 근데 왜 때가",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이걸로 문지르면 왜 때가 지워질까?",
+      "display_text": "근데 이걸로 문지르면",
+      "tts_text": "근데 이걸로 문지르면",
+      "highlight_word": "문지르면",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 근데 왜 때가",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이걸로 문지르면 왜 때가 지워질까?",
+      "display_text": "왜 때가 지워질까?",
+      "tts_text": "왜 때가 지워질까?",
+      "highlight_word": "때가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "현미경으로 보면 거품이 아니라 가는 줄이 얽힌 그물임",
+      "display_text": "현미경으로 보면",
+      "tts_text": "현미경으로 보면",
+      "highlight_word": "현미경",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "현미경으로 보면 거품이 아니라 가는 줄이 얽힌 그물임",
+      "display_text": "거품이 아니라",
+      "tts_text": "거품이 아니라",
+      "highlight_word": "거품",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "현미경으로 보면 거품이 아니라 가는 줄이 얽힌 그물임",
+      "display_text": "가는 줄이 얽힌",
+      "tts_text": "가는 줄이 얽힌",
+      "highlight_word": "가는 줄",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "현미경으로 보면 거품이 아니라 가는 줄이 얽힌 그물임",
+      "display_text": "그물임",
+      "tts_text": "그물임",
+      "highlight_word": "그물",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 줄이 아주 단단해서 문지르면 고운 사포처럼 작은 홈 속 때까지 긁어낸다고",
+      "display_text": "이 줄이 아주 단단해서",
+      "tts_text": "이 줄이 아주 단단해서",
+      "highlight_word": "단단해서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 줄이 아주 단단해서 문지르면 고운 사포처럼 작은 홈 속 때까지 긁어낸다고",
+      "display_text": "문지르면 고운 사포처럼",
+      "tts_text": "문지르면 고운 사포처럼",
+      "highlight_word": "고운 사포",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 줄이 아주 단단해서 문지르면 고운 사포처럼 작은 홈 속 때까지 긁어낸다고",
+      "display_text": "작은 홈 속 때까지",
+      "tts_text": "작은 홈 속 때까지",
+      "highlight_word": "홈 속",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 줄이 아주 단단해서 문지르면 고운 사포처럼 작은 홈 속 때까지 긁어낸다고",
+      "display_text": "긁어낸다고",
+      "tts_text": "긁어낸다고",
+      "highlight_word": "긁어낸다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이던 방음재로 싱크대를 닦고 있던 거",
+      "display_text": "벽에 붙이던 방음재로",
+      "tts_text": "벽에 붙이던 방음재로",
+      "highlight_word": "방음재",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이던 방음재로 싱크대를 닦고 있던 거",
+      "display_text": "싱크대를",
+      "tts_text": "싱크대를",
+      "highlight_word": "싱크대",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "벽에 붙이던 방음재로 싱크대를 닦고 있던 거",
+      "display_text": "닦고 있던 거",
+      "tts_text": "닦고 있던 거",
+      "highlight_word": "닦고",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "이 하얀 스펀지 원래는 청소용이 아니었음. 매직블럭 재료인 멜라민 폼은 천구백팔십사 년 독일 화학회사 바스프가 건물용으로 낸 거였음. 소리를 빨아들이는 방음재랑 열을 막는 단열재로 팔았고. 지금도 클럽 천장에 이렇게 매달려 있음. 근데 이걸로 문지르면 왜 때가 지워질까?. 현미경으로 보면 거품이 아니라 가는 줄이 얽힌 그물임. 이 줄이 아주 단단해서 문지르면 고운 사포처럼 작은 홈 속 때까지 긁어낸다고. 벽에 붙이던 방음재로 싱크대를 닦고 있던 거",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 멜라민 폼은 1984년 독일 화학회사 BASF가 '바소텍트(Basotect)'라는 이름으로 처음 상업 생산했어요\n· BASF는 지금도 이 폼을 사무실·식당·공연장의 흡음재, 차량·배관 단열재로 팔고 있어요 (BASF 공식 페이지)\n· 고운 사포처럼 긁어내는 원리라, 광택 코팅이나 무른 표면은 긁힐 수 있으니 눈에 안 띄는 곳에 먼저 써 보세요\n· 닦을 때 나온 가루는 미세플라스틱이라 오염원이 될 수 있다는 지적도 있어요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "매직블럭 원리",
+      "멜라민폼",
+      "매직블럭 현미경"
+    ],
+    "en": [
+      "melamine foam microscope",
+      "magic eraser how it works Basotect"
+    ],
+    "zh": [
+      "三聚氰胺海绵 原理"
+    ]
+  },
+  "hashtags": [
+    "매직블럭",
+    "멜라민폼",
+    "청소꿀팁",
+    "살림",
+    "생활상식",
+    "속사정"
+  ],
+  "upload_description": "싱크대 닦던 매직블럭, 원래는 건물 방음재였다\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정 #쇼츠",
+  "angle_diff_note": "정체(1984 BASF 건축 방음·단열재) → 클럽 천장 → 왜 때가 지워지나(현미경). B는 사포 원리와 가루",
+  "fact_sources": [
+    {
+      "claim": "#M1 1984년 BASF가 첫 상업용 멜라민 수지 폼 '바소텍트'를 내놓았고, 처음엔 건축용 불에 강한 방음·단열재로 팔았음",
+      "source": "https://en.wikipedia.org/wiki/Melamine_foam",
+      "quote": "In 1984, BASF launched the first commercially produced melamine resin foam, Basotect, which was originally marketed as a flame-retardant solution for soundproofing and thermal insulation in construction."
+    },
+    {
+      "claim": "#M2 BASF 설명: 흡음·단열·가벼움·연마성, 난연제를 넣지 않아도 불에 강함; 가는 줄이 얽힌 그물 구조의 열린 셀 폼",
+      "source": "https://plastics-rubber.basf.com/global/en/performance_polymers/products/basotect",
+      "quote": "High sound absorption capacity / Good thermal insulation properties / Low weight / Abrasiveness / Flame resistance – without the addition of flame retardants ... a flexible, open-cell foam made from melamine resin ... intricate spatial mesh structure that is formed by thin ribs"
+    },
+    {
+      "claim": "#M3 멜라민 폼은 매직블럭 같은 연마 세정 스펀지의 주성분",
+      "source": "https://en.wikipedia.org/wiki/Melamine_foam",
+      "quote": "It is the active component of a number of abrasive cleaner sponges, notably the Magic Eraser."
+    },
+    {
+      "claim": "#M4 재질이 아주 단단해서 청소할 때 아주 고운 사포처럼 작은 홈 속까지 긁음; 크게 보면 거품이 이어져 있어 말랑하게 느껴짐",
+      "source": "https://en.wikipedia.org/wiki/Melamine_foam",
+      "quote": "its polymeric substance is very hard, so that when used for cleaning it works like extremely fine sandpaper, getting into tiny grooves and pits ... On a larger scale, the material feels soft because the reticulated foam bubbles interconnect."
+    },
+    {
+      "claim": "#M5 닦을 때 나오는 폼 찌꺼기가 연마제 역할을 하며 미세플라스틱이라 오염원이 될 수 있음",
+      "source": "https://en.wikipedia.org/wiki/Melamine_foam",
+      "quote": "The foam residue contributes to the cleaning as an abrasive and is a microplastic that may become a pollutant."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 정체 은폐 vs B 놀란 되묻기"
+}

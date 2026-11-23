@@ -1,0 +1,230 @@
+{
+  "prod_id": "20261123_024_GEN_매직블럭은_원래_방음재였다",
+  "account_code": "ch4_mix",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "scheduled",
+  "created_at": "2026-11-23T06:47:50.909382",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "매직블럭은 원래 방음재였다",
+      "description": "싱크대 닦던 매직블럭, 원래는 건물 방음재였다\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정 #쇼츠\n\n🎵 \"Sneaky Adventure\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 멜라민 폼은 1984년 독일 화학회사 BASF가 '바소텍트(Basotect)'라는 이름으로 처음 상업 생산했어요\n· BASF는 지금도 이 폼을 사무실·식당·공연장의 흡음재, 차량·배관 단열재로 팔고 있어요 (BASF 공식 페이지)\n· 고운 사포처럼 긁어내는 원리라, 광택 코팅이나 무른 표면은 긁힐 수 있으니 눈에 안 띄는 곳에 먼저 써 보세요\n· 닦을 때 나온 가루는 미세플라스틱이라 오염원이 될 수 있다는 지적도 있어요"
+    },
+    "instagram_reels": "매직블럭은 원래 방음재였다\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정 #릴스",
+    "tiktok": "매직블럭은 원래 방음재였다\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정",
+    "threads": "매직블럭은 원래 방음재였다",
+    "naver_clip": "매직블럭은 원래 방음재였다\n#매직블럭 #멜라민폼 #청소꿀팁 #살림 #생활상식 #속사정"
+  },
+  "applied_rules": [
+    "RULE-CH4_MIX-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 1.5,
+      "end_sec": 2.51
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 2.51,
+      "end_sec": 3.01
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 3.01,
+      "end_sec": 4.42
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 145.0,
+      "end_sec": 145.86
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 145.86,
+      "end_sec": 146.46
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 146.46,
+      "end_sec": 147.48
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 100.5,
+      "end_sec": 101.36
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 101.36,
+      "end_sec": 101.86
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 101.86,
+      "end_sec": 103.3
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Z_NlfYtyM_o",
+      "start_sec": 36.0,
+      "end_sec": 36.97
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Z_NlfYtyM_o",
+      "start_sec": 36.97,
+      "end_sec": 37.52
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 40.0,
+      "end_sec": 40.53
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-6_KZGPekTg",
+      "start_sec": 40.53,
+      "end_sec": 41.85
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Z_NlfYtyM_o",
+      "start_sec": 87.0,
+      "end_sec": 88.21
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Z_NlfYtyM_o",
+      "start_sec": 88.21,
+      "end_sec": 89.65
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 24.0,
+      "end_sec": 25.39
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 25.39,
+      "end_sec": 26.75
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 30.0,
+      "end_sec": 30.92
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 30.92,
+      "end_sec": 31.59
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 57.5,
+      "end_sec": 58.41
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 58.41,
+      "end_sec": 59.15
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 85.0,
+      "end_sec": 86.21
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=m5zMv9ywfP8",
+      "start_sec": 86.21,
+      "end_sec": 87.69
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 26.5,
+      "end_sec": 27.4
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 27.4,
+      "end_sec": 28.41
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 45.0,
+      "end_sec": 46.33
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 46.33,
+      "end_sec": 46.83
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bqXTLEHQK8w",
+      "start_sec": 46.83,
+      "end_sec": 47.78
+    }
+  ],
+  "youtube": {
+    "video_id": "18Ry1tlL7Qk",
+    "channel_id": "UCvgvCLvg5PxfU30xDcsFljA",
+    "publish_at": "2026-11-27T19:00:00+09:00",
+    "url": "https://youtube.com/shorts/18Ry1tlL7Qk"
+  }
+}

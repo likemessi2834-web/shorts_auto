@@ -1,0 +1,312 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 27.59,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 하얀 스펀지",
+      "highlight_word": "하얀 스펀지",
+      "start_sec": 0.0,
+      "end_sec": 1.01,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "원래는",
+      "highlight_word": "원래는",
+      "start_sec": 1.01,
+      "end_sec": 1.51,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 정체 은폐(F2-3)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "청소용이 아니었음",
+      "highlight_word": "아니었음",
+      "start_sec": 1.51,
+      "end_sec": 2.92,
+      "duration_sec": 1.41
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "매직블럭 재료인",
+      "highlight_word": "매직블럭",
+      "start_sec": 2.92,
+      "end_sec": 3.78,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "멜라민 폼은",
+      "highlight_word": "멜라민 폼",
+      "start_sec": 3.78,
+      "end_sec": 4.38,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1984년",
+      "highlight_word": "1984년",
+      "start_sec": 4.38,
+      "end_sec": 5.4,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "독일 화학회사",
+      "highlight_word": "화학회사",
+      "start_sec": 5.4,
+      "end_sec": 6.26,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "BASF가",
+      "highlight_word": "BASF",
+      "start_sec": 6.26,
+      "end_sec": 6.76,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 정체 공개",
+      "sentence_group_id": "1단계_1",
+      "display_text": "건물용으로 낸 거였음",
+      "highlight_word": "건물용",
+      "start_sec": 6.76,
+      "end_sec": 8.2,
+      "duration_sec": 1.44
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "display_text": "소리를 빨아들이는",
+      "highlight_word": "소리",
+      "start_sec": 8.2,
+      "end_sec": 9.17,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "display_text": "방음재랑",
+      "highlight_word": "방음재",
+      "start_sec": 9.17,
+      "end_sec": 9.72,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "display_text": "열을 막는",
+      "highlight_word": "열을",
+      "start_sec": 9.72,
+      "end_sec": 10.25,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 쓰임",
+      "sentence_group_id": "1단계_2",
+      "display_text": "단열재로 팔았고",
+      "highlight_word": "단열재",
+      "start_sec": 10.25,
+      "end_sec": 11.57,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 13,
+      "stage": "1단계: 앞 - 지금도",
+      "sentence_group_id": "1단계_3",
+      "display_text": "지금도 클럽 천장에",
+      "highlight_word": "클럽 천장",
+      "start_sec": 11.57,
+      "end_sec": 12.78,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 14,
+      "stage": "1단계: 앞 - 지금도",
+      "sentence_group_id": "1단계_3",
+      "display_text": "이렇게 매달려 있음",
+      "highlight_word": "매달려",
+      "start_sec": 12.78,
+      "end_sec": 14.22,
+      "duration_sec": 1.44
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 근데 왜 때가",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이걸로 문지르면",
+      "highlight_word": "문지르면",
+      "start_sec": 14.22,
+      "end_sec": 15.61,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 근데 왜 때가",
+      "sentence_group_id": "2단계_0",
+      "display_text": "왜 때가 지워질까?",
+      "highlight_word": "때가",
+      "start_sec": 15.61,
+      "end_sec": 16.97,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "display_text": "현미경으로 보면",
+      "highlight_word": "현미경",
+      "start_sec": 16.97,
+      "end_sec": 17.89,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "display_text": "거품이 아니라",
+      "highlight_word": "거품",
+      "start_sec": 17.89,
+      "end_sec": 18.56,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "display_text": "가는 줄이 얽힌",
+      "highlight_word": "가는 줄",
+      "start_sec": 18.56,
+      "end_sec": 19.47,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 현미경",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그물임",
+      "highlight_word": "그물",
+      "start_sec": 19.47,
+      "end_sec": 20.21,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이 줄이 아주 단단해서",
+      "highlight_word": "단단해서",
+      "start_sec": 20.21,
+      "end_sec": 21.42,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "문지르면 고운 사포처럼",
+      "highlight_word": "고운 사포",
+      "start_sec": 21.42,
+      "end_sec": 22.9,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "작은 홈 속 때까지",
+      "highlight_word": "홈 속",
+      "start_sec": 22.9,
+      "end_sec": 23.8,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "긁어낸다고",
+      "highlight_word": "긁어낸다고",
+      "start_sec": 23.8,
+      "end_sec": 24.81,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "벽에 붙이던 방음재로",
+      "highlight_word": "방음재",
+      "start_sec": 24.81,
+      "end_sec": 26.14,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "싱크대를",
+      "highlight_word": "싱크대",
+      "start_sec": 26.14,
+      "end_sec": 26.64,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "닦고 있던 거",
+      "highlight_word": "닦고",
+      "start_sec": 26.64,
+      "end_sec": 27.59,
+      "duration_sec": 0.95
+    }
+  ],
+  "bgm": {
+    "track": "sneaky_adventure",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.01,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 14.18,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이걸로 문지르') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.94,
+    "bgm_under_db": -19.0
+  }
+}
