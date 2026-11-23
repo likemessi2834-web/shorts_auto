@@ -44,6 +44,52 @@
      "msg": "done"
     }
    ]
+  },
+  {
+   "started": "2026-11-23T21:19:39+09:00",
+   "steps": [
+    {
+     "t": "21:21:05",
+     "msg": "comment posted",
+     "video_id": "c0ukHUjd1kk"
+    },
+    {
+     "t": "21:21:45",
+     "msg": "FAILED",
+     "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, yt-list-item-view-model:visible\").filter(has_text=\"고정\").first\n",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261111_002_SHOP_소리를_막지_않는_귀마개\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T22:19:29+09:00",
+   "steps": [
+    {
+     "t": "22:20:02",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "22:20:24",
+     "msg": "NEEDS USER",
+     "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T22:20:36+09:00",
+   "steps": [
+    {
+     "t": "22:21:07",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "22:21:28",
+     "msg": "NEEDS USER",
+     "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
+    }
+   ]
   }
  ]
 }
