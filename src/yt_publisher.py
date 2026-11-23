@@ -595,6 +595,8 @@ def cmd_collect(acc: dict, page, args, log: Log):
         if not y.get("video_id") or not y.get("publish_at"):
             continue
         age_h = (now - dt.datetime.fromisoformat(y["publish_at"])).total_seconds() / 3600
+        if age_h < 0:  # scheduled, not public yet
+            continue
         # T-097: a window is filled only when collected near it (late runs used to copy today's numbers into
         # 24h/72h/7d). Every run also refreshes one 'manual' row = latest snapshot, with age_h.
         due = [w for w, h in WINDOWS if h <= age_h <= h + WINDOW_LATE_H.get(w, 24) and not con.execute(
