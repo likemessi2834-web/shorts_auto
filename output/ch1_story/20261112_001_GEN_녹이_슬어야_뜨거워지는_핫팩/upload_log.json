@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-18T01:10:37+09:00",
+   "steps": [
+    {
+     "t": "01:10:50",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "01:11:14",
+     "msg": "uploaded",
+     "video_id": "TCp7cqqNUF8",
+     "is_short": true
+    },
+    {
+     "t": "01:11:55",
+     "msg": "scheduled",
+     "dir": "20261112_001_GEN_녹이_슬어야_뜨거워지는_핫팩",
+     "video_id": "TCp7cqqNUF8",
+     "schedule": "2026. 11. 25. 오전 11:00"
+    },
+    {
+     "t": "01:12:19",
+     "msg": "uploaded",
+     "video_id": "HpuZeNc3C8U",
+     "is_short": true
+    },
+    {
+     "t": "01:12:59",
+     "msg": "scheduled",
+     "dir": "20261115_002_GEN_핫팩_달고_사는_사람이_몰랐던_것",
+     "video_id": "HpuZeNc3C8U",
+     "schedule": "2026. 11. 25. 오후 6:00"
+    },
+    {
+     "t": "01:12:59",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-18T01:05:58+09:00",
+   "steps": [
+    {
+     "t": "01:06:12",
+     "msg": "plan",
+     "day": "2026-11-23",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "01:06:32",
+     "msg": "uploaded",
+     "video_id": "z-s58Tp5lro",
+     "is_short": true
+    },
+    {
+     "t": "01:07:12",
+     "msg": "scheduled",
+     "dir": "20261113_005_GEN_헐값에_넘어간_립밤_제조법",
+     "video_id": "z-s58Tp5lro",
+     "schedule": "2026. 11. 23. 오전 11:00"
+    },
+    {
+     "t": "01:07:32",
+     "msg": "uploaded",
+     "video_id": "CbOtEk_JXfI",
+     "is_short": true
+    },
+    {
+     "t": "01:08:13",
+     "msg": "scheduled",
+     "dir": "20261115_008_GEN_안_팔리던_약사의_립밤",
+     "video_id": "CbOtEk_JXfI",
+     "schedule": "2026. 11. 23. 오후 6:00"
+    },
+    {
+     "t": "01:08:13",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

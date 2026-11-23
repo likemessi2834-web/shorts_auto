@@ -20,6 +20,51 @@
      "shot": "output\\ch1_story\\20261113_004_GEN_차가운_걸_담으려고_만든_보온병\\yt_publisher_fail.png"
     }
    ]
+  },
+  {
+   "started": "2026-11-18T01:03:19+09:00",
+   "steps": [
+    {
+     "t": "01:03:37",
+     "msg": "plan",
+     "day": "2026-11-22",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "01:04:04",
+     "msg": "uploaded",
+     "video_id": "JVvjGXC9ahc",
+     "is_short": true
+    },
+    {
+     "t": "01:04:46",
+     "msg": "scheduled",
+     "dir": "20261113_004_GEN_차가운_걸_담으려고_만든_보온병",
+     "video_id": "JVvjGXC9ahc",
+     "schedule": "2026. 11. 22. 오전 11:00"
+    },
+    {
+     "t": "01:05:07",
+     "msg": "uploaded",
+     "video_id": "9GVNjg3AQ8E",
+     "is_short": true
+    },
+    {
+     "t": "01:05:58",
+     "msg": "scheduled",
+     "dir": "20261115_007_GEN_보온병의_진짜_주인",
+     "video_id": "9GVNjg3AQ8E",
+     "schedule": "2026. 11. 22. 오후 6:00"
+    },
+    {
+     "t": "01:05:58",
+     "msg": "done"
+    }
+   ]
   }
  ]
 }
