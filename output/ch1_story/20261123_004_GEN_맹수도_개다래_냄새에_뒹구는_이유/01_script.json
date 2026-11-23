@@ -1,0 +1,355 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "개다래(마타타비)·캣닢",
+  "upload_short_title": "맹수도 개다래 냄새에 뒹구는 이유",
+  "selected_banner_title": "맹수도 뒹군다는 개다래",
+  "banner_highlight_word": "맹수도",
+  "selected_formula": "F2-8g 놀란 되묻기(T-101) / F3-썰A-c 2단 재점화",
+  "selection_reason": "집고양이 행동이 큰 고양이까지 같다는 놀람 → 실험으로 증명",
+  "title_candidates": [
+    {
+      "title": "고양이가 개다래에 비비는 진짜 이유",
+      "formula": "F1 이유형",
+      "rationale": "(A) 보이는 행동의 이유"
+    },
+    {
+      "title": "맹수도 뒹군다는 개다래",
+      "formula": "F1 놀란 결과",
+      "rationale": "(B) 놀란 되묻기"
+    },
+    {
+      "title": "취한 게 아니라 모기약?",
+      "formula": "F1 상식 반대",
+      "rationale": "버림: 결론을 제목에서 다 말함"
+    }
+  ],
+  "topic_group": "반려동물",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "text": "아니 맹수도 / 개다래 냄새에 / 뒹군다고? /"
+    },
+    {
+      "stage": "1단계: 앞 - 실험",
+      "text": "일본 이와테대 연구팀이 / 개다래 성분을 묻힌 / 종이를 줬더니 /"
+    },
+    {
+      "stage": "1단계: 앞 - 대상",
+      "text": "실험실 고양이 25마리 / 길고양이 30마리 / 표범 재규어 스라소니까지 / 더 오래 반응했음 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 개·쥐는 무관심",
+      "text": "근데 개랑 쥐는 / 관심도 없었다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 엔도르핀",
+      "text": "냄새를 맡은 고양이는 / 엔도르핀이 올라갔고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 막으면",
+      "text": "그 신호를 약으로 막자 / 더는 몸을 / 안 비볐음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "text": "그리고 비빈 고양이한텐 / 모기가 훨씬 / 덜 앉았다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "text": "여러분 고양이도 / 개다래 주면 / 뒹굴음? /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 맹수도 개다래 냄새에 뒹군다고?",
+      "display_text": "아니 맹수도",
+      "tts_text": "아니 맹수도",
+      "highlight_word": "맹수도",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 맹수도 개다래 냄새에 뒹군다고?",
+      "display_text": "개다래 냄새에",
+      "tts_text": "개다래 냄새에",
+      "highlight_word": "개다래",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "아니 맹수도 개다래 냄새에 뒹군다고?",
+      "display_text": "뒹군다고?",
+      "tts_text": "뒹군다고?",
+      "highlight_word": "뒹군다고?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "일본 이와테대 연구팀이 개다래 성분을 묻힌 종이를 줬더니",
+      "display_text": "일본 이와테대 연구팀이",
+      "tts_text": "일본 이와테대 연구팀이",
+      "highlight_word": "이와테대",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "일본 이와테대 연구팀이 개다래 성분을 묻힌 종이를 줬더니",
+      "display_text": "개다래 성분을 묻힌",
+      "tts_text": "개다래 성분을 묻힌",
+      "highlight_word": "성분",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "일본 이와테대 연구팀이 개다래 성분을 묻힌 종이를 줬더니",
+      "display_text": "종이를 줬더니",
+      "tts_text": "종이를 줬더니",
+      "highlight_word": "종이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 대상",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실험실 고양이 스물다섯 마리 길고양이 서른 마리 표범 재규어 스라소니까지 더 오래 반응했음",
+      "display_text": "실험실 고양이 25마리",
+      "tts_text": "실험실 고양이 스물다섯 마리",
+      "highlight_word": "25마리",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 대상",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실험실 고양이 스물다섯 마리 길고양이 서른 마리 표범 재규어 스라소니까지 더 오래 반응했음",
+      "display_text": "길고양이 30마리",
+      "tts_text": "길고양이 서른 마리",
+      "highlight_word": "30마리",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 대상",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실험실 고양이 스물다섯 마리 길고양이 서른 마리 표범 재규어 스라소니까지 더 오래 반응했음",
+      "display_text": "표범 재규어 스라소니까지",
+      "tts_text": "표범 재규어 스라소니까지",
+      "highlight_word": "표범",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 대상",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실험실 고양이 스물다섯 마리 길고양이 서른 마리 표범 재규어 스라소니까지 더 오래 반응했음",
+      "display_text": "더 오래 반응했음",
+      "tts_text": "더 오래 반응했음",
+      "highlight_word": "오래",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 개·쥐는 무관심",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 개랑 쥐는 관심도 없었다고",
+      "display_text": "근데 개랑 쥐는",
+      "tts_text": "근데 개랑 쥐는",
+      "highlight_word": "개랑 쥐",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 개·쥐는 무관심",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 개랑 쥐는 관심도 없었다고",
+      "display_text": "관심도 없었다고",
+      "tts_text": "관심도 없었다고",
+      "highlight_word": "관심도",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 엔도르핀",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "냄새를 맡은 고양이는 엔도르핀이 올라갔고",
+      "display_text": "냄새를 맡은 고양이는",
+      "tts_text": "냄새를 맡은 고양이는",
+      "highlight_word": "냄새",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 엔도르핀",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "냄새를 맡은 고양이는 엔도르핀이 올라갔고",
+      "display_text": "엔도르핀이 올라갔고",
+      "tts_text": "엔도르핀이 올라갔고",
+      "highlight_word": "엔도르핀",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 막으면",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 신호를 약으로 막자 더는 몸을 안 비볐음",
+      "display_text": "그 신호를 약으로 막자",
+      "tts_text": "그 신호를 약으로 막자",
+      "highlight_word": "막자",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 막으면",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 신호를 약으로 막자 더는 몸을 안 비볐음",
+      "display_text": "더는 몸을",
+      "tts_text": "더는 몸을",
+      "highlight_word": "더는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 막으면",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 신호를 약으로 막자 더는 몸을 안 비볐음",
+      "display_text": "안 비볐음",
+      "tts_text": "안 비볐음",
+      "highlight_word": "안 비볐음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그리고 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "그리고 비빈 고양이한텐",
+      "tts_text": "그리고 비빈 고양이한텐",
+      "highlight_word": "비빈",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그리고 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "모기가 훨씬",
+      "tts_text": "모기가 훨씬",
+      "highlight_word": "모기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그리고 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "덜 앉았다고",
+      "tts_text": "덜 앉았다고",
+      "highlight_word": "덜 앉았다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분 고양이도 개다래 주면 뒹굴음?",
+      "display_text": "여러분 고양이도",
+      "tts_text": "여러분 고양이도",
+      "highlight_word": "여러분",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분 고양이도 개다래 주면 뒹굴음?",
+      "display_text": "개다래 주면",
+      "tts_text": "개다래 주면",
+      "highlight_word": "개다래",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분 고양이도 개다래 주면 뒹굴음?",
+      "display_text": "뒹굴음?",
+      "tts_text": "뒹굴음?",
+      "highlight_word": "뒹굴음?",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "아니 맹수도 개다래 냄새에 뒹군다고?. 일본 이와테대 연구팀이 개다래 성분을 묻힌 종이를 줬더니. 실험실 고양이 스물다섯 마리 길고양이 서른 마리 표범 재규어 스라소니까지 더 오래 반응했음. 근데 개랑 쥐는 관심도 없었다고. 냄새를 맡은 고양이는 엔도르핀이 올라갔고. 그 신호를 약으로 막자 더는 몸을 안 비볐음. 그리고 비빈 고양이한텐 모기가 훨씬 덜 앉았다고. 여러분 고양이도 개다래 주면 뒹굴음?",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 연구는 일본 이와테대 미야자키 마사오 교수팀이 2021년 과학 학술지 Science Advances에 발표했어요\n· 실험에 쓴 모기는 흰줄숲모기(Aedes albopictus)였어요\n· 연구진은 네페타락톨을 사람용 모기 기피제로 쓸 가능성도 언급했어요\n· 개다래·캣닢을 줄 땐 양과 횟수를 조절하고, 걱정되면 수의사와 상담하세요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "고양이 개다래",
+      "마타타비",
+      "캣닢 이유"
+    ],
+    "en": [
+      "cats silver vine mosquito study",
+      "nepetalactol cats"
+    ],
+    "zh": [
+      "猫 木天蓼 蚊子"
+    ]
+  },
+  "hashtags": [
+    "고양이",
+    "개다래",
+    "마타타비",
+    "캣닢",
+    "반려묘",
+    "속사정"
+  ],
+  "upload_description": "표범·재규어 같은 맹수도 개다래 냄새에 반응했다는 실험\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정 #쇼츠",
+  "angle_diff_note": "실험 대상(집·길고양이·큰 고양이) → 개·쥐는 무관심 → 엔도르핀 → 막으면 안 비빔 → 모기. A는 이유(모기) 중심",
+  "fact_sources": [
+    {
+      "claim": "#K1 캣닢·개다래에 몸을 비비면 식물 성분이 옮겨 붙어 모기로부터 보호 — 2021년 Science Advances(Uenoyama 외, 이와테대)",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "Rubbing against catnip and silver vine transfers plant chemicals that researchers have now shown protect cats from mosquitoes ... Journal Science Advances DOI 10.1126/sciadv.abd9135 / Media Contact Masao Miyazaki mmasao@iwate-u.ac.jp"
+    },
+    {
+      "claim": "#K2 네페타락톨이 개다래 속 여러 성분 중 가장 강력, 고양잇과 오피오이드 보상 체계를 켬",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "nepetalactol, which the study identified as the most potent of many intoxicating iridoid compounds found in silver vine, activates the opioid reward system in both domesticated felines and big jungle cats."
+    },
+    {
+      "claim": "#K3 실험 대상: 실험실 고양이 25, 길고양이 30, 아무르표범·재규어 2·유라시아스라소니 2 — 네페타락톨 종이에 더 오래 반응; 개와 실험쥐는 관심 없음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "tested how 25 laboratory cats, 30 feral cats, and several captive big cats, including an Amur leopard, two jaguars, and two Eurasian lynx, responded to filter paper impregnated with nepetalactol, finding that the cats showed a more prolonged response ... In contrast, dogs and laboratory mice showed no interest"
+    },
+    {
+      "claim": "#K4 노출 5분 뒤 혈중 베타엔도르핀 상승(5마리), 뮤 오피오이드 수용체를 막으면 비비지 않음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "examined changes in plasma levels of β-endorphin 5 minutes before and 5 minutes after 5 cats were exposed to nepetalactol ... finding elevated endorphin concentrations only after exposure ... When the researchers pharmacologically inhibited the cats' μ-opioid receptors, the cats no longer showed a rubbing response"
+    },
+    {
+      "claim": "#K5 개다래 잎에 비빈 고양이에게 흰줄숲모기가 훨씬 덜 앉음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "they tested whether silver vine leaves repelled Aedes albopictus mosquitoes when cats rubbed against the plant, finding that significantly fewer mosquitoes landed on cats that exhibited this behavior."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 이유 질문 vs B 놀란 되묻기"
+}

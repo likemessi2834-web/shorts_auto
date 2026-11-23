@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-23T23:40:26+09:00",
+   "steps": [
+    {
+     "t": "23:40:40",
+     "msg": "plan",
+     "day": "2026-11-27",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "23:41:08",
+     "msg": "uploaded",
+     "video_id": "a0V_ATOXFCY",
+     "is_short": true
+    },
+    {
+     "t": "23:42:21",
+     "msg": "scheduled",
+     "dir": "20261123_003_GEN_고양이가_개다래에_비비는_진짜_이유",
+     "video_id": "a0V_ATOXFCY",
+     "schedule": "2026. 11. 27. 오전 11:00"
+    },
+    {
+     "t": "23:42:54",
+     "msg": "uploaded",
+     "video_id": "d5_d0bt0w4M",
+     "is_short": true
+    },
+    {
+     "t": "23:44:07",
+     "msg": "scheduled",
+     "dir": "20261123_004_GEN_맹수도_개다래_냄새에_뒹구는_이유",
+     "video_id": "d5_d0bt0w4M",
+     "schedule": "2026. 11. 27. 오후 6:00"
+    },
+    {
+     "t": "23:44:07",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
