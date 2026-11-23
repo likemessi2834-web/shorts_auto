@@ -5,7 +5,7 @@ config/accounts.json -> accounts[].youtube (no channel ids or paths in code, AG-
 One Chrome window, one tab, reused for every step; each command runs start to finish without asking.
 
   python src/yt_publisher.py setup   --account ch4_mix
-  python src/yt_publisher.py publish --account ch4_mix --a <output dir A> --b <output dir B> [--date 2026-11-14] [--file-a x.mp4 --file-b y.mp4] [--wait-comment]
+  python src/yt_publisher.py publish --account ch4_mix --a <output dir A> --b <output dir B> [--date 2026-11-14] [--times 14:00,16:00] [--file-a x.mp4 --file-b y.mp4] [--wait-comment]
   python src/yt_publisher.py comment --account ch4_mix --dir <output dir>
   python src/yt_publisher.py collect --account ch4_mix [--dir <output dir>]
 
@@ -324,22 +324,26 @@ def set_schedule(page, when: dt.datetime):
 
 
 def read_back_schedule(page, vid: str) -> str:
-    # T-077: the edit page can load slowly right after an upload -> retry before concluding "public"
-    for _ in range(3):
-        page.goto(f"https://studio.youtube.com/video/{vid}/edit")
-        page.wait_for_timeout(9000)
+    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+    for _ in range(10):  # wait up to 30s for the visibility widget to render
+        page.wait_for_timeout(3000)
         if page.get_by_text("임시본 상태").count():  # T-077: unfinished upload, not scheduled
             return "draft"
-        if page.get_by_text("예약됨", exact=True).count():
+        if page.locator("ytcp-video-metadata-visibility").count():
             break
-    else:
-        return "public"
+    txt = page.locator("ytcp-video-metadata-visibility").first.inner_text()
+    if "예약됨" not in txt:
+        lines = [x.strip() for x in txt.splitlines() if x.strip()]
+        if lines and lines[-1] == "공개":  # "공개 상태\n공개" (not 비공개 / 일부 공개)
+            return "public"
+        return "NOT_SCHEDULED: " + txt.replace("\n", " ")
     page.get_by_text("예약됨", exact=True).first.click()
     page.wait_for_timeout(3000)
     d = page.locator("#datepicker-trigger").first.inner_text().strip()
     t = [page.locator("#time-of-day-container input").nth(i).input_value()
          for i in range(page.locator("#time-of-day-container input").count())]
     page.keyboard.press("Escape")
+    page.wait_for_timeout(1500)
     return f"{d} {' '.join(t)}".strip()
 
 
@@ -383,6 +387,15 @@ def cmd_publish(acc: dict, page, args, log: Log):
     yt, ch = acc["youtube"], acc["youtube"]["channel_id"]
     day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(KST).date()
     t1, t2 = yt.get("publish_times", ["19:00", "21:00"])
+    if args.times:
+        parts = [x.strip() for x in args.times.split(",")]
+        if len(parts) != 2:
+            raise SystemExit("--times는 HH:MM,HH:MM 두 개여야 합니다.")
+        for x in parts:
+            hh, mm = map(int, x.split(":"))  # validates format
+            if not (0 <= hh < 24 and 0 <= mm < 60):
+                raise SystemExit(f"--times 값이 잘못됨: {x}")
+        t1, t2 = parts
     dirs = [Path(args.a), Path(args.b)]
     files = [Path(args.file_a) if args.file_a else dirs[0] / "final.mp4",
              Path(args.file_b) if args.file_b else dirs[1] / "final.mp4"]
@@ -404,14 +417,26 @@ def cmd_publish(acc: dict, page, args, log: Log):
             log("skip (already uploaded)", dir=d.name, video_id=v["meta"]["youtube"]["video_id"])
             continue
         vid = upload_one(page, ch, f, v, when, log)
+        page.wait_for_timeout(15000)  # let Studio finish processing before reading back
         got = read_back_schedule(page, vid)
         want = f"{kr_date(when.date())} {ampm(when.strftime('%H:%M'))}"
         if got == "draft":
             log("left as draft -> finishing", video_id=vid)
             finish_draft(page, vid, when)
             got = read_back_schedule(page, vid)
-            if got in ("draft", "public"):
-                raise SystemExit(f"{vid}: 예약 저장 실패({got}) — 스튜디오에서 확인 필요")
+            if got == "draft":
+                got = "NOT_SCHEDULED: draft"
+        expect_sched = when > dt.datetime.now(KST) + dt.timedelta(minutes=1)
+        if got.startswith("NOT_SCHEDULED") or (got == "public" and expect_sched):
+            log("WARNING: visibility is not 'scheduled' -> stopping (human check needed)",
+                dir=d.name, video_id=vid, got=got, want=want)
+            meta = v["meta"]  # record the id so a re-run skips this folder (no duplicate upload)
+            meta["youtube"] = {"video_id": vid, "channel_id": ch, "publish_at": when.isoformat(),
+                               "url": f"https://youtube.com/shorts/{vid}", "schedule_readback": got,
+                               "needs_check": True}
+            write_json_atomic(d / "meta.json", meta)
+            raise SystemExit(f"{d.name}: 예약이어야 하는데 공개 상태가 다릅니다({got}). video_id={vid}. "
+                             "Studio에서 확인하세요(meta.json에 needs_check로 기록, 재실행하면 이 폴더는 건너뜀).")
         if got != "public" and got != want:
             log("schedule mismatch -> fixing", got=got, want=want)
             fix_schedule(page, vid, when)
@@ -481,11 +506,23 @@ def comment_one(page, out_dir: Path, log: Log):
 
 # ---------------------------------------------------------------- collect
 WINDOWS = [("24h", 24), ("72h", 72), ("7d", 168)]
+WINDOW_LATE_H = {"24h": 12, "72h": 24, "7d": 48}  # how late a window may still be recorded (T-097)
 
 
 def ensure_metric_columns(con):
+    # T-097 K-48: the original CHECK allowed only '24h','7d','manual', so inserting '72h' failed and rolled back
+    # the whole collect transaction (7d values too) — performance_metrics stayed empty. Rebuild the table once
+    # with '72h' allowed, keeping every column and row (idempotent: skipped when '72h' is already allowed).
+    sql = (con.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='performance_metrics'").fetchone() or [""])[0]
+    if sql and "'72h'" not in sql and "'24h', '7d'" in sql:
+        with con:
+            con.execute("ALTER TABLE performance_metrics RENAME TO performance_metrics_old")
+            con.execute(sql.replace("'24h', '7d'", "'24h', '72h', '7d'"))
+            con.execute("INSERT INTO performance_metrics SELECT * FROM performance_metrics_old")
+            con.execute("DROP TABLE performance_metrics_old")
     have = {r[1] for r in con.execute("PRAGMA table_info(performance_metrics)")}
-    for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT")):
+    for col, typ in (("viewed_pct", "REAL"), ("subs_gained", "INTEGER"), ("source", "TEXT"), ("raw", "TEXT"),
+                     ("watch_hours", "REAL"), ("views_48h", "INTEGER"), ("age_h", "REAL")):
         if col not in have:
             con.execute(f"ALTER TABLE performance_metrics ADD COLUMN {col} {typ}")
 
@@ -502,13 +539,45 @@ def num(text: str, label: str):
     return v * {"천": 1e3, "만": 1e4}.get(m.group(2), 1)
 
 
+def parse_studio_overview(t: str) -> dict:
+    """T-097: read the Shorts analytics overview by its line layout (the old `num(t, "조회수")` grabbed the
+    first "조회수" on the page — inside a notice banner — and returned None for every video).
+    Layout (2026-11): ... 더보기 / 조회수 / <value> ... 시청 시간(단위: 시간) / <h> / 구독자 수 / <n> /
+    48시간 조회수 / <n> ... <p>% / 계속 시청함 ... 좋아요 / 게시 이후 / <n>."""
+    import re
+    L = [x.strip().strip("\u200e\u2068\u2069") for x in t.splitlines() if x.strip()]
+
+    def val(s):
+        m = re.fullmatch(r"([\d,.]+)\s*(천|만)?(%)?", s)
+        if not m:
+            return None
+        v = float(m.group(1).replace(",", ""))
+        return v * {"천": 1e3, "만": 1e4}.get(m.group(2), 1)
+
+    def after(label, start=0, skip=("게시 이후", "7일", "28일", "48시간")):
+        for i in range(start, len(L)):
+            if L[i] == label:
+                for x in L[i + 1:i + 4]:
+                    if x in skip:
+                        continue
+                    return val(x)
+                return None
+        return None
+
+    k = L.index("주요 측정항목") if "주요 측정항목" in L else 0
+    stayed = None
+    if "계속 시청함" in L:
+        stayed = val(L[L.index("계속 시청함") - 1])
+    return {"views": after("조회수", k), "watch_hours": after("시청 시간(단위: 시간)", k),
+            "subs_gained": after("구독자 수", k), "views_48h": after("48시간 조회수", k),
+            "viewed_pct": stayed, "avg_view_duration_pct": None, "likes": after("좋아요", k)}
+
+
 def studio_metrics(page, vid: str) -> dict:
     page.goto(f"https://studio.youtube.com/video/{vid}/analytics/tab-overview/period-default")
     page.wait_for_timeout(10000)
     t = page.locator("body").inner_text()
-    return {"views": num(t, "조회수"), "viewed_pct": num(t, "본 시청자"),
-            "avg_view_duration_pct": num(t, "평균 조회율"), "subs_gained": num(t, "구독자"),
-            "likes": num(t, "좋아요"), "raw": t[:4000]}
+    return {**parse_studio_overview(t), "raw": t[:4000]}
 
 
 def cmd_collect(acc: dict, page, args, log: Log):
@@ -526,8 +595,10 @@ def cmd_collect(acc: dict, page, args, log: Log):
         if not y.get("video_id") or not y.get("publish_at"):
             continue
         age_h = (now - dt.datetime.fromisoformat(y["publish_at"])).total_seconds() / 3600
-        due = [w for w, h in WINDOWS if age_h >= h and not con.execute(
-            "SELECT 1 FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w)).fetchone()]
+        # T-097: a window is filled only when collected near it (late runs used to copy today's numbers into
+        # 24h/72h/7d). Every run also refreshes one 'manual' row = latest snapshot, with age_h.
+        due = [w for w, h in WINDOWS if h <= age_h <= h + WINDOW_LATE_H.get(w, 24) and not con.execute(
+            "SELECT 1 FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w)).fetchone()] + ["manual"]
         if not due:
             continue
         r = studio_metrics(page, y["video_id"])
@@ -535,9 +606,11 @@ def cmd_collect(acc: dict, page, args, log: Log):
             for w in due:
                 con.execute("DELETE FROM performance_metrics WHERE prod_id=? AND check_window=?", (d.name, w))
                 con.execute("INSERT INTO performance_metrics (prod_id, check_window, views, likes, avg_view_duration_pct,"
-                            " viewed_pct, subs_gained, source, raw, checked_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                            " viewed_pct, subs_gained, watch_hours, views_48h, age_h, source, raw, checked_at)"
+                            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             (d.name, w, r["views"], r["likes"], r["avg_view_duration_pct"], r["viewed_pct"],
-                             r["subs_gained"], "studio", r["raw"], now.isoformat(timespec="seconds")))
+                             r["subs_gained"], r["watch_hours"], r["views_48h"], round(age_h, 1), "studio", r["raw"],
+                             now.isoformat(timespec="seconds")))
         log("metrics saved", dir=d.name, windows=due, views=r["views"], viewed_pct=r["viewed_pct"])
     con.close()
 
@@ -552,6 +625,7 @@ def main():
     ap.add_argument("--file-a")
     ap.add_argument("--file-b")
     ap.add_argument("--date")
+    ap.add_argument("--times", help="HH:MM,HH:MM (publish only; overrides accounts.json publish_times for this run)")
     ap.add_argument("--dir")
     ap.add_argument("--wait-comment", action="store_true")
     args = ap.parse_args()

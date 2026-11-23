@@ -200,8 +200,8 @@
         "chrome_profile_dir": "~/Projects/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [
-          "19:00",
-          "21:00"
+          "13:00",
+          "19:00"
         ],
         "metrics_source": "studio",
         "affiliate": {

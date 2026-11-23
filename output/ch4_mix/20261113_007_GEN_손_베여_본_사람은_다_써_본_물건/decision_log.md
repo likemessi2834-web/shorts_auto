@@ -46,3 +46,9 @@
 
 ## T-067 (2026-11-13) ch4_mix로 이동
 - 사용자 지시로 `output/ch1_story/`에서 `output/ch4_mix/`로 옮김(git mv). account_code → ch4_mix, ① 배지 → 속사정상점, 레이아웃은 원래 것 유지 (ch1형은 원형 프로필을 뺀 LayoutA_GiftShopWhite_ch4). 음성·클립 그대로 재렌더.
+
+## T-069 (2026-11-13) 새 배치(DEC-051) 재렌더 — A/B 짝 맞춤
+- B = `20261114_011_GEN_다들_시큰둥했던_아이디어`와 조건을 맞추려고 다시 렌더(정본 덮어씀, DEC-027). 대본·슬롯 구성·출처·시작 시각은 그대로.
+- 음성: 사용자 Mac에서 같은 프리셋(jihoon_energetic)으로 다시 합성한 mp3로 `02_words.json`·`script.srt`를 다시 만듦(30.00초, 이전 30.01초 — 슬롯 길이 차이 0.01초 이내).
+- 클립: 받은 원본 구간에서 원본 비율(높이 최대 1080)로 다시 자름. 좌우 검은 띠가 있는 원본(US National Archives·OVR·British Pathé)만 띠를 잘랐다. 옛 final.mp4와 30슬롯 장면을 대조해 같은 장면임을 확인.
+- 폰트 Pretendard(클라우드), 레이아웃 `LayoutA_GiftShopWhite_ch4`. qa_check: 데드존 침범 0, 딤 해제 = 자막 전환(프레임 66, 2.200초), 통과.

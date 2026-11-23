@@ -1,0 +1,126 @@
+{
+ "_doc": "T-100 배경음악 목록(DEC-071 ③ 사용자 \"무료 곡을 너가 찾아\"). 출처 incompetech.com(Kevin MacLeod), 라이선스 Creative Commons Attribution 4.0 — 유튜브 사용 가능, **설명란에 크레딧 필수**(credit 칸을 그대로). 2026-11-22 Mac에서 내려받아 95초로 자르고 -16 LUFS로 맞춤. 분위기 칸은 곡 이름·템포·밝기(스펙트럼 중심)로 Claude가 붙인 것 — 들어 보고 고칠 수 있음.",
+ "license": "CC BY 4.0",
+ "source": "https://incompetech.com",
+ "tracks": {
+  "investigations": {
+   "file": "assets/bgm/investigations.mp3",
+   "title": "Investigations",
+   "mood": "궁금·탐구(썰·원인 반전·사건)",
+   "bpm": 95.7,
+   "credit": "\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "sneaky_snitch": {
+   "file": "assets/bgm/sneaky_snitch.mp3",
+   "title": "Sneaky Snitch",
+   "mood": "몰래·장난(정체 숨김·비밀)",
+   "bpm": 86.1,
+   "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "sneaky_adventure": {
+   "file": "assets/bgm/sneaky_adventure.mp3",
+   "title": "Sneaky Adventure",
+   "mood": "미스터리·잔잔(비하인드)",
+   "bpm": 107.7,
+   "credit": "\"Sneaky Adventure\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "mining_by_moonlight": {
+   "file": "assets/bgm/mining_by_moonlight.mp3",
+   "title": "Mining by Moonlight",
+   "mood": "신비·잔잔(탄생 썰·역사)",
+   "bpm": 161.5,
+   "credit": "\"Mining by Moonlight\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "monkeys_spinning_monkeys": {
+   "file": "assets/bgm/monkeys_spinning_monkeys.mp3",
+   "title": "Monkeys Spinning Monkeys",
+   "mood": "유쾌·코믹(꿀팁·생활)",
+   "bpm": 143.6,
+   "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "fluffing_a_duck": {
+   "file": "assets/bgm/fluffing_a_duck.mp3",
+   "title": "Fluffing a Duck",
+   "mood": "코믹·엉뚱(반전 웃음)",
+   "bpm": 80.7,
+   "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "pixel_peeker_polka__faster": {
+   "file": "assets/bgm/pixel_peeker_polka__faster.mp3",
+   "title": "Pixel Peeker Polka - faster",
+   "mood": "빠름·코믹(목록·몰아치기)",
+   "bpm": 143.6,
+   "credit": "\"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "wallpaper": {
+   "file": "assets/bgm/wallpaper.mp3",
+   "title": "Wallpaper",
+   "mood": "가벼운 전자·세련(테크·뷰티)",
+   "bpm": 92.3,
+   "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "carefree": {
+   "file": "assets/bgm/carefree.mp3",
+   "title": "Carefree",
+   "mood": "밝음·가벼움(생활·음식)",
+   "bpm": 95.7,
+   "credit": "\"Carefree\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "life_of_riley": {
+   "file": "assets/bgm/life_of_riley.mp3",
+   "title": "Life of Riley",
+   "mood": "밝음·경쾌(제품 소개·SHOP)",
+   "bpm": 103.4,
+   "credit": "\"Life of Riley\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "local_forecast__elevator": {
+   "file": "assets/bgm/local_forecast__elevator.mp3",
+   "title": "Local Forecast - Elevator",
+   "mood": "가벼운 라운지(정보형)",
+   "bpm": 107.7,
+   "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "hep_cats": {
+   "file": "assets/bgm/hep_cats.mp3",
+   "title": "Hep Cats",
+   "mood": "재즈·스윙(음식·레트로)",
+   "bpm": 184.6,
+   "credit": "\"Hep Cats\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "the_builder": {
+   "file": "assets/bgm/the_builder.mp3",
+   "title": "The Builder",
+   "mood": "경쾌·진행(만드는 과정·공정)",
+   "bpm": 123.0,
+   "credit": "\"The Builder\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "cut_and_run": {
+   "file": "assets/bgm/cut_and_run.mp3",
+   "title": "Cut and Run",
+   "mood": "긴장·추격(품절 대란·이슈)",
+   "bpm": 107.7,
+   "credit": "\"Cut and Run\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "inspired": {
+   "file": "assets/bgm/inspired.mp3",
+   "title": "Inspired",
+   "mood": "감동·고조(기업·인물 성공)",
+   "bpm": 117.5,
+   "credit": "\"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "dreamy_flashback": {
+   "file": "assets/bgm/dreamy_flashback.mp3",
+   "title": "Dreamy Flashback",
+   "mood": "회상(과거·옛날 이야기)",
+   "bpm": 107.7,
+   "credit": "\"Dreamy Flashback\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  },
+  "thinking_music": {
+   "file": "assets/bgm/thinking_music.mp3",
+   "title": "Thinking Music",
+   "mood": "생각·질문(퀴즈·이유형)",
+   "bpm": 63.0,
+   "credit": "\"Thinking Music\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/"
+  }
+ }
+}

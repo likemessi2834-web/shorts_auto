@@ -1,0 +1,518 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "product_name": "일회용 밴드(밴드에이드) — 존슨앤드존슨 면화 구매 담당 얼 딕슨이 아내를 위해 1920년 고안, 1921년 출시, 1924년 기계 생산",
+  "upload_short_title": "다들 시큰둥했던 아이디어",
+  "selected_banner_title": "다들 시큰둥했던 아이디어",
+  "banner_highlight_word": "시큰둥했던",
+  "selected_formula": "① 상식 파괴/역설 공식",
+  "selection_reason": "T-069 손 베임 B(DEC-048 ⑥ 시안 2). A는 ③ 감정 타겟팅('손 베여 본 사람')으로 대상을 부르고, B는 ①로 '지금은 누구나 아는 물건이 처음엔 반응이 없었다'는 역설을 건다. 물건 이름은 제목·훅에서 숨기고 3단계에서 밝힌다.",
+  "title_candidates": [
+    {
+      "title": "손 베여 본 사람은 다 써 본 물건",
+      "formula": "③ 감정 타겟팅 공식",
+      "rationale": "(추천·선택) 대상을 넓게 부르고(손 베여 본 사람 = 거의 모두) 물건 이름을 숨겨 궁금증을 건다. 19자 1줄."
+    },
+    {
+      "title": "회사가 처음엔 시큰둥했던 밴드",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "지금 모두 쓰는 물건을 회사가 반기지 않았다는 확인된 사실이지만, 답('밴드')을 제목에서 말하고 오케스트레이터 권고 밖(①) → 버림."
+    },
+    {
+      "title": "솜 사던 직원이 부사장 된 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "출세 이야기로 읽혀 발명 비하인드(ch1 컨셉)가 약하고, 바로 앞 와이퍼가 ④ → 버림."
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "text": "회사원이 아내 주려고 / 만든 테이프 하나 / 긴 테이프에 / 거즈를 띄엄띄엄 붙여 / 말아 둔 거였음 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "text": "요리하다 자주 다치는데 / 붙인 거즈가 금방 떨어져서 / 필요한 만큼 / 잘라 쓰게 한 거임 / 근데 이걸 본 / 존슨앤드존슨 사람들은 / 처음엔 시큰둥했음 / 그래서 솜 사던 직원 / 얼 딕슨은 / 자기 손에 혼자 / 붙여 보였음 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "text": "그제야 회사는 / 상품으로 만들기로 함 / 그렇게 1921년에 / 나온 게 밴드에이드인데 / 막상 잘 안 팔렸음 / 사람들이 쓰는 법을 / 잘 몰랐음 / 결국 보이스카우트에 / 공짜로 나눠 주고 / 1924년부턴 / 기계로 찍어 냄 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 딕슨은 부사장까지)",
+      "text": "딕슨은 나중에 / 부사장까지 올랐다고 함 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "회사원이 아내 주려고 만든 테이프 하나",
+      "display_text": "회사원이 아내 주려고",
+      "tts_text": "회사원이 아내 주려고",
+      "highlight_word": "회사원이",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
+      "visual_query": "housewife in kitchen (archival)"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "회사원이 아내 주려고 만든 테이프 하나",
+      "display_text": "만든 테이프 하나",
+      "tts_text": "만든 테이프 하나",
+      "highlight_word": "테이프",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "long adhesive tape running on rollers"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "긴 테이프에 거즈를 띄엄띄엄 붙여 말아 둔 거였음",
+      "display_text": "긴 테이프에",
+      "tts_text": "긴 테이프에",
+      "highlight_word": "테이프에",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "long adhesive tape running on rollers"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "긴 테이프에 거즈를 띄엄띄엄 붙여 말아 둔 거였음",
+      "display_text": "거즈를 띄엄띄엄 붙여",
+      "tts_text": "거즈를 띄엄띄엄 붙여",
+      "highlight_word": "띄엄띄엄",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "gauze pads placed at intervals on tape"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐(회사원이 만든 테이프 하나) (0~20%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "긴 테이프에 거즈를 띄엄띄엄 붙여 말아 둔 거였음",
+      "display_text": "말아 둔 거였음",
+      "tts_text": "말아 둔 거였음",
+      "highlight_word": "말아",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "💢 1단계: 일상 장면 (동영상 필수)",
+      "visual_query": "roll of tape winding"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "요리하다 자주 다치는데 붙인 거즈가 금방 떨어져서 필요한 만큼 잘라 쓰게 한 거임",
+      "display_text": "요리하다 자주 다치는데",
+      "tts_text": "요리하다 자주 다치는데",
+      "highlight_word": "요리하다",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "knife cutting vegetables close-up"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "요리하다 자주 다치는데 붙인 거즈가 금방 떨어져서 필요한 만큼 잘라 쓰게 한 거임",
+      "display_text": "붙인 거즈가 금방 떨어져서",
+      "tts_text": "붙인 거즈가 금방 떨어져서",
+      "highlight_word": "떨어져서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "strip peeling off (vintage ad test)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "요리하다 자주 다치는데 붙인 거즈가 금방 떨어져서 필요한 만큼 잘라 쓰게 한 거임",
+      "display_text": "필요한 만큼",
+      "tts_text": "필요한 만큼",
+      "highlight_word": "필요한",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "cutting bandage strip with scissors"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "요리하다 자주 다치는데 붙인 거즈가 금방 떨어져서 필요한 만큼 잘라 쓰게 한 거임",
+      "display_text": "잘라 쓰게 한 거임",
+      "tts_text": "잘라 쓰게 한 거임",
+      "highlight_word": "잘라",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "cutting bandage strip with scissors"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 이걸 본 존슨앤드존슨 사람들은 처음엔 시큰둥했음",
+      "display_text": "근데 이걸 본",
+      "tts_text": "근데 이걸 본",
+      "highlight_word": "이걸",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "1920s businessmen in office (J&J film)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 이걸 본 존슨앤드존슨 사람들은 처음엔 시큰둥했음",
+      "display_text": "존슨앤드존슨 사람들은",
+      "tts_text": "존슨앤드존슨 사람들은",
+      "highlight_word": "존슨앤드존슨",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "Johnson & Johnson 1920s film title"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "근데 이걸 본 존슨앤드존슨 사람들은 처음엔 시큰둥했음",
+      "display_text": "처음엔 시큰둥했음",
+      "tts_text": "처음엔 시큰둥했음",
+      "highlight_word": "시큰둥했음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "1920s men looking at papers"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 솜 사던 직원 얼 딕슨은 자기 손에 혼자 붙여 보였음",
+      "display_text": "그래서 솜 사던 직원",
+      "tts_text": "그래서 솜 사던 직원",
+      "highlight_word": "솜 사던",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "cotton gauze fabric close-up (factory)"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 솜 사던 직원 얼 딕슨은 자기 손에 혼자 붙여 보였음",
+      "display_text": "얼 딕슨은",
+      "tts_text": "얼 딕슨은",
+      "highlight_word": "딕슨은",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "hand peeling a bandage"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 솜 사던 직원 얼 딕슨은 자기 손에 혼자 붙여 보였음",
+      "display_text": "자기 손에 혼자",
+      "tts_text": "자기 손에 혼자",
+      "highlight_word": "혼자",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "applying bandage to own finger"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 만든 이유 → '근데' 회사는 시큰둥 → 혼자 붙여 보임 (20~55%)",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래서 솜 사던 직원 얼 딕슨은 자기 손에 혼자 붙여 보였음",
+      "display_text": "붙여 보였음",
+      "tts_text": "붙여 보였음",
+      "highlight_word": "붙여",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 전환/반전 장면",
+      "visual_query": "bandage wrapped on own finger"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그제야 회사는 상품으로 만들기로 함",
+      "display_text": "그제야 회사는",
+      "tts_text": "그제야 회사는",
+      "highlight_word": "그제야",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "Johnson & Johnson products on shelf (1927 film)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그제야 회사는 상품으로 만들기로 함",
+      "display_text": "상품으로 만들기로 함",
+      "tts_text": "상품으로 만들기로 함",
+      "highlight_word": "상품으로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "Johnson & Johnson products on shelf (1927 film)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그렇게 천구백이십일 년에 나온 게 밴드에이드인데 막상 잘 안 팔렸음",
+      "display_text": "그렇게 1921년에",
+      "tts_text": "그렇게 천구백이십일 년에",
+      "highlight_word": "1921년에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "1920s drug store (J&J film)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그렇게 천구백이십일 년에 나온 게 밴드에이드인데 막상 잘 안 팔렸음",
+      "display_text": "나온 게 밴드에이드인데",
+      "tts_text": "나온 게 밴드에이드인데",
+      "highlight_word": "밴드에이드인데",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "vintage BAND-AID tin"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그렇게 천구백이십일 년에 나온 게 밴드에이드인데 막상 잘 안 팔렸음",
+      "display_text": "막상 잘 안 팔렸음",
+      "tts_text": "막상 잘 안 팔렸음",
+      "highlight_word": "안 팔렸음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "drug store counter"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "사람들이 쓰는 법을 잘 몰랐음",
+      "display_text": "사람들이 쓰는 법을",
+      "tts_text": "사람들이 쓰는 법을",
+      "highlight_word": "쓰는 법을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "woman looking at finger (vintage ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "사람들이 쓰는 법을 잘 몰랐음",
+      "display_text": "잘 몰랐음",
+      "tts_text": "잘 몰랐음",
+      "highlight_word": "몰랐음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "finger with bandage (vintage ad)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "결국 보이스카우트에 공짜로 나눠 주고 천구백이십사 년부턴 기계로 찍어 냄",
+      "display_text": "결국 보이스카우트에",
+      "tts_text": "결국 보이스카우트에",
+      "highlight_word": "보이스카우트에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "1920s Boy Scouts of America film"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "결국 보이스카우트에 공짜로 나눠 주고 천구백이십사 년부턴 기계로 찍어 냄",
+      "display_text": "공짜로 나눠 주고",
+      "tts_text": "공짜로 나눠 주고",
+      "highlight_word": "공짜로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "1920s scouts group"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "결국 보이스카우트에 공짜로 나눠 주고 천구백이십사 년부턴 기계로 찍어 냄",
+      "display_text": "1924년부턴",
+      "tts_text": "천구백이십사 년부턴",
+      "highlight_word": "1924년부턴",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "bandage machine (factory)"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 상품화 → 1921년 밴드에이드(정체 공개) '막상' 안 팔림 → 보이스카우트·1924년 기계 생산 (55~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "결국 보이스카우트에 공짜로 나눠 주고 천구백이십사 년부턴 기계로 찍어 냄",
+      "display_text": "기계로 찍어 냄",
+      "tts_text": "기계로 찍어 냄",
+      "highlight_word": "기계로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 핵심 정보 장면",
+      "visual_query": "machine cutting bandages"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 딕슨은 부사장까지)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "딕슨은 나중에 부사장까지 올랐다고 함",
+      "display_text": "딕슨은 나중에",
+      "tts_text": "딕슨은 나중에",
+      "highlight_word": "딕슨은",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "bandages in a box"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정보로 끝냄(③, 딕슨은 부사장까지)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "딕슨은 나중에 부사장까지 올랐다고 함",
+      "display_text": "부사장까지 올랐다고 함",
+      "tts_text": "부사장까지 올랐다고 함",
+      "highlight_word": "부사장까지",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 감정 착지 장면",
+      "visual_query": "hand taking bandage from sheet"
+    }
+  ],
+  "clean_tts_text": "회사원이 아내 주려고 만든 테이프 하나. 긴 테이프에 거즈를 띄엄띄엄 붙여 말아 둔 거였음. 요리하다 자주 다치는데 붙인 거즈가 금방 떨어져서 필요한 만큼 잘라 쓰게 한 거임. 근데 이걸 본 존슨앤드존슨 사람들은 처음엔 시큰둥했음. 그래서 솜 사던 직원 얼 딕슨은 자기 손에 혼자 붙여 보였음. 그제야 회사는 상품으로 만들기로 함. 그렇게 천구백이십일 년에 나온 게 밴드에이드인데 막상 잘 안 팔렸음. 사람들이 쓰는 법을 잘 몰랐음. 결국 보이스카우트에 공짜로 나눠 주고 천구백이십사 년부턴 기계로 찍어 냄. 딕슨은 나중에 부사장까지 올랐다고 함",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "하지만 회사 사람들은 처음엔 시큰둥했음 / 그런데 딕슨이 혼자서 자기 손에 붙여 보이자 상품으로 만들기로 함 / 막상 1921년에 나온 첫 밴드에이드는 잘 안 팔렸음",
+      "matched_trigger_words": [
+        "하지만",
+        "그런데",
+        "막상"
+      ],
+      "explanation": "모두가 쓰는 밴드를 회사가 처음엔 반기지 않았고, '혼자 붙일 수 있다'는 시연 하나로 뒤집힌 반전. 나온 뒤에도 안 팔렸다는 재반전."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "긴 테이프에 거즈를 띄엄띄엄 붙여 말아 두고 필요한 만큼 잘라 쓰게 함 / 1924년엔 기계로 찍어 내기 시작함",
+      "matched_trigger_words": [
+        "1921년",
+        "1924년",
+        "보이스카우트"
+      ],
+      "explanation": "원리(테이프 위 띄엄띄엄 거즈, 잘라 쓰기)와 연도·배포 사실을 Wikipedia·Lemelson-MIT에서 확인한 것만 씀. 화면에 실제 밴드 생산 공정과 1950년대 존슨앤드존슨 광고."
+    },
+    "O_Ownership": {
+      "label": "Ownership (접근성)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "요리하다 자주 다쳤는데 붙인 거즈가 금방 떨어졌음",
+      "matched_trigger_words": [
+        "요리하다",
+        "거즈"
+      ],
+      "explanation": "부엌에서 손 베이는 일, 집 서랍 속 밴드는 누구에게나 있는 상황."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "붙인 거즈가 금방 떨어졌음",
+      "matched_trigger_words": [
+        "금방 떨어졌음"
+      ],
+      "explanation": "손가락에 붙인 게 자꾸 떨어지는 짜증을 구어로 짚음."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (욕구)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "솜 사던 딕슨은 부사장까지 올랐으니 제대로 붙은 발명이었네",
+      "matched_trigger_words": [
+        "부사장까지",
+        "제대로 붙은"
+      ],
+      "explanation": "① 한 줄 평: '붙는다'는 말로 물건(잘 붙는 밴드)과 결과(회사에 제대로 자리 잡음)를 함께 가리키며 닫고, 고정댓글 TMI(크리놀린 천, 46cm 띠, 1939 살균)로 이어짐."
+    }
+  },
+  "pinned_comment_tmi": "💡 영상에 못 담은 비하인드\n- 주인공은 미국 존슨앤드존슨에서 면화(솜)를 사들이던 얼 딕슨이에요. 아내 이름은 조세핀이에요.\n- 거즈 위에는 크리놀린이라는 빳빳한 천을 덮어서, 말아 둔 테이프끼리 달라붙지 않게 했대요.\n- 처음 판 제품은 손으로 만든 길이 약 46cm짜리 긴 띠였어요. 지금처럼 낱개로 자른 모양은 1924년 기계 생산부터예요.\n- 살균 처리한 밴드는 1939년에야 나왔어요.\n- 딕슨은 1957년 은퇴할 때까지 부사장으로 일했고, 1961년까지 이사회에 남았어요.\n- 발명 연도는 1920년, 출시는 1921년으로 소개하는 자료가 많지만 자료마다 조금씩 달라요.\n\n🎬 영상 출처(유튜브): Click Americana, HowItsMade, Tasty, wikiHow, British Pathé, OrthoRefresh, OVR, Audio & Visual Memories by Pittsburgh Estate Sales",
+  "search_keywords": {
+    "ko": [
+      "밴드 발명",
+      "일회용 밴드 역사",
+      "밴드에이드 처음 만든 사람",
+      "얼 딕슨 밴드",
+      "반창고 탄생"
+    ],
+    "en": [
+      "Earle Dickson Band-Aid",
+      "Band-Aid history",
+      "who invented the Band-Aid",
+      "how Band-Aids are made"
+    ],
+    "zh": [
+      "创可贴 发明",
+      "创可贴 历史",
+      "创可贴 制作过程"
+    ]
+  },
+  "hashtags": [
+    "밴드",
+    "발명비하인드",
+    "탄생비화",
+    "밴드에이드"
+  ],
+  "bgm_mood": "curious",
+  "angle_diff_note": "같은 소재 영상(HowStuffWorks 'A Band-Aid Love Story', TED-Ed, His story, American Brand History, 한국어 '사랑꾼이 만든 발명품' RQwQnNgSLLA 등)은 '아내 사랑·사랑꾼 남편'을 앞세운다. 우리는 아내의 부상을 동기 사실로만 한 번 말하고(L-ORC-015), '솜 사던 회사원' → 띄엄띄엄 붙인 테이프(원리) → 회사가 시큰둥 → 혼자 붙여 보인 시연 → 막상 안 팔림(쓰는 법 모름) → 보이스카우트·기계 생산 → 부사장으로 푼다. 같은 주제 경쟁 채널 화면은 쓰지 않는다(L-VIS-026). 형식 근거: 선물가게 yf_OrRKPkLI(불편→발명), 짤한줌 8dYQP002YHo(일상 물건 이유형).",
+  "has_affiliate": false,
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 얼 딕슨은 존슨앤드존슨에서 솜(면화)을 사들이는 직원이었음",
+      "source": "https://en.wikipedia.org/wiki/Earle_Dickson ; https://lemelson.mit.edu/resources/earle-dickson",
+      "quote": "Dickson was a cotton buyer at the Johnson & Johnson company. (Wikipedia) / Dickson happened to be working for Johnson & Johnson as a cotton buyer in New Brunswick, New Jersey. (Lemelson-MIT)"
+    },
+    {
+      "claim": "#2 아내(조세핀)가 요리하다 자주 다침",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://en.wikipedia.org/wiki/Earle_Dickson",
+      "quote": "for his wife Josephine, who frequently injured, cut and burned herself while cooking. (Wikipedia Band-Aid) / His wife, Josephine Knight, often cut herself while doing housework and cooking. (Wikipedia Earle Dickson)"
+    },
+    {
+      "claim": "#3 테이프로 붙인 거즈가 움직이는 손가락에서 떨어짐",
+      "source": "https://en.wikipedia.org/wiki/Earle_Dickson",
+      "quote": "Dickson found that gauze placed on a wound with tape did not stay on her active fingers."
+    },
+    {
+      "claim": "#4 테이프에 거즈를 띄엄띄엄 붙이고(천으로 덮어) 다시 말아 두어, 필요한 만큼 잘라 혼자 붙일 수 있게 함 (1920)",
+      "source": "https://en.wikipedia.org/wiki/Earle_Dickson ; https://lemelson.mit.edu/resources/earle-dickson ; https://en.wikipedia.org/wiki/Band-Aid",
+      "quote": "In 1920, he placed squares of gauze in intervals on a roll of tape, held in place with crinoline. (Wikipedia) / He then rerolled the tape so that his wife could unwind and scissor off what she needed. (Lemelson-MIT) / allowed her to dress her wounds without assistance. (Wikipedia Band-Aid)"
+    },
+    {
+      "claim": "#5 회사(존슨 형제)는 처음엔 크게 감동하지 않음 → 딕슨이 혼자 자기에게 붙일 수 있음을 보여 주자 좋은 기능이라 봄, 상사 제임스 우드 존슨이 생산하기로 함",
+      "source": "https://lemelson.mit.edu/resources/earle-dickson ; https://en.wikipedia.org/wiki/Earle_Dickson",
+      "quote": "The Johnsons weren't overly impressed initially ... This, they thought, was a great feature. (Lemelson-MIT, 혼자 자기 몸에 붙여 보인 시연 뒤) / James Wood Johnson, his boss, liked the idea and put it into production. (Wikipedia)"
+    },
+    {
+      "claim": "#6 1921년 밴드에이드로 나온 첫 제품(손으로 만든 긴 띠)은 잘 안 팔림 (금액은 쓰지 않음)",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://lemelson.mit.edu/resources/earle-dickson",
+      "quote": "went on to produce and market the product as the Band-Aid. ... The original Band-Aids were handmade at 18 inches long and 2.5 inches wide, which proved to be very unpopular. In 1921, the product made just $3,000. (Wikipedia) / the original handmade bandages did not sell well (Lemelson-MIT)"
+    },
+    {
+      "claim": "#7 사람들이 쓰는 법을 몰라서 잘 안 팔림",
+      "source": "https://en.wikipedia.org/wiki/Earle_Dickson",
+      "quote": "At first, the product sold poorly ... because individuals did not know how to use them."
+    },
+    {
+      "claim": "#8 판매를 늘리려고 보이스카우트에 무료로 나눠 줌",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://lemelson.mit.edu/resources/earle-dickson",
+      "quote": "To help improve sales, Johnson & Johnson distributed free Band-Aids to the Boy Scouts of America. (Wikipedia) / gave away free Band-Aids to Boy Scout troops across the country (Lemelson-MIT)"
+    },
+    {
+      "claim": "#9 1924년부터 기계로 생산",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://en.wikipedia.org/wiki/Earle_Dickson ; https://lemelson.mit.edu/resources/earle-dickson",
+      "quote": "By 1924, Johnson & Johnson introduced machine-made Band-Aids (Wikipedia Band-Aid) / In 1924, Johnson & Johnson installed machines to mass-produce the once handmade bandages. (Wikipedia Earle Dickson) / By 1924, Johnson & Johnson was producing different sizes of Band-Aids by machine. (Lemelson-MIT)"
+    },
+    {
+      "claim": "#10 딕슨은 부사장까지 오름(1957년 은퇴, 1961년까지 이사회)",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://lemelson.mit.edu/resources/earle-dickson",
+      "quote": "rising to vice president until his retirement in 1957. He remained on the board of directors until his death in 1961. (Wikipedia Band-Aid) / Johnson & Johnson eventually made Dickson a vice president (Lemelson-MIT)"
+    },
+    {
+      "claim": "#11 (고정댓글) 1939년 살균 제품, 처음 크기 약 46×6cm, 테이프끼리 붙지 않게 크리놀린 천",
+      "source": "https://en.wikipedia.org/wiki/Band-Aid ; https://en.wikipedia.org/wiki/Earle_Dickson",
+      "quote": "began the sale of sterilized Band-Aids in 1939 / handmade at 18 inches long and 2.5 inches wide / held in place with crinoline"
+    }
+  ],
+  "ab_variant": "B",
+  "ab_pair_a": "20261113_007_GEN_손_베여_본_사람은_다_써_본_물건",
+  "ab_condition": "훅·② 배너·⑦ 제목과 대본 본문 모두 다름(DEC-048 ⑤). 사실표(fact_sources)·⑧ 고정댓글·해시태그는 A와 같음.",
+  "upload_description": "일회용 밴드, 솜 사던 회사원이 아내 주려고 만든 거임\n#밴드 #발명비하인드 #탄생비화 #밴드에이드 #쇼츠"
+}
