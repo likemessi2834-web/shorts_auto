@@ -295,139 +295,18 @@
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 1.86,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('라떼아트 연습엔')"
-    },
-    {
-      "time_sec": 2.73,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('커피 머신이 꼭')"
-    },
-    {
-      "time_sec": 3.33,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('있어야 하는 줄 알')"
-    },
-    {
       "time_sec": 4.38,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('라떼아트 챔피언') 모멘텀 전환 후시(Whoosh)"
-    },
-    {
-      "time_sec": 4.42,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('라떼아트 챔피언')"
-    },
-    {
-      "time_sec": 5.14,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('이지유 바리스타는')"
-    },
-    {
-      "time_sec": 6.01,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('커피 우리는')"
-    },
-    {
-      "time_sec": 6.47,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('프렌치프레스로 거품')"
-    },
-    {
-      "time_sec": 7.65,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('누르는 거름망이')"
-    },
-    {
-      "time_sec": 8.52,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('스팀 노즐 역할을')"
-    },
-    {
-      "time_sec": 9.17,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('대신하는 거')"
-    },
-    {
-      "time_sec": 9.71,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('우유를 전자레인지에')"
-    },
-    {
-      "time_sec": 10.56,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('1분 30초 데우고')"
-    },
-    {
-      "time_sec": 11.63,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('여덟 번 펌프질해서')"
-    },
-    {
-      "time_sec": 12.52,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('공기를 넣어 주기')"
-    },
-    {
-      "time_sec": 13.32,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('거름망을 가운데까지')"
-    },
-    {
-      "time_sec": 14.52,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('빠르게 위아래로 치')"
-    },
-    {
-      "time_sec": 15.57,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('광택 나는 거품이 ')"
-    },
-    {
-      "time_sec": 16.63,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('에스프레소 대신')"
-    },
-    {
-      "time_sec": 17.43,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('초코 파우더를 뿌려')"
-    },
-    {
-      "time_sec": 18.49,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그림 연습을 함')"
-    },
-    {
-      "time_sec": 19.3,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그림이 안 나오면')"
-    },
-    {
-      "time_sec": 20.29,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('두세 번만 더 펌프')"
-    },
-    {
-      "time_sec": 21.51,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('한 번 데운 우유로')"
-    },
-    {
-      "time_sec": 22.23,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('열 번 넘게 그린대')"
-    },
-    {
-      "time_sec": 23.18,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('이제 프렌치프레스로')"
-    },
-    {
-      "time_sec": 24.18,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('커피만 내리진 않을')"
     }
-  ]
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.981,
+    "bgm_under_db": -14.5
+  }
 }

@@ -457,6 +457,29 @@ def cmd_publish(acc: dict, page, args, log: Log):
 
 
 # ---------------------------------------------------------------- comment
+def clear_overlays(page):
+    """2026-11-23: YouTube promo overlays (#yac-vip-reminder-host etc.) intercept clicks on Shorts pages."""
+    page.evaluate("""() => { for (const s of ['#yac-vip-reminder-host', 'tp-yt-iron-overlay-backdrop', 'ytd-popup-container tp-yt-paper-dialog'])
+        document.querySelectorAll(s).forEach(e => e.remove()); }""")
+
+
+def js_click(loc):
+    """Click without Playwright's scroll-into-view (scrolling a Shorts page jumps to the next video)."""
+    loc.evaluate("e => e.click()")
+
+
+def ensure_channel(page, handle: str, log: Log):
+    """Comments are posted as the currently selected channel; ch1/ch2 share one Google account."""
+    page.goto("https://www.youtube.com/channel_switcher")
+    page.wait_for_timeout(6000)
+    row = page.locator("ytd-account-item-renderer, ytd-channel-switcher-page-renderer a, [role=link]").filter(has_text=handle)
+    if not row.count():
+        raise SystemExit(f"채널 전환 실패: {handle}이(가) 채널 목록에 없습니다.")
+    js_click(row.first)
+    page.wait_for_timeout(6000)
+    log("channel selected", handle=handle)
+
+
 def comment_one(page, out_dir: Path, log: Log):
     v = video_meta(out_dir)
     vid = v["meta"].get("youtube", {}).get("video_id")
@@ -466,7 +489,8 @@ def comment_one(page, out_dir: Path, log: Log):
     page.goto(f"https://www.youtube.com/shorts/{vid}")
     page.wait_for_timeout(8000)
     page.keyboard.press("k")  # pause; never scroll on a Shorts page (jumps to the next video)
-    page.locator("button[aria-label*='댓글']:visible").first.click()
+    clear_overlays(page)
+    js_click(page.locator("ytd-reel-video-renderer[is-active] button[aria-label*='댓글'], button[aria-label*='댓글']:visible").first)
     page.wait_for_timeout(6000)
     mine = page.locator("ytd-comment-view-model").filter(has_text=mark)
     if not mine.count():
@@ -486,12 +510,13 @@ def comment_one(page, out_dir: Path, log: Log):
     if "고정" in c.inner_text()[:80]:
         log("already pinned", video_id=vid)
         return
+    clear_overlays(page)
     c.hover()
     page.wait_for_timeout(800)
-    c.locator("button[aria-label*='작업'], #action-menu button").first.click()
+    js_click(c.locator("button[aria-label*='작업'], #action-menu button").first)
     page.wait_for_timeout(1500)
-    page.locator("ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, "
-                 "yt-list-item-view-model:visible").filter(has_text="고정").first.click()
+    js_click(page.locator("ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, "
+                          "yt-list-item-view-model:visible").filter(has_text="고정").first)
     page.wait_for_timeout(2000)
     if page.get_by_text("고급 기능 이용하기").count():
         page.get_by_role("button", name="취소").last.click()
@@ -648,6 +673,8 @@ def main():
         elif args.command == "publish":
             cmd_publish(acc, page, args, log)
         elif args.command == "comment":
+            if acc["youtube"].get("handle"):
+                ensure_channel(page, acc["youtube"]["handle"], log)
             comment_one(page, Path(args.dir), log)
         else:
             cmd_collect(acc, page, args, log)
