@@ -1,0 +1,385 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "개다래(마타타비)·캣닢",
+  "upload_short_title": "고양이가 개다래에 비비는 진짜 이유",
+  "selected_banner_title": "고양이가 개다래에 비비는 진짜 이유",
+  "banner_highlight_word": "진짜 이유",
+  "selected_formula": "F2-4 이유 질문 / F3-썰A-a 통념 깨기",
+  "selection_reason": "모두 아는 행동(뒹굴기)을 보여 주며 통념(취함)을 연구로 뒤집음",
+  "title_candidates": [
+    {
+      "title": "고양이가 개다래에 비비는 진짜 이유",
+      "formula": "F1 이유형",
+      "rationale": "(A) 보이는 행동의 이유"
+    },
+    {
+      "title": "맹수도 뒹군다는 개다래",
+      "formula": "F1 놀란 결과",
+      "rationale": "(B) 놀란 되묻기"
+    },
+    {
+      "title": "취한 게 아니라 모기약?",
+      "formula": "F1 상식 반대",
+      "rationale": "버림: 결론을 제목에서 다 말함"
+    }
+  ],
+  "topic_group": "반려동물",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "text": "고양이가 개다래에 / 얼굴을 비비는 / 진짜 이유? /"
+    },
+    {
+      "stage": "1단계: 앞 - 통념",
+      "text": "다들 취해서 / 그런 줄 알지만 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 연구",
+      "text": "모기를 쫓는 / 행동일 수 있다는 / 연구가 나왔음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "text": "2021년 / 일본 이와테대 연구팀이 / 개다래 속 성분 / 네페타락톨을 / 콕 집어냈는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 털에 묻음",
+      "text": "고양이가 몸을 비비면 / 이 성분이 / 털에 그대로 묻고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "text": "그렇게 비빈 고양이한텐 / 모기가 훨씬 / 덜 앉았다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "text": "게다가 냄새를 맡고 / 5분 뒤엔 / 엔도르핀도 / 올라가 있었음 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "text": "취한 게 아니라 / 모기약 바르던 / 거였을지도 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고양이가 개다래에 얼굴을 비비는 진짜 이유?",
+      "display_text": "고양이가 개다래에",
+      "tts_text": "고양이가 개다래에",
+      "highlight_word": "개다래",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고양이가 개다래에 얼굴을 비비는 진짜 이유?",
+      "display_text": "얼굴을 비비는",
+      "tts_text": "얼굴을 비비는",
+      "highlight_word": "비비는",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고양이가 개다래에 얼굴을 비비는 진짜 이유?",
+      "display_text": "진짜 이유?",
+      "tts_text": "진짜 이유?",
+      "highlight_word": "진짜 이유?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 통념",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "다들 취해서 그런 줄 알지만",
+      "display_text": "다들 취해서",
+      "tts_text": "다들 취해서",
+      "highlight_word": "취해서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 통념",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "다들 취해서 그런 줄 알지만",
+      "display_text": "그런 줄 알지만",
+      "tts_text": "그런 줄 알지만",
+      "highlight_word": "알지만",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "모기를 쫓는 행동일 수 있다는 연구가 나왔음",
+      "display_text": "모기를 쫓는",
+      "tts_text": "모기를 쫓는",
+      "highlight_word": "모기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "모기를 쫓는 행동일 수 있다는 연구가 나왔음",
+      "display_text": "행동일 수 있다는",
+      "tts_text": "행동일 수 있다는",
+      "highlight_word": "행동",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 연구",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "모기를 쫓는 행동일 수 있다는 연구가 나왔음",
+      "display_text": "연구가 나왔음",
+      "tts_text": "연구가 나왔음",
+      "highlight_word": "연구",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데",
+      "display_text": "2021년",
+      "tts_text": "이천이십일 년",
+      "highlight_word": "2021년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데",
+      "display_text": "일본 이와테대 연구팀이",
+      "tts_text": "일본 이와테대 연구팀이",
+      "highlight_word": "이와테대",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데",
+      "display_text": "개다래 속 성분",
+      "tts_text": "개다래 속 성분",
+      "highlight_word": "성분",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데",
+      "display_text": "네페타락톨을",
+      "tts_text": "네페타락톨을",
+      "highlight_word": "네페타락톨",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 성분",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데",
+      "display_text": "콕 집어냈는데",
+      "tts_text": "콕 집어냈는데",
+      "highlight_word": "집어냈는데",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고양이가 몸을 비비면 이 성분이 털에 그대로 묻고",
+      "display_text": "고양이가 몸을 비비면",
+      "tts_text": "고양이가 몸을 비비면",
+      "highlight_word": "비비면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고양이가 몸을 비비면 이 성분이 털에 그대로 묻고",
+      "display_text": "이 성분이",
+      "tts_text": "이 성분이",
+      "highlight_word": "성분",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 털에 묻음",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고양이가 몸을 비비면 이 성분이 털에 그대로 묻고",
+      "display_text": "털에 그대로 묻고",
+      "tts_text": "털에 그대로 묻고",
+      "highlight_word": "털에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "그렇게 비빈 고양이한텐",
+      "tts_text": "그렇게 비빈 고양이한텐",
+      "highlight_word": "비빈",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "모기가 훨씬",
+      "tts_text": "모기가 훨씬",
+      "highlight_word": "모기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 모기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그렇게 비빈 고양이한텐 모기가 훨씬 덜 앉았다고",
+      "display_text": "덜 앉았다고",
+      "tts_text": "덜 앉았다고",
+      "highlight_word": "덜 앉았다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "게다가 냄새를 맡고 오 분 뒤엔 엔도르핀도 올라가 있었음",
+      "display_text": "게다가 냄새를 맡고",
+      "tts_text": "게다가 냄새를 맡고",
+      "highlight_word": "냄새",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "게다가 냄새를 맡고 오 분 뒤엔 엔도르핀도 올라가 있었음",
+      "display_text": "5분 뒤엔",
+      "tts_text": "오 분 뒤엔",
+      "highlight_word": "5분",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "게다가 냄새를 맡고 오 분 뒤엔 엔도르핀도 올라가 있었음",
+      "display_text": "엔도르핀도",
+      "tts_text": "엔도르핀도",
+      "highlight_word": "엔도르핀",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 엔도르핀",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "게다가 냄새를 맡고 오 분 뒤엔 엔도르핀도 올라가 있었음",
+      "display_text": "올라가 있었음",
+      "tts_text": "올라가 있었음",
+      "highlight_word": "올라가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "취한 게 아니라 모기약 바르던 거였을지도",
+      "display_text": "취한 게 아니라",
+      "tts_text": "취한 게 아니라",
+      "highlight_word": "취한 게",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "취한 게 아니라 모기약 바르던 거였을지도",
+      "display_text": "모기약 바르던",
+      "tts_text": "모기약 바르던",
+      "highlight_word": "모기약",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "취한 게 아니라 모기약 바르던 거였을지도",
+      "display_text": "거였을지도",
+      "tts_text": "거였을지도",
+      "highlight_word": "거였을지도",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "고양이가 개다래에 얼굴을 비비는 진짜 이유?. 다들 취해서 그런 줄 알지만. 모기를 쫓는 행동일 수 있다는 연구가 나왔음. 이천이십일 년 일본 이와테대 연구팀이 개다래 속 성분 네페타락톨을 콕 집어냈는데. 고양이가 몸을 비비면 이 성분이 털에 그대로 묻고. 그렇게 비빈 고양이한텐 모기가 훨씬 덜 앉았다고. 게다가 냄새를 맡고 오 분 뒤엔 엔도르핀도 올라가 있었음. 취한 게 아니라 모기약 바르던 거였을지도",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 연구는 일본 이와테대 미야자키 마사오 교수팀이 2021년 과학 학술지 Science Advances에 발표했어요\n· 실험에 쓴 모기는 흰줄숲모기(Aedes albopictus)였어요\n· 연구진은 네페타락톨을 사람용 모기 기피제로 쓸 가능성도 언급했어요\n· 개다래·캣닢을 줄 땐 양과 횟수를 조절하고, 걱정되면 수의사와 상담하세요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "고양이 개다래",
+      "마타타비",
+      "캣닢 이유"
+    ],
+    "en": [
+      "cats silver vine mosquito study",
+      "nepetalactol cats"
+    ],
+    "zh": [
+      "猫 木天蓼 蚊子"
+    ]
+  },
+  "hashtags": [
+    "고양이",
+    "개다래",
+    "마타타비",
+    "캣닢",
+    "반려묘",
+    "속사정"
+  ],
+  "upload_description": "고양이가 개다래에 뒹구는 건 취해서가 아니라 모기 때문?\n#고양이 #개다래 #마타타비 #캣닢 #반려묘 #속사정 #쇼츠",
+  "angle_diff_note": "통념(취함) → 연구(성분이 털에 묻음) → 모기 덜 앉음 → 엔도르핀. B는 실험 대상과 큰 고양이",
+  "fact_sources": [
+    {
+      "claim": "#K1 캣닢·개다래에 몸을 비비면 식물 성분이 옮겨 붙어 모기로부터 보호 — 2021년 Science Advances(Uenoyama 외, 이와테대)",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "Rubbing against catnip and silver vine transfers plant chemicals that researchers have now shown protect cats from mosquitoes ... Journal Science Advances DOI 10.1126/sciadv.abd9135 / Media Contact Masao Miyazaki mmasao@iwate-u.ac.jp"
+    },
+    {
+      "claim": "#K2 네페타락톨이 개다래 속 여러 성분 중 가장 강력, 고양잇과 오피오이드 보상 체계를 켬",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "nepetalactol, which the study identified as the most potent of many intoxicating iridoid compounds found in silver vine, activates the opioid reward system in both domesticated felines and big jungle cats."
+    },
+    {
+      "claim": "#K3 실험 대상: 실험실 고양이 25, 길고양이 30, 아무르표범·재규어 2·유라시아스라소니 2 — 네페타락톨 종이에 더 오래 반응; 개와 실험쥐는 관심 없음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "tested how 25 laboratory cats, 30 feral cats, and several captive big cats, including an Amur leopard, two jaguars, and two Eurasian lynx, responded to filter paper impregnated with nepetalactol, finding that the cats showed a more prolonged response ... In contrast, dogs and laboratory mice showed no interest"
+    },
+    {
+      "claim": "#K4 노출 5분 뒤 혈중 베타엔도르핀 상승(5마리), 뮤 오피오이드 수용체를 막으면 비비지 않음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "examined changes in plasma levels of β-endorphin 5 minutes before and 5 minutes after 5 cats were exposed to nepetalactol ... finding elevated endorphin concentrations only after exposure ... When the researchers pharmacologically inhibited the cats' μ-opioid receptors, the cats no longer showed a rubbing response"
+    },
+    {
+      "claim": "#K5 개다래 잎에 비빈 고양이에게 흰줄숲모기가 훨씬 덜 앉음",
+      "source": "https://www.eurekalert.org/news-releases/919710",
+      "quote": "they tested whether silver vine leaves repelled Aedes albopictus mosquitoes when cats rubbed against the plant, finding that significantly fewer mosquitoes landed on cats that exhibited this behavior."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 이유 질문 vs B 놀란 되묻기"
+}
