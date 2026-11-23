@@ -1,0 +1,460 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "닛신 컵누들(1971)",
+  "upload_short_title": "네 배 비싸서 안 팔리던 컵라면",
+  "selected_banner_title": "네 배 비싸서 안 팔리던 컵라면",
+  "banner_highlight_word": "안 팔리던",
+  "selected_formula": "F2-8 결과(실패) 먼저 / F3-썰B-a 약자 도전 → 반전",
+  "selection_reason": "실패를 먼저 깔고, 미국 출장 → 비싼 값 → 생중계 반전",
+  "title_candidates": [
+    {
+      "title": "컵라면은 컵을 면에 씌운다",
+      "formula": "F1 상식 반대 한 줄",
+      "rationale": "(A) 동작을 보여 주며 상식을 뒤집음(F2-6·13b)"
+    },
+    {
+      "title": "네 배 비싸서 안 팔리던 컵라면",
+      "formula": "F1-⑤b 결과(실패) 먼저",
+      "rationale": "(B) 실패 먼저 → 반전(생중계)"
+    },
+    {
+      "title": "천장이 돌 때 떠오른 컵라면",
+      "formula": "F1 순간 한 줄",
+      "rationale": "버림: 맥락 없이 이해 안 됨"
+    }
+  ],
+  "topic_group": "음식",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "text": "봉지라면보다 / 네 배 비싸서 / 안 팔리던 컵라면 /"
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "text": "시작은 1966년 / 미국 출장이었음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "text": "마트 직원들이 / 치킨라멘을 쪼개서 / 종이컵에 넣고 / 뜨거운 물 부어 / 포크로 먹는 걸 봄 /"
+    },
+    {
+      "stage": "1단계: 앞 - 출시",
+      "text": "그래서 1971년 / 포크로 먹는 / 컵라면이 나왔는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "text": "봉지라면이 25엔일 때 / 컵라면은 100엔 / 서서 먹는 것도 / 버릇없단 소리 들음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "text": "가게들이 꺼려서 / 긴자 거리에서 / 직접 시식 판매를 / 열었고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "text": "판을 바꾼 건 / 1972년 / 산장 농성 사건 / 매일 생중계된 화면에 / 기동대원들이 / 컵라면 먹는 장면이 / 나오면서 / 전국에서 / 팔려 나갔다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "text": "여러분은 / 컵라면 처음 먹은 게 / 언제임? /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "봉지라면보다 네 배 비싸서 안 팔리던 컵라면",
+      "display_text": "봉지라면보다",
+      "tts_text": "봉지라면보다",
+      "highlight_word": "봉지라면",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "봉지라면보다 네 배 비싸서 안 팔리던 컵라면",
+      "display_text": "네 배 비싸서",
+      "tts_text": "네 배 비싸서",
+      "highlight_word": "네 배",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "봉지라면보다 네 배 비싸서 안 팔리던 컵라면",
+      "display_text": "안 팔리던 컵라면",
+      "tts_text": "안 팔리던 컵라면",
+      "highlight_word": "안 팔리던",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "시작은 천구백육십육 년 미국 출장이었음",
+      "display_text": "시작은 1966년",
+      "tts_text": "시작은 천구백육십육 년",
+      "highlight_word": "1966년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "시작은 천구백육십육 년 미국 출장이었음",
+      "display_text": "미국 출장이었음",
+      "tts_text": "미국 출장이었음",
+      "highlight_word": "미국",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄",
+      "display_text": "마트 직원들이",
+      "tts_text": "마트 직원들이",
+      "highlight_word": "직원들",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄",
+      "display_text": "치킨라멘을 쪼개서",
+      "tts_text": "치킨라멘을 쪼개서",
+      "highlight_word": "쪼개서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄",
+      "display_text": "종이컵에 넣고",
+      "tts_text": "종이컵에 넣고",
+      "highlight_word": "종이컵",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄",
+      "display_text": "뜨거운 물 부어",
+      "tts_text": "뜨거운 물 부어",
+      "highlight_word": "뜨거운 물",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄",
+      "display_text": "포크로 먹는 걸 봄",
+      "tts_text": "포크로 먹는 걸 봄",
+      "highlight_word": "포크",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 천구백칠십일 년 포크로 먹는 컵라면이 나왔는데",
+      "display_text": "그래서 1971년",
+      "tts_text": "그래서 천구백칠십일 년",
+      "highlight_word": "1971년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 천구백칠십일 년 포크로 먹는 컵라면이 나왔는데",
+      "display_text": "포크로 먹는",
+      "tts_text": "포크로 먹는",
+      "highlight_word": "포크로",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 천구백칠십일 년 포크로 먹는 컵라면이 나왔는데",
+      "display_text": "컵라면이 나왔는데",
+      "tts_text": "컵라면이 나왔는데",
+      "highlight_word": "컵라면",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "봉지라면이 이십오 엔일 때 컵라면은 백 엔 서서 먹는 것도 버릇없단 소리 들음",
+      "display_text": "봉지라면이 25엔일 때",
+      "tts_text": "봉지라면이 이십오 엔일 때",
+      "highlight_word": "25엔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "봉지라면이 이십오 엔일 때 컵라면은 백 엔 서서 먹는 것도 버릇없단 소리 들음",
+      "display_text": "컵라면은 100엔",
+      "tts_text": "컵라면은 백 엔",
+      "highlight_word": "100엔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "봉지라면이 이십오 엔일 때 컵라면은 백 엔 서서 먹는 것도 버릇없단 소리 들음",
+      "display_text": "서서 먹는 것도",
+      "tts_text": "서서 먹는 것도",
+      "highlight_word": "서서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "봉지라면이 이십오 엔일 때 컵라면은 백 엔 서서 먹는 것도 버릇없단 소리 들음",
+      "display_text": "버릇없단 소리 들음",
+      "tts_text": "버릇없단 소리 들음",
+      "highlight_word": "버릇없단",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게들이 꺼려서 긴자 거리에서 직접 시식 판매를 열었고",
+      "display_text": "가게들이 꺼려서",
+      "tts_text": "가게들이 꺼려서",
+      "highlight_word": "꺼려서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게들이 꺼려서 긴자 거리에서 직접 시식 판매를 열었고",
+      "display_text": "긴자 거리에서",
+      "tts_text": "긴자 거리에서",
+      "highlight_word": "긴자",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게들이 꺼려서 긴자 거리에서 직접 시식 판매를 열었고",
+      "display_text": "직접 시식 판매를",
+      "tts_text": "직접 시식 판매를",
+      "highlight_word": "시식",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "가게들이 꺼려서 긴자 거리에서 직접 시식 판매를 열었고",
+      "display_text": "열었고",
+      "tts_text": "열었고",
+      "highlight_word": "열었고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "판을 바꾼 건",
+      "tts_text": "판을 바꾼 건",
+      "highlight_word": "판을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "1972년",
+      "tts_text": "천구백칠십이 년",
+      "highlight_word": "1972년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "산장 농성 사건",
+      "tts_text": "산장 농성 사건",
+      "highlight_word": "산장",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "매일 생중계된 화면에",
+      "tts_text": "매일 생중계된 화면에",
+      "highlight_word": "생중계",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "기동대원들이",
+      "tts_text": "기동대원들이",
+      "highlight_word": "기동대원",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "컵라면 먹는 장면이",
+      "tts_text": "컵라면 먹는 장면이",
+      "highlight_word": "컵라면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "나오면서",
+      "tts_text": "나오면서",
+      "highlight_word": "나오면서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "전국에서",
+      "tts_text": "전국에서",
+      "highlight_word": "전국",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고",
+      "display_text": "팔려 나갔다고",
+      "tts_text": "팔려 나갔다고",
+      "highlight_word": "팔려",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 컵라면 처음 먹은 게 언제임?",
+      "display_text": "여러분은",
+      "tts_text": "여러분은",
+      "highlight_word": "여러분",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 컵라면 처음 먹은 게 언제임?",
+      "display_text": "컵라면 처음 먹은 게",
+      "tts_text": "컵라면 처음 먹은 게",
+      "highlight_word": "처음",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여러분은 컵라면 처음 먹은 게 언제임?",
+      "display_text": "언제임?",
+      "tts_text": "언제임?",
+      "highlight_word": "언제임?",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "봉지라면보다 네 배 비싸서 안 팔리던 컵라면. 시작은 천구백육십육 년 미국 출장이었음. 마트 직원들이 치킨라멘을 쪼개서 종이컵에 넣고 뜨거운 물 부어 포크로 먹는 걸 봄. 그래서 천구백칠십일 년 포크로 먹는 컵라면이 나왔는데. 봉지라면이 이십오 엔일 때 컵라면은 백 엔 서서 먹는 것도 버릇없단 소리 들음. 가게들이 꺼려서 긴자 거리에서 직접 시식 판매를 열었고. 판을 바꾼 건 천구백칠십이 년 산장 농성 사건 매일 생중계된 화면에 기동대원들이 컵라면 먹는 장면이 나오면서 전국에서 팔려 나갔다고. 여러분은 컵라면 처음 먹은 게 언제임?",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 컵누들은 1971년 9월 18일 일본 닛신식품이 내놓았고, 만든 안도 모모후쿠는 그때 61살이었어요 (닛신 공식 연혁)\n· 용기는 40개 가까운 시제품 끝에 '커진 종이컵' 모양으로 정했고, 재료는 가볍고 보온이 되는 발포 스티로폼이었대요\n· 출시 직후엔 긴자 보행자 거리에서 직접 시식 판매를 했는데, 잘 되는 날엔 하루 2만 개가 팔렸다고 해요\n· 1972년 아사마 산장 사건 생중계에 기동대원들이 컵누들을 먹는 장면이 나오면서 전국에 알려졌어요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "컵라면 거꾸로",
+      "컵누들 역사",
+      "안도 모모후쿠"
+    ],
+    "en": [
+      "Cup Noodles upside down middle retention",
+      "Momofuku Ando Cup Noodles history"
+    ],
+    "zh": [
+      "合味道 发明"
+    ]
+  },
+  "hashtags": [
+    "컵라면",
+    "컵누들",
+    "닛신",
+    "발명",
+    "음식상식",
+    "속사정"
+  ],
+  "upload_description": "처음엔 비싸서 안 팔리던 컵라면, 판을 바꾼 건 TV 생중계였다\n#컵라면 #컵누들 #닛신 #발명 #음식상식 #속사정 #쇼츠",
+  "angle_diff_note": "판매 반전(출장에서 얻은 생각 → 4배 값 → 시식 → 생중계). A는 면 넣는 방법",
+  "fact_sources": [
+    {
+      "claim": "#C1 1971년 61세 안도 모모후쿠가 면을 용기 중간에 단단히 고정하는 '중간 고정' 방법을 고안 — 운반 중 덜 부서지고 뜨거운 물에 고르게 불음",
+      "source": "https://www.nissinfoods.com.hk/eng/about-nissin/our-founder/1971",
+      "quote": "In 1971, at the age of 61, Mr. Ando came up with \"method of middle retention\" to keep the noodles stayed in the middle of the container firmly. Noodles will not be crushed easily during delivery and can be rehydrated evenly"
+    },
+    {
+      "claim": "#C2 면 덩어리를 컵 바닥보다 크게 만들어 중간에 걸리게 함, 그런데 넣으면 기울거나 넘어짐",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "making the block of noodles larger than the bottom of the cup and suspending it in the middle of the cup ... when he actually tried putting the noodles into the cups, they would tilt or tip over."
+    },
+    {
+      "claim": "#C3 밤에 누웠을 때 천장이 도는 듯하며 떠오름: 면을 뒤집어 놓고 컵을 위에서 엎어 씌우기 → 공장 대량 생산 가능",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "One night after he had retired to bed, the ceiling suddenly seemed to spin as he had a flash of insight. The answer wasn't to drop a block of noodles into a cup, but rather to turn the block upside down and place the cup face down over it from above ... opened the way to mass production at the factory."
+    },
+    {
+      "claim": "#C4 1966년 미국 출장, 마트 체인 담당자들이 치킨라멘을 쪼개 종이컵에 넣고 뜨거운 물을 부어 포크로 먹는 것을 봄 → 포크로 먹는 컵 면",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "in 1966 set out on an inspection trip to Europe and the U.S. ... he saw the managers in the office divide up a block of Chicken Ramen noodles, place the noodles in paper cups, add hot water, and begin eating with forks ... noodles in a cup that can be eaten with a fork."
+    },
+    {
+      "claim": "#C5 1971년 9월 18일 출시, 봉지면 25엔일 때 100엔, 서서 먹는 건 버릇없다는 말 → 가게들이 꺼림; 긴자 보행자 거리 시식 판매로 잘 되는 날 2만 개",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "introduced on September 18, 1971 ... a premium price of ¥100 per serving at a time when bag-type instant noodles were priced at ¥25 and people were saying that eating while standing is bad manners, retailers were ... / Direct sampling sales events at the pedestrian-only zone of Ginza ... on good days the company sold 20,000 servings"
+    },
+    {
+      "claim": "#C6 1972년 2월 아사마 산장 사건 매일 생중계, 경시청 기동대원이 컵누들 먹는 장면 방송 → 전국에서 팔려 나감",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "the widely televised Asama-Sanso incident in February 1972 ... broadcast live daily on television, and scenes of members of Tokyo Metropolitan Police Department riot squad eating Cup Noodles ... Cup Noodles began to fly off the shelves."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 상식 반대 vs B 실패 먼저"
+}

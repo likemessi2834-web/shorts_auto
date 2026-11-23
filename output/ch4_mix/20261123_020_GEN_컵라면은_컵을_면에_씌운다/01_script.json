@@ -1,0 +1,464 @@
+{
+  "account_code": "ch4_mix",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite_ch4",
+  "visual_source_policy": "유튜브 롱폼 공식·방송 출처 우선(Stokke 공식 채널 광고·50주년 영상, MoMA·퐁피두 공식 영상, NRK 아카이브). 숏폼·SNS 워터마크 구간 금지(DEC-036·043). 아이 얼굴은 공식 광고 원본 그대로 쓸 수 있으나 클로즈업 남용 금지(육아 카드 7절, L-ORC-015). 일반인 육아 브이로그·리뷰 영상 쓰지 않음",
+  "product_name": "닛신 컵누들(1971)",
+  "upload_short_title": "컵라면은 컵을 면에 씌운다",
+  "selected_banner_title": "컵라면은 컵을 면에 씌운다",
+  "banner_highlight_word": "씌운다",
+  "selected_formula": "F2-6 상식 반대 + 13b 동작 중간 시작(T-101) / F3-썰A-a 숨은 이유",
+  "selection_reason": "0초에 면 넣는 기계를 보여 주며 상식을 뒤집고 이유(중간 고정)로 갚음",
+  "title_candidates": [
+    {
+      "title": "컵라면은 컵을 면에 씌운다",
+      "formula": "F1 상식 반대 한 줄",
+      "rationale": "(A) 동작을 보여 주며 상식을 뒤집음(F2-6·13b)"
+    },
+    {
+      "title": "네 배 비싸서 안 팔리던 컵라면",
+      "formula": "F1-⑤b 결과(실패) 먼저",
+      "rationale": "(B) 실패 먼저 → 반전(생중계)"
+    },
+    {
+      "title": "천장이 돌 때 떠오른 컵라면",
+      "formula": "F1 순간 한 줄",
+      "rationale": "버림: 맥락 없이 이해 안 됨"
+    }
+  ],
+  "topic_group": "음식",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "text": "컵라면은 면을 / 컵에 넣는 게 아니라 / 컵을 면에 씌움 /"
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "text": "면 덩어리를 / 뒤집어 놓고 / 그 위에 컵을 / 거꾸로 덮은 다음 / 한 번에 뒤집는 거 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 번거롭게",
+      "text": "근데 왜 이렇게 / 번거롭게 할까? /"
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "text": "컵라면 면은 / 컵 바닥보다 / 크게 만들어서 / 중간에 딱 걸려 / 떠 있는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 이유",
+      "text": "그래야 옮길 때 / 안 부서지고 / 뜨거운 물에 / 고르게 불음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "text": "근데 막상 넣어 보니 / 면이 기울고 / 자꾸 넘어졌음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "text": "고민하던 안도 모모후쿠가 / 밤에 누웠는데 / 천장이 빙 도는 순간 / 거꾸로 씌우는 걸 / 떠올렸다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "text": "덕분에 공장에서 / 한꺼번에 / 찍어 낼 수 있게 됨 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "text": "뒤집힌 생각 하나가 / 컵라면을 / 만든 거였음 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "컵라면은 면을 컵에 넣는 게 아니라 컵을 면에 씌움",
+      "display_text": "컵라면은 면을",
+      "tts_text": "컵라면은 면을",
+      "highlight_word": "면을",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "컵라면은 면을 컵에 넣는 게 아니라 컵을 면에 씌움",
+      "display_text": "컵에 넣는 게 아니라",
+      "tts_text": "컵에 넣는 게 아니라",
+      "highlight_word": "아니라",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "컵라면은 면을 컵에 넣는 게 아니라 컵을 면에 씌움",
+      "display_text": "컵을 면에 씌움",
+      "tts_text": "컵을 면에 씌움",
+      "highlight_word": "씌움",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거",
+      "display_text": "면 덩어리를",
+      "tts_text": "면 덩어리를",
+      "highlight_word": "면 덩어리",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거",
+      "display_text": "뒤집어 놓고",
+      "tts_text": "뒤집어 놓고",
+      "highlight_word": "뒤집어",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거",
+      "display_text": "그 위에 컵을",
+      "tts_text": "그 위에 컵을",
+      "highlight_word": "컵을",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거",
+      "display_text": "거꾸로 덮은 다음",
+      "tts_text": "거꾸로 덮은 다음",
+      "highlight_word": "거꾸로",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거",
+      "display_text": "한 번에 뒤집는 거",
+      "tts_text": "한 번에 뒤집는 거",
+      "highlight_word": "한 번에",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 번거롭게",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 왜 이렇게 번거롭게 할까?",
+      "display_text": "근데 왜 이렇게",
+      "tts_text": "근데 왜 이렇게",
+      "highlight_word": "왜",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 번거롭게",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 왜 이렇게 번거롭게 할까?",
+      "display_text": "번거롭게 할까?",
+      "tts_text": "번거롭게 할까?",
+      "highlight_word": "번거롭게",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데",
+      "display_text": "컵라면 면은",
+      "tts_text": "컵라면 면은",
+      "highlight_word": "면은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데",
+      "display_text": "컵 바닥보다",
+      "tts_text": "컵 바닥보다",
+      "highlight_word": "바닥보다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데",
+      "display_text": "크게 만들어서",
+      "tts_text": "크게 만들어서",
+      "highlight_word": "크게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데",
+      "display_text": "중간에 딱 걸려",
+      "tts_text": "중간에 딱 걸려",
+      "highlight_word": "중간에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데",
+      "display_text": "떠 있는데",
+      "tts_text": "떠 있는데",
+      "highlight_word": "떠 있는데",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래야 옮길 때 안 부서지고 뜨거운 물에 고르게 불음",
+      "display_text": "그래야 옮길 때",
+      "tts_text": "그래야 옮길 때",
+      "highlight_word": "옮길 때",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래야 옮길 때 안 부서지고 뜨거운 물에 고르게 불음",
+      "display_text": "안 부서지고",
+      "tts_text": "안 부서지고",
+      "highlight_word": "안 부서지고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래야 옮길 때 안 부서지고 뜨거운 물에 고르게 불음",
+      "display_text": "뜨거운 물에",
+      "tts_text": "뜨거운 물에",
+      "highlight_word": "뜨거운 물",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그래야 옮길 때 안 부서지고 뜨거운 물에 고르게 불음",
+      "display_text": "고르게 불음",
+      "tts_text": "고르게 불음",
+      "highlight_word": "고르게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "근데 막상 넣어 보니 면이 기울고 자꾸 넘어졌음",
+      "display_text": "근데 막상 넣어 보니",
+      "tts_text": "근데 막상 넣어 보니",
+      "highlight_word": "막상",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "근데 막상 넣어 보니 면이 기울고 자꾸 넘어졌음",
+      "display_text": "면이 기울고",
+      "tts_text": "면이 기울고",
+      "highlight_word": "기울고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "근데 막상 넣어 보니 면이 기울고 자꾸 넘어졌음",
+      "display_text": "자꾸 넘어졌음",
+      "tts_text": "자꾸 넘어졌음",
+      "highlight_word": "넘어졌음",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고",
+      "display_text": "고민하던 안도 모모후쿠가",
+      "tts_text": "고민하던 안도 모모후쿠가",
+      "highlight_word": "안도 모모후쿠",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고",
+      "display_text": "밤에 누웠는데",
+      "tts_text": "밤에 누웠는데",
+      "highlight_word": "밤에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고",
+      "display_text": "천장이 빙 도는 순간",
+      "tts_text": "천장이 빙 도는 순간",
+      "highlight_word": "천장이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고",
+      "display_text": "거꾸로 씌우는 걸",
+      "tts_text": "거꾸로 씌우는 걸",
+      "highlight_word": "거꾸로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고",
+      "display_text": "떠올렸다고",
+      "tts_text": "떠올렸다고",
+      "highlight_word": "떠올렸다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "덕분에 공장에서 한꺼번에 찍어 낼 수 있게 됨",
+      "display_text": "덕분에 공장에서",
+      "tts_text": "덕분에 공장에서",
+      "highlight_word": "공장에서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "덕분에 공장에서 한꺼번에 찍어 낼 수 있게 됨",
+      "display_text": "한꺼번에",
+      "tts_text": "한꺼번에",
+      "highlight_word": "한꺼번에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "덕분에 공장에서 한꺼번에 찍어 낼 수 있게 됨",
+      "display_text": "찍어 낼 수 있게 됨",
+      "tts_text": "찍어 낼 수 있게 됨",
+      "highlight_word": "찍어 낼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뒤집힌 생각 하나가 컵라면을 만든 거였음",
+      "display_text": "뒤집힌 생각 하나가",
+      "tts_text": "뒤집힌 생각 하나가",
+      "highlight_word": "뒤집힌",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뒤집힌 생각 하나가 컵라면을 만든 거였음",
+      "display_text": "컵라면을",
+      "tts_text": "컵라면을",
+      "highlight_word": "컵라면",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "뒤집힌 생각 하나가 컵라면을 만든 거였음",
+      "display_text": "만든 거였음",
+      "tts_text": "만든 거였음",
+      "highlight_word": "만든 거",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "컵라면은 면을 컵에 넣는 게 아니라 컵을 면에 씌움. 면 덩어리를 뒤집어 놓고 그 위에 컵을 거꾸로 덮은 다음 한 번에 뒤집는 거. 근데 왜 이렇게 번거롭게 할까?. 컵라면 면은 컵 바닥보다 크게 만들어서 중간에 딱 걸려 떠 있는데. 그래야 옮길 때 안 부서지고 뜨거운 물에 고르게 불음. 근데 막상 넣어 보니 면이 기울고 자꾸 넘어졌음. 고민하던 안도 모모후쿠가 밤에 누웠는데 천장이 빙 도는 순간 거꾸로 씌우는 걸 떠올렸다고. 덕분에 공장에서 한꺼번에 찍어 낼 수 있게 됨. 뒤집힌 생각 하나가 컵라면을 만든 거였음",
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 컵누들은 1971년 9월 18일 일본 닛신식품이 내놓았고, 만든 안도 모모후쿠는 그때 61살이었어요 (닛신 공식 연혁)\n· 용기는 40개 가까운 시제품 끝에 '커진 종이컵' 모양으로 정했고, 재료는 가볍고 보온이 되는 발포 스티로폼이었대요\n· 출시 직후엔 긴자 보행자 거리에서 직접 시식 판매를 했는데, 잘 되는 날엔 하루 2만 개가 팔렸다고 해요\n· 1972년 아사마 산장 사건 생중계에 기동대원들이 컵누들을 먹는 장면이 나오면서 전국에 알려졌어요",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "컵라면 거꾸로",
+      "컵누들 역사",
+      "안도 모모후쿠"
+    ],
+    "en": [
+      "Cup Noodles upside down middle retention",
+      "Momofuku Ando Cup Noodles history"
+    ],
+    "zh": [
+      "合味道 发明"
+    ]
+  },
+  "hashtags": [
+    "컵라면",
+    "컵누들",
+    "닛신",
+    "발명",
+    "음식상식",
+    "속사정"
+  ],
+  "upload_description": "컵라면 면은 컵에 넣는 게 아니라 컵을 위에서 씌운다\n#컵라면 #컵누들 #닛신 #발명 #음식상식 #속사정 #쇼츠",
+  "angle_diff_note": "만드는 방법의 숨은 이유(중간 고정 → 넘어짐 → 거꾸로 씌우기). B는 안 팔리다 터진 판매 이야기",
+  "fact_sources": [
+    {
+      "claim": "#C1 1971년 61세 안도 모모후쿠가 면을 용기 중간에 단단히 고정하는 '중간 고정' 방법을 고안 — 운반 중 덜 부서지고 뜨거운 물에 고르게 불음",
+      "source": "https://www.nissinfoods.com.hk/eng/about-nissin/our-founder/1971",
+      "quote": "In 1971, at the age of 61, Mr. Ando came up with \"method of middle retention\" to keep the noodles stayed in the middle of the container firmly. Noodles will not be crushed easily during delivery and can be rehydrated evenly"
+    },
+    {
+      "claim": "#C2 면 덩어리를 컵 바닥보다 크게 만들어 중간에 걸리게 함, 그런데 넣으면 기울거나 넘어짐",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "making the block of noodles larger than the bottom of the cup and suspending it in the middle of the cup ... when he actually tried putting the noodles into the cups, they would tilt or tip over."
+    },
+    {
+      "claim": "#C3 밤에 누웠을 때 천장이 도는 듯하며 떠오름: 면을 뒤집어 놓고 컵을 위에서 엎어 씌우기 → 공장 대량 생산 가능",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "One night after he had retired to bed, the ceiling suddenly seemed to spin as he had a flash of insight. The answer wasn't to drop a block of noodles into a cup, but rather to turn the block upside down and place the cup face down over it from above ... opened the way to mass production at the factory."
+    },
+    {
+      "claim": "#C4 1966년 미국 출장, 마트 체인 담당자들이 치킨라멘을 쪼개 종이컵에 넣고 뜨거운 물을 부어 포크로 먹는 것을 봄 → 포크로 먹는 컵 면",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "in 1966 set out on an inspection trip to Europe and the U.S. ... he saw the managers in the office divide up a block of Chicken Ramen noodles, place the noodles in paper cups, add hot water, and begin eating with forks ... noodles in a cup that can be eaten with a fork."
+    },
+    {
+      "claim": "#C5 1971년 9월 18일 출시, 봉지면 25엔일 때 100엔, 서서 먹는 건 버릇없다는 말 → 가게들이 꺼림; 긴자 보행자 거리 시식 판매로 잘 되는 날 2만 개",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "introduced on September 18, 1971 ... a premium price of ¥100 per serving at a time when bag-type instant noodles were priced at ¥25 and people were saying that eating while standing is bad manners, retailers were ... / Direct sampling sales events at the pedestrian-only zone of Ginza ... on good days the company sold 20,000 servings"
+    },
+    {
+      "claim": "#C6 1972년 2월 아사마 산장 사건 매일 생중계, 경시청 기동대원이 컵누들 먹는 장면 방송 → 전국에서 팔려 나감",
+      "source": "https://www.nissin.com/en_jp/about/founder/",
+      "quote": "the widely televised Asama-Sanso incident in February 1972 ... broadcast live daily on television, and scenes of members of Tokyo Metropolitan Police Department riot squad eating Cup Noodles ... Cup Noodles began to fly off the shelves."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름. 훅 A 상식 반대 vs B 실패 먼저. 바로 앞(QR) A 이유 질문과 다름(R-29)"
+}

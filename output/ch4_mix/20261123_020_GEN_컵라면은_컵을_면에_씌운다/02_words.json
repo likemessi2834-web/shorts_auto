@@ -1,0 +1,362 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 30.85,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "컵라면은 면을",
+      "highlight_word": "면을",
+      "start_sec": 0.0,
+      "end_sec": 1.02,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "컵에 넣는 게 아니라",
+      "highlight_word": "아니라",
+      "start_sec": 1.02,
+      "end_sec": 1.91,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 상식 반대(F2-6, 13b)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "컵을 면에 씌움",
+      "highlight_word": "씌움",
+      "start_sec": 1.91,
+      "end_sec": 3.02,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "display_text": "면 덩어리를",
+      "highlight_word": "면 덩어리",
+      "start_sec": 3.02,
+      "end_sec": 3.83,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "display_text": "뒤집어 놓고",
+      "highlight_word": "뒤집어",
+      "start_sec": 3.83,
+      "end_sec": 4.43,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "display_text": "그 위에 컵을",
+      "highlight_word": "컵을",
+      "start_sec": 4.43,
+      "end_sec": 5.23,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "display_text": "거꾸로 덮은 다음",
+      "highlight_word": "거꾸로",
+      "start_sec": 5.23,
+      "end_sec": 6.18,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 동작 설명",
+      "sentence_group_id": "1단계_1",
+      "display_text": "한 번에 뒤집는 거",
+      "highlight_word": "한 번에",
+      "start_sec": 6.18,
+      "end_sec": 7.39,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 왜 번거롭게",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 왜 이렇게",
+      "highlight_word": "왜",
+      "start_sec": 7.39,
+      "end_sec": 8.61,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 왜 번거롭게",
+      "sentence_group_id": "2단계_0",
+      "display_text": "번거롭게 할까?",
+      "highlight_word": "번거롭게",
+      "start_sec": 8.61,
+      "end_sec": 9.77,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "display_text": "컵라면 면은",
+      "highlight_word": "면은",
+      "start_sec": 9.77,
+      "end_sec": 10.66,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "display_text": "컵 바닥보다",
+      "highlight_word": "바닥보다",
+      "start_sec": 10.66,
+      "end_sec": 11.26,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "display_text": "크게 만들어서",
+      "highlight_word": "크게",
+      "start_sec": 11.26,
+      "end_sec": 11.95,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "display_text": "중간에 딱 걸려",
+      "highlight_word": "중간에",
+      "start_sec": 11.95,
+      "end_sec": 12.75,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 원인: 중간 고정",
+      "sentence_group_id": "3단계_0",
+      "display_text": "떠 있는데",
+      "highlight_word": "떠 있는데",
+      "start_sec": 12.75,
+      "end_sec": 13.58,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그래야 옮길 때",
+      "highlight_word": "옮길 때",
+      "start_sec": 13.58,
+      "end_sec": 14.37,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "안 부서지고",
+      "highlight_word": "안 부서지고",
+      "start_sec": 14.37,
+      "end_sec": 15.02,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "뜨거운 물에",
+      "highlight_word": "뜨거운 물",
+      "start_sec": 15.02,
+      "end_sec": 15.72,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "고르게 불음",
+      "highlight_word": "고르게",
+      "start_sec": 15.72,
+      "end_sec": 16.74,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "display_text": "근데 막상 넣어 보니",
+      "highlight_word": "막상",
+      "start_sec": 16.74,
+      "end_sec": 17.99,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "display_text": "면이 기울고",
+      "highlight_word": "기울고",
+      "start_sec": 17.99,
+      "end_sec": 18.79,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 벽: 넘어짐",
+      "sentence_group_id": "3단계_2",
+      "display_text": "자꾸 넘어졌음",
+      "highlight_word": "넘어졌음",
+      "start_sec": 18.79,
+      "end_sec": 20.19,
+      "duration_sec": 1.4
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "display_text": "고민하던 안도 모모후쿠가",
+      "highlight_word": "안도 모모후쿠",
+      "start_sec": 20.19,
+      "end_sec": 21.73,
+      "duration_sec": 1.54
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "display_text": "밤에 누웠는데",
+      "highlight_word": "밤에",
+      "start_sec": 21.73,
+      "end_sec": 22.51,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "display_text": "천장이 빙 도는 순간",
+      "highlight_word": "천장이",
+      "start_sec": 22.51,
+      "end_sec": 23.6,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "display_text": "거꾸로 씌우는 걸",
+      "highlight_word": "거꾸로",
+      "start_sec": 23.6,
+      "end_sec": 24.28,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 피크: 천장이 돌 때",
+      "sentence_group_id": "3단계_3",
+      "display_text": "떠올렸다고",
+      "highlight_word": "떠올렸다고",
+      "start_sec": 24.28,
+      "end_sec": 25.21,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "display_text": "덕분에 공장에서",
+      "highlight_word": "공장에서",
+      "start_sec": 25.21,
+      "end_sec": 26.28,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "display_text": "한꺼번에",
+      "highlight_word": "한꺼번에",
+      "start_sec": 26.28,
+      "end_sec": 26.82,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 덤: 대량 생산",
+      "sentence_group_id": "3단계_4",
+      "display_text": "찍어 낼 수 있게 됨",
+      "highlight_word": "찍어 낼",
+      "start_sec": 26.82,
+      "end_sec": 28.0,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "뒤집힌 생각 하나가",
+      "highlight_word": "뒤집힌",
+      "start_sec": 28.0,
+      "end_sec": 29.22,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "컵라면을",
+      "highlight_word": "컵라면",
+      "start_sec": 29.22,
+      "end_sec": 29.72,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 한 줄 평(①·회수)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "만든 거였음",
+      "highlight_word": "만든 거",
+      "start_sec": 29.72,
+      "end_sec": 30.85,
+      "duration_sec": 1.13
+    }
+  ],
+  "bgm": {
+    "track": "the_builder",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.02,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.35,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 왜 이렇게') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.996,
+    "bgm_under_db": -16.0
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 32.17,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "봉지라면보다",
+      "highlight_word": "봉지라면",
+      "start_sec": 0.0,
+      "end_sec": 0.82,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "네 배 비싸서",
+      "highlight_word": "네 배",
+      "start_sec": 0.82,
+      "end_sec": 1.56,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 실패 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "안 팔리던 컵라면",
+      "highlight_word": "안 팔리던",
+      "start_sec": 1.56,
+      "end_sec": 2.92,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_1",
+      "display_text": "시작은 1966년",
+      "highlight_word": "1966년",
+      "start_sec": 2.92,
+      "end_sec": 4.51,
+      "duration_sec": 1.59
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 시작",
+      "sentence_group_id": "1단계_1",
+      "display_text": "미국 출장이었음",
+      "highlight_word": "미국",
+      "start_sec": 4.51,
+      "end_sec": 5.83,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "display_text": "마트 직원들이",
+      "highlight_word": "직원들",
+      "start_sec": 5.83,
+      "end_sec": 6.74,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "display_text": "치킨라멘을 쪼개서",
+      "highlight_word": "쪼개서",
+      "start_sec": 6.74,
+      "end_sec": 7.63,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "display_text": "종이컵에 넣고",
+      "highlight_word": "종이컵",
+      "start_sec": 7.63,
+      "end_sec": 8.51,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "display_text": "뜨거운 물 부어",
+      "highlight_word": "뜨거운 물",
+      "start_sec": 8.51,
+      "end_sec": 9.32,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 본 것",
+      "sentence_group_id": "1단계_2",
+      "display_text": "포크로 먹는 걸 봄",
+      "highlight_word": "포크",
+      "start_sec": 9.32,
+      "end_sec": 10.62,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "display_text": "그래서 1971년",
+      "highlight_word": "1971년",
+      "start_sec": 10.62,
+      "end_sec": 12.04,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "display_text": "포크로 먹는",
+      "highlight_word": "포크로",
+      "start_sec": 12.04,
+      "end_sec": 12.71,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 출시",
+      "sentence_group_id": "1단계_3",
+      "display_text": "컵라면이 나왔는데",
+      "highlight_word": "컵라면",
+      "start_sec": 12.71,
+      "end_sec": 14.01,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "봉지라면이 25엔일 때",
+      "highlight_word": "25엔",
+      "start_sec": 14.01,
+      "end_sec": 15.44,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "컵라면은 100엔",
+      "highlight_word": "100엔",
+      "start_sec": 15.44,
+      "end_sec": 16.39,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "서서 먹는 것도",
+      "highlight_word": "서서",
+      "start_sec": 16.39,
+      "end_sec": 17.12,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 비싸고 버릇없다",
+      "sentence_group_id": "2단계_0",
+      "display_text": "버릇없단 소리 들음",
+      "highlight_word": "버릇없단",
+      "start_sec": 17.12,
+      "end_sec": 18.37,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "display_text": "가게들이 꺼려서",
+      "highlight_word": "꺼려서",
+      "start_sec": 18.37,
+      "end_sec": 19.29,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "display_text": "긴자 거리에서",
+      "highlight_word": "긴자",
+      "start_sec": 19.29,
+      "end_sec": 20.09,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "display_text": "직접 시식 판매를",
+      "highlight_word": "시식",
+      "start_sec": 20.09,
+      "end_sec": 21.15,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 판 키우기: 시식",
+      "sentence_group_id": "3단계_0",
+      "display_text": "열었고",
+      "highlight_word": "열었고",
+      "start_sec": 21.15,
+      "end_sec": 21.95,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "판을 바꾼 건",
+      "highlight_word": "판을",
+      "start_sec": 21.95,
+      "end_sec": 22.82,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "1972년",
+      "highlight_word": "1972년",
+      "start_sec": 22.82,
+      "end_sec": 23.7,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "산장 농성 사건",
+      "highlight_word": "산장",
+      "start_sec": 23.7,
+      "end_sec": 24.55,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "매일 생중계된 화면에",
+      "highlight_word": "생중계",
+      "start_sec": 24.55,
+      "end_sec": 25.62,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "기동대원들이",
+      "highlight_word": "기동대원",
+      "start_sec": 25.62,
+      "end_sec": 26.36,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "컵라면 먹는 장면이",
+      "highlight_word": "컵라면",
+      "start_sec": 26.36,
+      "end_sec": 27.45,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "나오면서",
+      "highlight_word": "나오면서",
+      "start_sec": 27.45,
+      "end_sec": 27.95,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "전국에서",
+      "highlight_word": "전국",
+      "start_sec": 27.95,
+      "end_sec": 28.55,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 반전: 생중계",
+      "sentence_group_id": "3단계_1",
+      "display_text": "팔려 나갔다고",
+      "highlight_word": "팔려",
+      "start_sec": 28.55,
+      "end_sec": 29.59,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여러분은",
+      "highlight_word": "여러분",
+      "start_sec": 29.59,
+      "end_sec": 30.15,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "컵라면 처음 먹은 게",
+      "highlight_word": "처음",
+      "start_sec": 30.15,
+      "end_sec": 31.31,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 질문 꼬리(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "언제임?",
+      "highlight_word": "언제임?",
+      "start_sec": 31.31,
+      "end_sec": 32.17,
+      "duration_sec": 0.86
+    }
+  ],
+  "bgm": {
+    "track": "hep_cats",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.82,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 13.97,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('봉지라면이 25엔일') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.998,
+    "bgm_under_db": -15.3
+  }
+}
