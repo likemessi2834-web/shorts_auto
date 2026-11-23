@@ -1,534 +1,534 @@
 {
- "account_code": "ch3_fomo",
- "category_type": "GENERAL",
- "has_affiliate": false,
- "product_name": "향과집성방 볶음땅콩(국산) — 압구정 현대백화점 본점 식품관 견과류 코너",
- "upload_short_title": "장동건이 매일 밤 먹는다는 땅콩",
- "selected_banner_title": "장동건이 매일 밤\n먹는다는 땅콩",
- "banner_highlight_word": "먹는다는 땅콩",
- "selected_formula": "② 비밀 누설 / 내부자 공식",
- "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. 아내 고소영이 자기 채널에서 직접 밝힌 '남편이 매일 밤 먹는 땅콩'(사실 #2·#7)이라 출처 있는 집안 비밀이다. 바로 앞 ch3 영상(스타벅스)은 ① 역설 공식이라 공식이 다르다.",
- "title_candidates": [
-  {
-   "title": "장동건이 매일 밤 먹는다는 땅콩",
-   "formula": "② 비밀 누설 / 내부자 공식",
-   "rationale": "(추천) 아내가 직접 밝힌 남편 간식(#2·#3·#7). 연예인 후광 + 집안 비밀. 제품·브랜드명 없음."
-  },
-  {
-   "title": "고소영이 백화점에서 땅콩만 사 가는 이유",
-   "formula": "④ 이유형 공식",
-   "rationale": "'땅콩만 사서 바로 간다'(#13)와 남편 1순위(#2). 답이 영상 안에 있음. 다만 두 영상 전(수능 샤프)과 같은 공식."
-  },
-  {
-   "title": "백화점 가서 땅콩만 사 오는 집",
-   "formula": "③ 감정 / 타겟 직격 공식",
-   "rationale": "땅콩만 사서 바로 나온다(#4). 호기심은 있지만 인물 후광이 빠져 ch3 컨셉(브랜드·백화점 후광)에 약함."
-  }
- ],
- "story_stages": [
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "text": "장동건이 매일 밤 / 먹는다는 땅콩이 있음 / 아내 고소영이 / 직접 밝힌 건데 / 남편 간식 1순위는 / 현대백화점 땅콩이라고 함 /"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "text": "근데 고소영은 / 장 보는 곳이 / 품목마다 다른데 / 현대백화점에선 일단 땅콩임 / 어쩔 땐 정말 / 땅콩만 사서 / 바로 나온다고 함 /"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "text": "견과류 코너에선 / 저번 주에도 사 가셨다며 / 알아볼 정도의 단골임 / 매일 밤 먹다 보니 / 두 봉지로도 / 일주일을 못 버팀 / 게다가 이 땅콩은 / 조금씩만 들어와서 / 매대에 늘 / 요만큼밖에 없음 / 그래서 갈 때마다 / 없어질까 봐 / 불안하다고 함 /"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
-   "text": "고소영 말로는 / 땅콩은 많이 사 두지 말고 / 그때그때 사서 / 신선하게 먹어야 한다고 함 /"
-  }
- ],
- "caption_chunks": [
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_0",
-   "full_sentence_tts": "장동건이 매일 밤 먹는다는 땅콩이 있음",
-   "display_text": "장동건이 매일 밤",
-   "tts_text": "장동건이 매일 밤",
-   "highlight_word": "매일 밤",
-   "visual_stage_tag": "hook_impact",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "husband photo I love peanut caption"
-  },
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_0",
-   "full_sentence_tts": "장동건이 매일 밤 먹는다는 땅콩이 있음",
-   "display_text": "먹는다는 땅콩이 있음",
-   "tts_text": "먹는다는 땅콩이 있음",
-   "highlight_word": "땅콩",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "roasted peanut bags on shelf"
-  },
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
-   "display_text": "아내 고소영이",
-   "tts_text": "아내 고소영이",
-   "highlight_word": "고소영",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "Go So-young at department store"
-  },
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
-   "display_text": "직접 밝힌 건데",
-   "tts_text": "직접 밝힌 건데",
-   "highlight_word": "직접",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "Go So-young talking interview"
-  },
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
-   "display_text": "남편 간식 1순위는",
-   "tts_text": "남편 간식 일 순위는",
-   "highlight_word": "1순위",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "interview husband peanut first"
-  },
-  {
-   "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
-   "display_text": "현대백화점 땅콩이라고 함",
-   "tts_text": "현대백화점 땅콩이라고 함",
-   "highlight_word": "현대백화점",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
-   "visual_query": "Hyundai department store exterior"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
-   "display_text": "근데 고소영은",
-   "tts_text": "근데 고소영은",
-   "highlight_word": "근데",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "asked which store she visits most"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
-   "display_text": "장 보는 곳이",
-   "tts_text": "장 보는 곳이",
-   "highlight_word": "장 보는 곳",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "store logo bubbles"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
-   "display_text": "품목마다 다른데",
-   "tts_text": "품목마다 다른데",
-   "highlight_word": "품목마다",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "different store per item caption"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
-   "display_text": "현대백화점에선 일단 땅콩임",
-   "tts_text": "현대백화점에선 일단 땅콩임",
-   "highlight_word": "일단 땅콩",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "at Hyundai peanuts first caption"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_1",
-   "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
-   "display_text": "어쩔 땐 정말",
-   "tts_text": "어쩔 땐 정말",
-   "highlight_word": "정말",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "sometimes really"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_1",
-   "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
-   "display_text": "땅콩만 사서",
-   "tts_text": "땅콩만 사서",
-   "highlight_word": "땅콩만",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "only peanuts graphic"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
-   "sentence_group_id": "2단계_1",
-   "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
-   "display_text": "바로 나온다고 함",
-   "tts_text": "바로 나온다고 함",
-   "highlight_word": "바로",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
-   "visual_query": "peanut VIP bubble"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
-   "display_text": "견과류 코너에선",
-   "tts_text": "견과류 코너에선",
-   "highlight_word": "견과류",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "nut corner wide"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
-   "display_text": "저번 주에도 사 가셨다며",
-   "tts_text": "저번 주에도 사 가셨다며",
-   "highlight_word": "저번 주",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "staff recognizes regular"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
-   "display_text": "알아볼 정도의 단골임",
-   "tts_text": "알아볼 정도의 단골임",
-   "highlight_word": "단골",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "smiling regular customer"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
-   "display_text": "매일 밤 먹다 보니",
-   "tts_text": "매일 밤 먹다 보니",
-   "highlight_word": "매일 밤",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "every night peanut caption"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
-   "display_text": "두 봉지로도",
-   "tts_text": "두 봉지로도",
-   "highlight_word": "두 봉지",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "two bags in hand"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
-   "display_text": "일주일을 못 버팀",
-   "tts_text": "일주일을 못 버팀",
-   "highlight_word": "일주일",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "one week not enough"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
-   "display_text": "게다가 이 땅콩은",
-   "tts_text": "게다가 이 땅콩은",
-   "highlight_word": "게다가",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "peanut bag closeup label"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
-   "display_text": "조금씩만 들어와서",
-   "tts_text": "조금씩만 들어와서",
-   "highlight_word": "조금씩만",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "small stock caption"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
-   "display_text": "매대에 늘",
-   "tts_text": "매대에 늘",
-   "highlight_word": "늘",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "shelf with few bags"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
-   "display_text": "요만큼밖에 없음",
-   "tts_text": "요만큼밖에 없음",
-   "highlight_word": "요만큼",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "few bags left"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
-   "display_text": "그래서 갈 때마다",
-   "tts_text": "그래서 갈 때마다",
-   "highlight_word": "갈 때마다",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "she grabs bag"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
-   "display_text": "없어질까 봐",
-   "tts_text": "없어질까 봐",
-   "highlight_word": "없어질까",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "anxious face"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
-   "display_text": "불안하다고 함",
-   "tts_text": "불안하다고 함",
-   "highlight_word": "불안",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 단골·소량 입고",
-   "visual_query": "anxious caption"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "display_text": "고소영 말로는",
-   "tts_text": "고소영 말로는",
-   "highlight_word": "고소영",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "💬 4단계: 고소영의 말",
-   "visual_query": "Go So-young speaking"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "display_text": "땅콩은 많이 사 두지 말고",
-   "tts_text": "땅콩은 많이 사 두지 말고",
-   "highlight_word": "많이",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "💬 4단계: 고소영의 말",
-   "visual_query": "don't buy too much"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "display_text": "그때그때 사서",
-   "tts_text": "그때그때 사서",
-   "highlight_word": "그때그때",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "💬 4단계: 고소영의 말",
-   "visual_query": "buy each time"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "display_text": "신선하게 먹어야 한다고 함",
-   "tts_text": "신선하게 먹어야 한다고 함",
-   "highlight_word": "신선하게",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "💬 4단계: 고소영의 말",
-   "visual_query": "eat fresh caption"
-  }
- ],
- "clean_tts_text": "장동건이 매일 밤 먹는다는 땅콩이 있음. 아내 고소영이 직접 밝힌 건데 남편 간식 1순위는 현대백화점 땅콩이라고 함. 근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임. 어쩔 땐 정말 땅콩만 사서 바로 나온다고 함. 견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임. 매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀. 게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음. 그래서 갈 때마다 없어질까 봐 불안하다고 함. 고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함.",
- "opening_strip_text": "",
- "pinned_comment_tmi": "📌 영상 속 이야기: 고소영 유튜브 '30년 단골 고소영의 압구정 현대백화점 식품관 찐추천 먹거리템'(2026년 5월 19일)\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 영상 속 땅콩은 압구정 현대백화점 본점 식품관 견과류 코너의 '향과집성방' 국산 볶음땅콩이에요(포장·가격표 표기).\n- 같은 코너에 덜 볶은 땅콩도 있는데, 고소영은 볶은 게 더 고소하다며 볶음땅콩을 골랐어요.\n- 고소영은 \"어쩔 땐 정말 땅콩만 사서 바로 간다\"고 했어요.\n- 지금도 같은 제품을 파는지, 다른 지점에도 있는지는 확인하지 못했어요.\n\n🎬 영상 출처: 고소영 (YouTube)",
- "viral_checklist": {
-  "S_Surprise": {
-   "label": "Surprise (반전)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임 / 어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
-   "matched_trigger_words": [
-    "근데",
-    "일단 땅콩",
-    "땅콩만"
-   ],
-   "explanation": "30년 단골 식품관이면 장을 다 볼 것 같지만, 장은 품목마다 다른 곳에서 보고 현백에선 땅콩이 먼저(#4)."
-  },
-  "T_Trust": {
-   "label": "Trust (신뢰)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임 / 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
-   "matched_trigger_words": [
-    "저번 주",
-    "조금씩만"
-   ],
-   "explanation": "모든 사실이 고소영 본인 영상의 발언·화면 자막(#2~#10). 매장 쪽 말(#6·#8)까지 있음."
-  },
-  "O_Ownership": {
-   "label": "Ownership (내 것)",
-   "passed": true,
-   "status_badge": "🟡 약하게 통과",
-   "quoted_evidence": "땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "matched_trigger_words": [
-    "그때그때",
-    "신선하게"
-   ],
-   "explanation": "백화점 식품관은 누구나 갈 수 있고, 땅콩을 조금씩 사서 신선하게 먹는 습관은 바로 따라 할 수 있음. 다만 특정 매장 제품이라 '나도 당장'은 약함."
-  },
-  "R_Relatability": {
-   "label": "Relatability (공감)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
-   "matched_trigger_words": [
-    "없어질까",
-    "불안"
-   ],
-   "explanation": "좋아하는 간식이 매대에 몇 개 안 남았을 때의 불안. 가족 간식 챙기는 마음."
-  },
-  "Y_Yearning": {
-   "label": "Yearning (여운)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
-   "matched_trigger_words": [
-    "고소영 말로는",
-    "신선하게"
-   ],
-   "explanation": "⑤ 원본 인물 발언으로 끝. 매일 밤 먹는 땅콩이 어떤 맛인지 궁금하게 남김 + 고정댓글에 제품 정보."
-  }
- },
- "search_keywords": {
-  "ko": [
-   "고소영 현대백화점 땅콩",
-   "장동건 땅콩",
-   "현대백화점 식품관 볶음땅콩",
-   "향과집성방 볶음땅콩"
+  "account_code": "ch3_fomo",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "product_name": "향과집성방 볶음땅콩(국산) — 압구정 현대백화점 본점 식품관 견과류 코너",
+  "upload_short_title": "장동건 땅콩이 매대에 늘 없는 이유",
+  "selected_banner_title": "장동건이 매일 밤\n먹는다는 땅콩",
+  "banner_highlight_word": "먹는다는 땅콩",
+  "selected_formula": "② 비밀 누설 / 내부자 공식",
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1 + 시안 A. 아내 고소영이 자기 채널에서 직접 밝힌 '남편이 매일 밤 먹는 땅콩'(사실 #2·#7)이라 출처 있는 집안 비밀이다. 바로 앞 ch3 영상(스타벅스)은 ① 역설 공식이라 공식이 다르다.",
+  "title_candidates": [
+    {
+      "title": "장동건이 매일 밤 먹는다는 땅콩",
+      "formula": "② 비밀 누설 / 내부자 공식",
+      "rationale": "(추천) 아내가 직접 밝힌 남편 간식(#2·#3·#7). 연예인 후광 + 집안 비밀. 제품·브랜드명 없음."
+    },
+    {
+      "title": "고소영이 백화점에서 땅콩만 사 가는 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "'땅콩만 사서 바로 간다'(#13)와 남편 1순위(#2). 답이 영상 안에 있음. 다만 두 영상 전(수능 샤프)과 같은 공식."
+    },
+    {
+      "title": "백화점 가서 땅콩만 사 오는 집",
+      "formula": "③ 감정 / 타겟 직격 공식",
+      "rationale": "땅콩만 사서 바로 나온다(#4). 호기심은 있지만 인물 후광이 빠져 ch3 컨셉(브랜드·백화점 후광)에 약함."
+    }
   ],
-  "en": [
-   "Go So-young Hyundai department store food hall",
-   "Korean roasted peanuts department store"
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "text": "장동건이 매일 밤 / 먹는다는 땅콩이 있음 / 아내 고소영이 / 직접 밝힌 건데 / 남편 간식 1순위는 / 현대백화점 땅콩이라고 함 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "text": "근데 고소영은 / 장 보는 곳이 / 품목마다 다른데 / 현대백화점에선 일단 땅콩임 / 어쩔 땐 정말 / 땅콩만 사서 / 바로 나온다고 함 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "text": "견과류 코너에선 / 저번 주에도 사 가셨다며 / 알아볼 정도의 단골임 / 매일 밤 먹다 보니 / 두 봉지로도 / 일주일을 못 버팀 / 게다가 이 땅콩은 / 조금씩만 들어와서 / 매대에 늘 / 요만큼밖에 없음 / 그래서 갈 때마다 / 없어질까 봐 / 불안하다고 함 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
+      "text": "고소영 말로는 / 땅콩은 많이 사 두지 말고 / 그때그때 사서 / 신선하게 먹어야 한다고 함 /"
+    }
   ],
-  "zh": [
-   "高素荣 现代百货 花生",
-   "韩国 百货店 炒花生"
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "장동건이 매일 밤 먹는다는 땅콩이 있음",
+      "display_text": "장동건이 매일 밤",
+      "tts_text": "장동건이 매일 밤",
+      "highlight_word": "매일 밤",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "husband photo I love peanut caption"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "장동건이 매일 밤 먹는다는 땅콩이 있음",
+      "display_text": "먹는다는 땅콩이 있음",
+      "tts_text": "먹는다는 땅콩이 있음",
+      "highlight_word": "땅콩",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "roasted peanut bags on shelf"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
+      "display_text": "아내 고소영이",
+      "tts_text": "아내 고소영이",
+      "highlight_word": "고소영",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "Go So-young at department store"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
+      "display_text": "직접 밝힌 건데",
+      "tts_text": "직접 밝힌 건데",
+      "highlight_word": "직접",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "Go So-young talking interview"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
+      "display_text": "남편 간식 1순위는",
+      "tts_text": "남편 간식 일 순위는",
+      "highlight_word": "1순위",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "interview husband peanut first"
+    },
+    {
+      "stage": "1단계: 후킹 - 내부자 비밀(본인 발언) / 장동건이 매일 밤 먹는 땅콩 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "아내 고소영이 직접 밝힌 건데 남편 간식 일 순위는 현대백화점 땅콩이라고 함",
+      "display_text": "현대백화점 땅콩이라고 함",
+      "tts_text": "현대백화점 땅콩이라고 함",
+      "highlight_word": "현대백화점",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 장동건 땅콩",
+      "visual_query": "Hyundai department store exterior"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
+      "display_text": "근데 고소영은",
+      "tts_text": "근데 고소영은",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "asked which store she visits most"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
+      "display_text": "장 보는 곳이",
+      "tts_text": "장 보는 곳이",
+      "highlight_word": "장 보는 곳",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "store logo bubbles"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
+      "display_text": "품목마다 다른데",
+      "tts_text": "품목마다 다른데",
+      "highlight_word": "품목마다",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "different store per item caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임",
+      "display_text": "현대백화점에선 일단 땅콩임",
+      "tts_text": "현대백화점에선 일단 땅콩임",
+      "highlight_word": "일단 땅콩",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "at Hyundai peanuts first caption"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
+      "display_text": "어쩔 땐 정말",
+      "tts_text": "어쩔 땐 정말",
+      "highlight_word": "정말",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "sometimes really"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
+      "display_text": "땅콩만 사서",
+      "tts_text": "땅콩만 사서",
+      "highlight_word": "땅콩만",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "only peanuts graphic"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 장은 품목마다 다른 곳, 현백에선 일단 땅콩 (15~37%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
+      "display_text": "바로 나온다고 함",
+      "tts_text": "바로 나온다고 함",
+      "highlight_word": "바로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 현백에선 일단 땅콩",
+      "visual_query": "peanut VIP bubble"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
+      "display_text": "견과류 코너에선",
+      "tts_text": "견과류 코너에선",
+      "highlight_word": "견과류",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "nut corner wide"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
+      "display_text": "저번 주에도 사 가셨다며",
+      "tts_text": "저번 주에도 사 가셨다며",
+      "highlight_word": "저번 주",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "staff recognizes regular"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임",
+      "display_text": "알아볼 정도의 단골임",
+      "tts_text": "알아볼 정도의 단골임",
+      "highlight_word": "단골",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "smiling regular customer"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
+      "display_text": "매일 밤 먹다 보니",
+      "tts_text": "매일 밤 먹다 보니",
+      "highlight_word": "매일 밤",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "every night peanut caption"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
+      "display_text": "두 봉지로도",
+      "tts_text": "두 봉지로도",
+      "highlight_word": "두 봉지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "two bags in hand"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀",
+      "display_text": "일주일을 못 버팀",
+      "tts_text": "일주일을 못 버팀",
+      "highlight_word": "일주일",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "one week not enough"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
+      "display_text": "게다가 이 땅콩은",
+      "tts_text": "게다가 이 땅콩은",
+      "highlight_word": "게다가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "peanut bag closeup label"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
+      "display_text": "조금씩만 들어와서",
+      "tts_text": "조금씩만 들어와서",
+      "highlight_word": "조금씩만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "small stock caption"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
+      "display_text": "매대에 늘",
+      "tts_text": "매대에 늘",
+      "highlight_word": "늘",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "shelf with few bags"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
+      "display_text": "요만큼밖에 없음",
+      "tts_text": "요만큼밖에 없음",
+      "highlight_word": "요만큼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "few bags left"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
+      "display_text": "그래서 갈 때마다",
+      "tts_text": "그래서 갈 때마다",
+      "highlight_word": "갈 때마다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "she grabs bag"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
+      "display_text": "없어질까 봐",
+      "tts_text": "없어질까 봐",
+      "highlight_word": "없어질까",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "anxious face"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 단골·일주일 두 봉지·소량 입고 불안 (37~85%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
+      "display_text": "불안하다고 함",
+      "tts_text": "불안하다고 함",
+      "highlight_word": "불안",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 단골·소량 입고",
+      "visual_query": "anxious caption"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "display_text": "고소영 말로는",
+      "tts_text": "고소영 말로는",
+      "highlight_word": "고소영",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "💬 4단계: 고소영의 말",
+      "visual_query": "Go So-young speaking"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "display_text": "땅콩은 많이 사 두지 말고",
+      "tts_text": "땅콩은 많이 사 두지 말고",
+      "highlight_word": "많이",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "💬 4단계: 고소영의 말",
+      "visual_query": "don't buy too much"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "display_text": "그때그때 사서",
+      "tts_text": "그때그때 사서",
+      "highlight_word": "그때그때",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "💬 4단계: 고소영의 말",
+      "visual_query": "buy each time"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 원본 인물 발언(⑤) (85~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "display_text": "신선하게 먹어야 한다고 함",
+      "tts_text": "신선하게 먹어야 한다고 함",
+      "highlight_word": "신선하게",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "💬 4단계: 고소영의 말",
+      "visual_query": "eat fresh caption"
+    }
+  ],
+  "clean_tts_text": "장동건이 매일 밤 먹는다는 땅콩이 있음. 아내 고소영이 직접 밝힌 건데 남편 간식 1순위는 현대백화점 땅콩이라고 함. 근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임. 어쩔 땐 정말 땅콩만 사서 바로 나온다고 함. 견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임. 매일 밤 먹다 보니 두 봉지로도 일주일을 못 버팀. 게다가 이 땅콩은 조금씩만 들어와서 매대에 늘 요만큼밖에 없음. 그래서 갈 때마다 없어질까 봐 불안하다고 함. 고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함.",
+  "opening_strip_text": "",
+  "pinned_comment_tmi": "📌 영상 속 이야기: 고소영 유튜브 '30년 단골 고소영의 압구정 현대백화점 식품관 찐추천 먹거리템'(2026년 5월 19일)\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 영상 속 땅콩은 압구정 현대백화점 본점 식품관 견과류 코너의 '향과집성방' 국산 볶음땅콩이에요(포장·가격표 표기).\n- 같은 코너에 덜 볶은 땅콩도 있는데, 고소영은 볶은 게 더 고소하다며 볶음땅콩을 골랐어요.\n- 고소영은 \"어쩔 땐 정말 땅콩만 사서 바로 간다\"고 했어요.\n- 지금도 같은 제품을 파는지, 다른 지점에도 있는지는 확인하지 못했어요.\n\n🎬 영상 출처: 고소영 (YouTube)",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "근데 고소영은 장 보는 곳이 품목마다 다른데 현대백화점에선 일단 땅콩임 / 어쩔 땐 정말 땅콩만 사서 바로 나온다고 함",
+      "matched_trigger_words": [
+        "근데",
+        "일단 땅콩",
+        "땅콩만"
+      ],
+      "explanation": "30년 단골 식품관이면 장을 다 볼 것 같지만, 장은 품목마다 다른 곳에서 보고 현백에선 땅콩이 먼저(#4)."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "견과류 코너에선 저번 주에도 사 가셨다며 알아볼 정도의 단골임 / 조금씩만 들어와서 매대에 늘 요만큼밖에 없음",
+      "matched_trigger_words": [
+        "저번 주",
+        "조금씩만"
+      ],
+      "explanation": "모든 사실이 고소영 본인 영상의 발언·화면 자막(#2~#10). 매장 쪽 말(#6·#8)까지 있음."
+    },
+    "O_Ownership": {
+      "label": "Ownership (내 것)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "matched_trigger_words": [
+        "그때그때",
+        "신선하게"
+      ],
+      "explanation": "백화점 식품관은 누구나 갈 수 있고, 땅콩을 조금씩 사서 신선하게 먹는 습관은 바로 따라 할 수 있음. 다만 특정 매장 제품이라 '나도 당장'은 약함."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "그래서 갈 때마다 없어질까 봐 불안하다고 함",
+      "matched_trigger_words": [
+        "없어질까",
+        "불안"
+      ],
+      "explanation": "좋아하는 간식이 매대에 몇 개 안 남았을 때의 불안. 가족 간식 챙기는 마음."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (여운)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "고소영 말로는 땅콩은 많이 사 두지 말고 그때그때 사서 신선하게 먹어야 한다고 함",
+      "matched_trigger_words": [
+        "고소영 말로는",
+        "신선하게"
+      ],
+      "explanation": "⑤ 원본 인물 발언으로 끝. 매일 밤 먹는 땅콩이 어떤 맛인지 궁금하게 남김 + 고정댓글에 제품 정보."
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "고소영 현대백화점 땅콩",
+      "장동건 땅콩",
+      "현대백화점 식품관 볶음땅콩",
+      "향과집성방 볶음땅콩"
+    ],
+    "en": [
+      "Go So-young Hyundai department store food hall",
+      "Korean roasted peanuts department store"
+    ],
+    "zh": [
+      "高素荣 现代百货 花生",
+      "韩国 百货店 炒花生"
+    ]
+  },
+  "hashtags": [
+    "고소영",
+    "장동건",
+    "현대백화점",
+    "땅콩",
+    "백화점꿀템",
+    "쇼츠"
+  ],
+  "bgm_mood": "playful",
+  "angle_diff_note": "형식 근거는 안나픽 iS0la2aQyl8(한고은 현대백화점 식품관, 연예인 백화점 추천템). 원본 고소영 영상은 23분짜리 식품관 장보기·연애담 브이로그이고 땅콩은 그중 한 코너다. 이번 대본은 '남편이 매일 밤 먹는 땅콩' 한 제품으로 좁혀 → 장은 품목마다 다른 곳에서 보는데 현백에선 일단 땅콩, 땅콩만 사서 나오기도 한다는 반전 → 단골·일주일 두 봉지·소량 입고 불안 → 본인의 '그때그때 신선하게'로 닫았다. 가격, 연애담(비밀연애썰), 다른 가족 이야기는 쓰지 않았다.",
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "fact_sources": [
+    {
+      "claim": "#1 출처 영상: 고소영 채널, 2026-05-19, '30년 단골 고소영의 압구정 현대백화점 식품관 찐추천 먹거리템', 장소 압구정 현대백화점 본점",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0",
+      "quote": "영상 제목·업로드일(yt-dlp 메타) / 0:38 화면 자막 'AM 9:30 압구정 현대백화점 본점'"
+    },
+    {
+      "claim": "#2 남편이 땅콩을 너무 좋아하고, 1순위는 현대백화점 땅콩",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=50",
+      "quote": "0:50~0:56 '신랑이 간식 땅콩을 너무 좋아하는데 1순위는 현대백화점 땅콩이라는 거야' / 화면: 장동건 사진 + '현대백화점 땅콩이 1등이야' 말풍선, '남편용 땅콩 사러 오는 현백' / 설명란 '남편이 제일 좋아하는 땅콩'"
+    },
+    {
+      "claim": "#3 남편 = 장동건 (영상 자막 표기)",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=326",
+      "quote": "5:26 화면 자막 '장동건이 환장하는 곳', 6:20 '장동건도 환장하는 볶음땅콩 2개'"
+    },
+    {
+      "claim": "#4 장은 품목마다 다른 곳(현대백화점·갤러리아·쿠팡·컬리)에서 보는데 현대백화점에선 일단 땅콩, 어쩔 땐 땅콩만 사서 바로 감",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=70",
+      "quote": "1:10~1:24 '현대를 제일 자주 오세요?' → '현대백화점에 와서 사는 게 있고 갤러리아 가서 사는 게 있고 쿠팡이나 마켓컬리나' / 화면 '품목별로 다름', '현백에선 일단 땅콩!', '어쩔 땐 정말 땅콩만 사서 바로 간다니까 나는?'"
+    },
+    {
+      "claim": "#5 그날 볶음땅콩 두 봉지를 담음",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=335",
+      "quote": "5:35 화면 '두 봉지' / 6:20 화면 '장동건도 환장하는 볶음땅콩 2개'"
+    },
+    {
+      "claim": "#6 견과류 코너에서 '저번 주에도 사 가셨잖아요' — 얼굴을 알아보는 단골",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=335",
+      "quote": "5:35~5:38 자막 '저번 주에도 사가셨잖아요', '아시네 딱', 편집 말풍선 '얼굴 외울 정도' / 5:30 '맨날 사시잖아요'"
+    },
+    {
+      "claim": "#7 매일 밤 땅콩을 먹어서 두 봉지가 일주일을 못 감",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=348",
+      "quote": "5:48~5:53 '장 배우님 혼자 이거 얼마나 먹어요?' → '한 일주일 못 먹는 것 같아. 매일 밤에 땅콩을 먹어'(화면 자막 같음)"
+    },
+    {
+      "claim": "#8 땅콩이 조금씩 들어와 매대에 늘 조금밖에 없음",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=359",
+      "quote": "5:59~6:06 '저희 땅콩이 들어오는 날짜가 짧아요' / '회전율이 좋은데 항상 요만큼밖에 없어' / 편집 자막 '소량 입고'"
+    },
+    {
+      "claim": "#9 없어질 것 같아 불안해서 오자마자 땅콩을 집음",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=367",
+      "quote": "6:07~6:10 '없어질 것 같은 거야. 불안해. 딱 오자마자 땅콩을' / 화면 '막 불안해'"
+    },
+    {
+      "claim": "#10 고소영: 땅콩은 좋은 거 먹어야, 많이 사면 안 되고 그때그때 사서 신선하게",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=342",
+      "quote": "5:42~5:46 '근데 땅콩 좋은 거 먹어야 돼. 또 많이 사면 안 돼. 그때그때 사 가지고 신선하게 먹어야 돼' / 화면 '신선하게 먹어야 돼'"
+    },
+    {
+      "claim": "#11 (고정댓글) 제품: '향과집성방' 볶음땅콩(국산) — 포장·가격표 표기",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=333",
+      "quote": "5:33 화면 포장 '향과집성방 / 볶음땅콩', 가격표 '볶음땅콩 국산 400g'"
+    },
+    {
+      "claim": "#12 (고정댓글) 덜 볶은 땅콩도 있지만 고소영은 볶은 쪽이 더 고소하다고 고름",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=372",
+      "quote": "6:12~6:20 '원래 볶음 땅콩 아닌 것도 있었잖아요' '덜 볶은 거' / 화면 '소영 pick 볶음땅콩', '볶은 게 더 고소해'"
+    },
+    {
+      "claim": "#13 (고정댓글) '땅콩만 사서 바로 간다'",
+      "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=79",
+      "quote": "1:19~1:22 '어쩔 땐 정말 땅콩만 사서 바로 간다니까'"
+    }
   ]
- },
- "hashtags": [
-  "고소영",
-  "장동건",
-  "현대백화점",
-  "땅콩",
-  "백화점꿀템",
-  "쇼츠"
- ],
- "bgm_mood": "playful",
- "angle_diff_note": "형식 근거는 안나픽 iS0la2aQyl8(한고은 현대백화점 식품관, 연예인 백화점 추천템). 원본 고소영 영상은 23분짜리 식품관 장보기·연애담 브이로그이고 땅콩은 그중 한 코너다. 이번 대본은 '남편이 매일 밤 먹는 땅콩' 한 제품으로 좁혀 → 장은 품목마다 다른 곳에서 보는데 현백에선 일단 땅콩, 땅콩만 사서 나오기도 한다는 반전 → 단골·일주일 두 봉지·소량 입고 불안 → 본인의 '그때그때 신선하게'로 닫았다. 가격, 연애담(비밀연애썰), 다른 가족 이야기는 쓰지 않았다.",
- "all_checklist_passed": true,
- "failed_reasons": [],
- "fact_sources": [
-  {
-   "claim": "#1 출처 영상: 고소영 채널, 2026-05-19, '30년 단골 고소영의 압구정 현대백화점 식품관 찐추천 먹거리템', 장소 압구정 현대백화점 본점",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0",
-   "quote": "영상 제목·업로드일(yt-dlp 메타) / 0:38 화면 자막 'AM 9:30 압구정 현대백화점 본점'"
-  },
-  {
-   "claim": "#2 남편이 땅콩을 너무 좋아하고, 1순위는 현대백화점 땅콩",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=50",
-   "quote": "0:50~0:56 '신랑이 간식 땅콩을 너무 좋아하는데 1순위는 현대백화점 땅콩이라는 거야' / 화면: 장동건 사진 + '현대백화점 땅콩이 1등이야' 말풍선, '남편용 땅콩 사러 오는 현백' / 설명란 '남편이 제일 좋아하는 땅콩'"
-  },
-  {
-   "claim": "#3 남편 = 장동건 (영상 자막 표기)",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=326",
-   "quote": "5:26 화면 자막 '장동건이 환장하는 곳', 6:20 '장동건도 환장하는 볶음땅콩 2개'"
-  },
-  {
-   "claim": "#4 장은 품목마다 다른 곳(현대백화점·갤러리아·쿠팡·컬리)에서 보는데 현대백화점에선 일단 땅콩, 어쩔 땐 땅콩만 사서 바로 감",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=70",
-   "quote": "1:10~1:24 '현대를 제일 자주 오세요?' → '현대백화점에 와서 사는 게 있고 갤러리아 가서 사는 게 있고 쿠팡이나 마켓컬리나' / 화면 '품목별로 다름', '현백에선 일단 땅콩!', '어쩔 땐 정말 땅콩만 사서 바로 간다니까 나는?'"
-  },
-  {
-   "claim": "#5 그날 볶음땅콩 두 봉지를 담음",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=335",
-   "quote": "5:35 화면 '두 봉지' / 6:20 화면 '장동건도 환장하는 볶음땅콩 2개'"
-  },
-  {
-   "claim": "#6 견과류 코너에서 '저번 주에도 사 가셨잖아요' — 얼굴을 알아보는 단골",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=335",
-   "quote": "5:35~5:38 자막 '저번 주에도 사가셨잖아요', '아시네 딱', 편집 말풍선 '얼굴 외울 정도' / 5:30 '맨날 사시잖아요'"
-  },
-  {
-   "claim": "#7 매일 밤 땅콩을 먹어서 두 봉지가 일주일을 못 감",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=348",
-   "quote": "5:48~5:53 '장 배우님 혼자 이거 얼마나 먹어요?' → '한 일주일 못 먹는 것 같아. 매일 밤에 땅콩을 먹어'(화면 자막 같음)"
-  },
-  {
-   "claim": "#8 땅콩이 조금씩 들어와 매대에 늘 조금밖에 없음",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=359",
-   "quote": "5:59~6:06 '저희 땅콩이 들어오는 날짜가 짧아요' / '회전율이 좋은데 항상 요만큼밖에 없어' / 편집 자막 '소량 입고'"
-  },
-  {
-   "claim": "#9 없어질 것 같아 불안해서 오자마자 땅콩을 집음",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=367",
-   "quote": "6:07~6:10 '없어질 것 같은 거야. 불안해. 딱 오자마자 땅콩을' / 화면 '막 불안해'"
-  },
-  {
-   "claim": "#10 고소영: 땅콩은 좋은 거 먹어야, 많이 사면 안 되고 그때그때 사서 신선하게",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=342",
-   "quote": "5:42~5:46 '근데 땅콩 좋은 거 먹어야 돼. 또 많이 사면 안 돼. 그때그때 사 가지고 신선하게 먹어야 돼' / 화면 '신선하게 먹어야 돼'"
-  },
-  {
-   "claim": "#11 (고정댓글) 제품: '향과집성방' 볶음땅콩(국산) — 포장·가격표 표기",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=333",
-   "quote": "5:33 화면 포장 '향과집성방 / 볶음땅콩', 가격표 '볶음땅콩 국산 400g'"
-  },
-  {
-   "claim": "#12 (고정댓글) 덜 볶은 땅콩도 있지만 고소영은 볶은 쪽이 더 고소하다고 고름",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=372",
-   "quote": "6:12~6:20 '원래 볶음 땅콩 아닌 것도 있었잖아요' '덜 볶은 거' / 화면 '소영 pick 볶음땅콩', '볶은 게 더 고소해'"
-  },
-  {
-   "claim": "#13 (고정댓글) '땅콩만 사서 바로 간다'",
-   "source": "https://www.youtube.com/watch?v=hoAF3A65cH0&t=79",
-   "quote": "1:19~1:22 '어쩔 땐 정말 땅콩만 사서 바로 간다니까'"
-  }
- ]
 }

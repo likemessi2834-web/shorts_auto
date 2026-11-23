@@ -325,154 +325,18 @@
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 1.46,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('회사가 어렵다는 소')"
-    },
-    {
-      "time_sec": 2.69,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('참전용사 음악회를')"
-    },
-    {
-      "time_sec": 3.61,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('25년째 후원해 온')"
-    },
-    {
-      "time_sec": 4.55,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('착한 기업이라는')"
-    },
-    {
-      "time_sec": 5.27,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('글이 퍼졌어')"
-    },
-    {
       "time_sec": 6.06,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('돈쭐 내자는 사람들') 모멘텀 전환 후시(Whoosh)"
-    },
-    {
-      "time_sec": 6.1,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('돈쭐 내자는 사람들')"
-    },
-    {
-      "time_sec": 7.61,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('자사몰 주문이')"
-    },
-    {
-      "time_sec": 8.17,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('평소 수십 배가 됐')"
-    },
-    {
-      "time_sec": 9.23,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('크래미까지 품절됨')"
-    },
-    {
-      "time_sec": 10.22,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('근데 회사는 고맙다')"
-    },
-    {
-      "time_sec": 11.56,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('오해 하나를')"
-    },
-    {
-      "time_sec": 11.96,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('직접 바로잡았는데')"
-    },
-    {
-      "time_sec": 13.03,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('국산 원료만 쓰는 ')"
-    },
-    {
-      "time_sec": 13.86,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('아니고 수입산도')"
-    },
-    {
-      "time_sec": 14.77,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('쓴다고 밝힌 거야')"
-    },
-    {
-      "time_sec": 15.61,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그리고 이번 달에')"
-    },
-    {
-      "time_sec": 16.35,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('뒷이야기가 생겼는데')"
-    },
-    {
-      "time_sec": 17.44,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('지난 11월 9일')"
-    },
-    {
-      "time_sec": 18.27,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('25번째 음악회가')"
-    },
-    {
-      "time_sec": 19.17,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('열렸는데')"
-    },
-    {
-      "time_sec": 19.96,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('회사는 1회부터')"
-    },
-    {
-      "time_sec": 20.67,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('후원해 왔다고')"
-    },
-    {
-      "time_sec": 21.43,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그때 택배 기사인데')"
-    },
-    {
-      "time_sec": 22.73,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('오늘 한성 제품을')"
-    },
-    {
-      "time_sec": 23.39,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('엄청 배송했다는')"
-    },
-    {
-      "time_sec": 24.02,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('댓글도 있었네')"
-    },
-    {
-      "time_sec": 24.86,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('다음에 장 볼 땐')"
-    },
-    {
-      "time_sec": 25.55,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('나도 이거부터')"
-    },
-    {
-      "time_sec": 26.04,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('담아야겠다')"
     }
-  ]
+  ],
+  "bgm": {
+    "track": "cut_and_run",
+    "under_db": -18.0
+  },
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.765,
+    "bgm_under_db": -19.9
+  }
 }

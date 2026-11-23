@@ -1,536 +1,536 @@
 {
- "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1(③ 감정·타겟) + 시안 A. 호텔·식당 화장실에서 갈색 병을 보고 이름을 찾아본 경험을 직접 부르고, 이름은 마지막 문장에서 공개한다(S-2, ⑩). 바로 앞 ch3 영상(땅콩)은 ② 공식, 그 앞(스타벅스) ①, 샤프 ④라 ③이 가장 덜 겹친다.",
- "title_candidates": [
-  {
-   "title": "호텔에서 이 병 보고 / 이름 찾아본 사람",
-   "formula": "③ 감정 / 타겟 직격 공식",
-   "rationale": "(추천) 호텔·식당 화장실에서 갈색 병을 본 경험(사실 #9)을 넓게 부름. 답(이름)은 영상 끝에 공개. 브랜드명 없음, 금액 없음."
-  },
-  {
-   "title": "갈색 병 브랜드가 / 조 단위에 팔린 이유",
-   "formula": "④ 이유형 공식",
-   "rationale": "로레알 인수(사실 #5·#6)를 앞세움. 다만 영상이 '팔린 이유'를 딱 하나로 답하지 못하고, 세 영상 전(수능 샤프)과 같은 공식."
-  },
-  {
-   "title": "미용실에서 시작해 / 조 단위가 된 병",
-   "formula": "① 상식 파괴/역설 공식",
-   "rationale": "작은 미용실 → 큰 인수의 대비(사실 #1·#5). 두 영상 전(스타벅스)과 같은 ① 공식이고, 시청자 경험(화장실에서 본 병)을 못 부름."
-  }
- ],
- "pinned_comment_tmi": "📌 영상 속 갈색 병: 이솝(Aēsop) 레저렉션 아로마틱 핸드워시\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 이솝은 1987년 멜버른의 미용사 데니스 파피티스가 시작했어요. 처음엔 자기 미용실 이름인 '에메이스(Emeis)'를 썼다고 해요.\n- '이솝'이라는 이름은 과장 광고가 많던 화장품 업계를 꼬집으려고 우화 작가 이솝에서 따왔다고 해요.\n- 2012년 브라질 나투라가 지분 과반을 샀고 2016년 전부 가졌어요. 로레알은 2023년 4월 인수를 발표하고 8월 30일 마무리했어요.\n- 이 인수는 당시 로레알 역사상 가장 큰 인수였어요. 그 뒤 2025년에 발표한 케링 뷰티 인수가 기록을 넘었어요.\n- 갈색 유리병 이야기는 이솝 공식 안내(자외선 차단, 식물 성분 안정)를 옮긴 거예요.\n\n🎬 영상 출처: Aesop, Mas Studios, HalfHouse Production, Yahoo Finance, Bloomberg Television, 브랜드판다 BrandPanda, Brigitte, Garishanth (YouTube)",
- "search_keywords": {
-  "ko": [
-   "이솝 핸드워시",
-   "이솝 레저렉션",
-   "이솝 로레알 인수",
-   "이솝 매장"
+  "selection_reason": "Claude 선택(FB-022, T-063): 제목 #1(③ 감정·타겟) + 시안 A. 호텔·식당 화장실에서 갈색 병을 보고 이름을 찾아본 경험을 직접 부르고, 이름은 마지막 문장에서 공개한다(S-2, ⑩). 바로 앞 ch3 영상(땅콩)은 ② 공식, 그 앞(스타벅스) ①, 샤프 ④라 ③이 가장 덜 겹친다.",
+  "title_candidates": [
+    {
+      "title": "호텔에서 이 병 보고 / 이름 찾아본 사람",
+      "formula": "③ 감정 / 타겟 직격 공식",
+      "rationale": "(추천) 호텔·식당 화장실에서 갈색 병을 본 경험(사실 #9)을 넓게 부름. 답(이름)은 영상 끝에 공개. 브랜드명 없음, 금액 없음."
+    },
+    {
+      "title": "갈색 병 브랜드가 / 조 단위에 팔린 이유",
+      "formula": "④ 이유형 공식",
+      "rationale": "로레알 인수(사실 #5·#6)를 앞세움. 다만 영상이 '팔린 이유'를 딱 하나로 답하지 못하고, 세 영상 전(수능 샤프)과 같은 공식."
+    },
+    {
+      "title": "미용실에서 시작해 / 조 단위가 된 병",
+      "formula": "① 상식 파괴/역설 공식",
+      "rationale": "작은 미용실 → 큰 인수의 대비(사실 #1·#5). 두 영상 전(스타벅스)과 같은 ① 공식이고, 시청자 경험(화장실에서 본 병)을 못 부름."
+    }
   ],
-  "en": [
-   "Aesop Resurrection hand wash",
-   "Aesop store design",
-   "L'Oreal Aesop acquisition"
+  "pinned_comment_tmi": "📌 영상 속 갈색 병: 이솝(Aēsop) 레저렉션 아로마틱 핸드워시\n(파는 물건 링크는 없어요)\n\n💡 영상에 못 담은 비하인드\n- 이솝은 1987년 멜버른의 미용사 데니스 파피티스가 시작했어요. 처음엔 자기 미용실 이름인 '에메이스(Emeis)'를 썼다고 해요.\n- '이솝'이라는 이름은 과장 광고가 많던 화장품 업계를 꼬집으려고 우화 작가 이솝에서 따왔다고 해요.\n- 2012년 브라질 나투라가 지분 과반을 샀고 2016년 전부 가졌어요. 로레알은 2023년 4월 인수를 발표하고 8월 30일 마무리했어요.\n- 이 인수는 당시 로레알 역사상 가장 큰 인수였어요. 그 뒤 2025년에 발표한 케링 뷰티 인수가 기록을 넘었어요.\n- 갈색 유리병 이야기는 이솝 공식 안내(자외선 차단, 식물 성분 안정)를 옮긴 거예요.\n\n🎬 영상 출처: Aesop, Mas Studios, HalfHouse Production, Yahoo Finance, Bloomberg Television, 브랜드판다 BrandPanda, Brigitte, Garishanth (YouTube)",
+  "search_keywords": {
+    "ko": [
+      "이솝 핸드워시",
+      "이솝 레저렉션",
+      "이솝 로레알 인수",
+      "이솝 매장"
+    ],
+    "en": [
+      "Aesop Resurrection hand wash",
+      "Aesop store design",
+      "L'Oreal Aesop acquisition"
+    ],
+    "zh": [
+      "伊索 洗手液",
+      "伊索 门店 设计",
+      "欧莱雅 收购 伊索"
+    ]
+  },
+  "hashtags": [
+    "이솝",
+    "핸드워시",
+    "로레알",
+    "브랜드이야기",
+    "쇼츠"
   ],
-  "zh": [
-   "伊索 洗手液",
-   "伊索 门店 设计",
-   "欧莱雅 收购 伊索"
-  ]
- },
- "hashtags": [
-  "이솝",
-  "핸드워시",
-  "로레알",
-  "브랜드이야기",
-  "쇼츠"
- ],
- "angle_diff_note": "형식 근거는 방구석 Kz8KlJoQ1Vc(프리미엄 브랜드가 쓰는 물건의 정체, 브랜드 후광 정체형). 같은 이솝을 다룬 롱폼들(BRANDCAST·브랜드 전문가·12가지 사실)은 매장 디자인·브랜드 철학 해설이 중심이다. 이번 대본은 '호텔 화장실에서 본 갈색 병'이라는 시청자 경험으로 열고, 이름을 끝까지 숨긴 채 미용실 출신 → 로레알의 조 단위 인수(당시 최대) → 오일 섞던 미용사·갈색 유리병 이유·동네마다 다른 매장·새 손님 1등 핸드워시 순으로 풀고, 마지막에 이름(이솝)을 공개했다. 인수 금액 숫자, 가격, 다른 브랜드 비교는 쓰지 않았다.",
- "account_code": "ch3_fomo",
- "category_type": "GENERAL",
- "has_affiliate": false,
- "product_name": "이솝(Aēsop) 레저렉션 아로마틱 핸드워시 — 호주 스킨케어 브랜드 이솝(1987년 멜버른, 2023년 로레알 인수)",
- "upload_short_title": "호텔에서 보고 이름 찾아본 갈색 병",
- "selected_banner_title": "호텔에서 이 병 보고\n이름 찾아본 사람",
- "banner_highlight_word": "이름 찾아본 사람",
- "selected_formula": "③ 감정 / 타겟 직격 공식",
- "story_stages": [
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "text": "호텔 화장실에서 / 한 번쯤 본 / 이 갈색 병 / 원래는 호주 멜버른의 / 한 미용실에서 / 시작된 브랜드임 /"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "text": "근데 이 미용실 브랜드를 / 2023년에 로레알이 / 조 단위에 사 감 / 당시엔 로레알 역사상 / 가장 큰 인수였음 /"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "text": "시작은 1987년 / 미용사가 머리 제품에 / 에센셜 오일을 / 섞어 쓰던 거였음 / 갈색 유리병을 써 온 것도 / 멋이 아니라 / 빛을 막아서 / 식물 성분을 / 지키려는 거라고 함 / 매장도 그 동네에 / 맞춰 지어서 / 똑같이 생긴 곳이 / 하나도 없음 / 그리고 새 손님을 / 가장 많이 데려오는 / 1등 제품이 / 바로 이 핸드워시임 /"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
-   "text": "이 갈색 병의 이름은 / 이솝 우화에서 따온 / 이솝임 /"
+  "angle_diff_note": "형식 근거는 방구석 Kz8KlJoQ1Vc(프리미엄 브랜드가 쓰는 물건의 정체, 브랜드 후광 정체형). 같은 이솝을 다룬 롱폼들(BRANDCAST·브랜드 전문가·12가지 사실)은 매장 디자인·브랜드 철학 해설이 중심이다. 이번 대본은 '호텔 화장실에서 본 갈색 병'이라는 시청자 경험으로 열고, 이름을 끝까지 숨긴 채 미용실 출신 → 로레알의 조 단위 인수(당시 최대) → 오일 섞던 미용사·갈색 유리병 이유·동네마다 다른 매장·새 손님 1등 핸드워시 순으로 풀고, 마지막에 이름(이솝)을 공개했다. 인수 금액 숫자, 가격, 다른 브랜드 비교는 쓰지 않았다.",
+  "account_code": "ch3_fomo",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "product_name": "이솝(Aēsop) 레저렉션 아로마틱 핸드워시 — 호주 스킨케어 브랜드 이솝(1987년 멜버른, 2023년 로레알 인수)",
+  "upload_short_title": "호텔 갈색 병이 갈색인 진짜 이유",
+  "selected_banner_title": "호텔에서 이 병 보고\n이름 찾아본 사람",
+  "banner_highlight_word": "이름 찾아본 사람",
+  "selected_formula": "③ 감정 / 타겟 직격 공식",
+  "story_stages": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "text": "호텔 화장실에서 / 한 번쯤 본 / 이 갈색 병 / 원래는 호주 멜버른의 / 한 미용실에서 / 시작된 브랜드임 /"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "text": "근데 이 미용실 브랜드를 / 2023년에 로레알이 / 조 단위에 사 감 / 당시엔 로레알 역사상 / 가장 큰 인수였음 /"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "text": "시작은 1987년 / 미용사가 머리 제품에 / 에센셜 오일을 / 섞어 쓰던 거였음 / 갈색 유리병을 써 온 것도 / 멋이 아니라 / 빛을 막아서 / 식물 성분을 / 지키려는 거라고 함 / 매장도 그 동네에 / 맞춰 지어서 / 똑같이 생긴 곳이 / 하나도 없음 / 그리고 새 손님을 / 가장 많이 데려오는 / 1등 제품이 / 바로 이 핸드워시임 /"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "text": "이 갈색 병의 이름은 / 이솝 우화에서 따온 / 이솝임 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
+      "display_text": "호텔 화장실에서",
+      "tts_text": "호텔 화장실에서",
+      "highlight_word": "화장실",
+      "visual_stage_tag": "hook_impact",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "amber hand wash bottle at a stone sink"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
+      "display_text": "한 번쯤 본",
+      "tts_text": "한 번쯤 본",
+      "highlight_word": "한 번쯤",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "hands washing next to amber bottle"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
+      "display_text": "이 갈색 병",
+      "tts_text": "이 갈색 병",
+      "highlight_word": "갈색 병",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "amber pump bottle close up"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
+      "display_text": "원래는 호주 멜버른의",
+      "tts_text": "원래는 호주 멜버른의",
+      "highlight_word": "멜버른",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "store window street"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
+      "display_text": "한 미용실에서",
+      "tts_text": "한 미용실에서",
+      "highlight_word": "미용실",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "hair salon shampoo basin"
+    },
+    {
+      "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
+      "display_text": "시작된 브랜드임",
+      "tts_text": "시작된 브랜드임",
+      "highlight_word": "브랜드",
+      "visual_stage_tag": "hook_problem",
+      "visual_stage_label": "⚡ 1단계: 갈색 병",
+      "visual_query": "brand store shelves amber bottles"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
+      "display_text": "근데 이 미용실 브랜드를",
+      "tts_text": "근데 이 미용실 브랜드를",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 로레알 인수",
+      "visual_query": "Aesop store sign news"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
+      "display_text": "2023년에 로레알이",
+      "tts_text": "이천이십삼 년에 로레알이",
+      "highlight_word": "로레알",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 로레알 인수",
+      "visual_query": "L'Oreal Aesop split screen news"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
+      "display_text": "조 단위에 사 감",
+      "tts_text": "조 단위에 사 감",
+      "highlight_word": "조 단위",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 로레알 인수",
+      "visual_query": "L'Oreal stock chart news"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "당시엔 로레알 역사상 가장 큰 인수였음",
+      "display_text": "당시엔 로레알 역사상",
+      "tts_text": "당시엔 로레알 역사상",
+      "highlight_word": "역사상",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 로레알 인수",
+      "visual_query": "L'Oreal logo news footage"
+    },
+    {
+      "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "당시엔 로레알 역사상 가장 큰 인수였음",
+      "display_text": "가장 큰 인수였음",
+      "tts_text": "가장 큰 인수였음",
+      "highlight_word": "가장 큰",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_stage_label": "🔄 2단계: 로레알 인수",
+      "visual_query": "news commentator acquisition"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
+      "display_text": "시작은 1987년",
+      "tts_text": "시작은 천구백팔십칠 년",
+      "highlight_word": "1987년",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "hairdresser at salon"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
+      "display_text": "미용사가 머리 제품에",
+      "tts_text": "미용사가 머리 제품에",
+      "highlight_word": "머리 제품",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "hair product mixing bowl salon"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
+      "display_text": "에센셜 오일을",
+      "tts_text": "에센셜 오일을",
+      "highlight_word": "에센셜 오일",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "amber dropper bottle oil"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
+      "display_text": "섞어 쓰던 거였음",
+      "tts_text": "섞어 쓰던 거였음",
+      "highlight_word": "섞어",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "hands mixing droppers"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "display_text": "갈색 유리병을 써 온 것도",
+      "tts_text": "갈색 유리병을 써 온 것도",
+      "highlight_word": "갈색 유리병",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "amber glass bottles on shelf"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "display_text": "멋이 아니라",
+      "tts_text": "멋이 아니라",
+      "highlight_word": "멋",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "amber bottle product shot"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "display_text": "빛을 막아서",
+      "tts_text": "빛을 막아서",
+      "highlight_word": "빛",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "light through window on amber bottles"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "display_text": "식물 성분을",
+      "tts_text": "식물 성분을",
+      "highlight_word": "식물",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "botanical plants with bottles"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "display_text": "지키려는 거라고 함",
+      "tts_text": "지키려는 거라고 함",
+      "highlight_word": "지키려는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "amber bottle label close up"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
+      "display_text": "매장도 그 동네에",
+      "tts_text": "매장도 그 동네에",
+      "highlight_word": "매장",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "Aesop Hannam store brick exterior"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
+      "display_text": "맞춰 지어서",
+      "tts_text": "맞춰 지어서",
+      "highlight_word": "맞춰",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "brick vault interior"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
+      "display_text": "똑같이 생긴 곳이",
+      "tts_text": "똑같이 생긴 곳이",
+      "highlight_word": "똑같이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "London store interior"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
+      "display_text": "하나도 없음",
+      "tts_text": "하나도 없음",
+      "highlight_word": "하나도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "another store interior white"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
+      "display_text": "그리고 새 손님을",
+      "tts_text": "그리고 새 손님을",
+      "highlight_word": "새 손님",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "customer entering store"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
+      "display_text": "가장 많이 데려오는",
+      "tts_text": "가장 많이 데려오는",
+      "highlight_word": "가장 많이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "customer at sink in store"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
+      "display_text": "1등 제품이",
+      "tts_text": "일 등 제품이",
+      "highlight_word": "1등",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "hand wash bottle"
+    },
+    {
+      "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
+      "display_text": "바로 이 핸드워시임",
+      "tts_text": "바로 이 핸드워시임",
+      "highlight_word": "핸드워시",
+      "visual_stage_tag": "proof_closeup",
+      "visual_stage_label": "🔍 3단계: 비하인드",
+      "visual_query": "hand wash product film"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
+      "display_text": "이 갈색 병의 이름은",
+      "tts_text": "이 갈색 병의 이름은",
+      "highlight_word": "이름",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 정체 공개",
+      "visual_query": "amber bottle hero shot"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
+      "display_text": "이솝 우화에서 따온",
+      "tts_text": "이솝 우화에서 따온",
+      "highlight_word": "이솝 우화",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 정체 공개",
+      "visual_query": "Aesop sign"
+    },
+    {
+      "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
+      "display_text": "이솝임",
+      "tts_text": "이솝임",
+      "highlight_word": "이솝",
+      "visual_stage_tag": "landing_use",
+      "visual_stage_label": "🎯 4단계: 정체 공개",
+      "visual_query": "Aesop end card logo"
+    }
+  ],
+  "clean_tts_text": "호텔 화장실에서 한 번쯤 본 이 갈색 병. 원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임. 근데 이 미용실 브랜드를 2023년에 로레알이 조 단위에 사 감. 당시엔 로레알 역사상 가장 큰 인수였음. 시작은 1987년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음. 갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함. 매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음. 그리고 새 손님을 가장 많이 데려오는 1등 제품이 바로 이 핸드워시임. 이 갈색 병의 이름은 이솝 우화에서 따온 이솝임.",
+  "fact_sources": [
+    {
+      "claim": "#1 1987년 멜버른(아머데일)에서 미용사 데니스 파피티스가 창업",
+      "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
+      "quote": "founded in 1987 in Armadale, Melbourne by hairdresser Dennis Paphitis / Forbes AU 2023-04-04: 'Created in Melbourne 1987', 'established by hair salon owner, Dennis Paphitis'"
+    },
+    {
+      "claim": "#2 자기 미용실 Emeis에서 헤어 제품에 에센셜 오일을 섞어 씀",
+      "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
+      "quote": "owned and operated a hair salon named Emeis in which he blended essential oils into hair products"
+    },
+    {
+      "claim": "#3 이름은 그리스 우화 작가 이솝에서 따옴(과장 광고 풍자)",
+      "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
+      "quote": "renamed Aesop, taken from the Greek fabulist, in response to the sometimes exaggerated claims made by competitors"
+    },
+    {
+      "claim": "#4 2012년 나투라 지분 65%, 2016년 전체 인수",
+      "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
+      "quote": "In December 2012 sold a 65% stake to Natura; Natura took total ownership in December 2016"
+    },
+    {
+      "claim": "#5 로레알 2023년 4월 3일 발표, 8월 30일 인수 완료",
+      "source": "https://www.loreal.com/en/press-release/group/l-oreal-completes-acquisition-of-aesop/",
+      "quote": "Clichy, 30 August 2023 - L'Oreal today announced that it has completed the acquisition of Aesop (terms announced 3 April 2023)"
+    },
+    {
+      "claim": "#6 금액 약 25억 달러 = 약 3조 3천억 원(조 단위)",
+      "source": "https://www.asiae.co.kr/en/article/2023040506435214425",
+      "quote": "for $2.53 billion (approximately 3.3 trillion won)"
+    },
+    {
+      "claim": "#7 당시 로레알 역사상 가장 큰 인수(Dealogic)",
+      "source": "https://www.asiae.co.kr/en/article/2023040506435214425",
+      "quote": "the largest acquisition in L'Oreal's history (Dealogic) / Fox Business 2023-04-05 'its biggest acquisition ever'"
+    },
+    {
+      "claim": "#7a 이후 케링 뷰티 인수(2025년 10월 발표, 약 40억 유로)가 더 큼 -> 대본은 '당시엔'으로 씀",
+      "source": "https://cosmeticsbusiness.com/lor%C3%A9al-finalises-4-billion-acquisition-of-kering-beaute",
+      "quote": "L'Oreal finalises 4 billion euro acquisition of Kering Beaute (terms announced October 2025)"
+    },
+    {
+      "claim": "#8 갈색 유리병: 자외선 차단으로 식물 성분 안정, 방부제 줄임",
+      "source": "https://www.aesop.com/customer-service/sustainability-faqs.html",
+      "quote": "We traditionally favour pharmaceutical-grade amber glass for its inert properties and UV protection, which maintains the stability of active botanical extracts and minimizes the need for preservatives."
+    },
+    {
+      "claim": "#9 호텔·식당 등 100곳 넘는 어메니티 파트너(호텔 화장실에서 보는 병)",
+      "source": "https://www.glossy.co/beauty/the-secret-sauce-behind-aesops-cult-status-hand-wash/",
+      "quote": "more than 100 amenities partners (Santa Monica Proper Hotel, Waldorf Astoria Beverly Hills, Le Coucou) - Glossy 2024-04-26"
+    },
+    {
+      "claim": "#10 핸드워시가 새 손님을 데려오는 1등 제품",
+      "source": "https://www.glossy.co/beauty/the-secret-sauce-behind-aesops-cult-status-hand-wash/",
+      "quote": "hand wash is the No. 1 new customer acquisition product for the brand"
+    },
+    {
+      "claim": "#11 매장마다 인테리어가 다르고 지역 맞춤을 우선",
+      "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
+      "quote": "Each Aesop store has a unique interior design developed in collaboration with architects; local relevance and understatement as a priority"
+    }
+  ],
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise (반전)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "근데 이 미용실 브랜드를 2023년에 로레알이 조 단위에 사 감 / 당시엔 로레알 역사상 가장 큰 인수였음",
+      "matched_trigger_words": [
+        "근데",
+        "조 단위",
+        "역사상"
+      ],
+      "explanation": "동네 미용실 출신(#1)이 화장품 최대 회사의 당시 최대 인수(#6·#7)로 뒤집힘."
+    },
+    "T_Trust": {
+      "label": "Trust (신뢰)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
+      "matched_trigger_words": [
+        "빛을 막아서",
+        "식물 성분"
+      ],
+      "explanation": "원리(자외선 차단, 공식 FAQ #8) + 인수 보도(#5~#7) + 업계지(#10)."
+    },
+    "O_Ownership": {
+      "label": "Ownership (내 것)",
+      "passed": true,
+      "status_badge": "🟡 약하게 통과",
+      "quoted_evidence": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
+      "matched_trigger_words": [
+        "한 번쯤 본"
+      ],
+      "explanation": "누구나 본 적 있는 병이라 '아 그거' 하게 됨. 다만 비싼 핸드워시라 '나도 당장'은 약함."
+    },
+    "R_Relatability": {
+      "label": "Relatability (공감)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
+      "matched_trigger_words": [
+        "화장실",
+        "한 번쯤"
+      ],
+      "explanation": "화장실에서 병을 보고 이름을 궁금해한 경험(제목 ③)."
+    },
+    "Y_Yearning": {
+      "label": "Yearning (여운)",
+      "passed": true,
+      "status_badge": "🟢 통과",
+      "quoted_evidence": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
+      "matched_trigger_words": [
+        "이름은",
+        "이솝"
+      ],
+      "explanation": "⑩ 정체 공개로 끝 - 끝까지 이름을 궁금하게 하고, 이름에 얽힌 이야기(과장 광고 풍자)는 고정댓글에."
+    }
   }
- ],
- "caption_chunks": [
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_0",
-   "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
-   "display_text": "호텔 화장실에서",
-   "tts_text": "호텔 화장실에서",
-   "highlight_word": "화장실",
-   "visual_stage_tag": "hook_impact",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "amber hand wash bottle at a stone sink"
-  },
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_0",
-   "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
-   "display_text": "한 번쯤 본",
-   "tts_text": "한 번쯤 본",
-   "highlight_word": "한 번쯤",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "hands washing next to amber bottle"
-  },
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_0",
-   "full_sentence_tts": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
-   "display_text": "이 갈색 병",
-   "tts_text": "이 갈색 병",
-   "highlight_word": "갈색 병",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "amber pump bottle close up"
-  },
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
-   "display_text": "원래는 호주 멜버른의",
-   "tts_text": "원래는 호주 멜버른의",
-   "highlight_word": "멜버른",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "store window street"
-  },
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
-   "display_text": "한 미용실에서",
-   "tts_text": "한 미용실에서",
-   "highlight_word": "미용실",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "hair salon shampoo basin"
-  },
-  {
-   "stage": "1단계: 후킹 - 정체 은폐 / 호텔 화장실 갈색 병 + 미용실 출신 (0~15%)",
-   "sentence_group_id": "1단계_1",
-   "full_sentence_tts": "원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임",
-   "display_text": "시작된 브랜드임",
-   "tts_text": "시작된 브랜드임",
-   "highlight_word": "브랜드",
-   "visual_stage_tag": "hook_problem",
-   "visual_stage_label": "⚡ 1단계: 갈색 병",
-   "visual_query": "brand store shelves amber bottles"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
-   "display_text": "근데 이 미용실 브랜드를",
-   "tts_text": "근데 이 미용실 브랜드를",
-   "highlight_word": "근데",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 로레알 인수",
-   "visual_query": "Aesop store sign news"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
-   "display_text": "2023년에 로레알이",
-   "tts_text": "이천이십삼 년에 로레알이",
-   "highlight_word": "로레알",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 로레알 인수",
-   "visual_query": "L'Oreal Aesop split screen news"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "sentence_group_id": "2단계_0",
-   "full_sentence_tts": "근데 이 미용실 브랜드를 이천이십삼 년에 로레알이 조 단위에 사 감",
-   "display_text": "조 단위에 사 감",
-   "tts_text": "조 단위에 사 감",
-   "highlight_word": "조 단위",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 로레알 인수",
-   "visual_query": "L'Oreal stock chart news"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "sentence_group_id": "2단계_1",
-   "full_sentence_tts": "당시엔 로레알 역사상 가장 큰 인수였음",
-   "display_text": "당시엔 로레알 역사상",
-   "tts_text": "당시엔 로레알 역사상",
-   "highlight_word": "역사상",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 로레알 인수",
-   "visual_query": "L'Oreal logo news footage"
-  },
-  {
-   "stage": "2단계: 전환/반전 - 미용실 브랜드를 로레알이 조 단위에 삼 (15~32%)",
-   "sentence_group_id": "2단계_1",
-   "full_sentence_tts": "당시엔 로레알 역사상 가장 큰 인수였음",
-   "display_text": "가장 큰 인수였음",
-   "tts_text": "가장 큰 인수였음",
-   "highlight_word": "가장 큰",
-   "visual_stage_tag": "pivot_reveal",
-   "visual_stage_label": "🔄 2단계: 로레알 인수",
-   "visual_query": "news commentator acquisition"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
-   "display_text": "시작은 1987년",
-   "tts_text": "시작은 천구백팔십칠 년",
-   "highlight_word": "1987년",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "hairdresser at salon"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
-   "display_text": "미용사가 머리 제품에",
-   "tts_text": "미용사가 머리 제품에",
-   "highlight_word": "머리 제품",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "hair product mixing bowl salon"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
-   "display_text": "에센셜 오일을",
-   "tts_text": "에센셜 오일을",
-   "highlight_word": "에센셜 오일",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "amber dropper bottle oil"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_0",
-   "full_sentence_tts": "시작은 천구백팔십칠 년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음",
-   "display_text": "섞어 쓰던 거였음",
-   "tts_text": "섞어 쓰던 거였음",
-   "highlight_word": "섞어",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "hands mixing droppers"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "display_text": "갈색 유리병을 써 온 것도",
-   "tts_text": "갈색 유리병을 써 온 것도",
-   "highlight_word": "갈색 유리병",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "amber glass bottles on shelf"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "display_text": "멋이 아니라",
-   "tts_text": "멋이 아니라",
-   "highlight_word": "멋",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "amber bottle product shot"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "display_text": "빛을 막아서",
-   "tts_text": "빛을 막아서",
-   "highlight_word": "빛",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "light through window on amber bottles"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "display_text": "식물 성분을",
-   "tts_text": "식물 성분을",
-   "highlight_word": "식물",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "botanical plants with bottles"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_1",
-   "full_sentence_tts": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "display_text": "지키려는 거라고 함",
-   "tts_text": "지키려는 거라고 함",
-   "highlight_word": "지키려는",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "amber bottle label close up"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
-   "display_text": "매장도 그 동네에",
-   "tts_text": "매장도 그 동네에",
-   "highlight_word": "매장",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "Aesop Hannam store brick exterior"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
-   "display_text": "맞춰 지어서",
-   "tts_text": "맞춰 지어서",
-   "highlight_word": "맞춰",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "brick vault interior"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
-   "display_text": "똑같이 생긴 곳이",
-   "tts_text": "똑같이 생긴 곳이",
-   "highlight_word": "똑같이",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "London store interior"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_2",
-   "full_sentence_tts": "매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음",
-   "display_text": "하나도 없음",
-   "tts_text": "하나도 없음",
-   "highlight_word": "하나도",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "another store interior white"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
-   "display_text": "그리고 새 손님을",
-   "tts_text": "그리고 새 손님을",
-   "highlight_word": "새 손님",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "customer entering store"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
-   "display_text": "가장 많이 데려오는",
-   "tts_text": "가장 많이 데려오는",
-   "highlight_word": "가장 많이",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "customer at sink in store"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
-   "display_text": "1등 제품이",
-   "tts_text": "일 등 제품이",
-   "highlight_word": "1등",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "hand wash bottle"
-  },
-  {
-   "stage": "3단계: 핵심 정보 - 오일 섞던 미용사·갈색 유리병 이유·매장·핸드워시 1등 (32~90%)",
-   "sentence_group_id": "3단계_3",
-   "full_sentence_tts": "그리고 새 손님을 가장 많이 데려오는 일 등 제품이 바로 이 핸드워시임",
-   "display_text": "바로 이 핸드워시임",
-   "tts_text": "바로 이 핸드워시임",
-   "highlight_word": "핸드워시",
-   "visual_stage_tag": "proof_closeup",
-   "visual_stage_label": "🔍 3단계: 비하인드",
-   "visual_query": "hand wash product film"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
-   "display_text": "이 갈색 병의 이름은",
-   "tts_text": "이 갈색 병의 이름은",
-   "highlight_word": "이름",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "🎯 4단계: 정체 공개",
-   "visual_query": "amber bottle hero shot"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
-   "display_text": "이솝 우화에서 따온",
-   "tts_text": "이솝 우화에서 따온",
-   "highlight_word": "이솝 우화",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "🎯 4단계: 정체 공개",
-   "visual_query": "Aesop sign"
-  },
-  {
-   "stage": "4단계: 감정 착지 - 정체 공개(⑩) (90~100%)",
-   "sentence_group_id": "4단계_0",
-   "full_sentence_tts": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
-   "display_text": "이솝임",
-   "tts_text": "이솝임",
-   "highlight_word": "이솝",
-   "visual_stage_tag": "landing_use",
-   "visual_stage_label": "🎯 4단계: 정체 공개",
-   "visual_query": "Aesop end card logo"
-  }
- ],
- "clean_tts_text": "호텔 화장실에서 한 번쯤 본 이 갈색 병. 원래는 호주 멜버른의 한 미용실에서 시작된 브랜드임. 근데 이 미용실 브랜드를 2023년에 로레알이 조 단위에 사 감. 당시엔 로레알 역사상 가장 큰 인수였음. 시작은 1987년 미용사가 머리 제품에 에센셜 오일을 섞어 쓰던 거였음. 갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함. 매장도 그 동네에 맞춰 지어서 똑같이 생긴 곳이 하나도 없음. 그리고 새 손님을 가장 많이 데려오는 1등 제품이 바로 이 핸드워시임. 이 갈색 병의 이름은 이솝 우화에서 따온 이솝임.",
- "fact_sources": [
-  {
-   "claim": "#1 1987년 멜버른(아머데일)에서 미용사 데니스 파피티스가 창업",
-   "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
-   "quote": "founded in 1987 in Armadale, Melbourne by hairdresser Dennis Paphitis / Forbes AU 2023-04-04: 'Created in Melbourne 1987', 'established by hair salon owner, Dennis Paphitis'"
-  },
-  {
-   "claim": "#2 자기 미용실 Emeis에서 헤어 제품에 에센셜 오일을 섞어 씀",
-   "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
-   "quote": "owned and operated a hair salon named Emeis in which he blended essential oils into hair products"
-  },
-  {
-   "claim": "#3 이름은 그리스 우화 작가 이솝에서 따옴(과장 광고 풍자)",
-   "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
-   "quote": "renamed Aesop, taken from the Greek fabulist, in response to the sometimes exaggerated claims made by competitors"
-  },
-  {
-   "claim": "#4 2012년 나투라 지분 65%, 2016년 전체 인수",
-   "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
-   "quote": "In December 2012 sold a 65% stake to Natura; Natura took total ownership in December 2016"
-  },
-  {
-   "claim": "#5 로레알 2023년 4월 3일 발표, 8월 30일 인수 완료",
-   "source": "https://www.loreal.com/en/press-release/group/l-oreal-completes-acquisition-of-aesop/",
-   "quote": "Clichy, 30 August 2023 - L'Oreal today announced that it has completed the acquisition of Aesop (terms announced 3 April 2023)"
-  },
-  {
-   "claim": "#6 금액 약 25억 달러 = 약 3조 3천억 원(조 단위)",
-   "source": "https://www.asiae.co.kr/en/article/2023040506435214425",
-   "quote": "for $2.53 billion (approximately 3.3 trillion won)"
-  },
-  {
-   "claim": "#7 당시 로레알 역사상 가장 큰 인수(Dealogic)",
-   "source": "https://www.asiae.co.kr/en/article/2023040506435214425",
-   "quote": "the largest acquisition in L'Oreal's history (Dealogic) / Fox Business 2023-04-05 'its biggest acquisition ever'"
-  },
-  {
-   "claim": "#7a 이후 케링 뷰티 인수(2025년 10월 발표, 약 40억 유로)가 더 큼 -> 대본은 '당시엔'으로 씀",
-   "source": "https://cosmeticsbusiness.com/lor%C3%A9al-finalises-4-billion-acquisition-of-kering-beaute",
-   "quote": "L'Oreal finalises 4 billion euro acquisition of Kering Beaute (terms announced October 2025)"
-  },
-  {
-   "claim": "#8 갈색 유리병: 자외선 차단으로 식물 성분 안정, 방부제 줄임",
-   "source": "https://www.aesop.com/customer-service/sustainability-faqs.html",
-   "quote": "We traditionally favour pharmaceutical-grade amber glass for its inert properties and UV protection, which maintains the stability of active botanical extracts and minimizes the need for preservatives."
-  },
-  {
-   "claim": "#9 호텔·식당 등 100곳 넘는 어메니티 파트너(호텔 화장실에서 보는 병)",
-   "source": "https://www.glossy.co/beauty/the-secret-sauce-behind-aesops-cult-status-hand-wash/",
-   "quote": "more than 100 amenities partners (Santa Monica Proper Hotel, Waldorf Astoria Beverly Hills, Le Coucou) - Glossy 2024-04-26"
-  },
-  {
-   "claim": "#10 핸드워시가 새 손님을 데려오는 1등 제품",
-   "source": "https://www.glossy.co/beauty/the-secret-sauce-behind-aesops-cult-status-hand-wash/",
-   "quote": "hand wash is the No. 1 new customer acquisition product for the brand"
-  },
-  {
-   "claim": "#11 매장마다 인테리어가 다르고 지역 맞춤을 우선",
-   "source": "https://en.wikipedia.org/wiki/Aesop_(brand)",
-   "quote": "Each Aesop store has a unique interior design developed in collaboration with architects; local relevance and understatement as a priority"
-  }
- ],
- "viral_checklist": {
-  "S_Surprise": {
-   "label": "Surprise (반전)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "근데 이 미용실 브랜드를 2023년에 로레알이 조 단위에 사 감 / 당시엔 로레알 역사상 가장 큰 인수였음",
-   "matched_trigger_words": [
-    "근데",
-    "조 단위",
-    "역사상"
-   ],
-   "explanation": "동네 미용실 출신(#1)이 화장품 최대 회사의 당시 최대 인수(#6·#7)로 뒤집힘."
-  },
-  "T_Trust": {
-   "label": "Trust (신뢰)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "갈색 유리병을 써 온 것도 멋이 아니라 빛을 막아서 식물 성분을 지키려는 거라고 함",
-   "matched_trigger_words": [
-    "빛을 막아서",
-    "식물 성분"
-   ],
-   "explanation": "원리(자외선 차단, 공식 FAQ #8) + 인수 보도(#5~#7) + 업계지(#10)."
-  },
-  "O_Ownership": {
-   "label": "Ownership (내 것)",
-   "passed": true,
-   "status_badge": "🟡 약하게 통과",
-   "quoted_evidence": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
-   "matched_trigger_words": [
-    "한 번쯤 본"
-   ],
-   "explanation": "누구나 본 적 있는 병이라 '아 그거' 하게 됨. 다만 비싼 핸드워시라 '나도 당장'은 약함."
-  },
-  "R_Relatability": {
-   "label": "Relatability (공감)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "호텔 화장실에서 한 번쯤 본 이 갈색 병",
-   "matched_trigger_words": [
-    "화장실",
-    "한 번쯤"
-   ],
-   "explanation": "화장실에서 병을 보고 이름을 궁금해한 경험(제목 ③)."
-  },
-  "Y_Yearning": {
-   "label": "Yearning (여운)",
-   "passed": true,
-   "status_badge": "🟢 통과",
-   "quoted_evidence": "이 갈색 병의 이름은 이솝 우화에서 따온 이솝임",
-   "matched_trigger_words": [
-    "이름은",
-    "이솝"
-   ],
-   "explanation": "⑩ 정체 공개로 끝 - 끝까지 이름을 궁금하게 하고, 이름에 얽힌 이야기(과장 광고 풍자)는 고정댓글에."
-  }
- }
 }
