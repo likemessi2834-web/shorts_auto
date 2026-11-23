@@ -56,17 +56,17 @@ VOICE_PRESETS = {
     # by the first rendered videos (ch1 8.95, ch2 8.59, ch3 8.69 syl/s at the first tempos). Spare voices: same average factor.
     # emotion None = smart emotion with prev/next sentence context.
     "typecast_ch1": {
-        "engine": "typecast", "voice_id": "tc_632293f759d649937b97f323", "model": "ssfm-v31",
+        "engine": "typecast", "fallback": "hyunsu_ml", "voice_id": "tc_632293f759d649937b97f323", "model": "ssfm-v31",
         "tempo": 1.18, "pitch": 0, "remove_silence_ms": None,
         "description": "ch1 발견상점: 진우(다큐·스토리텔링), 약 8.2음절/초",
     },
     "typecast_ch2": {
-        "engine": "typecast", "voice_id": "tc_68f9c6a72f0f04a417bb136f", "model": "ssfm-v31",
+        "engine": "typecast", "fallback": "sunhi_bright", "voice_id": "tc_68f9c6a72f0f04a417bb136f", "model": "ssfm-v31",
         "tempo": 1.53, "pitch": 0, "remove_silence_ms": None,
         "description": "ch2 프로의비밀템: 문정(설명형), 약 8.2음절/초",
     },
     "typecast_ch3": {
-        "engine": "typecast", "voice_id": "tc_6059dad0b83880769a50502f", "model": "ssfm-v31",
+        "engine": "typecast", "fallback": "hyunsu_ml", "voice_id": "tc_6059dad0b83880769a50502f", "model": "ssfm-v31",
         "tempo": 1.24, "pitch": 0, "remove_silence_ms": None,
         "description": "ch3 품절대란템: 박창수(쇼츠), 약 8.2음절/초",
     },
@@ -338,10 +338,44 @@ def _edge_sentence_wav(raw_mp3: Path, words: List[Dict[str, Any]], chunk_texts: 
 
 
 
+def _typecast_out_of_credits() -> bool:
+    """True only when the Typecast subscription says the plan credits are used up (unknown -> False)."""
+    try:
+        from tts_typecast import _request
+        c = (_request("GET", "/v1/users/me/subscription") or {}).get("credits") or {}
+        return float(c.get("used_credits", 0)) >= float(c.get("plan_credits", 0)) > 0
+    except Exception:
+        return False
+
+
 def generate_tts_and_align_chunks(
     script_data: Dict[str, Any],
     work_dir: Path,
     preset_key: str = "jihoon_energetic",
+) -> Dict[str, Any]:
+    """User 2026-11-23: when the Typecast credits run out, switch to the preset's free `fallback` voice
+    (edge-tts) automatically. The whole video uses one voice: checked before synthesis, and if credits run out
+    mid-video (HTTP 402) the video is redone from the start with the fallback. 02_words.json records it."""
+    preset = VOICE_PRESETS.get(preset_key, {})
+    fb = preset.get("fallback") if preset.get("engine") == "typecast" else None
+    if fb and _typecast_out_of_credits():
+        print(f"[TTS] Typecast 크레딧 소진 -> 무료 대체 목소리 '{fb}'로 전환 ({preset_key})")
+        return _generate_tts_impl(script_data, work_dir, fb, fallback_from=preset_key)
+    try:
+        return _generate_tts_impl(script_data, work_dir, preset_key)
+    except Exception as e:
+        msg = str(e)
+        if fb and ("402" in msg or "크레딧" in msg):
+            print(f"[TTS] Typecast 크레딧이 중간에 떨어짐 -> 처음부터 '{fb}'로 다시 ({preset_key})")
+            return _generate_tts_impl(script_data, work_dir, fb, fallback_from=preset_key)
+        raise
+
+
+def _generate_tts_impl(
+    script_data: Dict[str, Any],
+    work_dir: Path,
+    preset_key: str = "jihoon_energetic",
+    fallback_from: str = "",
 ) -> Dict[str, Any]:
     """
     Synthesizes FULL sentences (clause groups) together so Korean prosody, intonation, and compound words
@@ -545,6 +579,7 @@ def generate_tts_and_align_chunks(
     # Write 02_words.json (Checkpoint B)
     words_payload = {
         "voice_preset": preset_key,
+        **({"voice_fallback_from": fallback_from} if fallback_from else {}),
         "total_duration_sec": round(current_time, 2),
         "aligned_captions": aligned_chunks,
     }
