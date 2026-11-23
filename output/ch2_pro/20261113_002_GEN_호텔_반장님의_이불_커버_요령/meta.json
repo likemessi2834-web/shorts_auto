@@ -3,7 +3,7 @@
   "account_code": "ch2_pro",
   "ref_video_id": "z96hbxzM6UQ",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "uploaded",
   "created_at": "2026-11-16T22:10:50.590405",
   "osmu_captions": {
     "youtube_shorts": {
@@ -255,5 +255,11 @@
       "start_sec": 366.0,
       "end_sec": 367.42
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "IqNc-GnRxVA",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-22T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/IqNc-GnRxVA"
+  }
 }
