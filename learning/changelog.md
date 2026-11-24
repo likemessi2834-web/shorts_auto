@@ -187,3 +187,4 @@
 - 같은 날: 점검표 11로 우리 ch4 일주일치 12편 vs 레퍼런스 59편 비교(출처 가린 판독) → FD-0043(의인화 많음)·FD-0044(연도·이름 사슬로 짝 단어 멀리 뗌). 근거 learning/evidence/T-105/.
 - 같은 날: 대본 생성 규칙 R-44(DEC-080) — 설명 의인화 0·멀리 떼기 ≤1 강제, `src/script_lint.py` 후보 점검을 대본 단계에 넣음(SKILL 4절 1번, CLAUDE.md 0절). 근거 FD-0043·0044.
 - 같은 날: 요소 사이 관계 자동 반영 — `src/relation_check.py`(관계 9개 측정·compare), 갭 점수표에 RX 항목, `learning/evidence/RX/rx_refs.tsv`(351편), rsi_loop '요소 사이 관계 자동 반영'. 상위=비교군이라 규칙 승격 없음(FD-0058).
+- 같은 날: 못 잰 관계 35개 대기열(learning/evidence/RX/queue.tsv)·src/rx_next.py·SessionStart 훅 — 모든 기기 세션 시작 때 다음 항목을 알리고 1개씩 백그라운드 처리(docs/rsi_loop.md '못 잰 관계 자동 처리').
