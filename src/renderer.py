@@ -595,7 +595,10 @@ def render_final_short(
             kb_w = int(vw * zoom_mult)
             kb_h = int(vh * zoom_mult)
             spec = get_layout_spec(layout_id)
-            fit_chain = ""
+            # DEC-078: hide subtitles burned into the source (bottom band of the clip) by cutting that band off
+            # before fitting, so only our own caption shows. Fraction of source height, per layout.
+            trim = float(spec.get("source_bottom_trim", 0) or 0)
+            fit_chain = f"crop=iw:trunc(ih*{1 - trim:.3f}/2)*2:0:0," if trim else ""
             vm = spec.get("video_motion") or {}
             push = vm.get("continuous_push_in_per_sec", vm.get("push_in_per_sec", 0)) if is_cont else vm.get("push_in_per_sec", 0)
             if push:
@@ -607,9 +610,11 @@ def render_final_short(
                 # (fw x fh, same as scale=...:force_original_aspect_ratio=increase of the kb box), scale it by the
                 # zoom factor, and crop with the same per-frame size so the crop center stays fixed (anchor fy).
                 sw, sh = _probe_video_size(scene_clip)
+                if trim:
+                    sh = 2 * int(sh * (1 - trim) / 2)
                 k = max(kb_w / sw, kb_h / sh)
                 fw, fh = 2 * math.ceil(sw * k / 2), 2 * math.ceil(sh * k / 2)
-                fit_chain = f"scale={fw}:{fh},"
+                fit_chain += f"scale={fw}:{fh},"
                 scale_expr = f"setpts=PTS-STARTPTS,scale=w='trunc({fw}*{zf}/2)*2':h='trunc({fh}*{zf}/2)*2':eval=frame"
                 crop_expr = (f"crop={vw}:{vh}:x='(trunc({fw}*{zf}/2)*2-{vw})/2':"
                              f"y='(trunc({fh}*{zf}/2)*2-{vh})*{fy}'")
