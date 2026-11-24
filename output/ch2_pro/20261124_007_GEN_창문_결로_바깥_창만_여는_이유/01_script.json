@@ -1,0 +1,502 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "창문 결로 예방법 — 청소고수 이팀장(청소고수 채널) 외창 열고 내창 닫기·맞바람 환기·북쪽 방 (제휴 링크 없음)",
+  "upload_short_title": "창문 결로, 청소 고수가 바깥 창만 여는 이유",
+  "selected_banner_title": "결로 잡으려면\n바깥 창만 열어",
+  "banner_highlight_word": "바깥",
+  "selected_formula": "④ 이유형",
+  "selection_reason": "T-119b: Studio Research 아웃라이어 '창문에 물 줄줄 맺히는 집'(유부남 63만, 결로)의 가까운 변형 — 지금(11월 말) 시작되는 겨울 결로라 계절 맞음(R-07, DEC-046). ch2 바로 앞 2편이 음식(귤)이라 생활·청소로 돌림. 화면으로 증명되는 소재(물 흐른 자국 그대로 핀 곰팡이, 바깥 창만 맺힌 결로, 외창 여닫는 손 시연). A는 청소고수 이팀장의 '외창 열고 내창 닫기 + 맞바람' 각도, B는 다른 원본(MBC 기분 좋은 날 살림 전문가 김현주 + YTN 원포인트 생활상식)의 '주방 세제로 유리 코팅' 각도. 훅은 실패의 대가(0초 물 자국 모양 곰팡이 — 바로 앞 006 금지 명령과 다름), 마무리는 ⑧ 권유(006 ①과 다름).",
+  "title_candidates": [
+    {
+      "title": "창문 결로, 청소 고수가 바깥 창만 여는 이유",
+      "formula": "F1-④",
+      "rationale": "약속 = 이유(DEC-077). 영상이 답함: 01:36~01:45 \"바깥 창은 열어 놓고 안쪽 창은 닫아 놓으시면은 춥지 않으면서 환기도 시킬 수 있는\""
+    },
+    {
+      "title": "청소 고수가 알려준 창문 결로 막는 방법",
+      "formula": "F1-②",
+      "rationale": "약속 = 방법. 맞지만 '이유'보다 궁금증이 약함"
+    },
+    {
+      "title": "창틀 곰팡이, 물 흐른 자국 그대로 피는 이유",
+      "formula": "F1-④",
+      "rationale": "05:22 곰팡이 모양 장면은 강하지만 원인 설명은 한 문장뿐이라 몸통(예방법)과 어긋남"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "text": "창틀에 핀 이 곰팡이 / 물 흐른 자국 그대로지? / 유리에 맺힌 물이 / 주르륵 흘러내려 / 실리콘 틈에 고여서 그래 / 청소 고수 이팀장이 / 알려 준 예방법은 이거야 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "text": "바깥 창은 / 5에서 10센티 열고 / 안쪽 창은 닫아 둬 / 그럼 춥지 않으면서 / 환기도 되거든 / 바깥 창엔 물이 맺혔는데 / 안쪽 창엔 안 생겼지? / "
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "text": "습도가 60퍼센트 넘으면 / 창문을 다 열어 / 반대쪽 창도 같이 열면 / 바람길이 생겨서 / 물기가 더 빨리 말라 / 환기만으론 처음엔 / 안 빠질 수 있어서 / 고인 물은 수건으로 / 먼저 닦아 내 / 안쪽 창에도 물이 맺히면 / 커튼 때문일 수 있대 / 특히 북쪽 방은 / 해가 잘 안 들어서 / 물기가 잘 안 마르거든 / "
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "text": "북쪽 드레스룸이랑 / 세탁실 창부터 / 한번 확인해 봐 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "창틀에 핀 이 곰팡이 물 흐른 자국 그대로지?",
+      "tts_text": "창틀에 핀 이 곰팡이",
+      "display_text": "창틀에 핀 이 곰팡이",
+      "highlight_word": "곰팡이",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "mold on window sill in streak shape"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "창틀에 핀 이 곰팡이 물 흐른 자국 그대로지?",
+      "tts_text": "물 흐른 자국 그대로지?",
+      "display_text": "물 흐른 자국 그대로지?",
+      "highlight_word": "그대로지?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "mold following water streak on sill"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "유리에 맺힌 물이 주르륵 흘러내려 실리콘 틈에 고여서 그래",
+      "tts_text": "유리에 맺힌 물이",
+      "display_text": "유리에 맺힌 물이",
+      "highlight_word": "물이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "condensation droplets on window glass"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "유리에 맺힌 물이 주르륵 흘러내려 실리콘 틈에 고여서 그래",
+      "tts_text": "주르륵 흘러내려",
+      "display_text": "주르륵 흘러내려",
+      "highlight_word": "주르륵",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "water running down window glass"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "유리에 맺힌 물이 주르륵 흘러내려 실리콘 틈에 고여서 그래",
+      "tts_text": "실리콘 틈에 고여서 그래",
+      "display_text": "실리콘 틈에 고여서 그래",
+      "highlight_word": "고여서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "water pooled in silicone gap of window frame"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "청소 고수 이팀장이 알려 준 예방법은 이거야",
+      "tts_text": "청소 고수 이팀장이",
+      "display_text": "청소 고수 이팀장이",
+      "highlight_word": "이팀장이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "cleaning pro at window"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "청소 고수 이팀장이 알려 준 예방법은 이거야",
+      "tts_text": "알려 준 예방법은 이거야",
+      "display_text": "알려 준 예방법은 이거야",
+      "highlight_word": "예방법은",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "cleaning pro explaining"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "바깥 창은 5에서 10센티 열고 안쪽 창은 닫아 둬",
+      "tts_text": "바깥 창은",
+      "display_text": "바깥 창은",
+      "highlight_word": "바깥",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "opening outer window"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "바깥 창은 5에서 10센티 열고 안쪽 창은 닫아 둬",
+      "tts_text": "5에서 10센티 열고",
+      "display_text": "5에서 10센티 열고",
+      "highlight_word": "10센티",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "outer window opened 5-10cm"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "바깥 창은 5에서 10센티 열고 안쪽 창은 닫아 둬",
+      "tts_text": "안쪽 창은 닫아 둬",
+      "display_text": "안쪽 창은 닫아 둬",
+      "highlight_word": "닫아",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "closing inner window"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그럼 춥지 않으면서 환기도 되거든",
+      "tts_text": "그럼 춥지 않으면서",
+      "display_text": "그럼 춥지 않으면서",
+      "highlight_word": "춥지",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "closed inner window, room"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그럼 춥지 않으면서 환기도 되거든",
+      "tts_text": "환기도 되거든",
+      "display_text": "환기도 되거든",
+      "highlight_word": "환기도",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "air circulating between windows"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "바깥 창엔 물이 맺혔는데 안쪽 창엔 안 생겼지?",
+      "tts_text": "바깥 창엔 물이 맺혔는데",
+      "display_text": "바깥 창엔 물이 맺혔는데",
+      "highlight_word": "맺혔는데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "condensation only on outer window"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "바깥 창엔 물이 맺혔는데 안쪽 창엔 안 생겼지?",
+      "tts_text": "안쪽 창엔 안 생겼지?",
+      "display_text": "안쪽 창엔 안 생겼지?",
+      "highlight_word": "생겼지?",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "inner window clear"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "습도가 60퍼센트 넘으면 창문을 다 열어",
+      "tts_text": "습도가 60퍼센트 넘으면",
+      "display_text": "습도가 60퍼센트 넘으면",
+      "highlight_word": "60퍼센트",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "pro talking about humidity"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "습도가 60퍼센트 넘으면 창문을 다 열어",
+      "tts_text": "창문을 다 열어",
+      "display_text": "창문을 다 열어",
+      "highlight_word": "열어",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "opening windows wide"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "반대쪽 창도 같이 열면 바람길이 생겨서 물기가 더 빨리 말라",
+      "tts_text": "반대쪽 창도 같이 열면",
+      "display_text": "반대쪽 창도 같이 열면",
+      "highlight_word": "반대쪽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "opening opposite window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "반대쪽 창도 같이 열면 바람길이 생겨서 물기가 더 빨리 말라",
+      "tts_text": "바람길이 생겨서",
+      "display_text": "바람길이 생겨서",
+      "highlight_word": "바람길이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "cross ventilation both windows open"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "반대쪽 창도 같이 열면 바람길이 생겨서 물기가 더 빨리 말라",
+      "tts_text": "물기가 더 빨리 말라",
+      "display_text": "물기가 더 빨리 말라",
+      "highlight_word": "빨리",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "air flow drying window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "환기만으론 처음엔 안 빠질 수 있어서 고인 물은 수건으로 먼저 닦아 내",
+      "tts_text": "환기만으론 처음엔",
+      "display_text": "환기만으론 처음엔",
+      "highlight_word": "환기만으론",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "water pooled in window track"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "환기만으론 처음엔 안 빠질 수 있어서 고인 물은 수건으로 먼저 닦아 내",
+      "tts_text": "안 빠질 수 있어서",
+      "display_text": "안 빠질 수 있어서",
+      "highlight_word": "빠질",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "water pooled in window track"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "환기만으론 처음엔 안 빠질 수 있어서 고인 물은 수건으로 먼저 닦아 내",
+      "tts_text": "고인 물은 수건으로",
+      "display_text": "고인 물은 수건으로",
+      "highlight_word": "수건으로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wiping condensation water with towel"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "환기만으론 처음엔 안 빠질 수 있어서 고인 물은 수건으로 먼저 닦아 내",
+      "tts_text": "먼저 닦아 내",
+      "display_text": "먼저 닦아 내",
+      "highlight_word": "닦아",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wiping window track with towel"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "안쪽 창에도 물이 맺히면 커튼 때문일 수 있대",
+      "tts_text": "안쪽 창에도 물이 맺히면",
+      "display_text": "안쪽 창에도 물이 맺히면",
+      "highlight_word": "안쪽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "pro pointing at inner window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "안쪽 창에도 물이 맺히면 커튼 때문일 수 있대",
+      "tts_text": "커튼 때문일 수 있대",
+      "display_text": "커튼 때문일 수 있대",
+      "highlight_word": "커튼",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "curtain in front of window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "특히 북쪽 방은 해가 잘 안 들어서 물기가 잘 안 마르거든",
+      "tts_text": "특히 북쪽 방은",
+      "display_text": "특히 북쪽 방은",
+      "highlight_word": "북쪽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "north room window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "특히 북쪽 방은 해가 잘 안 들어서 물기가 잘 안 마르거든",
+      "tts_text": "해가 잘 안 들어서",
+      "display_text": "해가 잘 안 들어서",
+      "highlight_word": "해가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "dim north room window"
+    },
+    {
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "특히 북쪽 방은 해가 잘 안 들어서 물기가 잘 안 마르거든",
+      "tts_text": "물기가 잘 안 마르거든",
+      "display_text": "물기가 잘 안 마르거든",
+      "highlight_word": "마르거든",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "condensation remaining on window"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "북쪽 드레스룸이랑 세탁실 창부터 한번 확인해 봐",
+      "tts_text": "북쪽 드레스룸이랑",
+      "display_text": "북쪽 드레스룸이랑",
+      "highlight_word": "드레스룸이랑",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "dressing room window with mold"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "북쪽 드레스룸이랑 세탁실 창부터 한번 확인해 봐",
+      "tts_text": "세탁실 창부터",
+      "display_text": "세탁실 창부터",
+      "highlight_word": "세탁실",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "dressing room window"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "북쪽 드레스룸이랑 세탁실 창부터 한번 확인해 봐",
+      "tts_text": "한번 확인해 봐",
+      "display_text": "한번 확인해 봐",
+      "highlight_word": "확인해",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "pro checking window"
+    }
+  ],
+  "clean_tts_text": "창틀에 핀 이 곰팡이 물 흐른 자국 그대로지? 유리에 맺힌 물이 주르륵 흘러내려 실리콘 틈에 고여서 그래. 청소 고수 이팀장이 알려 준 예방법은 이거야. 바깥 창은 5에서 10센티 열고 안쪽 창은 닫아 둬. 그럼 춥지 않으면서 환기도 되거든. 바깥 창엔 물이 맺혔는데 안쪽 창엔 안 생겼지? 습도가 60퍼센트 넘으면 창문을 다 열어. 반대쪽 창도 같이 열면 바람길이 생겨서 물기가 더 빨리 말라. 환기만으론 처음엔 안 빠질 수 있어서 고인 물은 수건으로 먼저 닦아 내. 안쪽 창에도 물이 맺히면 커튼 때문일 수 있대. 특히 북쪽 방은 해가 잘 안 들어서 물기가 잘 안 마르거든. 북쪽 드레스룸이랑 세탁실 창부터 한번 확인해 봐.",
+  "pinned_comment_tmi": "📌 영상 속 내용 정리 (청소고수 이팀장)\n· 결로가 생기는 원인: 집안과 바깥의 온도 차이 + 실내 습도\n· 유리에 맺힌 물이 주르륵 흘러 실리콘 오목한 틈에 고이고 창틀까지 내려와 곰팡이가 핌 (흐른 자국 모양 그대로 핀 곰팡이)\n· 예방: 바깥 창(외창)은 5~10cm 정도 열고 안쪽 창(내창)은 닫기 → 춥지 않으면서 환기됨\n· 실내 습도가 60% 이상이면 창문을 다 열어 환기, 반대쪽 창도 같이 열면 바람길이 생겨 결로수가 더 빨리 마름\n· 환기만으로는 처음에 안 마를 수 있으니 고인 결로수는 수건으로 먼저 닦기\n· 안쪽 창에도 결로가 생기면 커튼이 중간 창에 온도 차를 만드는 게 원인일 수 있음\n· 결로가 잘 생기는 방향은 북쪽(해가 잘 안 들어 잘 안 마름) → 북쪽 드레스룸·주방·세탁실 확인\n\n🎬 영상에 못 담은 비하인드\n· 옷장·시스템 행거가 창문을 가리면 겨울 내내 모르고 지나가 봄에 곰팡이를 발견하기도 함\n· 이미 핀 곰팡이는 향 락스를 발라 두었다가 닦아 냄 (락스 쓸 땐 바깥 창을 열고 안쪽 창은 닫아 냄새가 덜 들어오게). 성분은 일반 락스와 같아 사용 시 주의\n· 창에 린스를 바르는 방법에 대해선: 잠깐 물이 흘러내리는 효과는 있지만 온도·습도를 바꾸진 못해 환기가 가장 좋은 방법이라고 함\n\n📹 클립 출처: 청소고수 「창문 결로 원인? \"결로 예방부터 관리 방법까지 알려드립니다\"」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "창틀에 핀 이 곰팡이 / 물 흐른 자국 그대로지?",
+      "matched_trigger_words": [
+        "곰팡이",
+        "자국"
+      ],
+      "explanation": "0초에 물이 흐른 모양 그대로 핀 곰팡이"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "청소 고수 이팀장이 / 알려 준 예방법은 이거야",
+      "matched_trigger_words": [
+        "청소 고수"
+      ],
+      "explanation": "청소 업체 팀장 본인 시연 영상"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "북쪽 드레스룸이랑 / 세탁실 창부터 / 한번 확인해 봐",
+      "matched_trigger_words": [
+        "북쪽",
+        "세탁실"
+      ],
+      "explanation": "겨울마다 창에 물이 맺히는 집이면 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "유리에 맺힌 물이 / 주르륵 흘러내려",
+      "matched_trigger_words": [
+        "주르륵"
+      ],
+      "explanation": "아침마다 창에 물 맺히는 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "바깥 창은 / 5에서 10센티 열고 / 안쪽 창은 닫아 둬",
+      "matched_trigger_words": [
+        "바깥 창"
+      ],
+      "explanation": "오늘 바로 따라 할 수 있는 한 동작"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "창문 결로",
+      "결로 예방",
+      "창틀 곰팡이"
+    ],
+    "en": [
+      "prevent window condensation winter",
+      "open outer window close inner window condensation"
+    ],
+    "zh": [
+      "窗户 结露 防止",
+      "冬天 窗户 水珠"
+    ]
+  },
+  "hashtags": [
+    "결로",
+    "창문결로",
+    "결로예방",
+    "살림꿀팁",
+    "청소꿀팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "생활·청소",
+  "angle_diff_note": "A/B 짝(DEC-069). A = 청소고수(Bdm1IpfdxKM) '외창 열고 내창 닫기 + 맞바람 + 북쪽 방' 각도, 0초 물 자국 곰팡이. B(20261124_008) = MBC 기분 좋은 날 살림 전문가 김현주(aahW0BXrLRs) + YTN 원포인트 생활상식(Ano5Zf7vhL0)의 '주방 세제로 유리 코팅 + 환기·습도 + 뽁뽁이' 각도. 원본이 서로 달라 클립 겹침 0, 본문 문장 겹침 0(환기·습도라는 주제만 겹침, 문장·숫자 다름). 레퍼런스 쇼츠(유부남)는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "물이 흐른 모양 그대로 곰팡이가 핌",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=322",
+      "quote": "05:22~05:27 \"곰팡이를 보시면은 지금 이렇게 물처럼 흐른 작은 그 모양 그대로 곰팡이가 생겼어요\" / 화면 \"지금 이게 물처럼 흐른 자국\""
+    },
+    {
+      "claim": "유리의 물이 주르륵 흘러 실리콘 오목한 틈에 고이고 창틀까지",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=0",
+      "quote": "00:00~00:15 \"곰팡이가 생긴 이유는 이 수분이 계속 이렇게 쭈르륵 주르륵 바닥으로 떨어지게 되면서 이 실리콘 사이에 오목한 부분에 물이 계속 맺혀 있고 … 창틀까지 이렇게 결로수가 생기는 거예요\""
+    },
+    {
+      "claim": "예방법: 외창 5~10cm 열고 내창 닫기",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=17",
+      "quote": "00:17~00:22 \"예방법은 이 뒤에 창문 한 5에서 10cm 정도 열어 주시고 앞에 창은 이렇게 닫아 주시는 거예요\" / 화면 \"외창을 5~10센치 정도 열어주시고\" \"내창은 이렇게 닫아 주시는 거예요\""
+    },
+    {
+      "claim": "춥지 않으면서 환기",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=96",
+      "quote": "01:36~01:45 \"바깥 창은 열어 놓고 안쪽 창은 이렇게 닫아 놓으시면은 춥지 않으면서 환기도 시킬 수 있는\" / 화면 \"[외창을 열고 내창을 닫는 습관이 가장 좋은 결로 관리법]\""
+    },
+    {
+      "claim": "바깥 창엔 결로, 안쪽 창엔 없음",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=88",
+      "quote": "01:28~01:35 \"지금 보시면은 바깥쪽 창은 결로가 생겼는데 이 안쪽 창은 안 생긴 걸 볼 수가 있어요\""
+    },
+    {
+      "claim": "습도 60% 이상이면 창문을 다 열어 환기",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=108",
+      "quote": "01:48~01:57 \"실내 공간에 습도가 60% 이상이 된다. 그러면 전체적으로 창문들을 열어서 환기를 시켜 주시는게 굉장히 도움이 됩니다\""
+    },
+    {
+      "claim": "반대쪽도 열면 바람길·더 빨리 마름",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=121",
+      "quote": "02:01~02:13 \"반대쪽도 같이 열어 주시면 더 환기가 빨리 돼요 … 공기가 순환이 되기 때문에 … 결로수가 더 빨리 마를 수가 있습니다\" / 06:12 화면 \"양쪽으로 창을 열어야 바람길이 생겨서 환기가 됩니다\""
+    },
+    {
+      "claim": "환기만으론 처음에 안 될 수 있어 결로수부터 수건으로 닦음",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=156",
+      "quote": "02:38~02:50 \"환기만으로는 처음에는 제거가 안 될 수가 있어요. 그래서 일단은 결로수부터 … 타울로 이렇게 결로수들 먼저 닦아 낼 거예요\""
+    },
+    {
+      "claim": "안쪽 창(앞창) 결로는 커튼 때문일 수 있음",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=337",
+      "quote": "05:37~05:49 \"왜 앞창에도 결로가 생기는지 … 바로 원인은 이 커튼이 문제가 될 수가 있습니다. 이 중간에 있는 창에 온도차를 발생시켜서\""
+    },
+    {
+      "claim": "북쪽은 해가 잘 안 들어 결로수가 잘 안 마름, 북쪽 드레스룸·주방·세탁실 확인",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=473",
+      "quote": "07:53~08:19 \"결로가 잘 생기는 방향이 북쪽입니다. 아무래도 해가 잘 들어오지 않기 때문에 이 결로수가 잘 마르지를 않아요 … 북쪽에 있는 방향 드레스룸 주방 세탁실 한번 확인해 보시면\""
+    },
+    {
+      "claim": "(⑧) 린스는 잠깐 발수 효과뿐, 환기가 가장 좋은 방법",
+      "source": "https://www.youtube.com/watch?v=Bdm1IpfdxKM&t=249",
+      "quote": "04:09~04:47 \"린스를 바르는 것은 발수 코팅이 좀 된다고 … 결로수하고는 연관이 없습니다 … 환기가 가장 좋은 방법\" / 화면 \"지속성 짧은 임시 발수 효과는 실제로 발생\" \"린스로 온도와 습도를 조절할 수는 없기 때문\""
+    }
+  ],
+  "ab_variant": {
+    "variant": "A",
+    "pair_folder": "20261124_008_GEN_살림_전문가가_창문에_세제_바르는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 청소고수의 외창 열고 내창 닫기·맞바람·북쪽 방, B = 다른 원본(MBC 살림 전문가 + YTN)의 주방 세제 유리 코팅·환기 시간·습도·뽁뽁이. 원본·클립·문장 모두 다름. 훅(실패의 대가 vs 의외 물건 질문)·⑦·②·⑧·마무리(⑧ vs ③)도 다름",
+    "task": "T-119b"
+  }
+}

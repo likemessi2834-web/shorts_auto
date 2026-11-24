@@ -1,0 +1,189 @@
+{
+  "prod_id": "20261124_008_GEN_살림_전문가가_창문에_세제_바르는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T18:54:51.885104",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "살림 전문가가 창문에 주방 세제 바르는 이유",
+      "description": "창문 결로엔 세제 몇 방울\n#결로 #창문결로 #결로방지 #살림꿀팁 #주방세제 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리\n· 살림 전문가 김현주(MBC 기분 좋은 날, 2022.11.18): ① 마른 수건에 중성 세제(주방 세제)를 몇 방울 묻힘 ② 창문 물기를 없앤 뒤 안쪽 유리를 쓱쓱 닦으면 끝 → 중성 세제가 창문을 얇게 코팅하는 역할\n· 여기에 뽁뽁이 같은 단열재를 붙이면 실내 온도도 유지하고 결로 방지에 도움 (같은 방송)\n· YTN 원포인트 생활상식(2016): 창문 물기를 깨끗이 없앤 뒤 마른 수건에 중성 세제 몇 방울을 묻혀 다시 닦으면 습기 방지에 효과적 / 환기는 하루 1~2회, 한 번에 20분 정도 / 겨울철 적정 습도 40~60%\n\n🎬 영상에 못 담은 비하인드\n· YTN은 베란다 창문을 1cm 정도 열어 두는 것도 권함\n· 이미 핀 곰팡이(YTN): 젖은 벽지는 헤어드라이어로 말리고, 물 200ml에 구연산 한 숟가락을 섞어 뿌려 닦음. 구연산이 없으면 물과 락스를 1:1로\n· 다른 의견도 있음: 청소고수 이팀장은 린스 같은 코팅은 물이 잠깐 흘러내리게 할 뿐 온도·습도를 바꾸진 못해 환기가 가장 좋은 방법이라고 봄 (원본마다 다름)\n\n📹 클립 출처: MBClife 「[기분 좋은 날] 창문 결로 예방법! 초간단 <창문 코팅>, MBC 221118 방송」, YTN 「겨울철 결로 방지, 이렇게 하면 OK! / YTN」"
+    },
+    "instagram_reels": "창문 결로엔 세제 몇 방울\n#결로 #창문결로 #결로방지 #살림꿀팁 #주방세제 #릴스",
+    "tiktok": "창문 결로엔 세제 몇 방울\n#결로 #창문결로 #결로방지 #살림꿀팁 #주방세제",
+    "threads": "창문 결로엔 세제 몇 방울",
+    "naver_clip": "창문 결로엔 세제 몇 방울\n#결로 #창문결로 #결로방지 #살림꿀팁 #주방세제"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 33.6,
+      "end_sec": 36.09
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 33.6,
+      "end_sec": 36.09
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 6.8,
+      "end_sec": 9.41
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 6.8,
+      "end_sec": 9.41
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 48.6,
+      "end_sec": 51.7
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 48.6,
+      "end_sec": 51.7
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 51.6,
+      "end_sec": 53.96
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 51.6,
+      "end_sec": 53.96
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 56.6,
+      "end_sec": 59.85
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 56.6,
+      "end_sec": 59.85
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 56.6,
+      "end_sec": 59.85
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 85.5,
+      "end_sec": 87.8
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 85.5,
+      "end_sec": 87.8
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 85.5,
+      "end_sec": 88.39
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 85.5,
+      "end_sec": 88.39
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 52.3,
+      "end_sec": 54.93
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 52.3,
+      "end_sec": 54.93
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 59.8,
+      "end_sec": 63.1
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 59.8,
+      "end_sec": 63.1
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Ano5Zf7vhL0",
+      "start_sec": 59.8,
+      "end_sec": 63.1
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 89.0,
+      "end_sec": 92.82
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 89.0,
+      "end_sec": 92.82
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aahW0BXrLRs",
+      "start_sec": 89.0,
+      "end_sec": 92.82
+    }
+  ]
+}

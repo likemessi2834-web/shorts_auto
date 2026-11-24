@@ -1,0 +1,262 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 23.76,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 디테일 질문 훅(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "볼펜 뚜껑 끝에",
+      "highlight_word": "",
+      "start_sec": 0.0,
+      "end_sec": 0.82,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 디테일 질문 훅(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 구멍",
+      "highlight_word": "구멍",
+      "start_sec": 0.82,
+      "end_sec": 1.32,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 디테일 질문 훅(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "왜 뚫려 있을까?",
+      "highlight_word": "",
+      "start_sec": 1.32,
+      "end_sec": 2.17,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 실제 사건(CGTN)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "중국 교실에서 한 아이가",
+      "highlight_word": "",
+      "start_sec": 2.17,
+      "end_sec": 3.44,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 실제 사건(CGTN)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "수학 문제를 풀다가",
+      "highlight_word": "",
+      "start_sec": 3.44,
+      "end_sec": 4.21,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 실제 사건(CGTN)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "볼펜 뚜껑을 삼켰는데",
+      "highlight_word": "",
+      "start_sec": 4.21,
+      "end_sec": 5.55,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 응급처치",
+      "sentence_group_id": "1단계_2",
+      "display_text": "선생님이 바로 달려와",
+      "highlight_word": "",
+      "start_sec": 5.55,
+      "end_sec": 6.68,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 응급처치",
+      "sentence_group_id": "1단계_2",
+      "display_text": "하임리히법으로",
+      "highlight_word": "",
+      "start_sec": 6.68,
+      "end_sec": 7.34,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 응급처치",
+      "sentence_group_id": "1단계_2",
+      "display_text": "뚜껑을 뱉게 했어",
+      "highlight_word": "",
+      "start_sec": 7.34,
+      "end_sec": 8.45,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 영국 의회 기록",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 영국 의회 기록엔",
+      "highlight_word": "",
+      "start_sec": 8.45,
+      "end_sec": 9.63,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 영국 의회 기록",
+      "sentence_group_id": "2단계_0",
+      "display_text": "볼펜 뚜껑에 목이 막혀",
+      "highlight_word": "",
+      "start_sec": 9.63,
+      "end_sec": 10.8,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 영국 의회 기록",
+      "sentence_group_id": "2단계_0",
+      "display_text": "숨진 사람이 10명",
+      "highlight_word": "",
+      "start_sec": 10.8,
+      "end_sec": 12.15,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 전부 아이",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그 10명이",
+      "highlight_word": "",
+      "start_sec": 12.15,
+      "end_sec": 12.77,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 전부 아이",
+      "sentence_group_id": "2단계_1",
+      "display_text": "전부 아이였음",
+      "highlight_word": "아이",
+      "start_sec": 12.77,
+      "end_sec": 13.85,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 구멍 공개",
+      "sentence_group_id": "2단계_2",
+      "display_text": "뚜껑 끝 구멍은",
+      "highlight_word": "",
+      "start_sec": 13.85,
+      "end_sec": 14.68,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 구멍 공개",
+      "sentence_group_id": "2단계_2",
+      "display_text": "바로 이럴 때를 위한 거",
+      "highlight_word": "",
+      "start_sec": 14.68,
+      "end_sec": 16.04,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "구멍이 있으면",
+      "highlight_word": "",
+      "start_sec": 16.04,
+      "end_sec": 16.76,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "뚜껑이 목에 걸려도",
+      "highlight_word": "",
+      "start_sec": 16.76,
+      "end_sec": 17.66,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 원리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "숨길이 다 막히진 않음",
+      "highlight_word": "",
+      "start_sec": 17.66,
+      "end_sec": 19.02,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 국제 기준",
+      "sentence_group_id": "3단계_1",
+      "display_text": "국제 안전 기준도",
+      "highlight_word": "",
+      "start_sec": 19.02,
+      "end_sec": 20.04,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 국제 기준",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이 구멍을 요구한다고",
+      "highlight_word": "",
+      "start_sec": 20.04,
+      "end_sec": 21.46,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 끝 - 1인칭 다짐(⑥)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "뚜껑 물고 있는 버릇",
+      "highlight_word": "",
+      "start_sec": 21.46,
+      "end_sec": 22.41,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 끝 - 1인칭 다짐(⑥)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "오늘부터 끊어야겠다",
+      "highlight_word": "",
+      "start_sec": 22.41,
+      "end_sec": 23.76,
+      "duration_sec": 1.35
+    }
+  ],
+  "bgm": {
+    "track": "investigations",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.82,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 8.41,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 영국 의회 기') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.841,
+    "bgm_under_db": -18.3
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "귤 한 박스 보관법 — 김대석 셰프(김대석 셰프TV) 세척·상자 보관·냉동 (제휴 링크 없음)",
+  "upload_short_title": "셰프가 알려준 귤 한 박스 보관 비법",
+  "selected_banner_title": "귤 박스 오면\n씻어서 넣어",
+  "banner_highlight_word": "씻어서",
+  "selected_formula": "② 비법형",
+  "selection_reason": "T-118b: Studio Research 아웃라이어 '셰프가 알려주는 과일 보관 팁'(밥은영 49만)의 가까운 변형 — 지금 제철인 귤. ch2 바로 앞 2편이 생활·청소(수건)라 음식으로 돌림. 화면으로 증명되는 소재(세척 과정·얼렸다 녹인 귤 단면 비교, FD-0026). A는 김대석 셰프의 '기간별 보관법(세척→상자→냉동)' 각도, B는 다른 원본(MBN 알토란 과일 가게 사장님 + MBC 뉴스)의 '귤끼리 닿지 않게(달걀판)' 각도. 훅은 결과 먼저(0초에 얼렸다 녹인 귤 단면 — 바로 앞 004 숫자 호명·003 실패 질문과 다름), 마무리는 ④ CTA(004 ③과 다름).",
+  "title_candidates": [
+    {
+      "title": "셰프가 알려준 귤 한 박스 보관 비법",
+      "formula": "F1-②",
+      "rationale": "김대석 셰프 00:55 \"귤을 드실 기간에 따라 보관 방법을 구분해서 알려드릴 텐데요\" + 설명란 \"김대석 셰프의 32년 노하우… 귤 보관법\". 영상이 세척·상자·냉동 방법을 실제로 보여 줌"
+    },
+    {
+      "title": "귤 상자에 넣기 전에 씻어야 하는 이유",
+      "formula": "F1-④",
+      "rationale": "01:48 \"잔류 농약하고 미생물이 다 제거가 되거든요 그러면 이제 싱싱하게 오래 보관할 수 있습니다\" — 이유가 셰프 말 한 줄뿐이라 영상 전체 약속으로는 좁음"
+    },
+    {
+      "title": "얼렸다 녹여도 그대로인 귤 보관법",
+      "formula": "F1-③",
+      "rationale": "04:35 \"과육이 그냥 살아있죠 … 거의 비슷하죠\" — 냉동은 영상 끝 한 문장이라 제목이 몸통과 어긋남"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "text": "이 귤 / 얼렸다 녹인 거야 / 방금 깐 귤이랑 / 거의 비슷하지? / "
+    },
+    {
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "text": "김대석 셰프는 / 먹을 기간 따라 / 보관법을 나눠 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 금방 먹을 귤도 씻는 게 먼저",
+      "text": "근데 금방 먹을 귤도 / 씻는 게 먼저래 / "
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "text": "미지근한 물에 / 베이킹소다 두 스푼 / 식초 두 스푼 풀어 / 상한 건 빼고 / 10분 담가 둬 / 그래야 잔류 농약이랑 / 미생물이 빠진대 / 한 번 더 헹구고 / 물기는 하나씩 닦아 / 상자엔 키친타올 깔고 / 틈 있게 쌓는 거야 / 위에도 한 장 덮고 / 뚜껑은 살짝만 닫아 / 햇빛 안 드는 / 베란다나 다용도실이 / 딱 좋대 / 실온은 따뜻해서 / 빨리 상하거든 / 오래 먹을 거면 / 밀폐용기에 담아 / 얼려 두면 돼 / "
+    },
+    {
+      "stage": "4단계: 끝 - CTA(④ 저장)",
+      "text": "저장해 놨다가 / 귤 박스 오면 해 봐 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "이 귤 얼렸다 녹인 거야",
+      "tts_text": "이 귤",
+      "display_text": "이 귤",
+      "highlight_word": "귤",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "thawed tangerine cut cross section on red board"
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "이 귤 얼렸다 녹인 거야",
+      "tts_text": "얼렸다 녹인 거야",
+      "display_text": "얼렸다 녹인 거야",
+      "highlight_word": "얼렸다",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "thawed tangerine cut cross section on red board"
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "방금 깐 귤이랑 거의 비슷하지?",
+      "tts_text": "방금 깐 귤이랑",
+      "display_text": "방금 깐 귤이랑",
+      "highlight_word": "방금",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "thawed vs fresh tangerine slices side by side"
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "방금 깐 귤이랑 거의 비슷하지?",
+      "tts_text": "거의 비슷하지?",
+      "display_text": "거의 비슷하지?",
+      "highlight_word": "비슷하지?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "thawed vs fresh tangerine slices side by side"
+    },
+    {
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "김대석 셰프는 먹을 기간 따라 보관법을 나눠",
+      "tts_text": "김대석 셰프는",
+      "display_text": "김대석 셰프는",
+      "highlight_word": "셰프는",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef Kim Dae-seok greeting with tangerine box"
+    },
+    {
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "김대석 셰프는 먹을 기간 따라 보관법을 나눠",
+      "tts_text": "먹을 기간 따라",
+      "display_text": "먹을 기간 따라",
+      "highlight_word": "기간",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef Kim Dae-seok greeting with tangerine box"
+    },
+    {
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "김대석 셰프는 먹을 기간 따라 보관법을 나눠",
+      "tts_text": "보관법을 나눠",
+      "display_text": "보관법을 나눠",
+      "highlight_word": "나눠",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef Kim Dae-seok greeting with tangerine box"
+    },
+    {
+      "stage": "2단계: 꺾기 - 금방 먹을 귤도 씻는 게 먼저",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 금방 먹을 귤도 씻는 게 먼저래",
+      "tts_text": "근데 금방 먹을 귤도",
+      "display_text": "근데 금방 먹을 귤도",
+      "highlight_word": "금방",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "chef pouring water into basin"
+    },
+    {
+      "stage": "2단계: 꺾기 - 금방 먹을 귤도 씻는 게 먼저",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 금방 먹을 귤도 씻는 게 먼저래",
+      "tts_text": "씻는 게 먼저래",
+      "display_text": "씻는 게 먼저래",
+      "highlight_word": "씻는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "chef pouring water into basin"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "미지근한 물에 베이킹소다 두 스푼 식초 두 스푼 풀어",
+      "tts_text": "미지근한 물에",
+      "display_text": "미지근한 물에",
+      "highlight_word": "미지근한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "adding baking soda and vinegar to lukewarm water"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "미지근한 물에 베이킹소다 두 스푼 식초 두 스푼 풀어",
+      "tts_text": "베이킹소다 두 스푼",
+      "display_text": "베이킹소다 두 스푼",
+      "highlight_word": "베이킹소다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "adding baking soda and vinegar to lukewarm water"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "미지근한 물에 베이킹소다 두 스푼 식초 두 스푼 풀어",
+      "tts_text": "식초 두 스푼 풀어",
+      "display_text": "식초 두 스푼 풀어",
+      "highlight_word": "식초",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "adding baking soda and vinegar to lukewarm water"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "상한 건 빼고 10분 담가 둬",
+      "tts_text": "상한 건 빼고",
+      "display_text": "상한 건 빼고",
+      "highlight_word": "상한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tangerines soaking in basin"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "상한 건 빼고 10분 담가 둬",
+      "tts_text": "10분 담가 둬",
+      "display_text": "10분 담가 둬",
+      "highlight_word": "10분",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tangerines soaking in basin"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그래야 잔류 농약이랑 미생물이 빠진대",
+      "tts_text": "그래야 잔류 농약이랑",
+      "display_text": "그래야 잔류 농약이랑",
+      "highlight_word": "잔류 농약",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "hands stirring tangerines in water"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그래야 잔류 농약이랑 미생물이 빠진대",
+      "tts_text": "미생물이 빠진대",
+      "display_text": "미생물이 빠진대",
+      "highlight_word": "미생물",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "hands stirring tangerines in water"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "한 번 더 헹구고 물기는 하나씩 닦아",
+      "tts_text": "한 번 더 헹구고",
+      "display_text": "한 번 더 헹구고",
+      "highlight_word": "헹구고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "rinsing tangerines under tap, wiping with towel"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "한 번 더 헹구고 물기는 하나씩 닦아",
+      "tts_text": "물기는 하나씩 닦아",
+      "display_text": "물기는 하나씩 닦아",
+      "highlight_word": "하나씩",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "rinsing tangerines under tap, wiping with towel"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "상자엔 키친타올 깔고 틈 있게 쌓는 거야",
+      "tts_text": "상자엔 키친타올 깔고",
+      "display_text": "상자엔 키친타올 깔고",
+      "highlight_word": "키친타올",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "kitchen towel lined box filled with tangerines"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "상자엔 키친타올 깔고 틈 있게 쌓는 거야",
+      "tts_text": "틈 있게 쌓는 거야",
+      "display_text": "틈 있게 쌓는 거야",
+      "highlight_word": "틈",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "kitchen towel lined box filled with tangerines"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "위에도 한 장 덮고 뚜껑은 살짝만 닫아",
+      "tts_text": "위에도 한 장 덮고",
+      "display_text": "위에도 한 장 덮고",
+      "highlight_word": "덮고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "covering with towel, box lid loosely closed"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "위에도 한 장 덮고 뚜껑은 살짝만 닫아",
+      "tts_text": "뚜껑은 살짝만 닫아",
+      "display_text": "뚜껑은 살짝만 닫아",
+      "highlight_word": "살짝만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "covering with towel, box lid loosely closed"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "햇빛 안 드는 베란다나 다용도실이 딱 좋대",
+      "tts_text": "햇빛 안 드는",
+      "display_text": "햇빛 안 드는",
+      "highlight_word": "햇빛",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "box placed in cool place"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "햇빛 안 드는 베란다나 다용도실이 딱 좋대",
+      "tts_text": "베란다나 다용도실이",
+      "display_text": "베란다나 다용도실이",
+      "highlight_word": "베란다",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "box placed in cool place"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "햇빛 안 드는 베란다나 다용도실이 딱 좋대",
+      "tts_text": "딱 좋대",
+      "display_text": "딱 좋대",
+      "highlight_word": "딱",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "box placed in cool place"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_7",
+      "full_sentence_tts": "실온은 따뜻해서 빨리 상하거든",
+      "tts_text": "실온은 따뜻해서",
+      "display_text": "실온은 따뜻해서",
+      "highlight_word": "실온은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "box on table"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_7",
+      "full_sentence_tts": "실온은 따뜻해서 빨리 상하거든",
+      "tts_text": "빨리 상하거든",
+      "display_text": "빨리 상하거든",
+      "highlight_word": "상하거든",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "box on table"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "오래 먹을 거면 밀폐용기에 담아 얼려 두면 돼",
+      "tts_text": "오래 먹을 거면",
+      "display_text": "오래 먹을 거면",
+      "highlight_word": "오래",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tangerines in airtight containers for freezer"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "오래 먹을 거면 밀폐용기에 담아 얼려 두면 돼",
+      "tts_text": "밀폐용기에 담아",
+      "display_text": "밀폐용기에 담아",
+      "highlight_word": "밀폐용기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tangerines in airtight containers for freezer"
+    },
+    {
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "full_sentence_tts": "오래 먹을 거면 밀폐용기에 담아 얼려 두면 돼",
+      "tts_text": "얼려 두면 돼",
+      "display_text": "얼려 두면 돼",
+      "highlight_word": "얼려",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tangerines in airtight containers for freezer"
+    },
+    {
+      "stage": "4단계: 끝 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "저장해 놨다가 귤 박스 오면 해 봐",
+      "tts_text": "저장해 놨다가",
+      "display_text": "저장해 놨다가",
+      "highlight_word": "저장",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "thawed tangerine slices compared"
+    },
+    {
+      "stage": "4단계: 끝 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "저장해 놨다가 귤 박스 오면 해 봐",
+      "tts_text": "귤 박스 오면 해 봐",
+      "display_text": "귤 박스 오면 해 봐",
+      "highlight_word": "귤 박스",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "thawed tangerine slices compared"
+    }
+  ],
+  "clean_tts_text": "이 귤 얼렸다 녹인 거야. 방금 깐 귤이랑 거의 비슷하지? 김대석 셰프는 먹을 기간 따라 보관법을 나눠. 근데 금방 먹을 귤도 씻는 게 먼저래. 미지근한 물에 베이킹소다 두 스푼 식초 두 스푼 풀어. 상한 건 빼고 10분 담가 둬. 그래야 잔류 농약이랑 미생물이 빠진대. 한 번 더 헹구고 물기는 하나씩 닦아. 상자엔 키친타올 깔고 틈 있게 쌓는 거야. 위에도 한 장 덮고 뚜껑은 살짝만 닫아. 햇빛 안 드는 베란다나 다용도실이 딱 좋대. 실온은 따뜻해서 빨리 상하거든. 오래 먹을 거면 밀폐용기에 담아 얼려 두면 돼. 저장해 놨다가 귤 박스 오면 해 봐.",
+  "pinned_comment_tmi": "📌 영상 속 내용 정리 (김대석 셰프)\n· 먹을 기간에 따라 보관법을 나눔: 금방 먹을 귤은 씻어서 상자 보관, 오래 둘 귤은 냉동\n· 세척: 미지근한 물 반 대야 + 베이킹소다 2스푼 + 식초 2스푼, 껍질 상하거나 곰팡이 핀 귤은 빼고 10분 담금 → 물 따라 내고 미지근한 물로 한 번 더 헹굼 (셰프: 잔류 농약·미생물 제거)\n· 키친타올로 하나씩 물기 제거 → 상자 바닥에 키친타올, 틈이 생기게 쌓고 위에도 키친타올 → 뚜껑은 완전히 닫지 말고 가볍게\n· 햇빛 안 드는 베란다·다용도실에 (실온은 온도가 높아 빨리 상할 수 있음)\n· 오래 둘 귤: 껍질 까서 또는 껍질째 밀폐용기에 담아 냉동 (설명란: 1년 내내 먹을 수 있음). 3시간 자연 해동한 귤과 방금 깐 귤을 잘라 보니 과육이 거의 비슷했음\n\n🎬 영상에 못 담은 비하인드\n· 셰프는 말린 귤껍질로 차(진피차)도 끓임: 건조기 50도 4시간 또는 팬에 5~6분 덖어 하루 말림 → 물에 5~6분 끓이고 벌꿀 한 스푼 (너무 오래 끓이지 말 것)\n· 다른 방법도 있음: MBC 뉴스투데이 스마트 리빙(2019)은 물 1리터에 소금 두 숟갈을 풀어 3분 정도 담갔다 헹구고, 종이 행주로 물기를 없앤 뒤 꼭지가 아래로 가게 넣으라고 함 (원본마다 세척법이 다름)\n\n📹 클립 출처: 김대석 셰프TV 「1년 내내 먹을 수 있는 \"귤 보관법\" 알려드립니다」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "이 귤 / 얼렸다 녹인 거야 / 방금 깐 귤이랑 / 거의 비슷하지?",
+      "matched_trigger_words": [
+        "얼렸다",
+        "비슷"
+      ],
+      "explanation": "0초에 얼렸다 녹인 귤 단면이 방금 깐 귤과 비슷하다는 의외의 결과"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "김대석 셰프는 / 먹을 기간 따라 / 보관법을 나눠",
+      "matched_trigger_words": [
+        "셰프"
+      ],
+      "explanation": "셰프 본인 시연 영상"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "귤 박스 오면 해 봐",
+      "matched_trigger_words": [
+        "귤 박스"
+      ],
+      "explanation": "겨울마다 귤 한 박스를 사는 집이면 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "실온은 따뜻해서 / 빨리 상하거든",
+      "matched_trigger_words": [
+        "상하거든"
+      ],
+      "explanation": "상자째 두다 무른 귤을 버린 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "저장해 놨다가 / 귤 박스 오면 해 봐",
+      "matched_trigger_words": [
+        "저장"
+      ],
+      "explanation": "바로 따라 할 수 있는 순서"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "귤 보관법",
+      "귤 세척",
+      "귤 냉동 보관"
+    ],
+    "en": [
+      "how to store tangerines",
+      "wash tangerines baking soda vinegar"
+    ],
+    "zh": [
+      "橘子 保存 方法",
+      "橘子 清洗 小苏打"
+    ]
+  },
+  "hashtags": [
+    "귤",
+    "귤보관법",
+    "과일보관",
+    "살림꿀팁",
+    "셰프꿀팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "음식",
+  "angle_diff_note": "A/B 짝(DEC-069). A = 김대석 셰프TV(6uHwrQ_vCdQ)의 '기간별 보관법' 각도: 세척(베이킹소다·식초 10분)·헹굼·물기·키친타올 상자·서늘한 곳·냉동, 0초 얼렸다 녹인 귤 단면. B(20261124_006) = MBN 알토란 과일 가게 사장님(YL9o6CLJqiE) + MBC 뉴스투데이 와글와글(v3QMiMmd9Xo)의 '귤끼리 닿지 않게' 각도: 맞닿은 자리 수분·달걀판 한 칸씩·뒤집어 덮기·곰팡이 귤 통째로 버리기. 원본이 서로 달라 클립 겹침 0, 본문 문장 겹침 0. 레퍼런스 쇼츠(밥은영)는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "얼렸다 녹인 귤(3시간 자연 해동)과 방금 깐 귤을 잘라 비교, 과육이 거의 비슷",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=242",
+      "quote": "04:05~04:43 \"이거는 제가 3시간 전에 자연 해동을 시킨 겁니다 … 비교를 한번 해 볼게요 … 과육이 그냥 살아있죠 … 거의 비슷하죠\" / 화면 \"(냉동 후 해동한 귤)\" \"(방금 깐 귤)\" \"과육이 그대로 살아있는 해동한 귤\""
+    },
+    {
+      "claim": "먹을 기간에 따라 보관법을 나눔",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=52",
+      "quote": "00:52~00:56 \"귤을 드실 기간에 따라 보관 방법을 구분해서 알려드릴 텐데요\" / 화면 \"귤의 보관 시기별로 보관방법이 달라집니다\""
+    },
+    {
+      "claim": "금방 먹을 귤도 상자에 넣기 전에 씻음",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=140",
+      "quote": "02:20~02:24 \"약간은 번거로울지 모르겠지만 박스에 있는 거 그냥 먹으면 사실 굉장히 안 좋거든요\" / 02:54~02:57 \"이렇게 세척을 꼭 해주세요\" / 03:35 \"이전(일주일?) 내로 드실 분들은 이렇게 보관하시면 됩니다\""
+    },
+    {
+      "claim": "미지근한 물 + 베이킹소다 2스푼 + 식초 2스푼",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=61",
+      "quote": "01:01~01:23 \"미지근한 물을 반정도 받아주세요 … 베이킹소다 … 식초가 잘 희석될 수 있도록 저어주세요\" / 01:42 \"베이킹소다 두 스푼 하고 식초 두 스푼\" / 설명란 \"세척법 - 베이킹소다 2스푼 + 식초 2스푼\""
+    },
+    {
+      "claim": "상한 귤은 빼고 10분 담금",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=94",
+      "quote": "01:34~01:37 \"껍질이 상한거나 곰팡이 쓴 것은 빼주세요\" / 01:56 \"10분만 담가 놓겠습니다\""
+    },
+    {
+      "claim": "그래야 잔류 농약·미생물이 빠짐(셰프의 말)",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=105",
+      "quote": "01:45~01:51 \"이렇게 해보면 잔류 농약하고 미생물이 다 제거가 되거든요\" / 설명란 \"(잔류농약과 미생물 제거)\""
+    },
+    {
+      "claim": "한 번 더 헹구고 키친타올로 하나씩 물기 제거",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=122",
+      "quote": "02:05~02:08 \"미지근한 물을 채워주세요 그래서 한번 더 헹궈 줘야 됩니다\" / 02:47~02:54 \"귤을 키친타올로 물기 제거를 해주세요 … 하나하나 박스에 넣으면 됩니다\""
+    },
+    {
+      "claim": "상자 바닥에 키친타올, 틈 있게 쌓고 위에도 키친타올, 뚜껑은 가볍게",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=159",
+      "quote": "02:39~02:44 \"키친타올을 박스에 바닥에다 깔아줍니다\" / 03:08~03:19 \"공간이 생기게끔 … 차곡차곡 쌓아서 위에다가 키친타올을 딱 올리고 … 뚜껑을 완전히 닫지 말고 그냥 이렇게 가볍게\""
+    },
+    {
+      "claim": "햇빛 안 드는 베란다·다용도실, 실온은 온도가 높아 빨리 상함",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=202",
+      "quote": "03:22~03:33 \"베란다 햇빛이 안 들어오는 곳이나 다용도실에 두시면 온도가 딱 좋을 겁니다 실온에 두면 안 되거든요 실온에 두면 온도가 높아서 빨리 귤이 상할 수 있습니다\""
+    },
+    {
+      "claim": "오래 둘 귤은 밀폐용기에 담아 냉동",
+      "source": "https://www.youtube.com/watch?v=6uHwrQ_vCdQ&t=223",
+      "quote": "03:43~03:50 \"두 번째 방법은 껍질을 까서 냉동 보관한 거고요 세 번째 방법은 껍질째 바로 냉동한 겁니다\" / 설명란 \"냉동보관 - 밀폐용기에 담아서 냉동실에 두면 1년 내내 먹을 수 있습니다\""
+    },
+    {
+      "claim": "(⑧) MBC 소금물 세척·꼭지 아래로",
+      "source": "https://www.youtube.com/watch?v=-hYT74V_o3Y",
+      "quote": "00:42~00:57 \"물 1리터에 소금 두 숟갈을 넣고 3분 정도 담갔다 헹궈 … 꼭지가 아래로 향하도록 넣어야 과육 무게로 귤이 무르는 걸 막을 수 있습니다\" (자동 자막 정리)"
+    }
+  ],
+  "ab_variant": {
+    "variant": "A",
+    "pair_folder": "20261124_006_GEN_귤_보관할_때_달걀판_쓰는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 셰프의 기간별 보관(세척→상자→냉동), B = 다른 원본(MBN 과일 가게 사장님 + MBC)의 귤끼리 닿지 않게(달걀판). 원본·클립·문장 모두 다름. 훅(결과 먼저 vs 금지 명령)·⑦·②·⑧·마무리(④ vs ①)도 다름",
+    "task": "T-118b"
+  }
+}

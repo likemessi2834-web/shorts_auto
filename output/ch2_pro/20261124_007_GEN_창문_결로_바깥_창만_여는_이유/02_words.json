@@ -1,0 +1,343 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 33.65,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_0",
+      "display_text": "창틀에 핀 이 곰팡이",
+      "highlight_word": "곰팡이",
+      "start_sec": 0.0,
+      "end_sec": 1.05,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_0",
+      "display_text": "물 흐른 자국 그대로지?",
+      "highlight_word": "그대로지?",
+      "start_sec": 1.05,
+      "end_sec": 2.55,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "display_text": "유리에 맺힌 물이",
+      "highlight_word": "물이",
+      "start_sec": 2.55,
+      "end_sec": 3.31,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "display_text": "주르륵 흘러내려",
+      "highlight_word": "주르륵",
+      "start_sec": 3.31,
+      "end_sec": 4.0,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_1",
+      "display_text": "실리콘 틈에 고여서 그래",
+      "highlight_word": "고여서",
+      "start_sec": 4.0,
+      "end_sec": 5.44,
+      "duration_sec": 1.44
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_2",
+      "display_text": "청소 고수 이팀장이",
+      "highlight_word": "이팀장이",
+      "start_sec": 5.44,
+      "end_sec": 6.38,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 실패의 대가 훅(물 흐른 자국 그대로 핀 창틀 곰팡이) + 원인",
+      "sentence_group_id": "1단계_2",
+      "display_text": "알려 준 예방법은 이거야",
+      "highlight_word": "예방법은",
+      "start_sec": 6.38,
+      "end_sec": 7.79,
+      "duration_sec": 1.41
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "바깥 창은",
+      "highlight_word": "바깥",
+      "start_sec": 7.79,
+      "end_sec": 8.36,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "5에서 10센티 열고",
+      "highlight_word": "10센티",
+      "start_sec": 8.36,
+      "end_sec": 9.43,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "안쪽 창은 닫아 둬",
+      "highlight_word": "닫아",
+      "start_sec": 9.43,
+      "end_sec": 10.71,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그럼 춥지 않으면서",
+      "highlight_word": "춥지",
+      "start_sec": 10.71,
+      "end_sec": 11.63,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_1",
+      "display_text": "환기도 되거든",
+      "highlight_word": "환기도",
+      "start_sec": 11.63,
+      "end_sec": 12.69,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_2",
+      "display_text": "바깥 창엔 물이 맺혔는데",
+      "highlight_word": "맺혔는데",
+      "start_sec": 12.69,
+      "end_sec": 13.84,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 바깥 창은 열고 안쪽 창은 닫기",
+      "sentence_group_id": "2단계_2",
+      "display_text": "안쪽 창엔 안 생겼지?",
+      "highlight_word": "생겼지?",
+      "start_sec": 13.84,
+      "end_sec": 15.36,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_0",
+      "display_text": "습도가 60퍼센트 넘으면",
+      "highlight_word": "60퍼센트",
+      "start_sec": 15.36,
+      "end_sec": 16.67,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_0",
+      "display_text": "창문을 다 열어",
+      "highlight_word": "열어",
+      "start_sec": 16.67,
+      "end_sec": 17.83,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "display_text": "반대쪽 창도 같이 열면",
+      "highlight_word": "반대쪽",
+      "start_sec": 17.83,
+      "end_sec": 18.98,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바람길이 생겨서",
+      "highlight_word": "바람길이",
+      "start_sec": 18.98,
+      "end_sec": 19.83,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_1",
+      "display_text": "물기가 더 빨리 말라",
+      "highlight_word": "빨리",
+      "start_sec": 19.83,
+      "end_sec": 21.35,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "display_text": "환기만으론 처음엔",
+      "highlight_word": "환기만으론",
+      "start_sec": 21.35,
+      "end_sec": 22.42,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "display_text": "안 빠질 수 있어서",
+      "highlight_word": "빠질",
+      "start_sec": 22.42,
+      "end_sec": 23.22,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "display_text": "고인 물은 수건으로",
+      "highlight_word": "수건으로",
+      "start_sec": 23.22,
+      "end_sec": 24.15,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_2",
+      "display_text": "먼저 닦아 내",
+      "highlight_word": "닦아",
+      "start_sec": 24.15,
+      "end_sec": 25.14,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_3",
+      "display_text": "안쪽 창에도 물이 맺히면",
+      "highlight_word": "안쪽",
+      "start_sec": 25.14,
+      "end_sec": 26.45,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_3",
+      "display_text": "커튼 때문일 수 있대",
+      "highlight_word": "커튼",
+      "start_sec": 26.45,
+      "end_sec": 27.76,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "display_text": "특히 북쪽 방은",
+      "highlight_word": "북쪽",
+      "start_sec": 27.76,
+      "end_sec": 28.52,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "display_text": "해가 잘 안 들어서",
+      "highlight_word": "해가",
+      "start_sec": 28.52,
+      "end_sec": 29.43,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 습도 60% → 맞바람 → 고인 물 먼저 닦기 → 커튼 → 북쪽 방",
+      "sentence_group_id": "3단계_4",
+      "display_text": "물기가 잘 안 마르거든",
+      "highlight_word": "마르거든",
+      "start_sec": 29.43,
+      "end_sec": 31.0,
+      "duration_sec": 1.57
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "북쪽 드레스룸이랑",
+      "highlight_word": "드레스룸이랑",
+      "start_sec": 31.0,
+      "end_sec": 31.9,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "세탁실 창부터",
+      "highlight_word": "세탁실",
+      "start_sec": 31.9,
+      "end_sec": 32.64,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 권유(⑧, 북쪽 드레스룸·세탁실 창부터 확인)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "한번 확인해 봐",
+      "highlight_word": "확인해",
+      "start_sec": 32.64,
+      "end_sec": 33.65,
+      "duration_sec": 1.01
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -21.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.05,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.75,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('바깥 창은') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.981,
+    "bgm_under_db": -18.3
+  }
+}

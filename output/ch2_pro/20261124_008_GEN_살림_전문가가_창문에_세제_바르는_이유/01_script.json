@@ -1,0 +1,416 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "창문 결로 예방 — MBC 기분 좋은 날 살림 전문가 김현주 중성세제 창문 코팅 + YTN 원포인트 생활상식 (제휴 링크 없음)",
+  "upload_short_title": "살림 전문가가 창문에 주방 세제 바르는 이유",
+  "selected_banner_title": "창문 결로엔\n세제 몇 방울",
+  "banner_highlight_word": "세제",
+  "selected_formula": "④ 이유형",
+  "selection_reason": "T-119b B: A(청소고수 외창 열기)와 같은 소재(겨울 창문 결로), 다른 원본·각도. MBC 기분 좋은 날(2022.11.18) 살림 전문가 김현주가 마른 수건에 중성세제를 묻혀 창문을 닦는 '창문 코팅' + YTN 원포인트 생활상식(2016)이 같은 방법과 환기 시간·적정 습도를 알려 줌. 훅은 의외 물건 질문(주방 세제? — A 실패의 대가·006 금지 명령과 다름), 마무리 ③ 정보(뽁뽁이까지 붙이면, A ⑧과 다름).",
+  "title_candidates": [
+    {
+      "title": "살림 전문가가 창문에 주방 세제 바르는 이유",
+      "formula": "F1-④",
+      "rationale": "약속 = 이유. 영상이 답함: MBC 01:20~01:26 \"주방 세제를 쓱쓱 문질러서 코팅을 해주면요 바로 이 중성세제가 코팅하는 역할을 하거든요\""
+    },
+    {
+      "title": "창문 결로 막는 주방 세제 활용법",
+      "formula": "F1-②",
+      "rationale": "MBC 화면 \"그동안 몰랐던 중성 세제 활용법\". 약속 낱말이 약함"
+    },
+    {
+      "title": "창문에 물 맺히는 집, 세제 몇 방울이면 되는 이유",
+      "formula": "F1-④",
+      "rationale": "'되는'은 효과를 장담하는 말이라 원본(\"결로 예방\")보다 셈 — 버림"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "text": "창문 결로 막는 데 / 주방 세제를 쓴다고? / 물방울 그냥 두면 / 이렇게 곰팡이가 펴 / 살림 전문가 김현주 씨가 / 방송에서 보여 준 방법이야 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 뿌리지 않고 마른 수건에 몇 방울",
+      "text": "마른 수건에 / 세제를 몇 방울만 묻혀 / "
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "text": "창문 물기를 먼저 닦고 / 안쪽 유리에 / 쓱쓱 문지르면 끝 / 세제가 유리에서 / 코팅 역할을 하거든 / 뉴스 생활 상식에서도 / 똑같은 방법을 알려 줬어 / 환기는 하루 한두 번 / 한 번에 20분쯤 해 / 겨울 습도는 / 40에서 60퍼센트가 / 딱 적당하대 / "
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "text": "여기에 뽁뽁이까지 붙이면 / 실내 온도도 지키고 / 결로도 막을 수 있대 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "창문 결로 막는 데 주방 세제를 쓴다고?",
+      "tts_text": "창문 결로 막는 데",
+      "display_text": "창문 결로 막는 데",
+      "highlight_word": "결로",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "dish soap bottle on tray"
+    },
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "창문 결로 막는 데 주방 세제를 쓴다고?",
+      "tts_text": "주방 세제를 쓴다고?",
+      "display_text": "주방 세제를 쓴다고?",
+      "highlight_word": "세제를",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "dish soap bottle on tray"
+    },
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "물방울 그냥 두면 이렇게 곰팡이가 펴",
+      "tts_text": "물방울 그냥 두면",
+      "display_text": "물방울 그냥 두면",
+      "highlight_word": "물방울",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "moldy window frame"
+    },
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "물방울 그냥 두면 이렇게 곰팡이가 펴",
+      "tts_text": "이렇게 곰팡이가 펴",
+      "display_text": "이렇게 곰팡이가 펴",
+      "highlight_word": "곰팡이가",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "black mold around window"
+    },
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "살림 전문가 김현주 씨가 방송에서 보여 준 방법이야",
+      "tts_text": "살림 전문가 김현주 씨가",
+      "display_text": "살림 전문가 김현주 씨가",
+      "highlight_word": "김현주",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "housekeeping expert on TV studio"
+    },
+    {
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "살림 전문가 김현주 씨가 방송에서 보여 준 방법이야",
+      "tts_text": "방송에서 보여 준 방법이야",
+      "display_text": "방송에서 보여 준 방법이야",
+      "highlight_word": "방송에서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "housekeeping expert with dish soap"
+    },
+    {
+      "stage": "2단계: 꺾기 - 뿌리지 않고 마른 수건에 몇 방울",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "마른 수건에 세제를 몇 방울만 묻혀",
+      "tts_text": "마른 수건에",
+      "display_text": "마른 수건에",
+      "highlight_word": "마른",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "dry towel"
+    },
+    {
+      "stage": "2단계: 꺾기 - 뿌리지 않고 마른 수건에 몇 방울",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "마른 수건에 세제를 몇 방울만 묻혀",
+      "tts_text": "세제를 몇 방울만 묻혀",
+      "display_text": "세제를 몇 방울만 묻혀",
+      "highlight_word": "몇",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "dropping dish soap on dry towel"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "창문 물기를 먼저 닦고 안쪽 유리에 쓱쓱 문지르면 끝",
+      "tts_text": "창문 물기를 먼저 닦고",
+      "display_text": "창문 물기를 먼저 닦고",
+      "highlight_word": "물기를",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wiping window glass"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "창문 물기를 먼저 닦고 안쪽 유리에 쓱쓱 문지르면 끝",
+      "tts_text": "안쪽 유리에",
+      "display_text": "안쪽 유리에",
+      "highlight_word": "안쪽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wiping inside glass with towel"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "창문 물기를 먼저 닦고 안쪽 유리에 쓱쓱 문지르면 끝",
+      "tts_text": "쓱쓱 문지르면 끝",
+      "display_text": "쓱쓱 문지르면 끝",
+      "highlight_word": "끝",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "rubbing glass with soap towel"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "세제가 유리에서 코팅 역할을 하거든",
+      "tts_text": "세제가 유리에서",
+      "display_text": "세제가 유리에서",
+      "highlight_word": "세제가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "glass coated with soap"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "세제가 유리에서 코팅 역할을 하거든",
+      "tts_text": "코팅 역할을 하거든",
+      "display_text": "코팅 역할을 하거든",
+      "highlight_word": "코팅",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "thin soap coating on glass"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "뉴스 생활 상식에서도 똑같은 방법을 알려 줬어",
+      "tts_text": "뉴스 생활 상식에서도",
+      "display_text": "뉴스 생활 상식에서도",
+      "highlight_word": "뉴스",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "news tip wiping window with soap towel"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "뉴스 생활 상식에서도 똑같은 방법을 알려 줬어",
+      "tts_text": "똑같은 방법을 알려 줬어",
+      "display_text": "똑같은 방법을 알려 줬어",
+      "highlight_word": "똑같은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "pouring dish soap on towel"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "환기는 하루 한두 번 한 번에 20분쯤 해",
+      "tts_text": "환기는 하루 한두 번",
+      "display_text": "환기는 하루 한두 번",
+      "highlight_word": "한두",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "man opening window"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "환기는 하루 한두 번 한 번에 20분쯤 해",
+      "tts_text": "한 번에 20분쯤 해",
+      "display_text": "한 번에 20분쯤 해",
+      "highlight_word": "20분쯤",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "window open ventilation"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "겨울 습도는 40에서 60퍼센트가 딱 적당하대",
+      "tts_text": "겨울 습도는",
+      "display_text": "겨울 습도는",
+      "highlight_word": "습도는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "humidity tip"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "겨울 습도는 40에서 60퍼센트가 딱 적당하대",
+      "tts_text": "40에서 60퍼센트가",
+      "display_text": "40에서 60퍼센트가",
+      "highlight_word": "60퍼센트가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "humidity tip"
+    },
+    {
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "겨울 습도는 40에서 60퍼센트가 딱 적당하대",
+      "tts_text": "딱 적당하대",
+      "display_text": "딱 적당하대",
+      "highlight_word": "적당하대",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "humidity tip"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여기에 뽁뽁이까지 붙이면 실내 온도도 지키고 결로도 막을 수 있대",
+      "tts_text": "여기에 뽁뽁이까지 붙이면",
+      "display_text": "여기에 뽁뽁이까지 붙이면",
+      "highlight_word": "뽁뽁이까지",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "bubble wrap insulation on window"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여기에 뽁뽁이까지 붙이면 실내 온도도 지키고 결로도 막을 수 있대",
+      "tts_text": "실내 온도도 지키고",
+      "display_text": "실내 온도도 지키고",
+      "highlight_word": "온도도",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "bubble wrap on window"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "여기에 뽁뽁이까지 붙이면 실내 온도도 지키고 결로도 막을 수 있대",
+      "tts_text": "결로도 막을 수 있대",
+      "display_text": "결로도 막을 수 있대",
+      "highlight_word": "결로도",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "bubble wrap on window"
+    }
+  ],
+  "clean_tts_text": "창문 결로 막는 데 주방 세제를 쓴다고? 물방울 그냥 두면 이렇게 곰팡이가 펴. 살림 전문가 김현주 씨가 방송에서 보여 준 방법이야. 마른 수건에 세제를 몇 방울만 묻혀. 창문 물기를 먼저 닦고 안쪽 유리에 쓱쓱 문지르면 끝. 세제가 유리에서 코팅 역할을 하거든. 뉴스 생활 상식에서도 똑같은 방법을 알려 줬어. 환기는 하루 한두 번 한 번에 20분쯤 해. 겨울 습도는 40에서 60퍼센트가 딱 적당하대. 여기에 뽁뽁이까지 붙이면 실내 온도도 지키고 결로도 막을 수 있대.",
+  "pinned_comment_tmi": "📌 영상 속 내용 정리\n· 살림 전문가 김현주(MBC 기분 좋은 날, 2022.11.18): ① 마른 수건에 중성 세제(주방 세제)를 몇 방울 묻힘 ② 창문 물기를 없앤 뒤 안쪽 유리를 쓱쓱 닦으면 끝 → 중성 세제가 창문을 얇게 코팅하는 역할\n· 여기에 뽁뽁이 같은 단열재를 붙이면 실내 온도도 유지하고 결로 방지에 도움 (같은 방송)\n· YTN 원포인트 생활상식(2016): 창문 물기를 깨끗이 없앤 뒤 마른 수건에 중성 세제 몇 방울을 묻혀 다시 닦으면 습기 방지에 효과적 / 환기는 하루 1~2회, 한 번에 20분 정도 / 겨울철 적정 습도 40~60%\n\n🎬 영상에 못 담은 비하인드\n· YTN은 베란다 창문을 1cm 정도 열어 두는 것도 권함\n· 이미 핀 곰팡이(YTN): 젖은 벽지는 헤어드라이어로 말리고, 물 200ml에 구연산 한 숟가락을 섞어 뿌려 닦음. 구연산이 없으면 물과 락스를 1:1로\n· 다른 의견도 있음: 청소고수 이팀장은 린스 같은 코팅은 물이 잠깐 흘러내리게 할 뿐 온도·습도를 바꾸진 못해 환기가 가장 좋은 방법이라고 봄 (원본마다 다름)\n\n📹 클립 출처: MBClife 「[기분 좋은 날] 창문 결로 예방법! 초간단 <창문 코팅>, MBC 221118 방송」, YTN 「겨울철 결로 방지, 이렇게 하면 OK! / YTN」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "창문 결로 막는 데 / 주방 세제를 쓴다고?",
+      "matched_trigger_words": [
+        "주방 세제"
+      ],
+      "explanation": "결로와 설거지 세제의 의외 연결"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "살림 전문가 김현주 씨가 / 방송에서 보여 준 방법이야",
+      "matched_trigger_words": [
+        "살림 전문가",
+        "방송"
+      ],
+      "explanation": "MBC 방송 시연 + YTN 생활상식 두 출처"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "물방울 그냥 두면 / 이렇게 곰팡이가 펴",
+      "matched_trigger_words": [
+        "곰팡이"
+      ],
+      "explanation": "창에 물 맺히는 집이면 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "창문 물기를 먼저 닦고",
+      "matched_trigger_words": [
+        "물기"
+      ],
+      "explanation": "아침마다 창 닦는 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "마른 수건에 / 세제를 몇 방울만 묻혀",
+      "matched_trigger_words": [
+        "몇 방울"
+      ],
+      "explanation": "집에 있는 걸로 바로 따라 함"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "창문 결로",
+      "결로 주방세제",
+      "창문 코팅"
+    ],
+    "en": [
+      "dish soap window condensation",
+      "prevent window fog dish soap"
+    ],
+    "zh": [
+      "洗洁精 窗户 结露",
+      "窗户 防雾 洗洁精"
+    ]
+  },
+  "hashtags": [
+    "결로",
+    "창문결로",
+    "결로방지",
+    "살림꿀팁",
+    "주방세제"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "생활·청소",
+  "angle_diff_note": "A/B 짝(DEC-069, 이 영상 = B). A = 청소고수(Bdm1IpfdxKM) '외창 열고 내창 닫기 + 맞바람 + 북쪽 방' 각도, 0초 물 자국 곰팡이. B(20261124_008) = MBC 기분 좋은 날 살림 전문가 김현주(aahW0BXrLRs) + YTN 원포인트 생활상식(Ano5Zf7vhL0)의 '주방 세제로 유리 코팅 + 환기·습도 + 뽁뽁이' 각도. 원본이 서로 달라 클립 겹침 0, 본문 문장 겹침 0(환기·습도라는 주제만 겹침, 문장·숫자 다름). 레퍼런스 쇼츠(유부남)는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "창문 결로 예방에 주방 세제(중성세제)를 씀",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=28",
+      "quote": "00:28~00:42 \"창문에 결로를 예방하는 김현주 전문가의 비법은 바로 이겁니다 … 중성세제네요 우리가 흔히 주방에서 많이 볼 수 있는\" / 화면 \"설거지에 사용하는 주방 세제\""
+    },
+    {
+      "claim": "창문 물방울이 곰팡이로",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=13",
+      "quote": "00:13~00:20 \"창문에 이게 물방울이 많이 치면 그게 곰팡이로 변해버리더라고요\" / 화면 \"창문에 생긴 결로 → 곰팡이 발생\""
+    },
+    {
+      "claim": "살림 전문가 김현주, 방송 시연",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=47",
+      "quote": "화면 이름표 \"살림 전문가 김현주\", MBC 기분 좋은 날 2022.11.18"
+    },
+    {
+      "claim": "마른 수건에 중성 세제 몇 방울",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=45",
+      "quote": "00:45~00:54 \"마른 수건에 제가 이렇게 중성세제를 조금 몇 방울 묻혀 보도록 하겠습니다\" / 화면 \"① 마른 수건에 중성 세제를 몇 방울 묻힌다\""
+    },
+    {
+      "claim": "물기 없앤 뒤 안쪽 유리를 쓱쓱 닦으면 끝",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=57",
+      "quote": "00:57~01:16 \"창문에다가 그냥 쓱쓱 닦아 주시는 거예요 … 안쪽에다 한번 이렇게 발라 주시면 끝이에요\" / 화면 \"② 창문의 물기 제거 후 중성 세제로 닦아준다\""
+    },
+    {
+      "claim": "중성세제가 코팅 역할",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=80",
+      "quote": "01:20~01:26 \"코팅을 해주면요 바로 이 중성세제가 코팅하는 역할을 하거든요\" / 화면 \"중성 세제로 창문을 얇게 코팅\""
+    },
+    {
+      "claim": "뉴스(YTN)도 같은 방법",
+      "source": "https://www.youtube.com/watch?v=Ano5Zf7vhL0&t=78",
+      "quote": "01:18~01:28 \"창문에 물기가 생겼다면 깨끗이 제거하고 난 뒤 마른 수건에 중성 세제를 몇 방울 묻혀 창문을 다시 한번 닦으면 습기 방지에 효과적입니다\" / 화면 \"창문 물기 제거 후 마른 수건에 중성세제 묻혀 닦아내기\""
+    },
+    {
+      "claim": "환기 하루 1~2회, 한 번에 20분 정도",
+      "source": "https://www.youtube.com/watch?v=Ano5Zf7vhL0&t=51",
+      "quote": "화면 00:54 \"하루 1~2회 한번에 20분 정도 환기 필수\" / 02:06 정리 화면 \"하루 1~2회 한번에 20분 정도 환기\""
+    },
+    {
+      "claim": "겨울철 적정 습도 40~60%",
+      "source": "https://www.youtube.com/watch?v=Ano5Zf7vhL0&t=60",
+      "quote": "01:00~01:06 \"겨울철 적정 습도는 40에서 60%\" / 화면 \"겨울철 적정 습도는 40~60%\""
+    },
+    {
+      "claim": "뽁뽁이(단열재)까지 붙이면 실내 온도 유지·결로 방지",
+      "source": "https://www.youtube.com/watch?v=aahW0BXrLRs&t=87",
+      "quote": "01:27~01:35 \"여기에다가 이제 뽁뽁이 같은 단열재 있죠 그렇게 붙여 주시면 실내 온도도 유지하고 결로도 방지할 수가 있습니다\" / 화면 \"창문 단열재까지 붙여준다면?\" \"실내 온도 유지·결로 방지에 도움\""
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261124_007_GEN_창문_결로_바깥_창만_여는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 청소고수의 외창 열고 내창 닫기·맞바람·북쪽 방, B = 다른 원본(MBC 살림 전문가 + YTN)의 주방 세제 유리 코팅·환기 시간·습도·뽁뽁이. 원본·클립·문장 모두 다름. 훅(실패의 대가 vs 의외 물건 질문)·⑦·②·⑧·마무리(⑧ vs ③)도 다름",
+    "task": "T-119b"
+  }
+}

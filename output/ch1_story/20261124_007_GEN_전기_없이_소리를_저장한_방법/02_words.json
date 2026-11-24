@@ -1,0 +1,376 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 34.45,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 정체 숨긴 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "전기 하나 없이",
+      "highlight_word": "전기",
+      "start_sec": 0.0,
+      "end_sec": 0.8,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 정체 숨긴 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "목소리를 저장한 기계?",
+      "highlight_word": "기계",
+      "start_sec": 0.8,
+      "end_sec": 2.17,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 시대",
+      "sentence_group_id": "1단계_1",
+      "display_text": "때는 1877년",
+      "highlight_word": "1877년",
+      "start_sec": 2.17,
+      "end_sec": 3.93,
+      "duration_sec": 1.76
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "display_text": "에디슨의 첫 축음기는",
+      "highlight_word": "축음기",
+      "start_sec": 3.93,
+      "end_sec": 4.98,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "display_text": "쇠 원통에",
+      "highlight_word": "원통",
+      "start_sec": 4.98,
+      "end_sec": 5.49,
+      "duration_sec": 0.51
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "display_text": "손잡이를 단 기계였는데",
+      "highlight_word": "손잡이",
+      "start_sec": 5.49,
+      "end_sec": 6.94,
+      "duration_sec": 1.45
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "원통에 은박지를 감고",
+      "highlight_word": "은박지",
+      "start_sec": 6.94,
+      "end_sec": 8.09,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "입 대는 구멍에",
+      "highlight_word": "구멍",
+      "start_sec": 8.09,
+      "end_sec": 8.73,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "소리를 지르면서",
+      "highlight_word": "지르면서",
+      "start_sec": 8.73,
+      "end_sec": 9.42,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "손잡이를 돌렸음",
+      "highlight_word": "돌렸음",
+      "start_sec": 9.42,
+      "end_sec": 10.58,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 비밀은",
+      "highlight_word": "비밀",
+      "start_sec": 10.58,
+      "end_sec": 11.34,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그 구멍 안에 든",
+      "highlight_word": "안에",
+      "start_sec": 11.34,
+      "end_sec": 12.1,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "display_text": "바늘 하나",
+      "highlight_word": "바늘",
+      "start_sec": 12.1,
+      "end_sec": 12.89,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "목소리에 바늘이 떨리면서",
+      "highlight_word": "떨리면서",
+      "start_sec": 12.89,
+      "end_sec": 14.13,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "은박지에 홈이",
+      "highlight_word": "홈",
+      "start_sec": 14.13,
+      "end_sec": 14.85,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "꾹꾹 파였거든",
+      "highlight_word": "꾹꾹",
+      "start_sec": 14.85,
+      "end_sec": 15.83,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 다시 듣기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "처음 자리로 되감아",
+      "highlight_word": "되감아",
+      "start_sec": 15.83,
+      "end_sec": 16.87,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 다시 듣기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "다시 돌리면?",
+      "highlight_word": "돌리면?",
+      "start_sec": 16.87,
+      "end_sec": 17.86,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 다시 들림",
+      "sentence_group_id": "3단계_1",
+      "display_text": "방금 지른 소리가",
+      "highlight_word": "소리",
+      "start_sec": 17.86,
+      "end_sec": 18.78,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 다시 들림",
+      "sentence_group_id": "3단계_1",
+      "display_text": "들렸다고",
+      "highlight_word": "들렸다고",
+      "start_sec": 18.78,
+      "end_sec": 19.62,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "display_text": "문제는 은박지가",
+      "highlight_word": "문제",
+      "start_sec": 19.62,
+      "end_sec": 20.62,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "display_text": "몇 번만 틀어도",
+      "highlight_word": "몇 번만",
+      "start_sec": 20.62,
+      "end_sec": 21.28,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "display_text": "찢어졌다는 거",
+      "highlight_word": "찢어졌다는",
+      "start_sec": 21.28,
+      "end_sec": 22.22,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 밀랍 원통",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그 뒤엔 은박지 대신",
+      "highlight_word": "대신",
+      "start_sec": 22.22,
+      "end_sec": 23.39,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 밀랍 원통",
+      "sentence_group_id": "3단계_3",
+      "display_text": "밀랍 원통을 썼음",
+      "highlight_word": "밀랍",
+      "start_sec": 23.39,
+      "end_sec": 24.55,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "display_text": "태엽만 감아 두면",
+      "highlight_word": "태엽",
+      "start_sec": 24.55,
+      "end_sec": 25.41,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "display_text": "집에서도",
+      "highlight_word": "집에서도",
+      "start_sec": 25.41,
+      "end_sec": 25.91,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "display_text": "노래를 틀 수 있었어",
+      "highlight_word": "노래",
+      "start_sec": 25.91,
+      "end_sec": 27.04,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 원음: 원통에서 나오는 연주",
+      "sentence_group_id": "3단계_5",
+      "display_text": "(진짜 원통 소리)",
+      "highlight_word": "원통",
+      "start_sec": 27.04,
+      "end_sec": 30.44,
+      "duration_sec": 3.4,
+      "original_audio": true
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "에디슨 말로는",
+      "highlight_word": "에디슨",
+      "start_sec": 30.44,
+      "end_sec": 31.25,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "밀랍 원통은",
+      "highlight_word": "밀랍",
+      "start_sec": 31.25,
+      "end_sec": 31.79,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "겉을 깎아 내면",
+      "highlight_word": "깎아",
+      "start_sec": 31.79,
+      "end_sec": 32.42,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "100번까지",
+      "highlight_word": "100번",
+      "start_sec": 32.42,
+      "end_sec": 33.12,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 33,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "다시 녹음할 수 있었다고",
+      "highlight_word": "녹음",
+      "start_sec": 33.12,
+      "end_sec": 34.45,
+      "duration_sec": 1.33
+    }
+  ],
+  "bgm": {
+    "track": "sneaky_adventure",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.8,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 10.54,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 비밀은') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [
+    27.04
+  ],
+  "mix_stats": {
+    "bgm_on_speech": 0.924,
+    "bgm_under_db": -18.3
+  }
+}
