@@ -1,0 +1,352 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 31.79,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "청바지에 박힌",
+      "highlight_word": "",
+      "start_sec": 0.0,
+      "end_sec": 0.74,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 쇠단추",
+      "highlight_word": "쇠단추",
+      "start_sec": 0.74,
+      "end_sec": 1.24,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "시작은",
+      "highlight_word": "",
+      "start_sec": 1.24,
+      "end_sec": 1.74,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "한 여자의 부탁이었어",
+      "highlight_word": "",
+      "start_sec": 1.74,
+      "end_sec": 2.92,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1871년 재단사에게",
+      "highlight_word": "",
+      "start_sec": 2.92,
+      "end_sec": 4.45,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "display_text": "남편 작업 바지를",
+      "highlight_word": "",
+      "start_sec": 4.45,
+      "end_sec": 5.39,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "display_text": "튼튼하게 해 달라고 한 거",
+      "highlight_word": "",
+      "start_sec": 5.39,
+      "end_sec": 6.7,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그 재단사는",
+      "highlight_word": "",
+      "start_sec": 6.7,
+      "end_sec": 7.44,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "display_text": "말 담요도 만들던",
+      "highlight_word": "",
+      "start_sec": 7.44,
+      "end_sec": 8.32,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "display_text": "사람이었는데",
+      "highlight_word": "",
+      "start_sec": 8.32,
+      "end_sec": 9.2,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "display_text": "담요 끈을",
+      "highlight_word": "",
+      "start_sec": 9.2,
+      "end_sec": 9.81,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "display_text": "리벳이라는 쇠단추로",
+      "highlight_word": "",
+      "start_sec": 9.81,
+      "end_sec": 10.77,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "display_text": "박아 붙였거든",
+      "highlight_word": "",
+      "start_sec": 10.77,
+      "end_sec": 11.81,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "display_text": "탁자 위 리벳을 보고",
+      "highlight_word": "리벳을",
+      "start_sec": 11.81,
+      "end_sec": 12.77,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "display_text": "주머니가 안 뜯어지게",
+      "highlight_word": "",
+      "start_sec": 12.77,
+      "end_sec": 13.8,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "display_text": "모서리에 박아 본 거",
+      "highlight_word": "",
+      "start_sec": 13.8,
+      "end_sec": 15.01,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "재단사는 천을 사던",
+      "highlight_word": "",
+      "start_sec": 15.01,
+      "end_sec": 16.03,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "리바이 스트라우스에게",
+      "highlight_word": "",
+      "start_sec": 16.03,
+      "end_sec": 16.83,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "같이 특허를 내자고",
+      "highlight_word": "",
+      "start_sec": 16.83,
+      "end_sec": 17.9,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "편지를 썼어",
+      "highlight_word": "",
+      "start_sec": 17.9,
+      "end_sec": 18.85,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_1",
+      "display_text": "1873년 5월 20일",
+      "highlight_word": "",
+      "start_sec": 18.85,
+      "end_sec": 20.4,
+      "duration_sec": 1.55
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_1",
+      "display_text": "특허가 나왔는데",
+      "highlight_word": "",
+      "start_sec": 20.4,
+      "end_sec": 21.44,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 청바지 생일",
+      "sentence_group_id": "3단계_2",
+      "display_text": "회사는 이날을",
+      "highlight_word": "",
+      "start_sec": 21.44,
+      "end_sec": 22.26,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 청바지 생일",
+      "sentence_group_id": "3단계_2",
+      "display_text": "청바지 생일로 쳐",
+      "highlight_word": "",
+      "start_sec": 22.26,
+      "end_sec": 23.42,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "근데 금덩이 때문에",
+      "highlight_word": "",
+      "start_sec": 23.42,
+      "end_sec": 24.37,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "광부 주머니가 찢어져서",
+      "highlight_word": "",
+      "start_sec": 24.37,
+      "end_sec": 25.6,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "리벳을 달았다는 얘기",
+      "highlight_word": "",
+      "start_sec": 25.6,
+      "end_sec": 26.8,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 지어낸 이야기",
+      "sentence_group_id": "3단계_4",
+      "display_text": "그건 회사 옛 광고 속",
+      "highlight_word": "",
+      "start_sec": 26.8,
+      "end_sec": 27.88,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 지어낸 이야기",
+      "sentence_group_id": "3단계_4",
+      "display_text": "지어낸 이야기래",
+      "highlight_word": "",
+      "start_sec": 27.88,
+      "end_sec": 28.98,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "오늘 입은 청바지",
+      "highlight_word": "",
+      "start_sec": 28.98,
+      "end_sec": 29.89,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "쇠단추 몇 개인지",
+      "highlight_word": "",
+      "start_sec": 29.89,
+      "end_sec": 30.75,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "세어 봐야겠다",
+      "highlight_word": "",
+      "start_sec": 30.75,
+      "end_sec": 31.79,
+      "duration_sec": 1.04
+    }
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.74,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 6.66,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('그 재단사는') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 1.0,
+    "bgm_under_db": -14.8
+  }
+}

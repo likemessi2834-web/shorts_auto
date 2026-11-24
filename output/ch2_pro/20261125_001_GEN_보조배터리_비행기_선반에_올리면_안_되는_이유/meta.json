@@ -1,0 +1,175 @@
+{
+  "prod_id": "20261125_001_GEN_보조배터리_비행기_선반에_올리면_안_되는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-25T01:05:13.812472",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "보조배터리 비행기 선반에 올리면 안 되는 이유",
+      "description": "보조배터리 선반에 올리면 안 되는 이유\n#보조배터리 #기내반입 #여행꿀팁 #비행기 #항공안전 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리 (국토교통부 안내 기준, 2026년 11월 확인)\n· 2025년 3월 1일부터 보조배터리는 기내 선반에 보관할 수 없음 — 몸에 지니거나 좌석 주머니에 (이상 징후 때 바로 대응하려는 것)\n· 과열·부풀어 오름·좌석 틈에 끼임 같은 이상이 있으면 승무원에게 알려야 함\n· 단자는 절연테이프로 막거나, 파우치·지퍼백에 하나씩 넣어 단락(합선)을 막아야 함\n· 2025년 9월 1일부터 국적 항공사는 선반 바깥에 온도가 오르면 색이 변하는 스티커를 차례로 붙임\n\n🎬 영상에 못 담은 비하인드\n· 처음(2025년 3월)엔 공항에서 비닐봉투를 나눠 줬지만 환경오염 우려로 9월부터 절연테이프로 바꿈(직접 챙긴 비닐봉투는 써도 됨)\n· 국적 항공사 비행기엔 불 난 기기를 넣어 두는 격리보관백이 2개 이상 실림\n· 보조배터리는 부치는 짐(위탁 수하물)에 넣을 수 없음. 개수·용량 한도는 2026년 4월 20일부터 1인 2개(160Wh 이하)로 바뀜 — 항공사마다 세부 안내가 다를 수 있으니 출국 전 항공사 공지 확인\n\n📹 클립 출처: KBS News 「9월부터 온도 스티커 도입…기내 보조배터리 화재 방지대책 시행」(2025.08.27), 연합뉴스TV 「보조배터리·전자담배 항공기내 선반 보관 금지…3월부터 시행」(2025.02.13)"
+    },
+    "instagram_reels": "보조배터리 선반에 올리면 안 되는 이유\n#보조배터리 #기내반입 #여행꿀팁 #비행기 #항공안전 #릴스",
+    "tiktok": "보조배터리 선반에 올리면 안 되는 이유\n#보조배터리 #기내반입 #여행꿀팁 #비행기 #항공안전",
+    "threads": "보조배터리 선반에 올리면 안 되는 이유",
+    "naver_clip": "보조배터리 선반에 올리면 안 되는 이유\n#보조배터리 #기내반입 #여행꿀팁 #비행기 #항공안전"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 36.0,
+      "end_sec": 37.19
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 40.0,
+      "end_sec": 40.71
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 18.2,
+      "end_sec": 19.13
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 15.0,
+      "end_sec": 15.75
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AEP6eKiETcA",
+      "start_sec": 7.3,
+      "end_sec": 9.47
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AEP6eKiETcA",
+      "start_sec": 7.3,
+      "end_sec": 9.47
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 63.2,
+      "end_sec": 64.36
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 58.3,
+      "end_sec": 59.69
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 21.0,
+      "end_sec": 22.79
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 21.0,
+      "end_sec": 22.79
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=AEP6eKiETcA",
+      "start_sec": 29.8,
+      "end_sec": 30.51
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 50.0,
+      "end_sec": 51.98
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 50.0,
+      "end_sec": 51.98
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 65.0,
+      "end_sec": 65.68
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 28.2,
+      "end_sec": 30.54
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 28.2,
+      "end_sec": 30.54
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 55.6,
+      "end_sec": 56.65
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 44.0,
+      "end_sec": 45.44
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 102.3,
+      "end_sec": 102.93
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 77.3,
+      "end_sec": 78.73
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ZeU5RJ7LbcA",
+      "start_sec": 77.3,
+      "end_sec": 78.73
+    }
+  ]
+}

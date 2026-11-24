@@ -1,0 +1,168 @@
+{
+  "prod_id": "20261125_001_GEN_청바지에_작은_주머니가_달린_진짜_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-25T01:25:41.934766",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "청바지에 작은 주머니가 달린 진짜 이유",
+      "description": "청바지 오른쪽 위 작은 주머니, 원래 뭘 넣는 자리였을까\n#청바지 #리바이스 #패션 #신기한사실 #역사 #생활상식 #쇼츠\n\n🎵 \"Hep Cats\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 이 작은 주머니를 '다섯 번째 주머니'라고도 부르지만, 리바이스는 다섯 번째는 1901년에 생긴 왼쪽 뒷주머니라고 봐요 (리바이스 공식 역사 글 'Pockets Full of History')\n· 2차 세계대전 때는 쇠를 아끼려고 이 작은 주머니의 리벳을 뺐대요 (리바이스 공식)\n· 처음 바지의 주머니 네 개는 모두 리벳으로 박혀 있었대요 (리바이스 공식)\n📹 영상 출처(유튜브): Your Vintage Watch, GoodOldWatch, The Museum of Modern Art, CBS Sunday Morning"
+    },
+    "instagram_reels": "청바지에 작은 주머니가 달린 진짜 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #생활상식 #릴스",
+    "tiktok": "청바지에 작은 주머니가 달린 진짜 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #생활상식",
+    "threads": "청바지에 작은 주머니가 달린 진짜 이유",
+    "naver_clip": "청바지에 작은 주머니가 달린 진짜 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #생활상식"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RFECQg6aPMM",
+      "start_sec": 35.0,
+      "end_sec": 35.97
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RFECQg6aPMM",
+      "start_sec": 35.97,
+      "end_sec": 37.1
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RFECQg6aPMM",
+      "start_sec": 37.1,
+      "end_sec": 38.39
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LAxKoChwN8",
+      "start_sec": 199.6,
+      "end_sec": 200.22
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LAxKoChwN8",
+      "start_sec": 200.22,
+      "end_sec": 201.23
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=gavJDiSyyjQ",
+      "start_sec": 1.9,
+      "end_sec": 2.64
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=gavJDiSyyjQ",
+      "start_sec": 2.64,
+      "end_sec": 3.57
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=gavJDiSyyjQ",
+      "start_sec": 3.57,
+      "end_sec": 4.56
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=gavJDiSyyjQ",
+      "start_sec": 4.56,
+      "end_sec": 5.19
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=gavJDiSyyjQ",
+      "start_sec": 5.19,
+      "end_sec": 6.39
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RFECQg6aPMM",
+      "start_sec": 112.0,
+      "end_sec": 113.06
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=RFECQg6aPMM",
+      "start_sec": 113.06,
+      "end_sec": 114.35
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 354.0,
+      "end_sec": 354.91
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 354.91,
+      "end_sec": 356.57
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 168.0,
+      "end_sec": 168.99
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 168.99,
+      "end_sec": 170.49
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 177.0,
+      "end_sec": 178.06
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 68.0,
+      "end_sec": 69.3
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 298.5,
+      "end_sec": 299.4
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
+      "start_sec": 299.4,
+      "end_sec": 300.93
+    }
+  ]
+}

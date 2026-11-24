@@ -1,0 +1,252 @@
+{
+  "prod_id": "20261125_002_GEN_청바지_주머니에_쇠단추를_박은_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-25T01:20:03.550017",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "청바지 주머니에 쇠단추를 박은 이유",
+      "description": "청바지 주머니 쇠단추(리벳), 시작은 한 여자의 부탁이었다\n#청바지 #리바이스 #패션 #신기한사실 #역사 #발명 #쇼츠\n\n🎵 \"Dreamy Flashback\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 재단사 이름은 제이콥 데이비스, 미국 네바다주 리노에 살았대요. 1874년 특허 소송 증언에서 이 이야기를 직접 했어요 (미국 국립문서보관소)\n· 특허가 나온 뒤 따라 만든 업체를 고소해 1875년에 이겼대요 (미국 국립문서보관소)\n· 1937년부터는 뒷주머니 리벳을 천으로 덮었는데, 리벳이 가구랑 말안장을 긁는다는 불만 때문이었대요 (리바이스 공식)\n📹 영상 출처(유튜브): Levi's®, Levi Strauss & Co., Levi's 다큐 'The 501 Jean: Stories of an Original', CBS Sunday Morning / 특허 그림: 미국 특허 139,121"
+    },
+    "instagram_reels": "청바지 주머니에 쇠단추를 박은 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #발명 #릴스",
+    "tiktok": "청바지 주머니에 쇠단추를 박은 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #발명",
+    "threads": "청바지 주머니에 쇠단추를 박은 이유",
+    "naver_clip": "청바지 주머니에 쇠단추를 박은 이유\n#청바지 #리바이스 #패션 #신기한사실 #역사 #발명"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 33.82,
+      "end_sec": 34.56
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 34.56,
+      "end_sec": 35.06
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 35.06,
+      "end_sec": 35.56
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 35.56,
+      "end_sec": 36.74
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 227.0,
+      "end_sec": 228.53
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 228.53,
+      "end_sec": 229.47
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 229.47,
+      "end_sec": 230.78
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 172.5,
+      "end_sec": 173.24
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 173.24,
+      "end_sec": 174.12
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 174.12,
+      "end_sec": 175.0
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 175.0,
+      "end_sec": 175.61
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 175.61,
+      "end_sec": 176.57
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 176.57,
+      "end_sec": 177.61
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 179.6,
+      "end_sec": 180.56
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 308.0,
+      "end_sec": 309.03
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 309.03,
+      "end_sec": 310.24
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 30.7,
+      "end_sec": 31.72
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 29.25,
+      "end_sec": 30.05
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US139121A/en",
+      "start_sec": 0.0,
+      "end_sec": 1.07
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://patents.google.com/patent/US139121A/en",
+      "start_sec": 1.07,
+      "end_sec": 2.02
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 213.5,
+      "end_sec": 215.05
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 215.05,
+      "end_sec": 216.09
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=1NVbPtmpEc4",
+      "start_sec": 61.05,
+      "end_sec": 61.87
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=1NVbPtmpEc4",
+      "start_sec": 61.87,
+      "end_sec": 63.03
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=kZ9hvYUbN8o",
+      "start_sec": 171.3,
+      "end_sec": 172.0
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 25.65,
+      "end_sec": 26.88
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 27.2,
+      "end_sec": 28.4
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=1NVbPtmpEc4",
+      "start_sec": 58.5,
+      "end_sec": 59.35
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6R9cAoCyatA",
+      "start_sec": 39.5,
+      "end_sec": 40.6
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LAxKoChwN8",
+      "start_sec": 67.75,
+      "end_sec": 68.66
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LAxKoChwN8",
+      "start_sec": 68.66,
+      "end_sec": 69.52
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=6LAxKoChwN8",
+      "start_sec": 69.52,
+      "end_sec": 70.56
+    }
+  ]
+}
