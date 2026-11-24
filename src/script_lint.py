@@ -42,6 +42,12 @@ BOUND = ("거", "것", "다음", "데", "덴", "때", "수", "줄", "척", "뒤"
 NUMLIKE = re.compile(r"^(\d|[천백십구팔칠육오사삼이일]+\s*(년|개|명|번|배|살))")
 
 
+def _has_year(ws):
+    """'1974년', '천구백칠십사 년'(띄어 씀) 모두 연도로 본다."""
+    j = " ".join(ws)
+    return bool(re.search(r"(\d{3,4}\s*년|[천구팔칠육오사삼이일백십]{3,}\s*년)", j))
+
+
 def _batchim(ch: str) -> bool:
     return "가" <= ch <= "힣" and (ord(ch) - 0xAC00) % 28 != 0
 
@@ -61,7 +67,8 @@ def _is_subject(w, i):
     if last in "은는" and nxt.startswith(BOUND):
         return False
     # '검은 줄', '작은 주머니는', '쓰는 접착제'처럼 뒤 낱말을 꾸미는 말(관형형)은 주어가 아니다
-    if last in "은는" and nxt and not NUMLIKE.match(nxt) and (SUBJ.match(nxt) or not nxt.endswith(ENDINGS)):
+    # 줄기가 3글자 이상('쓰리엠은', '컵라면은')이면 명사 + 주제 표지로 본다(관형형 줄기는 보통 1~2글자: 쓰는·덮은·나오는)
+    if last in "은는" and len(t) - 1 < 3 and nxt and not NUMLIKE.match(nxt) and (SUBJ.match(nxt) or not nxt.endswith(ENDINGS)):
         return False
     return True
 
@@ -73,7 +80,7 @@ def check_sentence(s: str):
     if idx is not None:
         if idx >= 5:
             out.append(("A", f"주어 '{w[idx]}' 앞 꾸밈 {idx}어절"))
-        elif idx >= 2 and any(YEAR.search(t) for t in w[:idx + 1]) and idx + 1 >= 3:
+        elif idx >= 2 and _has_year(w[:idx]):
             out.append(("A", f"연도 + 이름·직함이 주어 '{w[idx]}' 앞에 몰림"))
         tail = " ".join(w[idx + 1:])
         hv = [v for v in HUMAN_VERBS if v in tail]
