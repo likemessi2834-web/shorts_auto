@@ -1,0 +1,358 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 29.66,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "로봇청소기가",
+      "highlight_word": "로봇청소기",
+      "start_sec": 0.0,
+      "end_sec": 0.81,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "동그란 진짜 이유?",
+      "highlight_word": "동그란",
+      "start_sec": 0.81,
+      "end_sec": 2.1,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "구석 청소는",
+      "highlight_word": "구석",
+      "start_sec": 2.1,
+      "end_sec": 2.8,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "네모가 더",
+      "highlight_word": "네모",
+      "start_sec": 2.8,
+      "end_sec": 3.36,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "잘할 것 같은데",
+      "highlight_word": "잘할",
+      "start_sec": 3.36,
+      "end_sec": 4.35,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "display_text": "실제로 한 회사는",
+      "highlight_word": "한 회사",
+      "start_sec": 4.35,
+      "end_sec": 5.19,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "display_text": "D자 모양으로 만들어서",
+      "highlight_word": "D자",
+      "start_sec": 5.19,
+      "end_sec": 6.14,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "display_text": "구석 청소를 내세움",
+      "highlight_word": "구석 청소",
+      "start_sec": 6.14,
+      "end_sec": 7.54,
+      "duration_sec": 1.4
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 이 모양은",
+      "highlight_word": "근데",
+      "start_sec": 7.54,
+      "end_sec": 8.34,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "display_text": "좁은 데 들어가면",
+      "highlight_word": "좁은 데",
+      "start_sec": 8.34,
+      "end_sec": 9.05,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "display_text": "빠져나오기가 어려움",
+      "highlight_word": "어려움",
+      "start_sec": 9.05,
+      "end_sec": 10.33,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 시험",
+      "sentence_group_id": "2단계_1",
+      "display_text": "미국의 한 요리 매체가",
+      "highlight_word": "요리 매체",
+      "start_sec": 10.33,
+      "end_sec": 11.42,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 시험",
+      "sentence_group_id": "2단계_1",
+      "display_text": "직접 시험해 봤는데",
+      "highlight_word": "시험",
+      "start_sec": 11.42,
+      "end_sec": 12.66,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 시험 결과",
+      "sentence_group_id": "2단계_2",
+      "display_text": "D자 로봇이 자꾸 끼어서",
+      "highlight_word": "끼어서",
+      "start_sec": 12.66,
+      "end_sec": 13.96,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 시험 결과",
+      "sentence_group_id": "2단계_2",
+      "display_text": "계속 꺼내 줘야 했다고",
+      "highlight_word": "꺼내",
+      "start_sec": 13.96,
+      "end_sec": 15.24,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "display_text": "동그라면",
+      "highlight_word": "동그라면",
+      "start_sec": 15.24,
+      "end_sec": 15.76,
+      "duration_sec": 0.52
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그 자리에서 빙글 돌아",
+      "highlight_word": "빙글",
+      "start_sec": 15.76,
+      "end_sec": 16.73,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "display_text": "들어온 길 그대로",
+      "highlight_word": "들어온 길",
+      "start_sec": 16.73,
+      "end_sec": 17.36,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "display_text": "나올 수 있으니까",
+      "highlight_word": "나올 수",
+      "start_sec": 17.36,
+      "end_sec": 18.4,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "룸바 발명가",
+      "highlight_word": "룸바",
+      "start_sec": 18.4,
+      "end_sec": 19.11,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "조 존스도",
+      "highlight_word": "조 존스",
+      "start_sec": 19.11,
+      "end_sec": 19.64,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바퀴를 몸통",
+      "highlight_word": "바퀴",
+      "start_sec": 19.64,
+      "end_sec": 20.21,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "한가운데 줄에 달았음",
+      "highlight_word": "한가운데",
+      "start_sec": 20.21,
+      "end_sec": 21.56,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "display_text": "어디 부딪혀도",
+      "highlight_word": "부딪혀도",
+      "start_sec": 21.56,
+      "end_sec": 22.33,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "display_text": "제자리에서 돌아",
+      "highlight_word": "제자리",
+      "start_sec": 22.33,
+      "end_sec": 23.17,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "display_text": "빠져나오라고",
+      "highlight_word": "빠져나오라고",
+      "start_sec": 23.17,
+      "end_sec": 24.16,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "display_text": "다른 모양으론",
+      "highlight_word": "다른 모양",
+      "start_sec": 24.16,
+      "end_sec": 24.89,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "display_text": "이렇게 단순하고 확실하게",
+      "highlight_word": "단순하고 확실하게",
+      "start_sec": 24.89,
+      "end_sec": 26.15,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "display_text": "안 된다고 했음",
+      "highlight_word": "안 된다고",
+      "start_sec": 26.15,
+      "end_sec": 27.15,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "동그란 건",
+      "highlight_word": "동그란",
+      "start_sec": 27.15,
+      "end_sec": 27.69,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "구석보다 탈출을",
+      "highlight_word": "탈출",
+      "start_sec": 27.69,
+      "end_sec": 28.48,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "먼저 고른 설계",
+      "highlight_word": "먼저 고른",
+      "start_sec": 28.48,
+      "end_sec": 29.66,
+      "duration_sec": 1.18
+    }
+  ],
+  "bgm": {
+    "track": "the_builder",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.81,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 4.35,
+      "sfx_type": "proof_ding",
+      "context_reason": "3단계 핵심 팩트/수치 증거 ('실제로 한 회사는') 강조 띵(Ding)"
+    },
+    {
+      "time_sec": 7.5,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 이 모양은') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.998,
+    "bgm_under_db": -15.6
+  }
+}

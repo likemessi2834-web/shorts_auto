@@ -1,0 +1,303 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 24.8,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "첫 룸바는 원래",
+      "highlight_word": "첫 룸바",
+      "start_sec": 0.0,
+      "end_sec": 0.9,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "흡입 없이",
+      "highlight_word": "흡입 없이",
+      "start_sec": 0.9,
+      "end_sec": 1.4,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "쓸기만 할 뻔했음",
+      "highlight_word": "쓸기만",
+      "start_sec": 1.4,
+      "end_sec": 2.43,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 출처",
+      "sentence_group_id": "1단계_1",
+      "display_text": "룸바 발명가 조 존스가",
+      "highlight_word": "조 존스",
+      "start_sec": 2.43,
+      "end_sec": 3.79,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 출처",
+      "sentence_group_id": "1단계_1",
+      "display_text": "직접 쓴 글을 보면",
+      "highlight_word": "직접 쓴 글",
+      "start_sec": 3.79,
+      "end_sec": 4.95,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 막힘: 전기",
+      "sentence_group_id": "1단계_2",
+      "display_text": "로봇이 쓸 전기는",
+      "highlight_word": "전기",
+      "start_sec": 4.95,
+      "end_sec": 5.87,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 막힘: 전기",
+      "sentence_group_id": "1단계_2",
+      "display_text": "30와트 정도인데",
+      "highlight_word": "30와트",
+      "start_sec": 5.87,
+      "end_sec": 6.73,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 막힘: 전기",
+      "sentence_group_id": "1단계_2",
+      "display_text": "보통 청소기는",
+      "highlight_word": "보통 청소기",
+      "start_sec": 6.73,
+      "end_sec": 7.62,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 막힘: 전기",
+      "sentence_group_id": "1단계_2",
+      "display_text": "1200와트를 먹으니까",
+      "highlight_word": "1200와트",
+      "start_sec": 7.62,
+      "end_sec": 8.96,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 처음 설계",
+      "sentence_group_id": "1단계_3",
+      "display_text": "처음 설계는",
+      "highlight_word": "처음 설계",
+      "start_sec": 8.96,
+      "end_sec": 9.73,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 처음 설계",
+      "sentence_group_id": "1단계_3",
+      "display_text": "손으로 밀면 솔이 도는",
+      "highlight_word": "솔이 도는",
+      "start_sec": 9.73,
+      "end_sec": 10.68,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 처음 설계",
+      "sentence_group_id": "1단계_3",
+      "display_text": "카펫 밀대 방식이었음",
+      "highlight_word": "카펫 밀대",
+      "start_sec": 10.68,
+      "end_sec": 12.21,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 소비자 조사",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 소비자 조사에서",
+      "highlight_word": "소비자 조사",
+      "start_sec": 12.21,
+      "end_sec": 13.43,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 소비자 조사",
+      "sentence_group_id": "2단계_0",
+      "display_text": "청소기가 아니라",
+      "highlight_word": "청소기",
+      "start_sec": 13.43,
+      "end_sec": 14.15,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 소비자 조사",
+      "sentence_group_id": "2단계_0",
+      "display_text": "밀대라고 했더니",
+      "highlight_word": "밀대",
+      "start_sec": 14.15,
+      "end_sec": 15.23,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 피크: 절반",
+      "sentence_group_id": "3단계_0",
+      "display_text": "내겠다는 값을",
+      "highlight_word": "값",
+      "start_sec": 15.23,
+      "end_sec": 16.07,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 피크: 절반",
+      "sentence_group_id": "3단계_0",
+      "display_text": "평균 절반으로",
+      "highlight_word": "절반",
+      "start_sec": 16.07,
+      "end_sec": 16.73,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 피크: 절반",
+      "sentence_group_id": "3단계_0",
+      "display_text": "깎아 버림",
+      "highlight_word": "깎아",
+      "start_sec": 16.73,
+      "end_sec": 17.57,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 묘수: 흡입구",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그래서 흡입구를",
+      "highlight_word": "흡입구",
+      "start_sec": 17.57,
+      "end_sec": 18.36,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 묘수: 흡입구",
+      "sentence_group_id": "3단계_1",
+      "display_text": "좁게 하나 달고",
+      "highlight_word": "좁게",
+      "start_sec": 18.36,
+      "end_sec": 18.96,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 묘수: 흡입구",
+      "sentence_group_id": "3단계_1",
+      "display_text": "전체 전기의",
+      "highlight_word": "전체 전기",
+      "start_sec": 18.96,
+      "end_sec": 19.67,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 묘수: 흡입구",
+      "sentence_group_id": "3단계_1",
+      "display_text": "10%쯤만 쓰게 했고",
+      "highlight_word": "10%",
+      "start_sec": 19.67,
+      "end_sec": 21.05,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그 흡입구는",
+      "highlight_word": "흡입구",
+      "start_sec": 21.05,
+      "end_sec": 21.75,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "창문 닦는",
+      "highlight_word": "창문",
+      "start_sec": 21.75,
+      "end_sec": 22.25,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "고무 스퀴지처럼",
+      "highlight_word": "스퀴지",
+      "start_sec": 22.25,
+      "end_sec": 22.98,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "마루랑 타일 먼지를",
+      "highlight_word": "마루랑 타일",
+      "start_sec": 22.98,
+      "end_sec": 23.88,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "끌어당겼다고",
+      "highlight_word": "끌어당겼다고",
+      "start_sec": 23.88,
+      "end_sec": 24.8,
+      "duration_sec": 0.92
+    }
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.9,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 12.17,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 소비자 조사에') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 1.0,
+    "bgm_under_db": -15.7
+  }
+}
