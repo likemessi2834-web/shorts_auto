@@ -146,6 +146,7 @@ def build_contextual_sfx_and_bgm_mix(
     bgm_under_db: float = -18.0,
     bgm_gap_db: float = -10.0,
     orig_segments: Any = None,
+    intro_gain_db: float = 0.0,
 ) -> List[Dict[str, Any]]:
     """
     Reads `voice_wav` (44.1kHz mono PCM), overlays contextual SFX events at exact semantic timestamps
@@ -235,7 +236,14 @@ def build_contextual_sfx_and_bgm_mix(
         if "ㄷㄷ" in txt or "ㅋㅋ" in txt or "개킹받" in txt:
             _overlay(_synth_pop(0.09, 680, 220, 0.20), st_s + 0.1, "emotion_pop", f"감정/구어체 리액션 ('{txt[:10]}') 타격 팝")
 
-    mixed = np.clip(audio + bgm_bed + sfx_track, -0.98, 0.98)
+    mixed = audio + bgm_bed + sfx_track
+    if intro_gain_db:
+        # T-121 (FD-0052): 100만+ refs start ~5 dB quieter than their whole clip; ours started louder.
+        # Ramp from intro_gain_db at 0s back to 0 dB at 1.2s (loudnorm later keeps the relative shape).
+        n_r = min(len(mixed), int(1.2 * framerate))
+        ramp = np.power(10.0, (intro_gain_db * (1.0 - np.arange(n_r) / max(1, n_r))) / 20.0).astype(np.float32)
+        mixed[:n_r] *= ramp
+    mixed = np.clip(mixed, -0.98, 0.98)
     pcm16 = (mixed * 32767.0).astype(np.int16)
 
     with wave.open(str(out_mixed_wav), "wb") as wf_out:

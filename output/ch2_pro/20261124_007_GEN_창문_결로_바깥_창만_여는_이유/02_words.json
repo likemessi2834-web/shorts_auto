@@ -316,7 +316,7 @@
   ],
   "bgm": {
     "track": "monkeys_spinning_monkeys",
-    "under_db": -18.0
+    "under_db": -21.0
   },
   "sfx_events": [
     {
@@ -337,7 +337,7 @@
   ],
   "original_audio_slots": [],
   "mix_stats": {
-    "bgm_on_speech": 0.991,
-    "bgm_under_db": -15.4
+    "bgm_on_speech": 0.981,
+    "bgm_under_db": -18.3
   }
 }
