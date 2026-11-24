@@ -14,6 +14,117 @@
                 "_doc": "T-067 종합 채널. 영상마다 소재의 원래 계정 레이아웃을 03_timeline.json layout_id로 지정한다(ch1형 → LayoutA_GiftShopWhite_ch4, ch2형 → LayoutC_CelebrityRecipe_ch4, ch3형 → LayoutD_DarkNewsFomo_ch4; _ch4 키는 원본과 같고 ① 배지 옆 ch4 프로필만 추가, T-068). 여기 layout_id는 지정이 없을 때의 기본값."}
   },
   "layouts": {
+    "LayoutC_Full_T120": {
+      "source_bottom_trim": 0.2,
+      "audio": {
+        "_doc": "T-100 (DEC-071, FD-0021·0023): 실제 배경음악(assets/bgm, CC BY 4.0, 설명란 크레딧)을 말 밑 -18dB·쉼 -10dB로 깔고 전체 -14 LUFS. 영상별 곡은 03_timeline.json bgm.track(없으면 bgm_default). 자막마다 틱은 끔(레퍼런스 1.5/10초 vs 우리 6.6).",
+        "bgm_default": "monkeys_spinning_monkeys",
+        "bgm_under_db": -18.0,
+        "bgm_gap_db": -10.0,
+        "target_lufs": -14
+      },
+      "label": "T-120 시안: 영상 화면 꽉 채움(레퍼런스 fqW2EnZ3c4o 비율), 제목·자막은 영상 위 글자",
+      "bg": [
+        0,
+        0,
+        0
+      ],
+      "badge": {
+        "mode": "none"
+      },
+      "banner": {
+        "zone": [
+          235,
+          465
+        ],
+        "max_width": 940,
+        "font": 108,
+        "colors": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            205,
+            185,
+            255
+          ]
+        ],
+        "highlight_color": [
+          100,
+          220,
+          255
+        ],
+        "stroke": 8,
+        "shadow": [
+          3,
+          3
+        ],
+        "max_single_line_chars": 15
+      },
+      "divider": null,
+      "caption": {
+        "mode": "single",
+        "y": 1080,
+        "font": 72,
+        "center_x": 540,
+        "max_width": 672,
+        "color": [
+          255,
+          255,
+          255
+        ],
+        "highlight_color": [
+          100,
+          220,
+          255
+        ],
+        "stroke": 5,
+        "shadow": [
+          3,
+          3
+        ],
+        "stroke_fill": [
+          0,
+          0,
+          0
+        ],
+        "shadow_color": [
+          0,
+          0,
+          0,
+          210
+        ],
+        "anim": "pop",
+        "pop_scale": 1.15,
+        "pop_sec": 0.1,
+        "tick_sfx": false
+      },
+      "video": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "source_line": {
+        "y": 1522,
+        "font": 36,
+        "bold": true,
+        "color": [
+          230,
+          230,
+          230
+        ],
+        "prefix": "출처"
+      },
+      "video_motion": {
+        "push_in_per_sec": 0.05,
+        "continuous_push_in_per_sec": 0.015
+      },
+      "video_frame": null,
+      "opening_spotlight": null
+    },
     "LayoutA_GiftShopWhite": {
       "source_bottom_trim": 0.2,
       "_doc_DEC078": "원본에 박힌 자막(클립 아래 20%)을 잘라 안 보이게 함. 우리 자막·출처 줄은 유지(사용자 2026-11-24)",
