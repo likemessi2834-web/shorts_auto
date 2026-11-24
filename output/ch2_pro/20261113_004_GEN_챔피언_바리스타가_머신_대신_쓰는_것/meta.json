@@ -3,8 +3,8 @@
   "account_code": "ch2_pro",
   "ref_video_id": "AWUPekZETjs",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-23T22:43:57.509215",
+  "status": "uploaded",
+  "created_at": "2026-11-24T11:05:21.314212",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "챔피언 바리스타의 머신 없는 라떼아트 비법",
@@ -220,5 +220,11 @@
       "start_sec": 213.5,
       "end_sec": 214.68
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "L4KUXnLkvl4",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-25T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/L4KUXnLkvl4"
+  }
 }
