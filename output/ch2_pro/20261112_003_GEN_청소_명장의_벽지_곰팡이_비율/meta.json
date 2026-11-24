@@ -3,8 +3,8 @@
   "account_code": "ch2_pro",
   "ref_video_id": "8Ed-7lqdznc",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T19:05:20.917586",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:07:33.453397",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "청소 명장의 벽지 곰팡이 비율",
@@ -241,5 +241,11 @@
       "start_sec": 953.1,
       "end_sec": 953.79
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "ymblKwPxCaQ",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-19T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/ymblKwPxCaQ"
+  }
 }

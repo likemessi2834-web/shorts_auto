@@ -268,16 +268,19 @@ def create_overlay_png_for_caption(
         draw.rectangle([vx - vf["width"], vy - vf["width"], vx + vw + vf["width"] - 1, vy + vh + vf["width"] - 1],
                        outline=_rgb(vf["color"]) + (255,), width=vf["width"])
     draw.rectangle([vx, vy, vx + vw - 1, vy + vh - 1], fill=(0, 0, 0, 0))
-    # (1) channel badge
+    # (1) channel badge (T-077: mode "none" = no badge, only the ② title above the video)
     bd = spec["badge"]
     if bd["mode"] == "band":
         draw.rectangle([0, 0, 1080, bd["band_h"]], fill=_rgb(bd["fill"]) + (255,))
         draw.line([(0, bd["band_h"]), (1080, bd["band_h"])], fill=(30, 30, 30, 255), width=3)
-    badge_col = _rgb(bd["text_color"])
-    f_badge = fit_font_to_width(draw, channel_badge, max_width=860, start_size=bd["font"], min_size=28)
-    hb = draw.textbbox((0, 0), channel_badge, font=f_badge)
-    av = bd.get("avatar")
-    if av:
+    if bd["mode"] != "none":
+        badge_col = _rgb(bd["text_color"])
+        f_badge = fit_font_to_width(draw, channel_badge, max_width=860, start_size=bd["font"], min_size=28)
+        hb = draw.textbbox((0, 0), channel_badge, font=f_badge)
+    av = bd.get("avatar") if bd["mode"] != "none" else None
+    if bd["mode"] == "none":
+        pass
+    elif av:
         # T-024: circular channel profile left of the badge text; [avatar + gap + text] centered, text ink centered on avatar.
         sz, rw = av["size"], av["ring_w"]
         text_w = hb[2] - hb[0]
@@ -398,7 +401,7 @@ def create_opening_card_png(out_png: Path, layout_id: str, banner_title: str, ba
                   fill=_rgb(sp["strip_text_color"]) + (255,))
         img.save(out_png)
         return True
-    band_h = spec["badge"]["band_h"]
+    band_h = spec["badge"].get("band_h", 0)  # T-077: no badge band -> 0
     alpha = Image.new("L", (W, H), a)
     s0, s1 = sp["window"]
     fd = sp["window_fade"]
@@ -413,8 +416,9 @@ def create_opening_card_png(out_png: Path, layout_id: str, banner_title: str, ba
     draw = ImageDraw.Draw(img)
     dimmed_bg = tuple(int(round(c * (255 - a) / 255)) for c in spec["bg"])
     draw.rectangle([0, band_h, W, sp["cover_to"]], fill=dimmed_bg + (255,))
-    draw.rectangle([0, 0, W, band_h - 1], fill=_rgb(sp["band_fill"]) + (255,))
-    draw.line([(0, band_h), (W, band_h)], fill=(0, 0, 0, 255), width=3)
+    if band_h > 0:
+        draw.rectangle([0, 0, W, band_h - 1], fill=_rgb(sp["band_fill"]) + (255,))
+        draw.line([(0, band_h), (W, band_h)], fill=(0, 0, 0, 255), width=3)
     dv = spec.get("divider")
     if dv:
         draw.line([(dv["x"][0], dv["y"]), (dv["x"][1], dv["y"])], fill=_rgb(sp["divider_color"]) + (255,), width=dv["width"])
@@ -591,7 +595,10 @@ def render_final_short(
             kb_w = int(vw * zoom_mult)
             kb_h = int(vh * zoom_mult)
             spec = get_layout_spec(layout_id)
-            fit_chain = ""
+            # DEC-078: hide subtitles burned into the source (bottom band of the clip) by cutting that band off
+            # before fitting, so only our own caption shows. Fraction of source height, per layout.
+            trim = float(spec.get("source_bottom_trim", 0) or 0)
+            fit_chain = f"crop=iw:trunc(ih*{1 - trim:.3f}/2)*2:0:0," if trim else ""
             vm = spec.get("video_motion") or {}
             push = vm.get("continuous_push_in_per_sec", vm.get("push_in_per_sec", 0)) if is_cont else vm.get("push_in_per_sec", 0)
             if push:
@@ -603,9 +610,11 @@ def render_final_short(
                 # (fw x fh, same as scale=...:force_original_aspect_ratio=increase of the kb box), scale it by the
                 # zoom factor, and crop with the same per-frame size so the crop center stays fixed (anchor fy).
                 sw, sh = _probe_video_size(scene_clip)
+                if trim:
+                    sh = 2 * int(sh * (1 - trim) / 2)
                 k = max(kb_w / sw, kb_h / sh)
                 fw, fh = 2 * math.ceil(sw * k / 2), 2 * math.ceil(sh * k / 2)
-                fit_chain = f"scale={fw}:{fh},"
+                fit_chain += f"scale={fw}:{fh},"
                 scale_expr = f"setpts=PTS-STARTPTS,scale=w='trunc({fw}*{zf}/2)*2':h='trunc({fh}*{zf}/2)*2':eval=frame"
                 crop_expr = (f"crop={vw}:{vh}:x='(trunc({fw}*{zf}/2)*2-{vw})/2':"
                              f"y='(trunc({fh}*{zf}/2)*2-{vh})*{fy}'")

@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-18T01:08:13+09:00",
+   "steps": [
+    {
+     "t": "01:08:26",
+     "msg": "plan",
+     "day": "2026-11-24",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "01:08:50",
+     "msg": "uploaded",
+     "video_id": "yBq2WUDiyek",
+     "is_short": true
+    },
+    {
+     "t": "01:09:30",
+     "msg": "scheduled",
+     "dir": "20261113_006_GEN_와이퍼를_아무도_안_사_준_이유",
+     "video_id": "yBq2WUDiyek",
+     "schedule": "2026. 11. 24. 오전 11:00"
+    },
+    {
+     "t": "01:09:57",
+     "msg": "uploaded",
+     "video_id": "ECBIUKbIUo8",
+     "is_short": true
+    },
+    {
+     "t": "01:10:37",
+     "msg": "scheduled",
+     "dir": "20261115_009_GEN_모든_운전자가_신세_진_와이퍼",
+     "video_id": "ECBIUKbIUo8",
+     "schedule": "2026. 11. 24. 오후 6:00"
+    },
+    {
+     "t": "01:10:37",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

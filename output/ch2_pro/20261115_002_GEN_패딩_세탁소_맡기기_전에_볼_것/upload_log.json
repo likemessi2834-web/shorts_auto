@@ -1,0 +1,35 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-23T21:47:30+09:00",
+   "steps": [
+    {
+     "t": "21:48:40",
+     "msg": "FAILED",
+     "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*='댓글']:visible\").first\n    - locator resolved to <button title=\"\" aria-label=\"댓글 보기\" aria-disabled=\"false\" class=\"ytSpecButtonShapeNextHost ytSpecButtonShapeNextTonal ytSpecButtonShapeNextMono ytSpecButtonShapeNextSizeL ytSpecButtonShapeNextIconButton ytSpecButtonShapeNextEnableBackdropFilterExperiment ytSpecButtonShapeNextMainstageIconSize ytSpecButtonShapeNextMainstagePadding\">…</button>\n  - attemptin",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch2_pro\\20261115_002_GEN_패딩_세탁소_맡기기_전에_볼_것\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T22:44:34+09:00",
+   "steps": [
+    {
+     "t": "22:45:07",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "22:45:36",
+     "msg": "comment posted",
+     "video_id": "OK8-SUmZ13I"
+    },
+    {
+     "t": "22:45:41",
+     "msg": "NEEDS USER",
+     "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
+    }
+   ]
+  }
+ ]
+}

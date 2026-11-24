@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T11:35:39+09:00",
+   "steps": [
+    {
+     "t": "11:36:18",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "11:36:18",
+     "msg": "plan",
+     "day": "2026-11-26",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:37:19",
+     "msg": "uploaded",
+     "video_id": "iglD37L7A4Q",
+     "is_short": true
+    },
+    {
+     "t": "11:38:19",
+     "msg": "scheduled",
+     "dir": "20261113_005_GEN_칼_말고_돌을_가는_셰프",
+     "video_id": "iglD37L7A4Q",
+     "schedule": "2026. 11. 26. 오전 11:00"
+    },
+    {
+     "t": "11:39:31",
+     "msg": "uploaded",
+     "video_id": "1f6rx2-fbkI",
+     "is_short": true
+    },
+    {
+     "t": "11:40:31",
+     "msg": "scheduled",
+     "dir": "20261115_009_GEN_숫돌_가루를_안_씻는_이유",
+     "video_id": "1f6rx2-fbkI",
+     "schedule": "2026. 11. 26. 오후 6:00"
+    },
+    {
+     "t": "11:40:31",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

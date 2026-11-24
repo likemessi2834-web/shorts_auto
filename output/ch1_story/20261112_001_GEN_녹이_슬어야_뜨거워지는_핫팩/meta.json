@@ -3,8 +3,8 @@
   "account_code": "ch1_story",
   "ref_video_id": "48PbLQ5az6k",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T20:35:13.902061",
+  "status": "uploaded",
+  "created_at": "2026-11-16T21:39:52.399833",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "녹이 슬어야 뜨거워지는 핫팩",
@@ -35,8 +35,12 @@
       "slot": 1,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=fcrQj499L54",
-      "start_sec": 4.0,
-      "end_sec": 5.7
+      "start_sec": 4.4,
+      "end_sec": 5.7,
+      "replaced_from": {
+        "source_start_sec": 4.0,
+        "reason": "T-074: 앞 0.37초 검은 글자 카드('…군대 생각나네') 제외(L-VIS-018)"
+      }
     },
     {
       "slot": 2,
@@ -228,10 +232,10 @@
       "end_sec": 32.0
     }
   ],
-  "ab_test": {
-    "variant": "A",
-    "pair_folder": "20261115_002_GEN_핫팩_달고_사는_사람이_몰랐던_것",
-    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
-    "task": "T-074"
+  "youtube": {
+    "video_id": "TCp7cqqNUF8",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-25T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/TCp7cqqNUF8"
   }
 }

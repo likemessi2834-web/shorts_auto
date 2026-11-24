@@ -1,6 +1,7 @@
 {
-  "voice_preset": "jihoon_energetic",
-  "total_duration_sec": 30.54,
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch3",
+  "total_duration_sec": 33.75,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +10,8 @@
       "display_text": "장동건이 매일 밤",
       "highlight_word": "매일 밤",
       "start_sec": 0.0,
-      "end_sec": 0.96,
-      "duration_sec": 0.96
+      "end_sec": 1.15,
+      "duration_sec": 1.15
     },
     {
       "index": 1,
@@ -18,9 +19,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "먹는다는 땅콩이 있음",
       "highlight_word": "땅콩",
-      "start_sec": 0.96,
-      "end_sec": 2.2,
-      "duration_sec": 1.24
+      "start_sec": 1.15,
+      "end_sec": 2.76,
+      "duration_sec": 1.61
     },
     {
       "index": 2,
@@ -28,9 +29,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "아내 고소영이",
       "highlight_word": "고소영",
-      "start_sec": 2.2,
-      "end_sec": 3.05,
-      "duration_sec": 0.85
+      "start_sec": 2.76,
+      "end_sec": 3.73,
+      "duration_sec": 0.97
     },
     {
       "index": 3,
@@ -38,9 +39,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "직접 밝힌 건데",
       "highlight_word": "직접",
-      "start_sec": 3.05,
-      "end_sec": 3.9,
-      "duration_sec": 0.85
+      "start_sec": 3.73,
+      "end_sec": 4.57,
+      "duration_sec": 0.84
     },
     {
       "index": 4,
@@ -48,9 +49,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "남편 간식 1순위는",
       "highlight_word": "1순위",
-      "start_sec": 3.9,
-      "end_sec": 5.04,
-      "duration_sec": 1.14
+      "start_sec": 4.57,
+      "end_sec": 5.82,
+      "duration_sec": 1.25
     },
     {
       "index": 5,
@@ -58,9 +59,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "현대백화점 땅콩이라고 함",
       "highlight_word": "현대백화점",
-      "start_sec": 5.04,
-      "end_sec": 6.61,
-      "duration_sec": 1.57
+      "start_sec": 5.82,
+      "end_sec": 7.69,
+      "duration_sec": 1.87
     },
     {
       "index": 6,
@@ -68,9 +69,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "근데 고소영은",
       "highlight_word": "근데",
-      "start_sec": 6.61,
-      "end_sec": 7.47,
-      "duration_sec": 0.86
+      "start_sec": 7.69,
+      "end_sec": 8.67,
+      "duration_sec": 0.98
     },
     {
       "index": 7,
@@ -78,9 +79,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "장 보는 곳이",
       "highlight_word": "장 보는 곳",
-      "start_sec": 7.47,
-      "end_sec": 8.18,
-      "duration_sec": 0.71
+      "start_sec": 8.67,
+      "end_sec": 9.32,
+      "duration_sec": 0.65
     },
     {
       "index": 8,
@@ -88,9 +89,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "품목마다 다른데",
       "highlight_word": "품목마다",
-      "start_sec": 8.18,
-      "end_sec": 9.18,
-      "duration_sec": 1.0
+      "start_sec": 9.32,
+      "end_sec": 10.11,
+      "duration_sec": 0.79
     },
     {
       "index": 9,
@@ -98,9 +99,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "현대백화점에선 일단 땅콩임",
       "highlight_word": "일단 땅콩",
-      "start_sec": 9.18,
-      "end_sec": 10.89,
-      "duration_sec": 1.71
+      "start_sec": 10.11,
+      "end_sec": 12.36,
+      "duration_sec": 2.25
     },
     {
       "index": 10,
@@ -108,9 +109,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "어쩔 땐 정말",
       "highlight_word": "정말",
-      "start_sec": 10.89,
-      "end_sec": 11.68,
-      "duration_sec": 0.79
+      "start_sec": 12.36,
+      "end_sec": 13.36,
+      "duration_sec": 1.0
     },
     {
       "index": 11,
@@ -118,9 +119,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "땅콩만 사서",
       "highlight_word": "땅콩만",
-      "start_sec": 11.68,
-      "end_sec": 12.47,
-      "duration_sec": 0.79
+      "start_sec": 13.36,
+      "end_sec": 14.1,
+      "duration_sec": 0.74
     },
     {
       "index": 12,
@@ -128,9 +129,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "바로 나온다고 함",
       "highlight_word": "바로",
-      "start_sec": 12.47,
-      "end_sec": 13.56,
-      "duration_sec": 1.09
+      "start_sec": 14.1,
+      "end_sec": 15.31,
+      "duration_sec": 1.21
     },
     {
       "index": 13,
@@ -138,9 +139,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "견과류 코너에선",
       "highlight_word": "견과류",
-      "start_sec": 13.56,
-      "end_sec": 14.51,
-      "duration_sec": 0.95
+      "start_sec": 15.31,
+      "end_sec": 16.3,
+      "duration_sec": 0.99
     },
     {
       "index": 14,
@@ -148,9 +149,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "저번 주에도 사 가셨다며",
       "highlight_word": "저번 주",
-      "start_sec": 14.51,
-      "end_sec": 15.87,
-      "duration_sec": 1.36
+      "start_sec": 16.3,
+      "end_sec": 17.6,
+      "duration_sec": 1.3
     },
     {
       "index": 15,
@@ -158,9 +159,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "알아볼 정도의 단골임",
       "highlight_word": "단골",
-      "start_sec": 15.87,
-      "end_sec": 17.1,
-      "duration_sec": 1.23
+      "start_sec": 17.6,
+      "end_sec": 19.17,
+      "duration_sec": 1.57
     },
     {
       "index": 16,
@@ -168,9 +169,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "매일 밤 먹다 보니",
       "highlight_word": "매일 밤",
-      "start_sec": 17.1,
-      "end_sec": 18.11,
-      "duration_sec": 1.01
+      "start_sec": 19.17,
+      "end_sec": 20.14,
+      "duration_sec": 0.97
     },
     {
       "index": 17,
@@ -178,9 +179,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "두 봉지로도",
       "highlight_word": "두 봉지",
-      "start_sec": 18.11,
-      "end_sec": 18.83,
-      "duration_sec": 0.72
+      "start_sec": 20.14,
+      "end_sec": 20.91,
+      "duration_sec": 0.77
     },
     {
       "index": 18,
@@ -188,9 +189,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "일주일을 못 버팀",
       "highlight_word": "일주일",
-      "start_sec": 18.83,
-      "end_sec": 19.83,
-      "duration_sec": 1.0
+      "start_sec": 20.91,
+      "end_sec": 22.19,
+      "duration_sec": 1.28
     },
     {
       "index": 19,
@@ -198,9 +199,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "게다가 이 땅콩은",
       "highlight_word": "게다가",
-      "start_sec": 19.83,
-      "end_sec": 20.86,
-      "duration_sec": 1.03
+      "start_sec": 22.19,
+      "end_sec": 23.26,
+      "duration_sec": 1.07
     },
     {
       "index": 20,
@@ -208,9 +209,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "조금씩만 들어와서",
       "highlight_word": "조금씩만",
-      "start_sec": 20.86,
-      "end_sec": 22.03,
-      "duration_sec": 1.17
+      "start_sec": 23.26,
+      "end_sec": 24.19,
+      "duration_sec": 0.93
     },
     {
       "index": 21,
@@ -218,9 +219,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "매대에 늘",
       "highlight_word": "늘",
-      "start_sec": 22.03,
-      "end_sec": 22.62,
-      "duration_sec": 0.59
+      "start_sec": 24.19,
+      "end_sec": 24.92,
+      "duration_sec": 0.73
     },
     {
       "index": 22,
@@ -228,9 +229,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "요만큼밖에 없음",
       "highlight_word": "요만큼",
-      "start_sec": 22.62,
-      "end_sec": 23.64,
-      "duration_sec": 1.02
+      "start_sec": 24.92,
+      "end_sec": 26.19,
+      "duration_sec": 1.27
     },
     {
       "index": 23,
@@ -238,9 +239,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "그래서 갈 때마다",
       "highlight_word": "갈 때마다",
-      "start_sec": 23.64,
-      "end_sec": 24.6,
-      "duration_sec": 0.96
+      "start_sec": 26.19,
+      "end_sec": 27.12,
+      "duration_sec": 0.93
     },
     {
       "index": 24,
@@ -248,9 +249,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "없어질까 봐",
       "highlight_word": "없어질까",
-      "start_sec": 24.6,
-      "end_sec": 25.29,
-      "duration_sec": 0.69
+      "start_sec": 27.12,
+      "end_sec": 27.96,
+      "duration_sec": 0.84
     },
     {
       "index": 25,
@@ -258,9 +259,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "불안하다고 함",
       "highlight_word": "불안",
-      "start_sec": 25.29,
-      "end_sec": 26.11,
-      "duration_sec": 0.82
+      "start_sec": 27.96,
+      "end_sec": 29.03,
+      "duration_sec": 1.07
     },
     {
       "index": 26,
@@ -268,9 +269,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "고소영 말로는",
       "highlight_word": "고소영",
-      "start_sec": 26.11,
-      "end_sec": 26.92,
-      "duration_sec": 0.81
+      "start_sec": 29.03,
+      "end_sec": 29.89,
+      "duration_sec": 0.86
     },
     {
       "index": 27,
@@ -278,9 +279,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "땅콩은 많이 사 두지 말고",
       "highlight_word": "많이",
-      "start_sec": 26.92,
-      "end_sec": 28.26,
-      "duration_sec": 1.34
+      "start_sec": 29.89,
+      "end_sec": 31.15,
+      "duration_sec": 1.26
     },
     {
       "index": 28,
@@ -288,9 +289,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "그때그때 사서",
       "highlight_word": "그때그때",
-      "start_sec": 28.26,
-      "end_sec": 29.07,
-      "duration_sec": 0.81
+      "start_sec": 31.15,
+      "end_sec": 32.2,
+      "duration_sec": 1.05
     },
     {
       "index": 29,
@@ -298,11 +299,15 @@
       "sentence_group_id": "4단계_0",
       "display_text": "신선하게 먹어야 한다고 함",
       "highlight_word": "신선하게",
-      "start_sec": 29.07,
-      "end_sec": 30.54,
-      "duration_sec": 1.47
+      "start_sec": 32.2,
+      "end_sec": 33.75,
+      "duration_sec": 1.55
     }
   ],
+  "bgm": {
+    "track": "cut_and_run",
+    "under_db": -18.0
+  },
   "sfx_events": [
     {
       "time_sec": 0.02,
@@ -310,154 +315,19 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 0.96,
+      "time_sec": 1.15,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 2.2,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('아내 고소영이')"
-    },
-    {
-      "time_sec": 3.05,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('직접 밝힌 건데')"
-    },
-    {
-      "time_sec": 3.9,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('남편 간식 1순위는')"
-    },
-    {
-      "time_sec": 5.04,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('현대백화점 땅콩이라')"
-    },
-    {
-      "time_sec": 6.57,
+      "time_sec": 7.65,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('근데 고소영은') 모멘텀 전환 후시(Whoosh)"
-    },
-    {
-      "time_sec": 6.61,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('근데 고소영은')"
-    },
-    {
-      "time_sec": 7.47,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('장 보는 곳이')"
-    },
-    {
-      "time_sec": 8.18,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('품목마다 다른데')"
-    },
-    {
-      "time_sec": 9.18,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('현대백화점에선 일단')"
-    },
-    {
-      "time_sec": 10.89,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('어쩔 땐 정말')"
-    },
-    {
-      "time_sec": 11.68,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('땅콩만 사서')"
-    },
-    {
-      "time_sec": 12.47,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('바로 나온다고 함')"
-    },
-    {
-      "time_sec": 13.56,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('견과류 코너에선')"
-    },
-    {
-      "time_sec": 14.51,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('저번 주에도 사 가')"
-    },
-    {
-      "time_sec": 15.87,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('알아볼 정도의 단골')"
-    },
-    {
-      "time_sec": 17.1,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('매일 밤 먹다 보니')"
-    },
-    {
-      "time_sec": 18.11,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('두 봉지로도')"
-    },
-    {
-      "time_sec": 18.83,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('일주일을 못 버팀')"
-    },
-    {
-      "time_sec": 19.83,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('게다가 이 땅콩은')"
-    },
-    {
-      "time_sec": 20.86,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('조금씩만 들어와서')"
-    },
-    {
-      "time_sec": 22.03,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('매대에 늘')"
-    },
-    {
-      "time_sec": 22.62,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('요만큼밖에 없음')"
-    },
-    {
-      "time_sec": 23.64,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그래서 갈 때마다')"
-    },
-    {
-      "time_sec": 24.6,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('없어질까 봐')"
-    },
-    {
-      "time_sec": 25.29,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('불안하다고 함')"
-    },
-    {
-      "time_sec": 26.11,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('고소영 말로는')"
-    },
-    {
-      "time_sec": 26.92,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('땅콩은 많이 사 두')"
-    },
-    {
-      "time_sec": 28.26,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('그때그때 사서')"
-    },
-    {
-      "time_sec": 29.07,
-      "sfx_type": "caption_tick",
-      "context_reason": "자막/컷 전환 틱 ('신선하게 먹어야 한')"
     }
-  ]
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.743,
+    "bgm_under_db": -19.2
+  }
 }

@@ -1,0 +1,403 @@
+{
+  "voice_preset": "typecast_ch2",
+  "total_duration_sec": 23.96,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "display_text": "부침가루를 자꾸",
+      "highlight_word": "부침가루",
+      "start_sec": 0.0,
+      "end_sec": 0.76,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_0",
+      "display_text": "또 사게 되는 이유?",
+      "highlight_word": "또",
+      "start_sec": 0.76,
+      "end_sec": 1.6,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "display_text": "정리 유튜버 살림스튜디오도",
+      "highlight_word": "살림스튜디오도",
+      "start_sec": 1.6,
+      "end_sec": 2.68,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 공감형 불만",
+      "sentence_group_id": "1단계_1",
+      "display_text": "이게 지겨웠대",
+      "highlight_word": "지겨웠대",
+      "start_sec": 2.68,
+      "end_sec": 3.37,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_0",
+      "display_text": "가끔 쓰는 가루는",
+      "highlight_word": "가루는",
+      "start_sec": 3.37,
+      "end_sec": 4.32,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_0",
+      "display_text": "안쪽으로 밀려서",
+      "highlight_word": "안쪽으로",
+      "start_sec": 4.32,
+      "end_sec": 4.87,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_0",
+      "display_text": "없는 줄 알고 또 사잖아",
+      "highlight_word": "또 사잖아",
+      "start_sec": 4.87,
+      "end_sec": 6.19,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_1",
+      "display_text": "근데 다이소 투명 수납함",
+      "highlight_word": "투명 수납함",
+      "start_sec": 6.19,
+      "end_sec": 7.73,
+      "duration_sec": 1.54
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_1",
+      "display_text": "하나로",
+      "highlight_word": "하나로",
+      "start_sec": 7.73,
+      "end_sec": 8.37,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
+      "sentence_group_id": "2단계_1",
+      "display_text": "이 버릇을 끊었다는데",
+      "highlight_word": "끊었다는데",
+      "start_sec": 8.37,
+      "end_sec": 9.67,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "소분하고 남은 가루 양념을",
+      "highlight_word": "가루 양념을",
+      "start_sec": 9.67,
+      "end_sec": 11.2,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "비슷한 것끼리",
+      "highlight_word": "끼리",
+      "start_sec": 11.2,
+      "end_sec": 11.82,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_0",
+      "display_text": "한 통에 모아 두는 거",
+      "highlight_word": "한 통에",
+      "start_sec": 11.82,
+      "end_sec": 12.76,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그랬더니",
+      "highlight_word": "그랬더니",
+      "start_sec": 12.76,
+      "end_sec": 13.19,
+      "duration_sec": 0.43
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "하나 더 사려 해도",
+      "highlight_word": "하나 더",
+      "start_sec": 13.19,
+      "end_sec": 13.93,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "넣을 자리가 없어서",
+      "highlight_word": "자리가 없어서",
+      "start_sec": 13.93,
+      "end_sec": 14.98,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "통 하나가",
+      "highlight_word": "통 하나가",
+      "start_sec": 14.98,
+      "end_sec": 15.37,
+      "duration_sec": 0.39
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "재고 관리까지 해 주네",
+      "highlight_word": "재고 관리",
+      "start_sec": 15.37,
+      "end_sec": 16.32,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_2",
+      "display_text": "통째로 꺼내면",
+      "highlight_word": "통째로",
+      "start_sec": 16.32,
+      "end_sec": 16.99,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_2",
+      "display_text": "뭐가 얼마나 남았는지",
+      "highlight_word": "얼마나",
+      "start_sec": 16.99,
+      "end_sec": 17.8,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_2",
+      "display_text": "바로 보인대",
+      "highlight_word": "바로",
+      "start_sec": 17.8,
+      "end_sec": 18.5,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_3",
+      "display_text": "높은 칸이라",
+      "highlight_word": "높은 칸",
+      "start_sec": 18.5,
+      "end_sec": 19.16,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_3",
+      "display_text": "엎으면 대참사니까",
+      "highlight_word": "대참사",
+      "start_sec": 19.16,
+      "end_sec": 20.5,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
+      "sentence_group_id": "3단계_3",
+      "display_text": "앞에 큰 손잡이도 붙임",
+      "highlight_word": "손잡이",
+      "start_sec": 20.5,
+      "end_sec": 21.72,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 질문(⑦) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "지금 찬장 열어 보면",
+      "highlight_word": "찬장",
+      "start_sec": 21.72,
+      "end_sec": 22.8,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 질문(⑦) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "부침가루 몇 봉지 나와?",
+      "highlight_word": "몇 봉지",
+      "start_sec": 22.8,
+      "end_sec": 23.96,
+      "duration_sec": 1.16
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.76,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.6,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('정리 유튜버 살림스')"
+    },
+    {
+      "time_sec": 2.68,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이게 지겨웠대')"
+    },
+    {
+      "time_sec": 3.33,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('가끔 쓰는 가루는') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 3.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('가끔 쓰는 가루는')"
+    },
+    {
+      "time_sec": 4.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('안쪽으로 밀려서')"
+    },
+    {
+      "time_sec": 4.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('없는 줄 알고 또 ')"
+    },
+    {
+      "time_sec": 6.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 다이소 투명 ')"
+    },
+    {
+      "time_sec": 7.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하나로')"
+    },
+    {
+      "time_sec": 8.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 버릇을 끊었다는')"
+    },
+    {
+      "time_sec": 9.67,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('소분하고 남은 가루')"
+    },
+    {
+      "time_sec": 11.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('비슷한 것끼리')"
+    },
+    {
+      "time_sec": 11.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('한 통에 모아 두는')"
+    },
+    {
+      "time_sec": 12.76,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그랬더니')"
+    },
+    {
+      "time_sec": 13.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하나 더 사려 해도')"
+    },
+    {
+      "time_sec": 13.93,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('넣을 자리가 없어서')"
+    },
+    {
+      "time_sec": 14.98,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('통 하나가')"
+    },
+    {
+      "time_sec": 15.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('재고 관리까지 해 ')"
+    },
+    {
+      "time_sec": 16.32,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('통째로 꺼내면')"
+    },
+    {
+      "time_sec": 16.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뭐가 얼마나 남았는')"
+    },
+    {
+      "time_sec": 17.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('바로 보인대')"
+    },
+    {
+      "time_sec": 18.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('높은 칸이라')"
+    },
+    {
+      "time_sec": 19.16,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('엎으면 대참사니까')"
+    },
+    {
+      "time_sec": 20.5,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('앞에 큰 손잡이도 ')"
+    },
+    {
+      "time_sec": 21.72,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('지금 찬장 열어 보')"
+    },
+    {
+      "time_sec": 22.8,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('부침가루 몇 봉지 ')"
+    }
+  ]
+}

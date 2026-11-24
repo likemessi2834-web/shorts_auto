@@ -1,0 +1,265 @@
+{
+  "prod_id": "20261115_006_GEN_힘_안_드는_이불_커버_씌우기",
+  "account_code": "ch2_pro",
+  "ref_video_id": "z96hbxzM6UQ",
+  "category_type": "GENERAL",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:20:57.969558",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "힘 안 드는 이불 커버 씌우기",
+      "description": "이불 커버 씌우다 진 빠지는 사람\n#이불커버 #호텔베딩 #살림팁 #침구정리 #생활꿀팁 #쇼츠",
+      "pinned_comment": "📌 영상 속 이불 커버 요령 (숙박업 침구 교육 현장)\n· 커버는 뒤집힌 채로 펴서 거꾸로 씌우기\n· 커버 모서리와 이불 모서리를 같이 쥐고, 이불은 앞으로 던지며 팔은 몸 쪽으로\n· 삼각형 모양으로 털어 내려 바람을 이용하기\n· 구김은 속 이불 말고 겉 커버만 살짝씩 당겨 맞추기\n\n🎬 영상에 못 담은 비하인드\n· 시작할 때 양쪽을 잡는 자세를 '개구리 수영'에 비유함\n· 옆 봉제선에서 반 뼘쯤 띄워 잡고 저쪽 모서리로 두세 번 물결을 주면, 비어 있던 위쪽까지 이불이 들어간다고 함\n· 설명하신 분은 '스냅'을 많이 줘야 몸에 무리가 안 간다고 함\n\n📹 클립 출처: 숙박통신 NO.1숙박업방송 「호텔침구 베팅 순서와 요령 배워보기」"
+    },
+    "instagram_reels": "이불 커버 씌우다 진 빠지는 사람\n#이불커버 #호텔베딩 #살림팁 #침구정리 #생활꿀팁 #릴스",
+    "tiktok": "이불 커버 씌우다 진 빠지는 사람\n#이불커버 #호텔베딩 #살림팁 #침구정리 #생활꿀팁",
+    "threads": "이불 커버 씌우다 진 빠지는 사람",
+    "naver_clip": "이불 커버 씌우다 진 빠지는 사람\n#이불커버 #호텔베딩 #살림팁 #침구정리 #생활꿀팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 382.6,
+      "end_sec": 384.93
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 382.6,
+      "end_sec": 384.93
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 382.6,
+      "end_sec": 384.93
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 2.0,
+      "end_sec": 3.31
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 37.6,
+      "end_sec": 39.17
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 37.6,
+      "end_sec": 39.17
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 24.6,
+      "end_sec": 27.33
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 24.6,
+      "end_sec": 27.33
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 24.6,
+      "end_sec": 27.33
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 63.0,
+      "end_sec": 64.09
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 55.0,
+      "end_sec": 57.18
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 55.0,
+      "end_sec": 57.18
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 55.0,
+      "end_sec": 57.18
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 90.5,
+      "end_sec": 92.34
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 90.5,
+      "end_sec": 92.34
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 103.3,
+      "end_sec": 105.85
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 103.3,
+      "end_sec": 105.85
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 119.3,
+      "end_sec": 122.52
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 119.3,
+      "end_sec": 122.52
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 119.3,
+      "end_sec": 122.52
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 119.3,
+      "end_sec": 122.52
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 189.3,
+      "end_sec": 191.16
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 189.3,
+      "end_sec": 191.16
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 197.1,
+      "end_sec": 198.78
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 197.1,
+      "end_sec": 198.78
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 192.0,
+      "end_sec": 192.98
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 207.6,
+      "end_sec": 209.4
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 207.6,
+      "end_sec": 209.4
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 301.3,
+      "end_sec": 302.09
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 359.3,
+      "end_sec": 361.35
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 359.3,
+      "end_sec": 361.35
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 366.0,
+      "end_sec": 367.42
+    },
+    {
+      "slot": 32,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=XiVASMGvScE",
+      "start_sec": 366.0,
+      "end_sec": 367.42
+    }
+  ],
+  "youtube": {
+    "video_id": "BTdL9TMP_Uw",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-22T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/BTdL9TMP_Uw"
+  }
+}

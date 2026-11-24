@@ -268,10 +268,15 @@ def kr_date(d: dt.date) -> str:
 def upload_one(page, ch: str, file: Path, v: dict, when: dt.datetime, log: Log) -> str:
     page.goto(f"https://studio.youtube.com/channel/{ch}/videos/upload?d=ud")
     page.wait_for_timeout(8000)
-    page.locator("input[type=file]").first.set_input_files(str(file))
+    page.locator("input[type=file]").first.set_input_files(str(file), timeout=240000)  # ~2s/MB over CDP
     root = page.locator("ytcp-uploads-dialog")
     link = root.locator("a[href*='youtube.com/shorts/'], a[href*='youtu.be/']").first
-    link.wait_for(timeout=90000)
+    try:
+        link.wait_for(timeout=90000)
+    except Exception:
+        if page.get_by_text("일일 업로드 한도").count():  # T-077: 10 uploads/day until the one-time verification
+            raise NeedsUser("일일 업로드 한도 도달(24시간 뒤 재시도 또는 일회성 인증)")
+        raise
     href = link.get_attribute("href")
     vid = href.rstrip("/").split("/")[-1]
     log("uploaded", video_id=vid, is_short="/shorts/" in href)
@@ -322,6 +327,8 @@ def read_back_schedule(page, vid: str) -> str:
     page.goto(f"https://studio.youtube.com/video/{vid}/edit")
     for _ in range(10):  # wait up to 30s for the visibility widget to render
         page.wait_for_timeout(3000)
+        if page.get_by_text("임시본 상태").count():  # T-077: unfinished upload, not scheduled
+            return "draft"
         if page.locator("ytcp-video-metadata-visibility").count():
             break
     txt = page.locator("ytcp-video-metadata-visibility").first.inner_text()
@@ -338,6 +345,30 @@ def read_back_schedule(page, vid: str) -> str:
     page.keyboard.press("Escape")
     page.wait_for_timeout(1500)
     return f"{d} {' '.join(t)}".strip()
+
+
+def finish_draft(page, vid: str, when: dt.datetime):
+    """T-077: an upload left as '임시본' -> reopen via '초안 수정' and finish with the schedule."""
+    page.goto(f"https://studio.youtube.com/video/{vid}/edit")
+    page.wait_for_timeout(9000)
+    page.get_by_role("button", name="초안 수정").first.click()
+    page.wait_for_timeout(6000)
+    root = page.locator("ytcp-uploads-dialog")
+    kids = root.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")
+    if kids.count():
+        kids.first.click()
+    for _ in range(3):
+        root.locator("#next-button").click()
+        page.wait_for_timeout(2500)
+    root.locator("#second-container-expand-button").click()
+    page.wait_for_timeout(2000)
+    set_schedule(page, when)
+    page.wait_for_timeout(1500)
+    root.locator("#done-button").click()
+    page.wait_for_timeout(10000)
+    close = page.locator("ytcp-video-share-dialog #close-button")
+    if close.count() and close.first.is_visible():
+        close.first.click()
 
 
 def fix_schedule(page, vid: str, when: dt.datetime):
@@ -389,6 +420,12 @@ def cmd_publish(acc: dict, page, args, log: Log):
         page.wait_for_timeout(15000)  # let Studio finish processing before reading back
         got = read_back_schedule(page, vid)
         want = f"{kr_date(when.date())} {ampm(when.strftime('%H:%M'))}"
+        if got == "draft":
+            log("left as draft -> finishing", video_id=vid)
+            finish_draft(page, vid, when)
+            got = read_back_schedule(page, vid)
+            if got == "draft":
+                got = "NOT_SCHEDULED: draft"
         expect_sched = when > dt.datetime.now(KST) + dt.timedelta(minutes=1)
         if got.startswith("NOT_SCHEDULED") or (got == "public" and expect_sched):
             log("WARNING: visibility is not 'scheduled' -> stopping (human check needed)",
@@ -420,7 +457,34 @@ def cmd_publish(acc: dict, page, args, log: Log):
 
 
 # ---------------------------------------------------------------- comment
-def comment_one(page, out_dir: Path, log: Log):
+def clear_overlays(page):
+    """2026-11-23: YouTube promo overlays (#yac-vip-reminder-host etc.) intercept clicks on Shorts pages."""
+    page.evaluate("""() => { for (const s of ['#yac-vip-reminder-host', 'tp-yt-iron-overlay-backdrop', 'ytd-popup-container tp-yt-paper-dialog'])
+        document.querySelectorAll(s).forEach(e => e.remove()); }""")
+
+
+def js_click(loc):
+    """Click without Playwright's scroll-into-view (scrolling a Shorts page jumps to the next video)."""
+    loc.evaluate("e => e.click()")
+
+
+def ensure_channel(page, handle: str, log: Log):
+    """Comments are posted as the currently selected channel; ch1/ch2 share one Google account."""
+    page.goto("https://www.youtube.com/channel_switcher")
+    page.wait_for_timeout(6000)
+    row = page.locator("ytd-account-item-renderer, ytd-channel-switcher-page-renderer a, [role=link]").filter(has_text=handle)
+    try:
+        row.first.wait_for(state="attached", timeout=20000)  # the list renders late after verification prompts
+    except Exception:
+        pass
+    if not row.count():
+        raise SystemExit(f"채널 전환 실패: {handle}이(가) 채널 목록에 없습니다.")
+    js_click(row.first)
+    page.wait_for_timeout(6000)
+    log("channel selected", handle=handle)
+
+
+def comment_one(page, out_dir: Path, log: Log, handle: str = ""):
     v = video_meta(out_dir)
     vid = v["meta"].get("youtube", {}).get("video_id")
     if not vid:
@@ -429,9 +493,12 @@ def comment_one(page, out_dir: Path, log: Log):
     page.goto(f"https://www.youtube.com/shorts/{vid}")
     page.wait_for_timeout(8000)
     page.keyboard.press("k")  # pause; never scroll on a Shorts page (jumps to the next video)
-    page.locator("button[aria-label*='댓글']:visible").first.click()
+    clear_overlays(page)
+    js_click(page.locator("ytd-reel-video-renderer[is-active] button[aria-label*='댓글'], button[aria-label*='댓글']:visible").first)
     page.wait_for_timeout(6000)
     mine = page.locator("ytd-comment-view-model").filter(has_text=mark)
+    if handle:  # only our comment from the owner channel counts (ch1/ch2 share a Google account)
+        mine = mine.filter(has_text=handle)
     if not mine.count():
         page.locator("#simplebox-placeholder:visible").first.click()
         page.wait_for_timeout(1500)
@@ -449,17 +516,19 @@ def comment_one(page, out_dir: Path, log: Log):
     if "고정" in c.inner_text()[:80]:
         log("already pinned", video_id=vid)
         return
+    clear_overlays(page)
     c.hover()
     page.wait_for_timeout(800)
-    c.locator("button[aria-label*='작업'], #action-menu button").first.click()
+    js_click(c.locator("button[aria-label*='작업'], #action-menu button").first)
     page.wait_for_timeout(1500)
-    page.locator("ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, "
-                 "yt-list-item-view-model:visible").filter(has_text="고정").first.click()
+    js_click(page.locator("ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible, "
+                          "yt-list-item-view-model:visible").filter(has_text="고정").first)
     page.wait_for_timeout(2000)
     if page.get_by_text("고급 기능 이용하기").count():
         page.get_by_role("button", name="취소").last.click()
-        raise NeedsUser("댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. "
-                        "Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요.")
+        raise NeedsUser("댓글 고정에는 YouTube Studio '고급 기능'(3단계)이 필요합니다. 휴대폰 인증은 '중급 기능'까지만 "
+                        "열어 줍니다(2026-11-23 확인). Studio > 설정 > 채널 > 기능 사용 자격 요건 > 3. 고급 기능에서 "
+                        "사용 설정(동영상 인증 또는 신분증)을 한 뒤 comment를 다시 실행하세요.")
     cf = page.locator("#confirm-button:visible").first
     if cf.count():
         cf.click()
@@ -558,6 +627,8 @@ def cmd_collect(acc: dict, page, args, log: Log):
         if not y.get("video_id") or not y.get("publish_at"):
             continue
         age_h = (now - dt.datetime.fromisoformat(y["publish_at"])).total_seconds() / 3600
+        if age_h < 0:  # scheduled, not public yet
+            continue
         # T-097: a window is filled only when collected near it (late runs used to copy today's numbers into
         # 24h/72h/7d). Every run also refreshes one 'manual' row = latest snapshot, with age_h.
         due = [w for w, h in WINDOWS if h <= age_h <= h + WINDOW_LATE_H.get(w, 24) and not con.execute(
@@ -607,10 +678,19 @@ def main():
         if args.command == "setup":
             cmd_setup(acc, page, log)
         elif args.command == "publish":
+            if acc["youtube"].get("handle"):  # shared Google account: upload must go to the owner channel
+                ensure_channel(page, acc["youtube"]["handle"], log)
             cmd_publish(acc, page, args, log)
         elif args.command == "comment":
-            comment_one(page, Path(args.dir), log)
+            if acc["youtube"].get("handle"):
+                ensure_channel(page, acc["youtube"]["handle"], log)
+            comment_one(page, Path(args.dir), log, acc["youtube"].get("handle") or "")
         else:
+            if acc["youtube"].get("handle"):  # ch1/ch2 share one Google account: Studio shows only the selected channel
+                ensure_channel(page, acc["youtube"]["handle"], log)
+            if acc["youtube"].get("channel_id"):  # Studio keeps its own selected channel; open it once
+                page.goto(f"https://studio.youtube.com/channel/{acc['youtube']['channel_id']}")
+                page.wait_for_timeout(8000)
             cmd_collect(acc, page, args, log)
         log("done")
     except NeedsUser as e:

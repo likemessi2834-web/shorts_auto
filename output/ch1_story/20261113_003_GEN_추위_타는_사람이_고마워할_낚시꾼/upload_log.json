@@ -1,0 +1,80 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-16T22:36:11+09:00",
+   "steps": [
+    {
+     "t": "22:36:23",
+     "msg": "plan",
+     "day": "2026-11-21",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:36:48",
+     "msg": "uploaded",
+     "video_id": "F6rV13M-1Xw",
+     "is_short": true
+    },
+    {
+     "t": "22:37:29",
+     "msg": "scheduled",
+     "dir": "20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼",
+     "video_id": "F6rV13M-1Xw",
+     "schedule": "2026. 11. 21. 오전 11:00"
+    },
+    {
+     "t": "22:37:55",
+     "msg": "uploaded",
+     "video_id": "aj3ymn_Pj3s",
+     "is_short": true
+    },
+    {
+     "t": "22:38:32",
+     "msg": "published",
+     "dir": "20261115_006_GEN_거위털_사_들인_낚시꾼",
+     "video_id": "aj3ymn_Pj3s",
+     "schedule": "public"
+    },
+    {
+     "t": "22:38:32",
+     "msg": "done"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T21:26:15+09:00",
+   "steps": [
+    {
+     "t": "21:27:29",
+     "msg": "FAILED",
+     "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label*='댓글']:visible\").first\n    - locator resolved to <button title=\"\" aria-label=\"댓글 보기\" aria-disabled=\"false\" class=\"ytSpecButtonShapeNextHost ytSpecButtonShapeNextTonal ytSpecButtonShapeNextMono ytSpecButtonShapeNextSizeL ytSpecButtonShapeNextIconButton ytSpecButtonShapeNextEnableBackdropFilterExperiment ytSpecButtonShapeNextMainstageIconSize ytSpecButtonShapeNextMainstagePadding\">…</button>\n  - attemptin",
+     "shot": "C:\\Users\\korea\\Desktop\\shorts_auto\\output\\ch1_story\\20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-23T22:24:48+09:00",
+   "steps": [
+    {
+     "t": "22:25:15",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "22:25:42",
+     "msg": "comment posted",
+     "video_id": "F6rV13M-1Xw"
+    },
+    {
+     "t": "22:25:47",
+     "msg": "NEEDS USER",
+     "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
+    }
+   ]
+  }
+ ]
+}

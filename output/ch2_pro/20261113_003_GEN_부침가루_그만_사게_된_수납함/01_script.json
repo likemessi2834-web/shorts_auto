@@ -30,7 +30,7 @@
       "label": "Surprise",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "근데 다이소 투명 수납함 / 하나로 / 이 버릇을 끊었다고 함 … 하나 더 사려 해도 / 넣을 자리가 없어서 / 통 하나가 / 재고 관리까지 해 줌",
+      "quoted_evidence": "근데 다이소 투명 수납함 / 하나로 / 이 버릇을 끊었다는데 … 하나 더 사려 해도 / 넣을 자리가 없어서 / 통 하나가 / 재고 관리까지 해 주네",
       "matched_trigger_words": [
         "근데",
         "넣을 자리가 없어서"
@@ -41,7 +41,7 @@
       "label": "Trust",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "정리 유튜버 살림스튜디오도 / 이게 지겨웠다고 함",
+      "quoted_evidence": "정리 유튜버 살림스튜디오도 / 이게 지겨웠대",
       "matched_trigger_words": [
         "정리 유튜버"
       ],
@@ -51,7 +51,7 @@
       "label": "Ownership",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "소분하고 남은 가루 양념을 / 비슷한 것끼리 / 한 통에 모아 둔 거임",
+      "quoted_evidence": "소분하고 남은 가루 양념을 / 비슷한 것끼리 / 한 통에 모아 두는 거",
       "matched_trigger_words": [
         "한 통에"
       ],
@@ -61,7 +61,7 @@
       "label": "Relatability",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "집에 부침가루 있는데 / 또 사 온 적 있음",
+      "quoted_evidence": "집에 부침가루 있는데 / 또 사 온 사람?",
       "matched_trigger_words": [
         "또 사 온"
       ],
@@ -71,7 +71,7 @@
       "label": "Yearning",
       "passed": true,
       "status_badge": "✅",
-      "quoted_evidence": "지금 찬장 열어 보면 / 부침가루 몇 봉지 나옴",
+      "quoted_evidence": "지금 찬장 열어 보면 / 부침가루 몇 봉지 나와?",
       "matched_trigger_words": [
         "찬장"
       ],
@@ -153,26 +153,26 @@
   "story_stages": [
     {
       "stage": "1단계: 후킹 - 공감형 불만",
-      "text": "집에 부침가루 있는데 / 또 사 온 적 있음 / 정리 유튜버 살림스튜디오도 / 이게 지겨웠다고 함 /"
+      "text": "집에 부침가루 있는데 / 또 사 온 사람? / 정리 유튜버 살림스튜디오도 / 이게 지겨웠대 /"
     },
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
-      "text": "가끔 쓰는 가루는 / 안쪽으로 밀려서 / 없는 줄 알고 또 사게 됨 / 근데 다이소 투명 수납함 / 하나로 / 이 버릇을 끊었다고 함 /"
+      "text": "가끔 쓰는 가루는 / 안쪽으로 밀려서 / 없는 줄 알고 또 사잖아 / 근데 다이소 투명 수납함 / 하나로 / 이 버릇을 끊었다는데 /"
     },
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
-      "text": "소분하고 남은 가루 양념을 / 비슷한 것끼리 / 한 통에 모아 둔 거임 / 그랬더니 / 하나 더 사려 해도 / 넣을 자리가 없어서 / 통 하나가 / 재고 관리까지 해 줌 / 통째로 꺼내면 / 뭐가 얼마나 남았는지 / 바로 보인다고 함 / 높은 칸이라 / 엎으면 대참사니까 / 앞에 큰 손잡이도 붙임 /"
+      "text": "소분하고 남은 가루 양념을 / 비슷한 것끼리 / 한 통에 모아 두는 거 / 그랬더니 / 하나 더 사려 해도 / 넣을 자리가 없어서 / 통 하나가 / 재고 관리까지 해 주네 / 통째로 꺼내면 / 뭐가 얼마나 남았는지 / 바로 보인대 / 높은 칸이라 / 엎으면 대참사니까 / 앞에 큰 손잡이도 붙임 /"
     },
     {
       "stage": "4단계: 감정 착지 - 질문(⑦) + 훅 회수",
-      "text": "지금 찬장 열어 보면 / 부침가루 몇 봉지 나옴 /"
+      "text": "지금 찬장 열어 보면 / 부침가루 몇 봉지 나와? /"
     }
   ],
   "caption_chunks": [
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "집에 부침가루 있는데 또 사 온 적 있음",
+      "full_sentence_tts": "집에 부침가루 있는데 또 사 온 사람?",
       "display_text": "집에 부침가루 있는데",
       "tts_text": "집에 부침가루 있는데",
       "highlight_word": "부침가루",
@@ -183,9 +183,9 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_0",
-      "full_sentence_tts": "집에 부침가루 있는데 또 사 온 적 있음",
-      "display_text": "또 사 온 적 있음",
-      "tts_text": "또 사 온 적 있음",
+      "full_sentence_tts": "집에 부침가루 있는데 또 사 온 사람?",
+      "display_text": "또 사 온 사람?",
+      "tts_text": "또 사 온 사람?",
       "highlight_word": "또",
       "visual_stage_tag": "hook_impact",
       "visual_stage_label": "⚡ 1단계: 첫 1.2초 핵심 장면 (동영상 필수)",
@@ -194,7 +194,7 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "정리 유튜버 살림스튜디오도 이게 지겨웠다고 함",
+      "full_sentence_tts": "정리 유튜버 살림스튜디오도 이게 지겨웠대",
       "display_text": "정리 유튜버 살림스튜디오도",
       "tts_text": "정리 유튜버 살림스튜디오도",
       "highlight_word": "살림스튜디오도",
@@ -205,10 +205,10 @@
     {
       "stage": "1단계: 후킹 - 공감형 불만",
       "sentence_group_id": "1단계_1",
-      "full_sentence_tts": "정리 유튜버 살림스튜디오도 이게 지겨웠다고 함",
-      "display_text": "이게 지겨웠다고 함",
-      "tts_text": "이게 지겨웠다고 함",
-      "highlight_word": "지겨웠다고",
+      "full_sentence_tts": "정리 유튜버 살림스튜디오도 이게 지겨웠대",
+      "display_text": "이게 지겨웠대",
+      "tts_text": "이게 지겨웠대",
+      "highlight_word": "지겨웠대",
       "visual_stage_tag": "hook_problem",
       "visual_stage_label": "💢 1단계: 상황 장면 (동영상 필수)",
       "visual_query": "labeling a storage box"
@@ -216,7 +216,7 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사게 됨",
+      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사잖아",
       "display_text": "가끔 쓰는 가루는",
       "tts_text": "가끔 쓰는 가루는",
       "highlight_word": "가루는",
@@ -227,7 +227,7 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사게 됨",
+      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사잖아",
       "display_text": "안쪽으로 밀려서",
       "tts_text": "안쪽으로 밀려서",
       "highlight_word": "안쪽으로",
@@ -238,10 +238,10 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_0",
-      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사게 됨",
-      "display_text": "없는 줄 알고 또 사게 됨",
-      "tts_text": "없는 줄 알고 또 사게 됨",
-      "highlight_word": "또 사게",
+      "full_sentence_tts": "가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사잖아",
+      "display_text": "없는 줄 알고 또 사잖아",
+      "tts_text": "없는 줄 알고 또 사잖아",
+      "highlight_word": "또 사잖아",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "pancake mix bag closeup"
@@ -249,7 +249,7 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다고 함",
+      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다는데",
       "display_text": "근데 다이소 투명 수납함",
       "tts_text": "근데 다이소 투명 수납함",
       "highlight_word": "투명 수납함",
@@ -260,7 +260,7 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다고 함",
+      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다는데",
       "display_text": "하나로",
       "tts_text": "하나로",
       "highlight_word": "하나로",
@@ -271,10 +271,10 @@
     {
       "stage": "2단계: 전환/반전 - 정리 유튜버의 해결책",
       "sentence_group_id": "2단계_1",
-      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다고 함",
-      "display_text": "이 버릇을 끊었다고 함",
-      "tts_text": "이 버릇을 끊었다고 함",
-      "highlight_word": "끊었다고",
+      "full_sentence_tts": "근데 다이소 투명 수납함 하나로 이 버릇을 끊었다는데",
+      "display_text": "이 버릇을 끊었다는데",
+      "tts_text": "이 버릇을 끊었다는데",
+      "highlight_word": "끊었다는데",
       "visual_stage_tag": "pivot_reveal",
       "visual_stage_label": "🔄 2단계: 반전 장면",
       "visual_query": "translucent pp storage case"
@@ -282,7 +282,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 둔 거임",
+      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 두는 거",
       "display_text": "소분하고 남은 가루 양념을",
       "tts_text": "소분하고 남은 가루 양념을",
       "highlight_word": "가루 양념을",
@@ -293,7 +293,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 둔 거임",
+      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 두는 거",
       "display_text": "비슷한 것끼리",
       "tts_text": "비슷한 것끼리",
       "highlight_word": "끼리",
@@ -304,9 +304,9 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_0",
-      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 둔 거임",
-      "display_text": "한 통에 모아 둔 거임",
-      "tts_text": "한 통에 모아 둔 거임",
+      "full_sentence_tts": "소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 두는 거",
+      "display_text": "한 통에 모아 두는 거",
+      "tts_text": "한 통에 모아 두는 거",
       "highlight_word": "한 통에",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 핵심 증거 클로즈업",
@@ -315,7 +315,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌",
+      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네",
       "display_text": "그랬더니",
       "tts_text": "그랬더니",
       "highlight_word": "그랬더니",
@@ -326,7 +326,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌",
+      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네",
       "display_text": "하나 더 사려 해도",
       "tts_text": "하나 더 사려 해도",
       "highlight_word": "하나 더",
@@ -337,7 +337,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌",
+      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네",
       "display_text": "넣을 자리가 없어서",
       "tts_text": "넣을 자리가 없어서",
       "highlight_word": "자리가 없어서",
@@ -348,7 +348,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌",
+      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네",
       "display_text": "통 하나가",
       "tts_text": "통 하나가",
       "highlight_word": "통 하나가",
@@ -359,9 +359,9 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_1",
-      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌",
-      "display_text": "재고 관리까지 해 줌",
-      "tts_text": "재고 관리까지 해 줌",
+      "full_sentence_tts": "그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네",
+      "display_text": "재고 관리까지 해 주네",
+      "tts_text": "재고 관리까지 해 주네",
       "highlight_word": "재고 관리",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 핵심 증거 클로즈업",
@@ -370,7 +370,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인다고 함",
+      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인대",
       "display_text": "통째로 꺼내면",
       "tts_text": "통째로 꺼내면",
       "highlight_word": "통째로",
@@ -381,7 +381,7 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인다고 함",
+      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인대",
       "display_text": "뭐가 얼마나 남았는지",
       "tts_text": "뭐가 얼마나 남았는지",
       "highlight_word": "얼마나",
@@ -392,9 +392,9 @@
     {
       "stage": "3단계: 핵심 정보 - 자리가 없으니 재고 관리",
       "sentence_group_id": "3단계_2",
-      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인다고 함",
-      "display_text": "바로 보인다고 함",
-      "tts_text": "바로 보인다고 함",
+      "full_sentence_tts": "통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인대",
+      "display_text": "바로 보인대",
+      "tts_text": "바로 보인대",
       "highlight_word": "바로",
       "visual_stage_tag": "proof_closeup",
       "visual_stage_label": "🔍 3단계: 핵심 증거 클로즈업",
@@ -436,7 +436,7 @@
     {
       "stage": "4단계: 감정 착지 - 질문(⑦) + 훅 회수",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "지금 찬장 열어 보면 부침가루 몇 봉지 나옴",
+      "full_sentence_tts": "지금 찬장 열어 보면 부침가루 몇 봉지 나와?",
       "display_text": "지금 찬장 열어 보면",
       "tts_text": "지금 찬장 열어 보면",
       "highlight_word": "찬장",
@@ -447,14 +447,14 @@
     {
       "stage": "4단계: 감정 착지 - 질문(⑦) + 훅 회수",
       "sentence_group_id": "4단계_0",
-      "full_sentence_tts": "지금 찬장 열어 보면 부침가루 몇 봉지 나옴",
-      "display_text": "부침가루 몇 봉지 나옴",
-      "tts_text": "부침가루 몇 봉지 나옴",
+      "full_sentence_tts": "지금 찬장 열어 보면 부침가루 몇 봉지 나와?",
+      "display_text": "부침가루 몇 봉지 나와?",
+      "tts_text": "부침가루 몇 봉지 나와?",
       "highlight_word": "몇 봉지",
       "visual_stage_tag": "landing_use",
       "visual_stage_label": "🏠 4단계: 사용 장면",
       "visual_query": "labeled boxes in upper cabinet"
     }
   ],
-  "clean_tts_text": "집에 부침가루 있는데 또 사 온 적 있음. 정리 유튜버 살림스튜디오도 이게 지겨웠다고 함. 가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사게 됨. 근데 다이소 투명 수납함 하나로 이 버릇을 끊었다고 함. 소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 둔 거임. 그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 줌. 통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인다고 함. 높은 칸이라 엎으면 대참사니까 앞에 큰 손잡이도 붙임. 지금 찬장 열어 보면 부침가루 몇 봉지 나옴."
+  "clean_tts_text": "집에 부침가루 있는데 또 사 온 사람? 정리 유튜버 살림스튜디오도 이게 지겨웠대. 가끔 쓰는 가루는 안쪽으로 밀려서 없는 줄 알고 또 사잖아. 근데 다이소 투명 수납함 하나로 이 버릇을 끊었다는데. 소분하고 남은 가루 양념을 비슷한 것끼리 한 통에 모아 두는 거. 그랬더니 하나 더 사려 해도 넣을 자리가 없어서 통 하나가 재고 관리까지 해 주네. 통째로 꺼내면 뭐가 얼마나 남았는지 바로 보인대. 높은 칸이라 엎으면 대참사니까 앞에 큰 손잡이도 붙임. 지금 찬장 열어 보면 부침가루 몇 봉지 나와?"
 }

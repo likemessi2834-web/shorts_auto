@@ -3,8 +3,8 @@
   "account_code": "ch1_story",
   "ref_video_id": "yf_OrRKPkLI",
   "category_type": "SHOP",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T20:26:00.665934",
+  "status": "uploaded",
+  "created_at": "2026-11-16T21:38:36.434913",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "소리를 막지 않는 귀마개",
@@ -264,10 +264,10 @@
       }
     }
   ],
-  "ab_test": {
-    "variant": "A",
-    "pair_folder": "20261115_001_SHOP_귀_울림_때문에_생긴_귀마개",
-    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
-    "task": "T-074"
+  "youtube": {
+    "video_id": "c0ukHUjd1kk",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-17T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/c0ukHUjd1kk"
   }
 }

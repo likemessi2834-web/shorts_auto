@@ -1,0 +1,448 @@
+{
+  "voice_preset": "typecast_ch2",
+  "total_duration_sec": 25.54,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "display_text": "패딩 매년",
+      "highlight_word": "매년",
+      "start_sec": 0.0,
+      "end_sec": 0.48,
+      "duration_sec": 0.48
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_0",
+      "display_text": "세탁소에 맡기는 사람?",
+      "highlight_word": "세탁소에",
+      "start_sec": 0.48,
+      "end_sec": 1.42,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "display_text": "세탁 30년 넘은 장인도",
+      "highlight_word": "30년",
+      "start_sec": 1.42,
+      "end_sec": 2.76,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "display_text": "집에서 빠는 법을",
+      "highlight_word": "집에서",
+      "start_sec": 2.76,
+      "end_sec": 3.42,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 이유 질문",
+      "sentence_group_id": "1단계_1",
+      "display_text": "직접 보여 줬어",
+      "highlight_word": "직접",
+      "start_sec": 3.42,
+      "end_sec": 4.2,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_0",
+      "display_text": "패딩은 보통",
+      "highlight_word": "보통",
+      "start_sec": 4.2,
+      "end_sec": 4.86,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_0",
+      "display_text": "세탁소 드라이에 맡기는데",
+      "highlight_word": "세탁소",
+      "start_sec": 4.86,
+      "end_sec": 6.19,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "하지만 드라이 세제가",
+      "highlight_word": "드라이 세제가",
+      "start_sec": 6.19,
+      "end_sec": 7.06,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "털 속 천연 기름기를",
+      "highlight_word": "기름기를",
+      "start_sec": 7.06,
+      "end_sec": 7.88,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_1",
+      "display_text": "녹일 수 있다고",
+      "highlight_word": "녹일 수",
+      "start_sec": 7.88,
+      "end_sec": 8.62,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "display_text": "이 기름기가",
+      "highlight_word": "기름기가",
+      "start_sec": 8.62,
+      "end_sec": 9.12,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "display_text": "공기층을 만들어 주는 거라",
+      "highlight_word": "공기층을",
+      "start_sec": 9.12,
+      "end_sec": 10.39,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 드라이가 털 기름기를 녹임",
+      "sentence_group_id": "2단계_2",
+      "display_text": "녹으면 숨이 죽는 거",
+      "highlight_word": "숨이 죽는",
+      "start_sec": 10.39,
+      "end_sec": 11.24,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_0",
+      "display_text": "장인은 30도 정도",
+      "highlight_word": "30도",
+      "start_sec": 11.24,
+      "end_sec": 12.22,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_0",
+      "display_text": "미지근한 물을 씀",
+      "highlight_word": "미지근한",
+      "start_sec": 12.22,
+      "end_sec": 13.14,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "display_text": "소매랑 주머니, 목깃만",
+      "highlight_word": "소매랑",
+      "start_sec": 13.14,
+      "end_sec": 14.26,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "display_text": "세제 원액으로",
+      "highlight_word": "원액으로",
+      "start_sec": 14.26,
+      "end_sec": 14.81,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "display_text": "먼저 문질러 두면",
+      "highlight_word": "문질러",
+      "start_sec": 14.81,
+      "end_sec": 15.82,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "display_text": "본세탁은",
+      "highlight_word": "본세탁은",
+      "start_sec": 15.82,
+      "end_sec": 16.24,
+      "duration_sec": 0.42
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_1",
+      "display_text": "10분도 안 걸린대",
+      "highlight_word": "10분도",
+      "start_sec": 16.24,
+      "end_sec": 17.19,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "display_text": "탈수 뒤엔",
+      "highlight_word": "탈수",
+      "start_sec": 17.19,
+      "end_sec": 17.86,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "display_text": "수건 사이에 끼우고",
+      "highlight_word": "수건 사이에",
+      "start_sec": 17.86,
+      "end_sec": 18.87,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "display_text": "발로 지그시 밟아",
+      "highlight_word": "발로",
+      "start_sec": 18.87,
+      "end_sec": 19.92,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 세탁 장인의 집 세탁법",
+      "sentence_group_id": "3단계_2",
+      "display_text": "물부터 빼 주기",
+      "highlight_word": "물부터",
+      "start_sec": 19.92,
+      "end_sec": 20.77,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "뜨거운 물에",
+      "highlight_word": "뜨거운 물에",
+      "start_sec": 20.77,
+      "end_sec": 21.38,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "세제 왕창 넣고 담그는 게",
+      "highlight_word": "왕창",
+      "start_sec": 21.38,
+      "end_sec": 22.69,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "제일 나쁜 방법이라고 함",
+      "highlight_word": "제일 나쁜",
+      "start_sec": 22.69,
+      "end_sec": 23.9,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "패딩 빠는 날 쓰게",
+      "highlight_word": "빠는 날",
+      "start_sec": 23.9,
+      "end_sec": 24.89,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 경고 한 줄 + CTA(저장)",
+      "sentence_group_id": "4단계_1",
+      "display_text": "저장해 두기",
+      "highlight_word": "저장해",
+      "start_sec": 24.89,
+      "end_sec": 25.54,
+      "duration_sec": 0.65
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.48,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세탁 30년 넘은 ')"
+    },
+    {
+      "time_sec": 2.76,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('집에서 빠는 법을')"
+    },
+    {
+      "time_sec": 3.42,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('직접 보여 줬어')"
+    },
+    {
+      "time_sec": 4.16,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('패딩은 보통') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('패딩은 보통')"
+    },
+    {
+      "time_sec": 4.86,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세탁소 드라이에 맡')"
+    },
+    {
+      "time_sec": 6.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('하지만 드라이 세제')"
+    },
+    {
+      "time_sec": 7.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('털 속 천연 기름기')"
+    },
+    {
+      "time_sec": 7.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('녹일 수 있다고')"
+    },
+    {
+      "time_sec": 8.62,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('이 기름기가')"
+    },
+    {
+      "time_sec": 9.12,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('공기층을 만들어 주')"
+    },
+    {
+      "time_sec": 10.39,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('녹으면 숨이 죽는 ')"
+    },
+    {
+      "time_sec": 11.24,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('장인은 30도 정도')"
+    },
+    {
+      "time_sec": 12.22,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('미지근한 물을 씀')"
+    },
+    {
+      "time_sec": 13.14,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('소매랑 주머니, 목')"
+    },
+    {
+      "time_sec": 14.26,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세제 원액으로')"
+    },
+    {
+      "time_sec": 14.81,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('먼저 문질러 두면')"
+    },
+    {
+      "time_sec": 15.82,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('본세탁은')"
+    },
+    {
+      "time_sec": 16.24,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('10분도 안 걸린대')"
+    },
+    {
+      "time_sec": 17.19,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('탈수 뒤엔')"
+    },
+    {
+      "time_sec": 17.86,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('수건 사이에 끼우고')"
+    },
+    {
+      "time_sec": 18.87,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('발로 지그시 밟아')"
+    },
+    {
+      "time_sec": 19.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('물부터 빼 주기')"
+    },
+    {
+      "time_sec": 20.77,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뜨거운 물에')"
+    },
+    {
+      "time_sec": 21.38,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('세제 왕창 넣고 담')"
+    },
+    {
+      "time_sec": 22.69,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('제일 나쁜 방법이라')"
+    },
+    {
+      "time_sec": 23.9,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('패딩 빠는 날 쓰게')"
+    },
+    {
+      "time_sec": 24.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('저장해 두기')"
+    }
+  ]
+}

@@ -3,8 +3,8 @@
   "account_code": "ch1_story",
   "ref_video_id": "MUPk8KnmOz4",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
-  "created_at": "2026-11-15T21:01:25.320132",
+  "status": "uploaded",
+  "created_at": "2026-11-16T22:00:48.749070",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "보온병의 진짜 주인",
@@ -221,10 +221,10 @@
       "end_sec": 183.85
     }
   ],
-  "ab_test": {
-    "variant": "B",
-    "pair_folder": "20261113_004_GEN_차가운_걸_담으려고_만든_보온병",
-    "compare_variable": "훅·제목(첫 문장·② 배너·⑦ 업로드 제목), DEC-053 ④",
-    "task": "T-074"
+  "youtube": {
+    "video_id": "9GVNjg3AQ8E",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-22T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/9GVNjg3AQ8E"
   }
 }

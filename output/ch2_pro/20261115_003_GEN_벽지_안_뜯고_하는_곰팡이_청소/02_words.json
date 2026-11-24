@@ -1,0 +1,478 @@
+{
+  "voice_preset": "typecast_ch2",
+  "total_duration_sec": 24.54,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "벽지 곰팡이",
+      "highlight_word": "곰팡이",
+      "start_sec": 0.0,
+      "end_sec": 0.64,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "안 뜯고 닦는",
+      "highlight_word": "안 뜯고",
+      "start_sec": 0.64,
+      "end_sec": 1.2,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_0",
+      "display_text": "청소 명장",
+      "highlight_word": "명장",
+      "start_sec": 1.2,
+      "end_sec": 1.88,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "20년 경력에",
+      "highlight_word": "20년",
+      "start_sec": 1.88,
+      "end_sec": 2.59,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "청소 특허만 7종인",
+      "highlight_word": "7종",
+      "start_sec": 2.59,
+      "end_sec": 3.63,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 후킹 - 내부자 비밀",
+      "sentence_group_id": "1단계_1",
+      "display_text": "박보성 명장 얘기야",
+      "highlight_word": "박보성",
+      "start_sec": 3.63,
+      "end_sec": 4.7,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "곰팡이는 벽 속까지",
+      "highlight_word": "벽 속까지",
+      "start_sec": 4.7,
+      "end_sec": 5.58,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "뿌리를 내려서",
+      "highlight_word": "뿌리를",
+      "start_sec": 5.58,
+      "end_sec": 6.41,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "원래는 벽지를",
+      "highlight_word": "원래는",
+      "start_sec": 6.41,
+      "end_sec": 7.03,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_0",
+      "display_text": "다 뜯어야 한다는데",
+      "highlight_word": "다 뜯어야",
+      "start_sec": 7.03,
+      "end_sec": 7.99,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그럴 순 없으니",
+      "highlight_word": "없으니",
+      "start_sec": 7.99,
+      "end_sec": 8.73,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "겉에 있는 균만",
+      "highlight_word": "겉에 있는",
+      "start_sec": 8.73,
+      "end_sec": 9.37,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 전환/반전 - 벽지를 안 뜯고 겉 균만 락스로",
+      "sentence_group_id": "2단계_1",
+      "display_text": "락스로 잡는다는 거",
+      "highlight_word": "락스로",
+      "start_sec": 9.37,
+      "end_sec": 10.33,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "먼저 물걸레로",
+      "highlight_word": "물걸레로",
+      "start_sec": 10.33,
+      "end_sec": 11.06,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "겉의 때부터 닦고",
+      "highlight_word": "때부터",
+      "start_sec": 11.06,
+      "end_sec": 11.99,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "물 10에 락스 1을",
+      "highlight_word": "10에",
+      "start_sec": 11.99,
+      "end_sec": 12.78,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "꼭 찬물로 섞어 주기",
+      "highlight_word": "찬물로",
+      "start_sec": 12.78,
+      "end_sec": 13.73,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "걸레는 살짝 짜서",
+      "highlight_word": "살짝 짜서",
+      "start_sec": 13.73,
+      "end_sec": 14.54,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "촉촉할 정도로만 닦고",
+      "highlight_word": "촉촉할",
+      "start_sec": 14.54,
+      "end_sec": 15.71,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "10여 분 뒤 와 보면",
+      "highlight_word": "10여 분",
+      "start_sec": 15.71,
+      "end_sec": 16.47,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "까맣던 곰팡이가",
+      "highlight_word": "까맣던",
+      "start_sec": 16.47,
+      "end_sec": 17.18,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "확 옅어져 있네",
+      "highlight_word": "옅어져",
+      "start_sec": 17.18,
+      "end_sec": 17.92,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "근데 이건 꼭 지켜야 함",
+      "highlight_word": "꼭 지켜야",
+      "start_sec": 17.92,
+      "end_sec": 18.89,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "락스는 다른 세제랑",
+      "highlight_word": "다른 세제랑",
+      "start_sec": 18.89,
+      "end_sec": 19.79,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "섞으면 바로",
+      "highlight_word": "섞으면",
+      "start_sec": 19.79,
+      "end_sec": 20.57,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "염소가스가",
+      "highlight_word": "염소가스가",
+      "start_sec": 20.57,
+      "end_sec": 21.05,
+      "duration_sec": 0.48
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 핵심 정보 - 명장의 벽지 곰팡이 닦는 법 + 재꺾기(섞으면 안 됨)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "올라온다고",
+      "highlight_word": "올라온다고",
+      "start_sec": 21.05,
+      "end_sec": 21.65,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "다 닦은 뒤엔",
+      "highlight_word": "닦은 뒤엔",
+      "start_sec": 21.65,
+      "end_sec": 22.51,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "문을 열어 두고",
+      "highlight_word": "열어 두고",
+      "start_sec": 22.51,
+      "end_sec": 23.21,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "락스 냄새가 싹 빠져야",
+      "highlight_word": "싹 빠져야",
+      "start_sec": 23.21,
+      "end_sec": 24.09,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 감정 착지 - 정보·이득(③, 환기 전언)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "끝이래",
+      "highlight_word": "끝이래",
+      "start_sec": 24.09,
+      "end_sec": 24.54,
+      "duration_sec": 0.45
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.64,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 1.2,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('청소 명장')"
+    },
+    {
+      "time_sec": 1.88,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('20년 경력에')"
+    },
+    {
+      "time_sec": 2.59,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('청소 특허만 7종인')"
+    },
+    {
+      "time_sec": 3.63,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('박보성 명장 얘기야')"
+    },
+    {
+      "time_sec": 4.66,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('곰팡이는 벽 속까지') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.7,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('곰팡이는 벽 속까지')"
+    },
+    {
+      "time_sec": 5.58,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('뿌리를 내려서')"
+    },
+    {
+      "time_sec": 6.41,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('원래는 벽지를')"
+    },
+    {
+      "time_sec": 7.03,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다 뜯어야 한다는데')"
+    },
+    {
+      "time_sec": 7.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('그럴 순 없으니')"
+    },
+    {
+      "time_sec": 8.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겉에 있는 균만')"
+    },
+    {
+      "time_sec": 9.37,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('락스로 잡는다는 거')"
+    },
+    {
+      "time_sec": 10.33,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('먼저 물걸레로')"
+    },
+    {
+      "time_sec": 11.06,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('겉의 때부터 닦고')"
+    },
+    {
+      "time_sec": 11.99,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('물 10에 락스 1')"
+    },
+    {
+      "time_sec": 12.78,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('꼭 찬물로 섞어 주')"
+    },
+    {
+      "time_sec": 13.73,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('걸레는 살짝 짜서')"
+    },
+    {
+      "time_sec": 14.54,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('촉촉할 정도로만 닦')"
+    },
+    {
+      "time_sec": 15.71,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('10여 분 뒤 와 ')"
+    },
+    {
+      "time_sec": 16.47,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('까맣던 곰팡이가')"
+    },
+    {
+      "time_sec": 17.18,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('확 옅어져 있네')"
+    },
+    {
+      "time_sec": 17.92,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('근데 이건 꼭 지켜')"
+    },
+    {
+      "time_sec": 18.89,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('락스는 다른 세제랑')"
+    },
+    {
+      "time_sec": 19.79,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('섞으면 바로')"
+    },
+    {
+      "time_sec": 20.57,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('염소가스가')"
+    },
+    {
+      "time_sec": 21.05,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('올라온다고')"
+    },
+    {
+      "time_sec": 21.65,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('다 닦은 뒤엔')"
+    },
+    {
+      "time_sec": 22.51,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('문을 열어 두고')"
+    },
+    {
+      "time_sec": 23.21,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('락스 냄새가 싹 빠')"
+    },
+    {
+      "time_sec": 24.09,
+      "sfx_type": "caption_tick",
+      "context_reason": "자막/컷 전환 틱 ('끝이래')"
+    }
+  ]
+}
