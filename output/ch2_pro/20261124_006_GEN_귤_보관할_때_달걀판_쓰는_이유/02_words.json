@@ -1,0 +1,293 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 23.7,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_0",
+      "display_text": "귤 상자째",
+      "highlight_word": "상자째",
+      "start_sec": 0.0,
+      "end_sec": 0.63,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_0",
+      "display_text": "그냥 두지 마",
+      "highlight_word": "두지 마",
+      "start_sec": 0.63,
+      "end_sec": 1.61,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_1",
+      "display_text": "귤끼리 닿아 있으면",
+      "highlight_word": "닿아",
+      "start_sec": 1.61,
+      "end_sec": 2.57,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_1",
+      "display_text": "잘 무르거든",
+      "highlight_word": "무르거든",
+      "start_sec": 2.57,
+      "end_sec": 3.57,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "display_text": "부딪힌 자리에",
+      "highlight_word": "부딪힌",
+      "start_sec": 3.57,
+      "end_sec": 4.18,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "display_text": "생기는 수분 때문에",
+      "highlight_word": "수분",
+      "start_sec": 4.18,
+      "end_sec": 5.07,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "display_text": "상하기 쉽대",
+      "highlight_word": "상하기",
+      "start_sec": 5.07,
+      "end_sec": 6.12,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 7,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그래서 과일 가게",
+      "highlight_word": "과일 가게",
+      "start_sec": 6.12,
+      "end_sec": 6.93,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "사장님은",
+      "highlight_word": "사장님은",
+      "start_sec": 6.93,
+      "end_sec": 7.43,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "달걀판을 써",
+      "highlight_word": "달걀판",
+      "start_sec": 7.43,
+      "end_sec": 8.4,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "한 칸씩 떼서",
+      "highlight_word": "한 칸씩",
+      "start_sec": 8.4,
+      "end_sec": 9.13,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_1",
+      "display_text": "귤을 하나씩 올려",
+      "highlight_word": "하나씩",
+      "start_sec": 9.13,
+      "end_sec": 10.33,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "층을 쌓을 땐",
+      "highlight_word": "층을",
+      "start_sec": 10.33,
+      "end_sec": 11.04,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_2",
+      "display_text": "달걀판을 뒤집어 덮어",
+      "highlight_word": "뒤집어",
+      "start_sec": 11.04,
+      "end_sec": 12.52,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그래야 아래층 귤이",
+      "highlight_word": "아래층",
+      "start_sec": 12.52,
+      "end_sec": 13.54,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_3",
+      "display_text": "안 눌린대",
+      "highlight_word": "안 눌린대",
+      "start_sec": 13.54,
+      "end_sec": 14.37,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_4",
+      "display_text": "달걀판이 없으면",
+      "highlight_word": "없으면",
+      "start_sec": 14.37,
+      "end_sec": 15.24,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_4",
+      "display_text": "종이로 하나씩 감싸도 돼",
+      "highlight_word": "감싸도",
+      "start_sec": 15.24,
+      "end_sec": 16.66,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "곰팡이 핀 데만",
+      "highlight_word": "곰팡이",
+      "start_sec": 16.66,
+      "end_sec": 17.41,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "떼고 먹는 것도",
+      "highlight_word": "떼고",
+      "start_sec": 17.41,
+      "end_sec": 18.13,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "display_text": "조심해",
+      "highlight_word": "조심해",
+      "start_sec": 18.13,
+      "end_sec": 18.84,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "안 보이는 곳에",
+      "highlight_word": "안 보이는",
+      "start_sec": 18.84,
+      "end_sec": 19.55,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "곰팡이가 남을 수 있어서",
+      "highlight_word": "",
+      "start_sec": 19.55,
+      "end_sec": 20.71,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "display_text": "통째로 버려야 한대",
+      "highlight_word": "통째로",
+      "start_sec": 20.71,
+      "end_sec": 22.06,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 한 줄 평(①, 귤도 거리두기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "귤도 거리두기가",
+      "highlight_word": "거리두기",
+      "start_sec": 22.06,
+      "end_sec": 22.85,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 한 줄 평(①, 귤도 거리두기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "필요한 거야",
+      "highlight_word": "필요한",
+      "start_sec": 22.85,
+      "end_sec": 23.7,
+      "duration_sec": 0.85
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.63,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 3.53,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('부딪힌 자리에') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.999,
+    "bgm_under_db": -15.1
+  }
+}

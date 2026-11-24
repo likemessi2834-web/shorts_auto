@@ -1,0 +1,287 @@
+{
+  "prod_id": "20261124_005_GEN_커피_필터가_종이로_된_진짜_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T16:04:44.264082",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "커피 필터가 종이로 된 진짜 이유",
+      "description": "커피 필터가 하필 종이인 이유, 아들 공책 한 장에서 시작된 이야기\n#커피필터 #멜리타 #커피 #발명 #생활상식 #드립커피 #쇼츠\n\n🎵 \"Sneaky Adventure\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 회사는 1908년 12월 등록, 시작 자본은 72페니히, 사무실은 드레스덴 집의 방 하나였대요 (독일 특허청 DPMA)\n· 남편은 가게 진열창에서 필터를 직접 시연했고, 멜리타는 이웃 커피 모임에서 시연했대요 (같은 자료)\n· 두 아들은 손수레로 첫 손님들에게 배달했대요 (같은 자료)\n· '멜리타'라는 이름은 1911년 커피 필터 상표로 등록돼 지금도 유효하대요 (같은 자료)\n📹 영상 출처(유튜브): MDR, Melitta(공식 채널)"
+    },
+    "instagram_reels": "커피 필터가 종이로 된 진짜 이유\n#커피필터 #멜리타 #커피 #발명 #생활상식 #드립커피 #릴스",
+    "tiktok": "커피 필터가 종이로 된 진짜 이유\n#커피필터 #멜리타 #커피 #발명 #생활상식 #드립커피",
+    "threads": "커피 필터가 종이로 된 진짜 이유",
+    "naver_clip": "커피 필터가 종이로 된 진짜 이유\n#커피필터 #멜리타 #커피 #발명 #생활상식 #드립커피"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 131.0,
+      "end_sec": 131.99
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 131.99,
+      "end_sec": 133.13
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 41.75,
+      "end_sec": 42.75
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 42.75,
+      "end_sec": 43.25
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 43.25,
+      "end_sec": 43.84
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 43.84,
+      "end_sec": 44.72
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 44.72,
+      "end_sec": 45.49
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 65.12,
+      "end_sec": 66.14
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 63.5,
+      "end_sec": 64.26
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 113.55,
+      "end_sec": 114.17
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 114.17,
+      "end_sec": 114.95
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 83.15,
+      "end_sec": 83.82
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 83.82,
+      "end_sec": 84.71
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 74.25,
+      "end_sec": 75.25
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 75.25,
+      "end_sec": 76.48
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 52.8,
+      "end_sec": 53.51
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 53.51,
+      "end_sec": 54.14
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 77.8,
+      "end_sec": 78.39
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 78.39,
+      "end_sec": 79.32
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 106.5,
+      "end_sec": 107.23
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 108.08,
+      "end_sec": 108.77
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 110.15,
+      "end_sec": 110.95
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 117.5,
+      "end_sec": 118.34
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 120.8,
+      "end_sec": 121.55
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 121.55,
+      "end_sec": 122.51
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 125.8,
+      "end_sec": 126.36
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 126.36,
+      "end_sec": 127.29
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 127.29,
+      "end_sec": 127.87
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 172.75,
+      "end_sec": 173.51
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 173.51,
+      "end_sec": 174.37
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dWKPAhWXEuk",
+      "start_sec": 27.0,
+      "end_sec": 28.0
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 177.8,
+      "end_sec": 178.39
+    },
+    {
+      "slot": 32,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 178.39,
+      "end_sec": 179.15
+    },
+    {
+      "slot": 33,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 175.0,
+      "end_sec": 175.53
+    },
+    {
+      "slot": 34,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=GH9QoqprDNs",
+      "start_sec": 175.53,
+      "end_sec": 176.09
+    },
+    {
+      "slot": 35,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dWKPAhWXEuk",
+      "start_sec": 45.8,
+      "end_sec": 46.3
+    },
+    {
+      "slot": 36,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=dWKPAhWXEuk",
+      "start_sec": 46.3,
+      "end_sec": 46.99
+    }
+  ]
+}
