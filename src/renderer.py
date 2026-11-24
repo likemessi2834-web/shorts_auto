@@ -758,6 +758,7 @@ def render_final_short(
             bgm_under_db=float(audio_spec.get("bgm_under_db", -18.0)),
             bgm_gap_db=float(audio_spec.get("bgm_gap_db", -10.0)),
             orig_segments=orig_segments,
+            intro_gain_db=float(audio_spec.get("intro_gain_db", 0.0)),
         )
         words_data["bgm"] = {"track": bgm_key or "none", "under_db": audio_spec.get("bgm_under_db", -18.0)}
         words_data["sfx_events"] = sfx_events
