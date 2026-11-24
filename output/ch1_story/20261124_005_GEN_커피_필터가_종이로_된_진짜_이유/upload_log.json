@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T16:46:48+09:00",
+   "steps": [
+    {
+     "t": "16:47:17",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "16:47:17",
+     "msg": "plan",
+     "day": "2026-11-30",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "16:47:45",
+     "msg": "uploaded",
+     "video_id": "rWrE-Cap6a8",
+     "is_short": true
+    },
+    {
+     "t": "16:48:57",
+     "msg": "scheduled",
+     "dir": "20261124_005_GEN_커피_필터가_종이로_된_진짜_이유",
+     "video_id": "rWrE-Cap6a8",
+     "schedule": "2026. 11. 30. 오전 11:00"
+    },
+    {
+     "t": "16:49:19",
+     "msg": "uploaded",
+     "video_id": "SgNpU9j5F7o",
+     "is_short": true
+    },
+    {
+     "t": "16:50:36",
+     "msg": "scheduled",
+     "dir": "20261124_006_GEN_커피_필터_종이가_고깔_모양인_이유",
+     "video_id": "SgNpU9j5F7o",
+     "schedule": "2026. 11. 30. 오후 6:00"
+    },
+    {
+     "t": "16:50:36",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
