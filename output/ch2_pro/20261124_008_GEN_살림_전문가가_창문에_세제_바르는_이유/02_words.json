@@ -1,0 +1,263 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 25.75,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_0",
+      "display_text": "창문 결로 막는 데",
+      "highlight_word": "결로",
+      "start_sec": 0.0,
+      "end_sec": 0.9,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_0",
+      "display_text": "주방 세제를 쓴다고?",
+      "highlight_word": "세제를",
+      "start_sec": 0.9,
+      "end_sec": 2.19,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_1",
+      "display_text": "물방울 그냥 두면",
+      "highlight_word": "물방울",
+      "start_sec": 2.19,
+      "end_sec": 3.18,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_1",
+      "display_text": "이렇게 곰팡이가 펴",
+      "highlight_word": "곰팡이가",
+      "start_sec": 3.18,
+      "end_sec": 4.5,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_2",
+      "display_text": "살림 전문가 김현주 씨가",
+      "highlight_word": "김현주",
+      "start_sec": 4.5,
+      "end_sec": 5.78,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 의외 물건 질문 훅(창문 결로에 주방 세제) + 결과 장면",
+      "sentence_group_id": "1단계_2",
+      "display_text": "방송에서 보여 준 방법이야",
+      "highlight_word": "방송에서",
+      "start_sec": 5.78,
+      "end_sec": 7.3,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 뿌리지 않고 마른 수건에 몇 방울",
+      "sentence_group_id": "2단계_0",
+      "display_text": "마른 수건에",
+      "highlight_word": "마른",
+      "start_sec": 7.3,
+      "end_sec": 7.93,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 뿌리지 않고 마른 수건에 몇 방울",
+      "sentence_group_id": "2단계_0",
+      "display_text": "세제를 몇 방울만 묻혀",
+      "highlight_word": "몇",
+      "start_sec": 7.93,
+      "end_sec": 9.36,
+      "duration_sec": 1.43
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "display_text": "창문 물기를 먼저 닦고",
+      "highlight_word": "물기를",
+      "start_sec": 9.36,
+      "end_sec": 10.55,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "display_text": "안쪽 유리에",
+      "highlight_word": "안쪽",
+      "start_sec": 10.55,
+      "end_sec": 11.13,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_0",
+      "display_text": "쓱쓱 문지르면 끝",
+      "highlight_word": "끝",
+      "start_sec": 11.13,
+      "end_sec": 12.31,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_1",
+      "display_text": "세제가 유리에서",
+      "highlight_word": "세제가",
+      "start_sec": 12.31,
+      "end_sec": 13.12,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_1",
+      "display_text": "코팅 역할을 하거든",
+      "highlight_word": "코팅",
+      "start_sec": 13.12,
+      "end_sec": 14.31,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_2",
+      "display_text": "뉴스 생활 상식에서도",
+      "highlight_word": "뉴스",
+      "start_sec": 14.31,
+      "end_sec": 15.38,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_2",
+      "display_text": "똑같은 방법을 알려 줬어",
+      "highlight_word": "똑같은",
+      "start_sec": 15.38,
+      "end_sec": 16.9,
+      "duration_sec": 1.52
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_3",
+      "display_text": "환기는 하루 한두 번",
+      "highlight_word": "한두",
+      "start_sec": 16.9,
+      "end_sec": 17.93,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_3",
+      "display_text": "한 번에 20분쯤 해",
+      "highlight_word": "20분쯤",
+      "start_sec": 17.93,
+      "end_sec": 19.23,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "display_text": "겨울 습도는",
+      "highlight_word": "습도는",
+      "start_sec": 19.23,
+      "end_sec": 19.87,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "display_text": "40에서 60퍼센트가",
+      "highlight_word": "60퍼센트가",
+      "start_sec": 19.87,
+      "end_sec": 21.17,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 물기 닦고 안쪽 유리 문지르기 → 코팅 → 뉴스도 같은 방법 → 환기·습도",
+      "sentence_group_id": "3단계_4",
+      "display_text": "딱 적당하대",
+      "highlight_word": "적당하대",
+      "start_sec": 21.17,
+      "end_sec": 22.23,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여기에 뽁뽁이까지 붙이면",
+      "highlight_word": "뽁뽁이까지",
+      "start_sec": 22.23,
+      "end_sec": 23.49,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "실내 온도도 지키고",
+      "highlight_word": "온도도",
+      "start_sec": 23.49,
+      "end_sec": 24.45,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 끝 - 정보·이득(③, 뽁뽁이까지 붙이면 온도 유지·결로 방지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "결로도 막을 수 있대",
+      "highlight_word": "결로도",
+      "start_sec": 24.45,
+      "end_sec": 25.75,
+      "duration_sec": 1.3
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.9,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.26,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('마른 수건에') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.983,
+    "bgm_under_db": -15.4
+  }
+}
