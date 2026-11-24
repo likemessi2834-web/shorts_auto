@@ -4,7 +4,7 @@
   "ref_video_id": "",
   "category_type": "GENERAL",
   "status": "ready_for_review",
-  "created_at": "2026-11-23T07:45:57.419363",
+  "created_at": "2026-11-24T07:38:12.020732",
   "osmu_captions": {
     "youtube_shorts": {
       "title": "고양이가 개다래에 비비는 진짜 이유",
@@ -29,182 +29,182 @@
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
       "start_sec": 297.0,
-      "end_sec": 298.14
+      "end_sec": 297.97
     },
     {
       "slot": 1,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
-      "start_sec": 298.14,
-      "end_sec": 298.89
+      "start_sec": 297.97,
+      "end_sec": 298.61
     },
     {
       "slot": 2,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
-      "start_sec": 298.89,
-      "end_sec": 299.85
+      "start_sec": 298.61,
+      "end_sec": 299.47
     },
     {
       "slot": 3,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=6LaHy7Jf-D8",
       "start_sec": 150.0,
-      "end_sec": 150.82
+      "end_sec": 150.7
     },
     {
       "slot": 4,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=6LaHy7Jf-D8",
-      "start_sec": 150.82,
-      "end_sec": 152.01
+      "start_sec": 150.7,
+      "end_sec": 151.75
     },
     {
       "slot": 5,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
       "start_sec": 0.5,
-      "end_sec": 1.24
+      "end_sec": 1.51
     },
     {
       "slot": 6,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 1.24,
-      "end_sec": 2.09
+      "start_sec": 1.51,
+      "end_sec": 2.3
     },
     {
       "slot": 7,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 2.09,
-      "end_sec": 3.3
+      "start_sec": 2.3,
+      "end_sec": 3.05
     },
     {
       "slot": 8,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
       "start_sec": 72.5,
-      "end_sec": 73.52
+      "end_sec": 73.78
     },
     {
       "slot": 9,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
-      "start_sec": 73.52,
-      "end_sec": 74.75
+      "start_sec": 73.78,
+      "end_sec": 74.56
     },
     {
       "slot": 10,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=xvylcnAq0og",
-      "start_sec": 74.75,
-      "end_sec": 75.76
+      "start_sec": 74.56,
+      "end_sec": 75.17
     },
     {
       "slot": 11,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
       "start_sec": 52.5,
-      "end_sec": 53.13
+      "end_sec": 53.07
     },
     {
       "slot": 12,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 53.13,
-      "end_sec": 54.22
+      "start_sec": 53.07,
+      "end_sec": 54.05
     },
     {
       "slot": 13,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
       "start_sec": 172.5,
-      "end_sec": 173.81
+      "end_sec": 173.62
     },
     {
       "slot": 14,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 173.81,
-      "end_sec": 174.36
+      "start_sec": 173.62,
+      "end_sec": 174.12
     },
     {
       "slot": 15,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 174.36,
-      "end_sec": 175.66
+      "start_sec": 174.12,
+      "end_sec": 175.23
     },
     {
       "slot": 16,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
       "start_sec": 196.5,
-      "end_sec": 197.81
+      "end_sec": 197.62
     },
     {
       "slot": 17,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 197.81,
-      "end_sec": 198.64
+      "start_sec": 197.62,
+      "end_sec": 198.32
     },
     {
       "slot": 18,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 198.64,
-      "end_sec": 199.66
+      "start_sec": 198.32,
+      "end_sec": 199.23
     },
     {
       "slot": 19,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
       "start_sec": 100.5,
-      "end_sec": 101.65
+      "end_sec": 101.48
     },
     {
       "slot": 20,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 101.65,
-      "end_sec": 102.31
+      "start_sec": 101.48,
+      "end_sec": 102.04
     },
     {
       "slot": 21,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 102.31,
-      "end_sec": 103.01
+      "start_sec": 102.04,
+      "end_sec": 102.64
     },
     {
       "slot": 22,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=EB0sInbNFgA",
-      "start_sec": 103.01,
-      "end_sec": 104.1
+      "start_sec": 102.64,
+      "end_sec": 103.6
     },
     {
       "slot": 23,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
       "start_sec": 324.0,
-      "end_sec": 324.92
+      "end_sec": 324.79
     },
     {
       "slot": 24,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
-      "start_sec": 324.92,
-      "end_sec": 325.72
+      "start_sec": 324.79,
+      "end_sec": 325.46
     },
     {
       "slot": 25,
       "source_badge": "🎥 신규클립",
       "source_url": "https://www.youtube.com/watch?v=q_Oft9jmTDw",
-      "start_sec": 325.72,
-      "end_sec": 326.7
+      "start_sec": 325.46,
+      "end_sec": 326.34
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "voice_preset": "hyunsu_ml",
-  "total_duration_sec": 27.46,
+  "total_duration_sec": 24.55,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +9,8 @@
       "display_text": "포스트잇이",
       "highlight_word": "포스트잇",
       "start_sec": 0.0,
-      "end_sec": 0.75,
-      "duration_sec": 0.75
+      "end_sec": 0.64,
+      "duration_sec": 0.64
     },
     {
       "index": 1,
@@ -18,9 +18,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "노란색인 이유?",
       "highlight_word": "노란색",
-      "start_sec": 0.75,
-      "end_sec": 1.98,
-      "duration_sec": 1.23
+      "start_sec": 0.64,
+      "end_sec": 1.72,
+      "duration_sec": 1.08
     },
     {
       "index": 2,
@@ -28,9 +28,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "옆 실험실에 남아 있던",
       "highlight_word": "옆 실험실",
-      "start_sec": 1.98,
-      "end_sec": 3.14,
-      "duration_sec": 1.16
+      "start_sec": 1.72,
+      "end_sec": 2.71,
+      "duration_sec": 0.99
     },
     {
       "index": 3,
@@ -38,8 +38,8 @@
       "sentence_group_id": "1단계_1",
       "display_text": "종이가",
       "highlight_word": "종이",
-      "start_sec": 3.14,
-      "end_sec": 3.64,
+      "start_sec": 2.71,
+      "end_sec": 3.21,
       "duration_sec": 0.5
     },
     {
@@ -48,9 +48,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "노란색이라서였음",
       "highlight_word": "노란색이라서",
-      "start_sec": 3.64,
-      "end_sec": 5.02,
-      "duration_sec": 1.38
+      "start_sec": 3.21,
+      "end_sec": 4.35,
+      "duration_sec": 1.14
     },
     {
       "index": 5,
@@ -58,9 +58,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "시작은 3M 연구원",
       "highlight_word": "3M",
-      "start_sec": 5.02,
-      "end_sec": 6.29,
-      "duration_sec": 1.27
+      "start_sec": 4.35,
+      "end_sec": 5.44,
+      "duration_sec": 1.09
     },
     {
       "index": 6,
@@ -68,9 +68,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "스펜서 실버가 만든",
       "highlight_word": "스펜서 실버",
-      "start_sec": 6.29,
-      "end_sec": 7.4,
-      "duration_sec": 1.11
+      "start_sec": 5.44,
+      "end_sec": 6.37,
+      "duration_sec": 0.93
     },
     {
       "index": 7,
@@ -78,9 +78,9 @@
       "sentence_group_id": "1단계_2",
       "display_text": "접착제였는데",
       "highlight_word": "접착제",
-      "start_sec": 7.4,
-      "end_sec": 8.55,
-      "duration_sec": 1.15
+      "start_sec": 6.37,
+      "end_sec": 7.39,
+      "duration_sec": 1.02
     },
     {
       "index": 8,
@@ -88,9 +88,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "착 붙긴 하는데",
       "highlight_word": "착 붙긴",
-      "start_sec": 8.55,
-      "end_sec": 9.55,
-      "duration_sec": 1.0
+      "start_sec": 7.39,
+      "end_sec": 8.25,
+      "duration_sec": 0.86
     },
     {
       "index": 9,
@@ -98,9 +98,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "일반 테이프엔",
       "highlight_word": "테이프",
-      "start_sec": 9.55,
-      "end_sec": 10.38,
-      "duration_sec": 0.83
+      "start_sec": 8.25,
+      "end_sec": 8.98,
+      "duration_sec": 0.73
     },
     {
       "index": 10,
@@ -108,149 +108,159 @@
       "sentence_group_id": "2단계_0",
       "display_text": "못 쓰는 접착제였음",
       "highlight_word": "못 쓰는",
-      "start_sec": 10.38,
-      "end_sec": 11.94,
-      "duration_sec": 1.56
+      "start_sec": 8.98,
+      "end_sec": 10.34,
+      "duration_sec": 1.36
     },
     {
       "index": 11,
-      "stage": "3단계: 본문 - 책갈피",
+      "stage": "3단계: 본문 - 성가대",
       "sentence_group_id": "3단계_0",
-      "display_text": "그러다 1974년",
-      "highlight_word": "1974년",
-      "start_sec": 11.94,
-      "end_sec": 13.36,
-      "duration_sec": 1.42
+      "display_text": "동료 아트 프라이는",
+      "highlight_word": "아트 프라이",
+      "start_sec": 10.34,
+      "end_sec": 11.24,
+      "duration_sec": 0.9
     },
     {
       "index": 12,
-      "stage": "3단계: 본문 - 책갈피",
+      "stage": "3단계: 본문 - 성가대",
       "sentence_group_id": "3단계_0",
-      "display_text": "동료 아트 프라이가",
-      "highlight_word": "아트 프라이",
-      "start_sec": 13.36,
-      "end_sec": 14.34,
-      "duration_sec": 0.98
+      "display_text": "1974년에",
+      "highlight_word": "1974년",
+      "start_sec": 11.24,
+      "end_sec": 12.11,
+      "duration_sec": 0.87
     },
     {
       "index": 13,
-      "stage": "3단계: 본문 - 책갈피",
+      "stage": "3단계: 본문 - 성가대",
       "sentence_group_id": "3단계_0",
       "display_text": "교회 성가대에서",
       "highlight_word": "성가대",
-      "start_sec": 14.34,
-      "end_sec": 15.34,
-      "duration_sec": 1.0
+      "start_sec": 12.11,
+      "end_sec": 12.99,
+      "duration_sec": 0.88
     },
     {
       "index": 14,
-      "stage": "3단계: 본문 - 책갈피",
+      "stage": "3단계: 본문 - 성가대",
       "sentence_group_id": "3단계_0",
-      "display_text": "찬송가 책갈피가",
-      "highlight_word": "책갈피",
-      "start_sec": 15.34,
-      "end_sec": 16.42,
-      "duration_sec": 1.08
+      "display_text": "노래했는데",
+      "highlight_word": "노래",
+      "start_sec": 12.99,
+      "end_sec": 13.82,
+      "duration_sec": 0.83
     },
     {
       "index": 15,
       "stage": "3단계: 본문 - 책갈피",
-      "sentence_group_id": "3단계_0",
-      "display_text": "자꾸 빠지는 게",
-      "highlight_word": "빠지는",
-      "start_sec": 16.42,
-      "end_sec": 17.12,
-      "duration_sec": 0.7
+      "sentence_group_id": "3단계_1",
+      "display_text": "찬송가 책갈피가",
+      "highlight_word": "책갈피",
+      "start_sec": 13.82,
+      "end_sec": 14.77,
+      "duration_sec": 0.95
     },
     {
       "index": 16,
       "stage": "3단계: 본문 - 책갈피",
-      "sentence_group_id": "3단계_0",
-      "display_text": "짜증 나서",
-      "highlight_word": "짜증",
-      "start_sec": 17.12,
-      "end_sec": 18.05,
-      "duration_sec": 0.93
+      "sentence_group_id": "3단계_1",
+      "display_text": "자꾸 빠져서",
+      "highlight_word": "빠져서",
+      "start_sec": 14.77,
+      "end_sec": 15.4,
+      "duration_sec": 0.63
     },
     {
       "index": 17,
-      "stage": "3단계: 본문 - 시제품",
+      "stage": "3단계: 본문 - 책갈피",
       "sentence_group_id": "3단계_1",
-      "display_text": "그 접착제를 바른",
-      "highlight_word": "바른",
-      "start_sec": 18.05,
-      "end_sec": 19.3,
-      "duration_sec": 1.25
+      "display_text": "짜증이 났다고",
+      "highlight_word": "짜증",
+      "start_sec": 15.4,
+      "end_sec": 16.38,
+      "duration_sec": 0.98
     },
     {
       "index": 18,
       "stage": "3단계: 본문 - 시제품",
-      "sentence_group_id": "3단계_1",
-      "display_text": "책갈피를 만들었고",
-      "highlight_word": "책갈피",
-      "start_sec": 19.3,
-      "end_sec": 20.66,
-      "duration_sec": 1.36
+      "sentence_group_id": "3단계_2",
+      "display_text": "그 접착제를 바른",
+      "highlight_word": "바른",
+      "start_sec": 16.38,
+      "end_sec": 17.44,
+      "duration_sec": 1.06
     },
     {
       "index": 19,
-      "stage": "3단계: 본문 - 피크: 메모",
+      "stage": "3단계: 본문 - 시제품",
       "sentence_group_id": "3단계_2",
-      "display_text": "상사랑 그걸로",
-      "highlight_word": "상사",
-      "start_sec": 20.66,
-      "end_sec": 21.62,
-      "duration_sec": 0.96
+      "display_text": "책갈피를 만들었고",
+      "highlight_word": "책갈피",
+      "start_sec": 17.44,
+      "end_sec": 18.64,
+      "duration_sec": 1.2
     },
     {
       "index": 20,
       "stage": "3단계: 본문 - 피크: 메모",
-      "sentence_group_id": "3단계_2",
-      "display_text": "메모를 주고받다 보니",
-      "highlight_word": "메모",
-      "start_sec": 21.62,
-      "end_sec": 23.03,
-      "duration_sec": 1.41
+      "sentence_group_id": "3단계_3",
+      "display_text": "상사랑 그걸로",
+      "highlight_word": "상사",
+      "start_sec": 18.64,
+      "end_sec": 19.46,
+      "duration_sec": 0.82
     },
     {
       "index": 21,
       "stage": "3단계: 본문 - 피크: 메모",
-      "sentence_group_id": "3단계_2",
-      "display_text": "쓸모가 보였다고",
-      "highlight_word": "쓸모",
-      "start_sec": 23.03,
-      "end_sec": 24.32,
-      "duration_sec": 1.29
+      "sentence_group_id": "3단계_3",
+      "display_text": "메모를 주고받다 보니",
+      "highlight_word": "메모",
+      "start_sec": 19.46,
+      "end_sec": 20.71,
+      "duration_sec": 1.25
     },
     {
       "index": 22,
-      "stage": "4단계: 끝 - 한 줄 평(①)",
-      "sentence_group_id": "4단계_0",
-      "display_text": "못 쓰는 접착제랑",
-      "highlight_word": "접착제",
-      "start_sec": 24.32,
-      "end_sec": 25.42,
-      "duration_sec": 1.1
+      "stage": "3단계: 본문 - 피크: 메모",
+      "sentence_group_id": "3단계_3",
+      "display_text": "쓸모가 보였다고",
+      "highlight_word": "쓸모",
+      "start_sec": 20.71,
+      "end_sec": 21.84,
+      "duration_sec": 1.13
     },
     {
       "index": 23,
       "stage": "4단계: 끝 - 한 줄 평(①)",
       "sentence_group_id": "4단계_0",
-      "display_text": "남는 종이로",
-      "highlight_word": "남는 종이",
-      "start_sec": 25.42,
-      "end_sec": 26.09,
-      "duration_sec": 0.67
+      "display_text": "못 쓰는 접착제랑",
+      "highlight_word": "접착제",
+      "start_sec": 21.84,
+      "end_sec": 22.78,
+      "duration_sec": 0.94
     },
     {
       "index": 24,
       "stage": "4단계: 끝 - 한 줄 평(①)",
       "sentence_group_id": "4단계_0",
+      "display_text": "남는 종이로",
+      "highlight_word": "남는 종이",
+      "start_sec": 22.78,
+      "end_sec": 23.35,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 25,
+      "stage": "4단계: 끝 - 한 줄 평(①)",
+      "sentence_group_id": "4단계_0",
       "display_text": "포스트잇이 나온 거",
       "highlight_word": "포스트잇",
-      "start_sec": 26.09,
-      "end_sec": 27.46,
-      "duration_sec": 1.37
+      "start_sec": 23.35,
+      "end_sec": 24.55,
+      "duration_sec": 1.2
     }
   ],
   "bgm": {
@@ -264,12 +274,12 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 0.75,
+      "time_sec": 0.64,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 8.51,
+      "time_sec": 7.35,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('착 붙긴 하는데') 모멘텀 전환 후시(Whoosh)"
     }
@@ -277,6 +287,6 @@
   "original_audio_slots": [],
   "mix_stats": {
     "bgm_on_speech": 1.0,
-    "bgm_under_db": -14.8
+    "bgm_under_db": -14.6
   }
 }
