@@ -3,7 +3,7 @@
   "account_code": "ch1_story",
   "ref_video_id": "",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "uploaded",
   "created_at": "2026-11-24T23:57:02.287705",
   "osmu_captions": {
     "youtube_shorts": {
@@ -199,5 +199,11 @@
       "start_sec": 1747.65,
       "end_sec": 1749.18
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "j6d1gbIkZPM",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-12-03T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/j6d1gbIkZPM"
+  }
 }
