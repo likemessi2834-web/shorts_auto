@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T15:17:32+09:00",
+   "steps": [
+    {
+     "t": "15:18:03",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "15:18:03",
+     "msg": "plan",
+     "day": "2026-11-29",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "15:18:29",
+     "msg": "uploaded",
+     "video_id": "lUBKYo8039w",
+     "is_short": true
+    },
+    {
+     "t": "15:19:42",
+     "msg": "scheduled",
+     "dir": "20261124_003_GEN_초밥_간장통이_물고기_모양인_이유",
+     "video_id": "lUBKYo8039w",
+     "schedule": "2026. 11. 29. 오전 11:00"
+    },
+    {
+     "t": "15:20:07",
+     "msg": "uploaded",
+     "video_id": "Nxc8tacg8io",
+     "is_short": true
+    },
+    {
+     "t": "15:21:19",
+     "msg": "scheduled",
+     "dir": "20261124_004_GEN_남호주가_물고기_간장통을_금지한_이유",
+     "video_id": "Nxc8tacg8io",
+     "schedule": "2026. 11. 29. 오후 6:00"
+    },
+    {
+     "t": "15:21:19",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
