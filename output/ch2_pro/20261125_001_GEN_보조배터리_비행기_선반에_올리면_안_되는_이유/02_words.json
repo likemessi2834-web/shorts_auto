@@ -1,0 +1,242 @@
+{
+  "voice_preset": "sunhi_bright",
+  "total_duration_sec": 20.35,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "비행기에서 보조배터리는",
+      "highlight_word": "보조배터리는",
+      "start_sec": 0.0,
+      "end_sec": 1.19,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "가방째 선반에",
+      "highlight_word": "선반에",
+      "start_sec": 1.19,
+      "end_sec": 1.9,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "올려도 안 돼",
+      "highlight_word": "",
+      "start_sec": 1.9,
+      "end_sec": 2.83,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 3,
+      "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "선반 보관은",
+      "highlight_word": "",
+      "start_sec": 2.83,
+      "end_sec": 3.58,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "2025년 3월부터",
+      "highlight_word": "3월부터",
+      "start_sec": 3.58,
+      "end_sec": 4.77,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+      "sentence_group_id": "2단계_0",
+      "display_text": "금지됐거든",
+      "highlight_word": "금지됐거든",
+      "start_sec": 4.77,
+      "end_sec": 5.75,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+      "sentence_group_id": "2단계_1",
+      "display_text": "뜨거워지거나 부풀 때",
+      "highlight_word": "부풀",
+      "start_sec": 5.75,
+      "end_sec": 6.91,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+      "sentence_group_id": "2단계_1",
+      "display_text": "바로 대처하라는 거야",
+      "highlight_word": "대처하라는",
+      "start_sec": 6.91,
+      "end_sec": 8.3,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그래서 몸에 지니거나",
+      "highlight_word": "몸에",
+      "start_sec": 8.3,
+      "end_sec": 9.35,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_0",
+      "display_text": "앞 좌석 주머니에",
+      "highlight_word": "주머니에",
+      "start_sec": 9.35,
+      "end_sec": 10.09,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_0",
+      "display_text": "둬야 해",
+      "highlight_word": "",
+      "start_sec": 10.09,
+      "end_sec": 10.8,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이상하면 바로",
+      "highlight_word": "이상하면",
+      "start_sec": 10.8,
+      "end_sec": 11.64,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_1",
+      "display_text": "승무원한테 알리래",
+      "highlight_word": "승무원한테",
+      "start_sec": 11.64,
+      "end_sec": 12.78,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_2",
+      "display_text": "선반 바깥엔",
+      "highlight_word": "바깥엔",
+      "start_sec": 12.78,
+      "end_sec": 13.46,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_2",
+      "display_text": "뜨거워지면 색이 변하는",
+      "highlight_word": "색이",
+      "start_sec": 13.46,
+      "end_sec": 14.62,
+      "duration_sec": 1.16
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_2",
+      "display_text": "스티커도 붙었어",
+      "highlight_word": "스티커도",
+      "start_sec": 14.62,
+      "end_sec": 15.8,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_3",
+      "display_text": "단자는 테이프로 막거나",
+      "highlight_word": "테이프로",
+      "start_sec": 15.8,
+      "end_sec": 16.85,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+      "sentence_group_id": "3단계_3",
+      "display_text": "파우치에 하나씩 넣어 가",
+      "highlight_word": "하나씩",
+      "start_sec": 16.85,
+      "end_sec": 18.29,
+      "duration_sec": 1.44
+    },
+    {
+      "index": 18,
+      "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "짐 싸기 전에",
+      "highlight_word": "짐",
+      "start_sec": 18.29,
+      "end_sec": 18.92,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 19,
+      "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "저장해 두고",
+      "highlight_word": "저장해",
+      "start_sec": 18.92,
+      "end_sec": 19.48,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "한 번 더 봐",
+      "highlight_word": "",
+      "start_sec": 19.48,
+      "end_sec": 20.35,
+      "duration_sec": 0.87
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -21.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.19,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.79,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('선반 보관은') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.997,
+    "bgm_under_db": -17.9
+  }
+}

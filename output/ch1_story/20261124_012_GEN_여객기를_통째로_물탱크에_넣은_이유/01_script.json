@@ -1,0 +1,473 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(1950년대 뉴스 필름 British Pathé·British Movietone, 영국 정부 기록 영화 'Comet Accident Investigation'). 같은 주제 해설 편집물(Plainly Difficult 등)은 쓰지 않음(L-VIS-026). 숏폼·SNS 없음(DEC-036). 화면 전체에 깔린 워터마크 영상(Reuters)은 쓰지 않음. 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "드 하빌랜드 코멧 1 여객기(1954년 공중 분해 사고)와 비행기 창문 모양",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "topic_group": "역사",
+  "search_keywords": {
+    "ko": [
+      "비행기 창문 둥근 이유",
+      "코멧 여객기 사고",
+      "금속 피로"
+    ],
+    "en": [
+      "why airplane windows are round",
+      "de Havilland Comet water tank test",
+      "Comet 1954 Elba crash"
+    ],
+    "zh": [
+      "飞机 窗户 为什么 圆",
+      "彗星客机 事故"
+    ]
+  },
+  "upload_short_title": "여객기를 통째로 물탱크에 넣은 이유",
+  "selected_banner_title": "여객기를 통째로\n물탱크에 넣은 이유",
+  "banner_highlight_word": "물탱크에",
+  "selected_formula": "F2 이상한 장면 질문(①) / F3-썰 원리형 변형(장면 → 진짜 있었던 일 → 왜 → 방법 → 꺾기: 왜 물인가 → 피크: 1,830번째 창 모서리 → 회사 시험 vs 실제 → 권유)",
+  "selection_reason": "A와 같은 사고의 다른 면(원인을 찾은 실험). 화면이 강함: 영국 정부 기록 영화 속 물탱크·물 붓기·찢어진 몸통. 사실은 FAA 사고 교훈 문서 원문으로 확인",
+  "title_candidates": [
+    {
+      "title": "비행기 창문이 둥근 진짜 이유",
+      "formula": "F1 ④ 이유형(진짜)",
+      "rationale": "(A) 누구나 본 물건의 보이는 모양. 영상이 답함: 네모 창은 모서리 한 점에 힘이 몰려 금속 피로로 찢어짐, 둥근 창은 힘이 테두리를 따라 흐름(FAA). 걸린 것: 1954년 코멧 두 대 공중 분해"
+    },
+    {
+      "title": "여객기를 통째로 물탱크에 넣은 이유",
+      "formula": "F1 ④ 이유형(이상한 장면)",
+      "rationale": "(B) 같은 사고의 다른 면 — 원인을 찾은 실험. 영상이 답함: 비행 압력을 수천 번 되풀이하려고, 공기면 터지니 물로(FAA). 1,830번째에 네모 창 모서리가 찢어짐"
+    },
+    {
+      "title": "네모 창문 여객기가 하늘에서 부서진 사건",
+      "formula": "F1 ⑤ 결과 먼저",
+      "rationale": "버림: 약속 낱말(이유·비밀 등)이 없고(DEC-077), '네모 창문 때문에'로 읽히면 처음 금이 간 곳(지붕 위 안테나 창)과 어긋날 수 있음"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 탱크에 넣은 코멧(G-ALYU)은 이미 실제로 1,230번 여압 비행을 한 기체였대요 (미국 연방항공청 FAA 사고 교훈 자료)\n· 회사 시험 몸통은 그 전에 비행 압력의 두 배까지 눌러 보는 시험도 거쳐서, 모서리 금속 성질이 바뀌어 오래 버틴 것으로 FAA는 설명해요\n· 그 뒤 코멧은 창을 둥근 타원으로 바꿨대요 (FAA)\n📹 영상 출처(유튜브): The Great British Channel(영국 정부 기록 영화 Comet Accident Investigation, 1954), British Movietone",
+  "hashtags": [
+    "비행기",
+    "비행기창문",
+    "항공",
+    "실험",
+    "신기한사실",
+    "역사"
+  ],
+  "upload_description": "1954년, 진짜로 여객기를 물탱크에 넣었다. 왜?\n#비행기 #비행기창문 #항공 #실험 #신기한사실 #역사 #쇼츠",
+  "angle_diff_note": "A: 사고와 원리 — 1954 공중 분해 두 번 → 잔해 시작점(지붕 위 네모 창 모서리) → 금속 피로 → 네모 vs 둥근 힘의 흐름 → 타원 창 → 한 줄 평. B: 원인을 찾은 실험 — 여객기를 물탱크에 → 압력 반복 → 왜 물인가(공기면 터짐, 고쳐서 다시) → 1,830번째 비상구 창 모서리 → 회사 시험 1만 6천 vs 실제 약 1천 → 권유",
+  "fact_sources": [
+    {
+      "claim": "물탱크 시험: 코멧(G-ALYU) 몸통을 물에 잠기게 하고 안에 물을 더 넣어 비행 때 압력까지 올렸다 내렸다 반복",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "a water tank was constructed to encase the fuselage. The fuselage was submerged and filled with water, and then additional water was pumped into the cabin until the pressure inside the fuselage reached 1P, the equivalent of flight. This was then cycled to simulate..."
+    },
+    {
+      "claim": "1954-04-08 남아공항공 201편 코멧(G-ALYY), 나폴리 앞바다 공중 분해, 21명 전원 사망(엘바 뒤 약 석 달)",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "April 8, 1954 ... While climbing to 35,000 feet, the airplane experienced an in-flight break-up and crashed into the Mediterranean Sea, killing all 21 passengers and crew."
+    },
+    {
+      "claim": "물을 쓴 이유: 훨씬 안전하고 찢어져도 고쳐서 다시 시험 가능, 공기였다면 엘바·나폴리 같은 공중 분해처럼 됐을 것",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "the test would be much safer and the fuselage would be able to be repaired and re-tested as necessary. Had air been used, the results would have resembled the catastrophic in-flight break-ups at Elba and Naples."
+    },
+    {
+      "claim": "G-ALYU는 실제 여압 비행 1,230번 + 탱크 '비행' 1,830번 뒤 네모난 앞쪽 비상 탈출구 창 모서리에서 파손",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "G-ALYU had undergone 1,230 pressurized flights before testing and 1,830 tank \"flights\" before the fuselage failed at the corner of a squarish forward escape hatch window."
+    },
+    {
+      "claim": "회사 시험(시제기 몸통)은 1만 6천 번 버텼지만, 실제 생산 기체는 약 1,000번 비행에 창 모서리 근처 금이 감",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "Production airplanes ... were found to form fatigue cracks near the corners of the windows at approximately 1,000 airplane flight cycles, while the original test specimen was subjected to 16,000 cycles before the first crack was observed."
+    },
+    {
+      "claim": "영국 조사 법원(코헨 위원회) 결론: 엘바 사고 원인은 금속 피로로 인한 여압 객실 구조 파손, 나폴리는 같은 원인일 수 있음(잔해 인양 불가)",
+      "source": "https://api.parliament.uk/historic-hansard/commons/1955/feb/16/comet-aircraft-accidents-report-of",
+      "quote": "The court found that the cause of the accident to the Comet wrecked off Elba was the structural failure of the pressure cabin brought about by fatigue. ... it was at least possible that the cause was the same as that of the Elba accident."
+    },
+    {
+      "claim": "다음 기종 코멧 1XB부터 창이 네모에서 타원으로 바뀜",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "It wasn't until the next model, the Comet 1XB, that the window shape was changed from squarish to the now-conventional oval shape."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 사실·장면·훅·마무리 다름. A=사고·잔해·원리(British Pathé 뉴스 필름 + 정부 기록 영화의 지도·지붕 잔해·금속판 구간), B=물탱크 실험·수치(정부 기록 영화의 탱크·작은 통·찢어진 몸통 구간 + British Movietone). 같은 기록 영화는 겹치지 않는 구간만 씀. 훅 A 결과 먼저 진술 vs B 이상한 장면 질문, 마무리 A 한 줄 평+훅 회수(①) vs B 권유(⑧)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 이상한 장면 질문 훅(①)",
+      "text": "여객기를 통째로 / 물탱크에 넣은 실험? /"
+    },
+    {
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "text": "영국 조사단이 / 1954년에 진짜로 한 / 일이야 /"
+    },
+    {
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "text": "코멧 여객기가 하늘에서 / 잇달아 부서지자 / 같은 기종 한 대를 / 탱크에 가라앉힌 거 /"
+    },
+    {
+      "stage": "1단계: 앞 - 실험 방법",
+      "text": "비행기 안에 물을 채워 / 압력을 올렸다 내렸다 / 비행을 흉내 냈는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 물이었나(⑩)",
+      "text": "근데 왜 하필 / 물이었을까? /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "text": "공기를 넣었다면 / 하늘에서처럼 / 터져 버렸을 거래 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 물이라서",
+      "text": "물로 하면 찢어져도 / 훨씬 안전하고 / 고쳐서 / 또 시험할 수 있었음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 가짜 비행 1,830번",
+      "text": "그렇게 가짜 비행을 / 1,830번 했더니 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 찢어진 자리",
+      "text": "찢어진 곳은 / 비상구 네모 창 모서리 /"
+    },
+    {
+      "stage": "3단계: 본문 - 회사 시험과 실제",
+      "text": "만든 회사 시험에선 / 만 6천 번을 버텼는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 실제 수명",
+      "text": "실제 코멧은 / 천 번쯤 날면 / 창 모서리부터 갈라졌던 거 /"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧)",
+      "text": "다음에 비행기 타면 / 창 모서리 한번 봐 봐 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 이상한 장면 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "여객기를 통째로 물탱크에 넣은 실험?",
+      "display_text": "여객기를 통째로",
+      "tts_text": "여객기를 통째로",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 이상한 장면 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "여객기를 통째로 물탱크에 넣은 실험?",
+      "display_text": "물탱크에 넣은 실험?",
+      "tts_text": "물탱크에 넣은 실험?",
+      "highlight_word": "물탱크에",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "영국 조사단이 천구백오십사 년에 진짜로 한 일이야",
+      "display_text": "영국 조사단이",
+      "tts_text": "영국 조사단이",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "영국 조사단이 천구백오십사 년에 진짜로 한 일이야",
+      "display_text": "1954년에 진짜로 한",
+      "tts_text": "천구백오십사 년에 진짜로 한",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "영국 조사단이 천구백오십사 년에 진짜로 한 일이야",
+      "display_text": "일이야",
+      "tts_text": "일이야",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "코멧 여객기가 하늘에서 잇달아 부서지자 같은 기종 한 대를 탱크에 가라앉힌 거",
+      "display_text": "코멧 여객기가 하늘에서",
+      "tts_text": "코멧 여객기가 하늘에서",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "코멧 여객기가 하늘에서 잇달아 부서지자 같은 기종 한 대를 탱크에 가라앉힌 거",
+      "display_text": "잇달아 부서지자",
+      "tts_text": "잇달아 부서지자",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "코멧 여객기가 하늘에서 잇달아 부서지자 같은 기종 한 대를 탱크에 가라앉힌 거",
+      "display_text": "같은 기종 한 대를",
+      "tts_text": "같은 기종 한 대를",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "코멧 여객기가 하늘에서 잇달아 부서지자 같은 기종 한 대를 탱크에 가라앉힌 거",
+      "display_text": "탱크에 가라앉힌 거",
+      "tts_text": "탱크에 가라앉힌 거",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "비행기 안에 물을 채워 압력을 올렸다 내렸다 비행을 흉내 냈는데",
+      "display_text": "비행기 안에 물을 채워",
+      "tts_text": "비행기 안에 물을 채워",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "비행기 안에 물을 채워 압력을 올렸다 내렸다 비행을 흉내 냈는데",
+      "display_text": "압력을 올렸다 내렸다",
+      "tts_text": "압력을 올렸다 내렸다",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "비행기 안에 물을 채워 압력을 올렸다 내렸다 비행을 흉내 냈는데",
+      "display_text": "비행을 흉내 냈는데",
+      "tts_text": "비행을 흉내 냈는데",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 물이었나(⑩)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 왜 하필 물이었을까?",
+      "display_text": "근데 왜 하필",
+      "tts_text": "근데 왜 하필",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 물이었나(⑩)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 왜 하필 물이었을까?",
+      "display_text": "물이었을까?",
+      "tts_text": "물이었을까?",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "공기를 넣었다면 하늘에서처럼 터져 버렸을 거래",
+      "display_text": "공기를 넣었다면",
+      "tts_text": "공기를 넣었다면",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "공기를 넣었다면 하늘에서처럼 터져 버렸을 거래",
+      "display_text": "하늘에서처럼",
+      "tts_text": "하늘에서처럼",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "공기를 넣었다면 하늘에서처럼 터져 버렸을 거래",
+      "display_text": "터져 버렸을 거래",
+      "tts_text": "터져 버렸을 거래",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "물로 하면 찢어져도 훨씬 안전하고 고쳐서 또 시험할 수 있었음",
+      "display_text": "물로 하면 찢어져도",
+      "tts_text": "물로 하면 찢어져도",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "물로 하면 찢어져도 훨씬 안전하고 고쳐서 또 시험할 수 있었음",
+      "display_text": "훨씬 안전하고",
+      "tts_text": "훨씬 안전하고",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "물로 하면 찢어져도 훨씬 안전하고 고쳐서 또 시험할 수 있었음",
+      "display_text": "고쳐서",
+      "tts_text": "고쳐서",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "물로 하면 찢어져도 훨씬 안전하고 고쳐서 또 시험할 수 있었음",
+      "display_text": "또 시험할 수 있었음",
+      "tts_text": "또 시험할 수 있었음",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 가짜 비행 1,830번",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그렇게 가짜 비행을 천팔백삼십 번 했더니",
+      "display_text": "그렇게 가짜 비행을",
+      "tts_text": "그렇게 가짜 비행을",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 가짜 비행 1,830번",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그렇게 가짜 비행을 천팔백삼십 번 했더니",
+      "display_text": "1,830번 했더니",
+      "tts_text": "천팔백삼십 번 했더니",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 찢어진 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "찢어진 곳은 비상구 네모 창 모서리",
+      "display_text": "찢어진 곳은",
+      "tts_text": "찢어진 곳은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 찢어진 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "찢어진 곳은 비상구 네모 창 모서리",
+      "display_text": "비상구 네모 창 모서리",
+      "tts_text": "비상구 네모 창 모서리",
+      "highlight_word": "모서리",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 회사 시험과 실제",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "만든 회사 시험에선 만 육천 번을 버텼는데",
+      "display_text": "만든 회사 시험에선",
+      "tts_text": "만든 회사 시험에선",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 회사 시험과 실제",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "만든 회사 시험에선 만 육천 번을 버텼는데",
+      "display_text": "만 6천 번을 버텼는데",
+      "tts_text": "만 육천 번을 버텼는데",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실제 코멧은 천 번쯤 날면 창 모서리부터 갈라졌던 거",
+      "display_text": "실제 코멧은",
+      "tts_text": "실제 코멧은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실제 코멧은 천 번쯤 날면 창 모서리부터 갈라졌던 거",
+      "display_text": "천 번쯤 날면",
+      "tts_text": "천 번쯤 날면",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실제 코멧은 천 번쯤 날면 창 모서리부터 갈라졌던 거",
+      "display_text": "창 모서리부터 갈라졌던 거",
+      "tts_text": "창 모서리부터 갈라졌던 거",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다음에 비행기 타면 창 모서리 한번 봐 봐",
+      "display_text": "다음에 비행기 타면",
+      "tts_text": "다음에 비행기 타면",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "다음에 비행기 타면 창 모서리 한번 봐 봐",
+      "display_text": "창 모서리 한번 봐 봐",
+      "tts_text": "창 모서리 한번 봐 봐",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "여객기를 통째로 물탱크에 넣은 실험?. 영국 조사단이 천구백오십사 년에 진짜로 한 일이야. 코멧 여객기가 하늘에서 잇달아 부서지자 같은 기종 한 대를 탱크에 가라앉힌 거. 비행기 안에 물을 채워 압력을 올렸다 내렸다 비행을 흉내 냈는데. 근데 왜 하필 물이었을까?. 공기를 넣었다면 하늘에서처럼 터져 버렸을 거래. 물로 하면 찢어져도 훨씬 안전하고 고쳐서 또 시험할 수 있었음. 그렇게 가짜 비행을 천팔백삼십 번 했더니. 찢어진 곳은 비상구 네모 창 모서리. 만든 회사 시험에선 만 육천 번을 버텼는데. 실제 코멧은 천 번쯤 날면 창 모서리부터 갈라졌던 거. 다음에 비행기 타면 창 모서리 한번 봐 봐"
+}

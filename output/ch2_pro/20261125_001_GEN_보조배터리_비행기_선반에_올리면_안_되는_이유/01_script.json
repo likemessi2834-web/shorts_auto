@@ -1,0 +1,375 @@
+{
+ "account_code": "ch2_pro",
+ "category_type": "GENERAL",
+ "product_name": "비행기 보조배터리 기내 보관 규칙(선반 보관 금지·단락 방지·온도감응 스티커) — 국토교통부 안내 (제휴 링크 없음)",
+ "upload_short_title": "보조배터리 비행기 선반에 올리면 안 되는 이유",
+ "selected_banner_title": "보조배터리\n선반에 올리면 안 되는 이유",
+ "banner_highlight_word": "선반에",
+ "selected_formula": "④ 이유형",
+ "selection_reason": "T-125: T-122 소재 풀 ch2 1위(항공, 연말 여행철). 바로 앞 2편이 자동차라 소재군을 항공·여행으로 돌림. 화면으로 증명되는 것: 'NO BATTERY INSIDE' 선반 금지 안내 화면, 짐을 선반에 올리는 기내, 단자에 테이프 붙인 보조배터리, 선반 온도 스티커 그래픽. 훅은 경고(F2-7 실패의 대가 쪽, 바로 전 쌍의 상황 공감·질문과 다름), 마무리 ④ CTA(바로 전 쌍 ⑧·①과 다름).",
+ "title_candidates": [
+  {
+   "title": "보조배터리 비행기 선반에 올리면 안 되는 이유",
+   "formula": "F1-④",
+   "rationale": "약속 = 이유(DEC-077). 영상이 답함: 2025년 3월부터 금지, 뜨거워지거나 부풀 때 바로 대처하려고 몸에 지니거나 앞 좌석 주머니에. 검색어(보조배터리·비행기·선반)가 그대로 들어감"
+  },
+  {
+   "title": "승무원이 보조배터리 선반에서 내리라는 이유",
+   "formula": "F1-④",
+   "rationale": "프로(승무원)를 앞세웠지만 승무원이 실제로 내리라고 한다는 원문 확인이 국토부 '구두 안내 강화'뿐이고 장면도 없음 → 과장 위험"
+  },
+  {
+   "title": "기내 선반에 붙은 스티커의 비밀",
+   "formula": "F1-비밀",
+   "rationale": "궁금증은 크지만 몸통(어디에 둬야 하나)이 제목에서 빠지고, 스티커는 국적사에 차례로 붙이는 중이라 모든 비행기에 있다고 약속할 수 없음"
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+   "text": "비행기에서 보조배터리는 / 가방째 선반에 / 올려도 안 돼 / "
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "text": "선반 보관은 / 2025년 3월부터 / 금지됐거든 / 뜨거워지거나 부풀 때 / 바로 대처하라는 거야 / "
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "text": "그래서 몸에 지니거나 / 앞 좌석 주머니에 / 둬야 해 / 이상하면 바로 / 승무원한테 알리래 / 선반 바깥엔 / 뜨거워지면 색이 변하는 / 스티커도 붙었어 / 단자는 테이프로 막거나 / 파우치에 하나씩 넣어 가 / "
+  },
+  {
+   "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+   "text": "짐 싸기 전에 / 저장해 두고 / 한 번 더 봐 / "
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "비행기에서 보조배터리는 가방째 선반에 올려도 안 돼",
+   "tts_text": "비행기에서 보조배터리는",
+   "display_text": "비행기에서 보조배터리는",
+   "highlight_word": "보조배터리는",
+   "visual_stage_tag": "hook_impact",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "비행기에서 보조배터리는 가방째 선반에 올려도 안 돼",
+   "tts_text": "가방째 선반에",
+   "display_text": "가방째 선반에",
+   "highlight_word": "선반에",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 경고 훅(보조배터리는 가방째 선반에 올려도 안 됨)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "비행기에서 보조배터리는 가방째 선반에 올려도 안 돼",
+   "tts_text": "올려도 안 돼",
+   "display_text": "올려도 안 돼",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "선반 보관은 이천이십오 년 삼 월부터 금지됐거든",
+   "tts_text": "선반 보관은",
+   "display_text": "선반 보관은",
+   "highlight_word": "",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "선반 보관은 이천이십오 년 삼 월부터 금지됐거든",
+   "tts_text": "이천이십오 년 삼 월부터",
+   "display_text": "2025년 3월부터",
+   "highlight_word": "3월부터",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "선반 보관은 이천이십오 년 삼 월부터 금지됐거든",
+   "tts_text": "금지됐거든",
+   "display_text": "금지됐거든",
+   "highlight_word": "금지됐거든",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "뜨거워지거나 부풀 때 바로 대처하라는 거야",
+   "tts_text": "뜨거워지거나 부풀 때",
+   "display_text": "뜨거워지거나 부풀 때",
+   "highlight_word": "부풀",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 2025년 3월부터 선반 보관 금지, 이상이 생기면 바로 대처하라는 것",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "뜨거워지거나 부풀 때 바로 대처하라는 거야",
+   "tts_text": "바로 대처하라는 거야",
+   "display_text": "바로 대처하라는 거야",
+   "highlight_word": "대처하라는",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "그래서 몸에 지니거나 앞 좌석 주머니에 둬야 해",
+   "tts_text": "그래서 몸에 지니거나",
+   "display_text": "그래서 몸에 지니거나",
+   "highlight_word": "몸에",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "그래서 몸에 지니거나 앞 좌석 주머니에 둬야 해",
+   "tts_text": "앞 좌석 주머니에",
+   "display_text": "앞 좌석 주머니에",
+   "highlight_word": "주머니에",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "그래서 몸에 지니거나 앞 좌석 주머니에 둬야 해",
+   "tts_text": "둬야 해",
+   "display_text": "둬야 해",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이상하면 바로 승무원한테 알리래",
+   "tts_text": "이상하면 바로",
+   "display_text": "이상하면 바로",
+   "highlight_word": "이상하면",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "이상하면 바로 승무원한테 알리래",
+   "tts_text": "승무원한테 알리래",
+   "display_text": "승무원한테 알리래",
+   "highlight_word": "승무원한테",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "선반 바깥엔 뜨거워지면 색이 변하는 스티커도 붙었어",
+   "tts_text": "선반 바깥엔",
+   "display_text": "선반 바깥엔",
+   "highlight_word": "바깥엔",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "선반 바깥엔 뜨거워지면 색이 변하는 스티커도 붙었어",
+   "tts_text": "뜨거워지면 색이 변하는",
+   "display_text": "뜨거워지면 색이 변하는",
+   "highlight_word": "색이",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "선반 바깥엔 뜨거워지면 색이 변하는 스티커도 붙었어",
+   "tts_text": "스티커도 붙었어",
+   "display_text": "스티커도 붙었어",
+   "highlight_word": "스티커도",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "단자는 테이프로 막거나 파우치에 하나씩 넣어 가",
+   "tts_text": "단자는 테이프로 막거나",
+   "display_text": "단자는 테이프로 막거나",
+   "highlight_word": "테이프로",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 몸에 지니거나 앞 좌석 주머니 → 이상하면 승무원 → 선반 바깥 온도 스티커 → 단자 테이프·파우치",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "단자는 테이프로 막거나 파우치에 하나씩 넣어 가",
+   "tts_text": "파우치에 하나씩 넣어 가",
+   "display_text": "파우치에 하나씩 넣어 가",
+   "highlight_word": "하나씩",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "짐 싸기 전에 저장해 두고 한 번 더 봐",
+   "tts_text": "짐 싸기 전에",
+   "display_text": "짐 싸기 전에",
+   "highlight_word": "짐",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "짐 싸기 전에 저장해 두고 한 번 더 봐",
+   "tts_text": "저장해 두고",
+   "display_text": "저장해 두고",
+   "highlight_word": "저장해",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - CTA(④, 저장해 두고 짐 쌀 때 보기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "짐 싸기 전에 저장해 두고 한 번 더 봐",
+   "tts_text": "한 번 더 봐",
+   "display_text": "한 번 더 봐",
+   "highlight_word": "",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  }
+ ],
+ "clean_tts_text": "비행기에서 보조배터리는 가방째 선반에 올려도 안 돼. 선반 보관은 이천이십오 년 삼 월부터 금지됐거든. 뜨거워지거나 부풀 때 바로 대처하라는 거야. 그래서 몸에 지니거나 앞 좌석 주머니에 둬야 해. 이상하면 바로 승무원한테 알리래. 선반 바깥엔 뜨거워지면 색이 변하는 스티커도 붙었어. 단자는 테이프로 막거나 파우치에 하나씩 넣어 가. 짐 싸기 전에 저장해 두고 한 번 더 봐.",
+ "pinned_comment_tmi": "📌 영상 속 내용 정리 (국토교통부 안내 기준, 2026년 11월 확인)\n· 2025년 3월 1일부터 보조배터리는 기내 선반에 보관할 수 없음 — 몸에 지니거나 좌석 주머니에 (이상 징후 때 바로 대응하려는 것)\n· 과열·부풀어 오름·좌석 틈에 끼임 같은 이상이 있으면 승무원에게 알려야 함\n· 단자는 절연테이프로 막거나, 파우치·지퍼백에 하나씩 넣어 단락(합선)을 막아야 함\n· 2025년 9월 1일부터 국적 항공사는 선반 바깥에 온도가 오르면 색이 변하는 스티커를 차례로 붙임\n\n🎬 영상에 못 담은 비하인드\n· 처음(2025년 3월)엔 공항에서 비닐봉투를 나눠 줬지만 환경오염 우려로 9월부터 절연테이프로 바꿈(직접 챙긴 비닐봉투는 써도 됨)\n· 국적 항공사 비행기엔 불 난 기기를 넣어 두는 격리보관백이 2개 이상 실림\n· 보조배터리는 부치는 짐(위탁 수하물)에 넣을 수 없음. 개수·용량 한도는 2026년 4월 20일부터 1인 2개(160Wh 이하)로 바뀜 — 항공사마다 세부 안내가 다를 수 있으니 출국 전 항공사 공지 확인\n\n📹 클립 출처: KBS News 「9월부터 온도 스티커 도입…기내 보조배터리 화재 방지대책 시행」(2025.08.27), 연합뉴스TV 「보조배터리·전자담배 항공기내 선반 보관 금지…3월부터 시행」(2025.02.13)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "가방째 선반에 / 올려도 안 돼",
+   "matched_trigger_words": [
+    "안 돼"
+   ],
+   "explanation": "보통 가방째 선반에 올리는데 그게 규칙 위반"
+  },
+  "T_Trust": {
+   "label": "Trust",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "2025년 3월부터 / 선반 보관이 금지됐거든",
+   "matched_trigger_words": [
+    "금지"
+   ],
+   "explanation": "국토교통부 시행 날짜 + 정부 안내 화면"
+  },
+  "O_Ownership": {
+   "label": "Ownership",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "비행기에서 보조배터리는",
+   "matched_trigger_words": [
+    "보조배터리"
+   ],
+   "explanation": "여행 가는 사람 누구나 들고 타는 물건"
+  },
+  "R_Relatability": {
+   "label": "Relatability",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "앞 좌석 주머니에 / 둬야 해",
+   "matched_trigger_words": [
+    "주머니"
+   ],
+   "explanation": "탑승할 때 바로 하는 행동"
+  },
+  "Y_Yearning": {
+   "label": "Yearning",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "짐 싸기 전에 / 저장해 두고",
+   "matched_trigger_words": [
+    "저장"
+   ],
+   "explanation": "연말 여행 전 챙길 목록"
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "보조배터리 기내 선반",
+   "보조배터리 비행기 규정",
+   "보조배터리 절연테이프"
+  ],
+  "en": [
+   "power bank overhead bin ban Korea",
+   "power bank flight rules"
+  ],
+  "zh": [
+   "充电宝 行李架 禁止",
+   "充电宝 登机 规定"
+  ]
+ },
+ "hashtags": [
+  "보조배터리",
+  "기내반입",
+  "여행꿀팁",
+  "비행기",
+  "항공안전"
+ ],
+ "has_affiliate": false,
+ "bgm_mood": "light_bright",
+ "topic_group": "기타(항공·여행)",
+ "angle_diff_note": "A/B 짝(DEC-069). A = 어디에 두나(선반 금지 2025-03-01·이유·앞 좌석 주머니·승무원·선반 온도 스티커 2025-09-01·단자 테이프) — KBS 2025-08-27·연합뉴스TV 2025-02 화면. B(002) = 몇 개·쓸 수 있나(1인 2개, 원래 국내 5개·국제 제한 없음, 에어부산 화재 뒤 한국 제안 → ICAO 2026-03 → 2026-04-20, 기내 충전 금지) — 연합뉴스TV 2026-04·MBC 2026-04 화면. 사실·원본·장면·훅(경고 vs 결과 먼저)·마무리(④ vs ③) 모두 다름. 방송사끼리 같은 정부 제공 장면(초록 테이프 붙인 배터리, 폰 충전 손)은 A에만 넣고 B엔 안 씀(L-VIS-046).",
+ "fact_sources": [
+  {
+   "claim": "2025년 3월 1일부터 보조배터리 기내 선반 보관 금지",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+   "quote": "정책브리핑(국토교통부, 2025-02-13): \"내달 1일부터 … 기내에서도 선반에 보관할 수 없다.\" / \"오는 3월 1일부터 시행한다\""
+  },
+  {
+   "claim": "이상 징후 때 바로 대응하려고 몸에 지니거나 좌석 주머니에",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+   "quote": "\"다만 이상 징후 발생 시 즉각 대응할 수 있도록 승객이 몸에 소지하거나 좌석 주머니에 보관해야 하며\""
+  },
+  {
+   "claim": "과열·부풀면 승무원에게 알림",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+   "quote": "\"좌석 틈새에 끼이거나 과열 또는 부풀어 오름 등 이상 징후 발생 시 승무원에게 신고해야 한다.\""
+  },
+  {
+   "claim": "선반 바깥에 온도가 오르면 색이 변하는 스티커(2025-09-01부터 차례로)",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148948266",
+   "quote": "정책브리핑(2025-08-27): \"온도가 올라가면 색이 변하는 온도감응형 스티커를 다음 달 1일부터 순차적으로 기내 선반 외부에 부착한다.\""
+  },
+  {
+   "claim": "단자는 절연테이프로 막거나 파우치·지퍼백에",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+   "quote": "\"보조배터리의 단자가 금속과 접촉하지 않도록 절연테이프로 커버하거나, 보호형 파우치 또는 지퍼백 등 비닐봉투 등에 넣어 보관해야 한다.\" (2025-09-01부터 공항은 비닐봉투 대신 절연테이프 제공, 자율 비닐봉투는 허용 — https://www.korea.kr/news/policyNewsView.do?newsId=148948266)"
+  },
+  {
+   "claim": "(현재 유효 확인) 2026-04-20 개편 뒤에도 선반 보관 금지·단락 방지 유지",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "정책브리핑(2026-04-08): \"그동안 정부는 지난해 1월 발생한 에어부산 화재 사고를 계기로 보조배터리 반입 개수 제한, 기내 충전 및 선반 보관 금지 등의 안전대책을 시행해 왔다.\" / 연합뉴스TV 2026-04 보도 \"기내에 반입한 보조배터리는 선반 보관이 금지되며 승객이 직접 소지해야 합니다\""
+  }
+ ],
+ "ab_variant": {
+  "variant": "A",
+  "pair_folder": "20261125_002_GEN_보조배터리_5개에서_2개로_줄어든_이유",
+  "compare_variable": "각도·본문·클립(DEC-069): A = 어디에 두나(선반 금지·이유·보관법), B = 몇 개·쓸 수 있나(2개 제한·바뀐 까닭·충전 금지). 원본(A: KBS 2025·연합 2025 / B: 연합 2026·MBC 2026)·클립·문장·훅(경고 vs 결과 먼저)·⑦·②·⑧·마무리(④ CTA vs ③ 정보) 모두 다름",
+  "task": "T-125"
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "account_code": "ch2_pro",
+ "category_type": "GENERAL",
+ "product_name": "보조배터리 기내 반입 1인 2개 제한·기내 충전 금지(ICAO 국제기준, 2026-04-20 시행) — 국토교통부 안내 (제휴 링크 없음)",
+ "upload_short_title": "보조배터리 5개에서 2개로 줄어든 이유",
+ "selected_banner_title": "보조배터리\n2개로 줄어든 이유",
+ "banner_highlight_word": "2개로",
+ "selected_formula": "④ 이유형",
+ "selection_reason": "T-125: A와 같은 소재(비행기 보조배터리 규칙)의 B. 2026-04-20에 바뀐 개수·충전 규칙과 바뀐 까닭(한국이 ICAO에 제안). 화면으로 증명되는 것: 에어부산 여객기 화재(연합 제보 화면), 늘어놓은 보조배터리, 연합 '1인 최대 2개까지'·'기내 충전 및 사용 금지' 그래픽, 공항 출국장. 훅 결과 먼저(F2-8), 마무리 ③ 정보.",
+ "title_candidates": [
+  {
+   "title": "보조배터리 5개에서 2개로 줄어든 이유",
+   "formula": "F1-④",
+   "rationale": "약속 = 이유. 영상이 답함: 나라마다 규칙이 달랐고 에어부산 화재 뒤 우리나라가 국제민간항공기구에 바꾸자고 해 2026년 3월 세계 기준이 됨. 숫자 5→2가 바뀐 것을 한눈에 보여 줌"
+  },
+  {
+   "title": "비행기에서 보조배터리로 폰 충전하면 안 되는 이유",
+   "formula": "F1-④",
+   "rationale": "궁금증은 크지만 '왜 위험한가'(배터리 화재 원리)를 영상이 자세히 답하지 않음 → 약속과 어긋남"
+  },
+  {
+   "title": "우리나라가 바꾼 세계 보조배터리 규칙",
+   "formula": "F1-명사구",
+   "rationale": "반전(한국이 제안)은 살지만 약속 낱말이 없고, 시청자 손해(몇 개까지)가 제목에서 빠짐"
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+   "text": "이제 비행기엔 / 보조배터리를 / 두 개까지만 / 들고 탈 수 있어 / "
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "text": "원래 우리나라는 / 흔히 쓰는 건 / 다섯 개까지 됐는데 / 국제 기준엔 / 개수 제한도 없었어 / "
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "text": "에어부산 화재 뒤 / 우리나라가 / 국제민간항공기구에 / 기준을 바꾸자고 했거든 / 그게 세계 기준이 / 된 게 올해 3월이야 / 4월 20일부터는 / 이 기준대로 바뀌었어 / "
+  },
+  {
+   "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+   "text": "기내에선 / 보조배터리로 / 폰 충전하는 것도 / 이제 금지야 / "
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "이제 비행기엔 보조배터리를 두 개까지만 들고 탈 수 있어",
+   "tts_text": "이제 비행기엔",
+   "display_text": "이제 비행기엔",
+   "highlight_word": "비행기엔",
+   "visual_stage_tag": "hook_impact",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "이제 비행기엔 보조배터리를 두 개까지만 들고 탈 수 있어",
+   "tts_text": "보조배터리를",
+   "display_text": "보조배터리를",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "이제 비행기엔 보조배터리를 두 개까지만 들고 탈 수 있어",
+   "tts_text": "두 개까지만",
+   "display_text": "두 개까지만",
+   "highlight_word": "두",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "이제 비행기엔 보조배터리를 두 개까지만 들고 탈 수 있어",
+   "tts_text": "들고 탈 수 있어",
+   "display_text": "들고 탈 수 있어",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "원래 우리나라는 흔히 쓰는 건 다섯 개까지 됐는데",
+   "tts_text": "원래 우리나라는",
+   "display_text": "원래 우리나라는",
+   "highlight_word": "원래",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "원래 우리나라는 흔히 쓰는 건 다섯 개까지 됐는데",
+   "tts_text": "흔히 쓰는 건",
+   "display_text": "흔히 쓰는 건",
+   "highlight_word": "",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "원래 우리나라는 흔히 쓰는 건 다섯 개까지 됐는데",
+   "tts_text": "다섯 개까지 됐는데",
+   "display_text": "다섯 개까지 됐는데",
+   "highlight_word": "다섯",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "국제 기준엔 개수 제한도 없었어",
+   "tts_text": "국제 기준엔",
+   "display_text": "국제 기준엔",
+   "highlight_word": "국제",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "국제 기준엔 개수 제한도 없었어",
+   "tts_text": "개수 제한도 없었어",
+   "display_text": "개수 제한도 없었어",
+   "highlight_word": "없었어",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "에어부산 화재 뒤 우리나라가 국제민간항공기구에 기준을 바꾸자고 했거든",
+   "tts_text": "에어부산 화재 뒤",
+   "display_text": "에어부산 화재 뒤",
+   "highlight_word": "화재",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "에어부산 화재 뒤 우리나라가 국제민간항공기구에 기준을 바꾸자고 했거든",
+   "tts_text": "우리나라가",
+   "display_text": "우리나라가",
+   "highlight_word": "우리나라가",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "에어부산 화재 뒤 우리나라가 국제민간항공기구에 기준을 바꾸자고 했거든",
+   "tts_text": "국제민간항공기구에",
+   "display_text": "국제민간항공기구에",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "에어부산 화재 뒤 우리나라가 국제민간항공기구에 기준을 바꾸자고 했거든",
+   "tts_text": "기준을 바꾸자고 했거든",
+   "display_text": "기준을 바꾸자고 했거든",
+   "highlight_word": "바꾸자고",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "그게 세계 기준이 된 게 올해 삼 월이야",
+   "tts_text": "그게 세계 기준이",
+   "display_text": "그게 세계 기준이",
+   "highlight_word": "세계",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "그게 세계 기준이 된 게 올해 삼 월이야",
+   "tts_text": "된 게 올해 삼 월이야",
+   "display_text": "된 게 올해 3월이야",
+   "highlight_word": "3월이야",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "사 월 이십 일부터는 이 기준대로 바뀌었어",
+   "tts_text": "사 월 이십 일부터는",
+   "display_text": "4월 20일부터는",
+   "highlight_word": "20일부터는",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "사 월 이십 일부터는 이 기준대로 바뀌었어",
+   "tts_text": "이 기준대로 바뀌었어",
+   "display_text": "이 기준대로 바뀌었어",
+   "highlight_word": "바뀌었어",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "기내에선 보조배터리로 폰 충전하는 것도 이제 금지야",
+   "tts_text": "기내에선",
+   "display_text": "기내에선",
+   "highlight_word": "기내에선",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "기내에선 보조배터리로 폰 충전하는 것도 이제 금지야",
+   "tts_text": "보조배터리로",
+   "display_text": "보조배터리로",
+   "highlight_word": "",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "기내에선 보조배터리로 폰 충전하는 것도 이제 금지야",
+   "tts_text": "폰 충전하는 것도",
+   "display_text": "폰 충전하는 것도",
+   "highlight_word": "충전하는",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "기내에선 보조배터리로 폰 충전하는 것도 이제 금지야",
+   "tts_text": "이제 금지야",
+   "display_text": "이제 금지야",
+   "highlight_word": "금지야",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  }
+ ],
+ "clean_tts_text": "이제 비행기엔 보조배터리를 두 개까지만 들고 탈 수 있어. 원래 우리나라는 흔히 쓰는 건 다섯 개까지 됐는데. 국제 기준엔 개수 제한도 없었어. 에어부산 화재 뒤 우리나라가 국제민간항공기구에 기준을 바꾸자고 했거든. 그게 세계 기준이 된 게 올해 삼 월이야. 사 월 이십 일부터는 이 기준대로 바뀌었어. 기내에선 보조배터리로 폰 충전하는 것도 이제 금지야.",
+ "pinned_comment_tmi": "📌 영상 속 내용 정리 (국토교통부 안내 기준, 2026년 11월 확인)\n· 2026년 4월 20일부터 보조배터리는 1인당 최대 2개(개당 160Wh·약 4만 3천mAh 이하)까지만 기내 반입\n· 그전엔 국제 기준에 100Wh(약 2만 7천mAh) 이하 개수 제한이 없어 우리나라가 따로 1인 5개로 정했었음\n· 2025년 1월 에어부산 화재 뒤 국토부가 ICAO(국제민간항공기구)에 기준 강화를 제안 → 2026년 3월 27일 ICAO 위험물 지침(Doc 9284)에 새 규정\n· 기내에서 보조배터리 자체를 충전하는 것도, 보조배터리로 폰 등 다른 기기를 충전하는 것도 금지\n\n🎬 영상에 못 담은 비하인드\n· 국내 항공사들은 국제 기준보다 먼저 2026년 1월 무렵부터 기내 보조배터리 사용을 막았음(이스타항공은 2025년 10월 시범)\n· 선반 보관 금지·단자 절연테이프(또는 파우치) 규칙은 그대로이고, 부치는 짐엔 못 넣음\n· 에어부산 화재 원인은 국토부 발표 당시 '보조배터리로 밝혀지진 않았다'고 했고, 이후 항공철도사고조사위원회가 보조배터리 내부 절연 파괴 가능성을 밝혔음\n· 항공사·나라마다 세부 안내가 다를 수 있으니 출국 전 항공사 공지를 확인\n\n📹 클립 출처: 연합뉴스TV 「20일부터 보조배터리 2개만 허용…기내 사용 금지」(2026.04.11), MBCNEWS 「20일부터 기내 보조배터리 2개로 제한‥충전도 금지」(2026.04.08), KBS News 「기내 보조배터리 2개로 제한…충전·사용 금지」(2026.04.08)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "국제 기준엔 / 개수 제한도 없었어",
+   "matched_trigger_words": [
+    "없었어"
+   ],
+   "explanation": "세계 기준이 오히려 느슨했고, 바꾸자고 한 게 우리나라"
+  },
+  "T_Trust": {
+   "label": "Trust",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "그게 올해 3월 / 세계 기준이 된 거야",
+   "matched_trigger_words": [
+    "세계 기준"
+   ],
+   "explanation": "국토교통부 발표·ICAO 지침 + 뉴스 그래픽"
+  },
+  "O_Ownership": {
+   "label": "Ownership",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "두 개까지만 / 들고 탈 수 있어",
+   "matched_trigger_words": [
+    "두 개"
+   ],
+   "explanation": "보조배터리 여러 개 들고 다니는 여행객"
+  },
+  "R_Relatability": {
+   "label": "Relatability",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "폰 충전하는 것도 / 이제 금지야",
+   "matched_trigger_words": [
+    "충전"
+   ],
+   "explanation": "비행 중 폰 충전 습관"
+  },
+  "Y_Yearning": {
+   "label": "Yearning",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "기내에선 / 보조배터리로",
+   "matched_trigger_words": [
+    "기내"
+   ],
+   "explanation": "다음 여행 전 개수 다시 세 보기"
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "보조배터리 2개 제한",
+   "보조배터리 기내 반입 개수",
+   "보조배터리 기내 충전 금지"
+  ],
+  "en": [
+   "power bank limit two per passenger ICAO",
+   "power bank in-flight charging ban"
+  ],
+  "zh": [
+   "充电宝 两个 限制",
+   "飞机 充电宝 禁止使用"
+  ]
+ },
+ "hashtags": [
+  "보조배터리",
+  "기내반입",
+  "해외여행",
+  "비행기",
+  "여행꿀팁"
+ ],
+ "has_affiliate": false,
+ "bgm_mood": "light_bright",
+ "topic_group": "기타(항공·여행)",
+ "angle_diff_note": "A/B 짝(DEC-069). A(001) = 어디에 두나(선반 금지 2025-03-01·이유·앞 좌석 주머니·승무원·선반 온도 스티커 2025-09-01·단자 테이프) — KBS 2025-08-27·연합뉴스TV 2025-02 화면. B = 몇 개·쓸 수 있나(1인 2개, 원래 국내 5개·국제 제한 없음, 에어부산 화재 뒤 한국 제안 → ICAO 2026-03 → 2026-04-20, 기내 충전 금지) — 연합뉴스TV 2026-04·MBC 2026-04 화면. 사실·원본·장면·훅(경고 vs 결과 먼저)·마무리(④ vs ③) 모두 다름. 방송사끼리 같은 정부 제공 장면(초록 테이프 붙인 배터리, 폰 충전 손)은 A에만 넣고 B엔 안 씀(L-VIS-046).",
+ "fact_sources": [
+  {
+   "claim": "2026-04-20부터 1인당 최대 2개(160Wh 이하)",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "정책브리핑(국토교통부, 2026-04-08): \"이달 20일부터 보조배터리는 1인당 2개까지만 여객기에 반입할 수 있고 기내에서는 충전과 사용을 전면 금지한다.\" / \"보조배터리는 1인당 최대 2개(160Wh/4만 3000mAh 이하)로 반입을 제한한다.\""
+  },
+  {
+   "claim": "원래 국내는 흔히 쓰는 100Wh 이하 1인 5개, 국제 기준엔 개수 제한 없음",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "\"기존 국제기준에서는 일반인이 가장 많이 사용하는 100Wh(2만 7000mAh) 이하 보조배터리에 대한 반입 수량 제한이 없어 국내 기준을 마련해 1인당 5개까지 제한했으나\""
+  },
+  {
+   "claim": "에어부산 화재 뒤 우리나라가 ICAO에 제안",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "\"지난해 1월 발생한 에어부산 화재 사고를 계기로 … 안전대책을 시행해 왔다.\" / \"국토부는 ICAO의 위험물패널회의, 아·태항공청장회의, ICAO 총회 등에서 … 국제기준 개정을 위해 지속해서 제안해 왔다.\""
+  },
+  {
+   "claim": "2026년 3월(27일) 세계 기준(ICAO Doc 9284)이 됨",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "\"ICAO는 우리나라의 의제를 채택하고 … 지난달 27일 ICAO 항공위험물운송기술지침(Doc 9284)에 보조배터리 반입수량 및 충전·사용금지 규정을 신설\""
+  },
+  {
+   "claim": "기내에서 보조배터리로 폰 충전 금지",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298",
+   "quote": "\"보조배터리 자체를 충전하는 행위는 물론, 보조배터리를 이용해 스마트폰 등 다른 전자기기를 연결해 충전하는 행위를 전면 금지한다.\""
+  },
+  {
+   "claim": "(⑧) 국내 항공사 사용 금지 선행",
+   "source": "https://www.youtube.com/watch?v=7FKPdPNc2YU",
+   "quote": "MBC 2026-04-08 \"국내 항공사들은 지난해 10월 이스타항공을 시작으로 기내 보조배터리 사용을 금지해 왔는데\" / 한진그룹 5개 항공사 2026-01-26부터(경향 2026-01-23)"
+  },
+  {
+   "claim": "(⑧) 화재 원인 표현",
+   "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574",
+   "quote": "\"이번 표준안은 지난 에어부산의 화재사고 원인이 보조배터리로 밝혀지진 않았지만\" (2025-02-13) / 항철위 2025-03-14 중간 발표: 보조배터리 내부 절연 파괴 가능성(언론 보도, MBC LsLEPKOzqBc)"
+  }
+ ],
+ "ab_variant": {
+  "variant": "B",
+  "pair_folder": "20261125_001_GEN_보조배터리_비행기_선반에_올리면_안_되는_이유",
+  "compare_variable": "각도·본문·클립(DEC-069): A = 어디에 두나(선반 금지·이유·보관법), B = 몇 개·쓸 수 있나(2개 제한·바뀐 까닭·충전 금지). 원본(A: KBS 2025·연합 2025 / B: 연합 2026·MBC 2026)·클립·문장·훅(경고 vs 결과 먼저)·⑦·②·⑧·마무리(④ CTA vs ③ 정보) 모두 다름",
+  "task": "T-125"
+ }
+}

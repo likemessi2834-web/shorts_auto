@@ -758,7 +758,8 @@ def render_final_short(
             bgm_under_db=float(audio_spec.get("bgm_under_db", -18.0)),
             bgm_gap_db=float(audio_spec.get("bgm_gap_db", -10.0)),
             orig_segments=orig_segments,
-            intro_gain_db=float(audio_spec.get("intro_gain_db", 0.0)),
+            # T-124: the intro dip moved after loudnorm (single-pass loudnorm re-raised it: -0.1~-0.9 dB measured).
+            intro_gain_db=0.0,
         )
         words_data["bgm"] = {"track": bgm_key or "none", "under_db": audio_spec.get("bgm_under_db", -18.0)}
         words_data["sfx_events"] = sfx_events
@@ -781,7 +782,14 @@ def render_final_short(
                 "copy",
                 "-af",
                 # T-100 (DEC-071, FD-0021): loudness like the references (median -14 LUFS; ours was -19.8)
-                f"loudnorm=I={audio_spec.get('target_lufs', -14)}:TP=-1:LRA=11",
+                f"loudnorm=I={audio_spec.get('target_lufs', -14)}:TP=-1:LRA=11"
+                # DEC-081 / T-124: first-second dip applied AFTER loudnorm so it is not undone. Ramp from
+                # intro_gain_db at 0s to 0 dB at 1.2s (linear in dB).
+                + (
+                    f",volume='if(lt(t,1.2),pow(10,({float(audio_spec.get('intro_gain_db', 0.0))}*(1-t/1.2))/20),1)':eval=frame"
+                    if float(audio_spec.get("intro_gain_db", 0.0) or 0.0)
+                    else ""
+                ),
                 "-c:a",
                 "aac",
                 "-b:a",

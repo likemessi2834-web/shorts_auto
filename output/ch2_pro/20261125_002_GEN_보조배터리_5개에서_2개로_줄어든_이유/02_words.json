@@ -1,0 +1,242 @@
+{
+  "voice_preset": "sunhi_bright",
+  "total_duration_sec": 19.11,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이제 비행기엔",
+      "highlight_word": "비행기엔",
+      "start_sec": 0.0,
+      "end_sec": 0.71,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "보조배터리를",
+      "highlight_word": "",
+      "start_sec": 0.71,
+      "end_sec": 1.29,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "두 개까지만",
+      "highlight_word": "두",
+      "start_sec": 1.29,
+      "end_sec": 1.81,
+      "duration_sec": 0.52
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 결과 먼저 훅(이제 비행기엔 보조배터리 두 개까지만)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "들고 탈 수 있어",
+      "highlight_word": "",
+      "start_sec": 1.81,
+      "end_sec": 2.95,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "원래 우리나라는",
+      "highlight_word": "원래",
+      "start_sec": 2.95,
+      "end_sec": 3.77,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "흔히 쓰는 건",
+      "highlight_word": "",
+      "start_sec": 3.77,
+      "end_sec": 4.34,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "다섯 개까지 됐는데",
+      "highlight_word": "다섯",
+      "start_sec": 4.34,
+      "end_sec": 5.62,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+      "sentence_group_id": "2단계_1",
+      "display_text": "국제 기준엔",
+      "highlight_word": "국제",
+      "start_sec": 5.62,
+      "end_sec": 6.29,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 원래 우리나라는 다섯 개, 국제 기준엔 개수 제한도 없었음",
+      "sentence_group_id": "2단계_1",
+      "display_text": "개수 제한도 없었어",
+      "highlight_word": "없었어",
+      "start_sec": 6.29,
+      "end_sec": 7.66,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_0",
+      "display_text": "에어부산 화재 뒤",
+      "highlight_word": "화재",
+      "start_sec": 7.66,
+      "end_sec": 8.47,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_0",
+      "display_text": "우리나라가",
+      "highlight_word": "우리나라가",
+      "start_sec": 8.47,
+      "end_sec": 9.04,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_0",
+      "display_text": "국제민간항공기구에",
+      "highlight_word": "",
+      "start_sec": 9.04,
+      "end_sec": 10.05,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_0",
+      "display_text": "기준을 바꾸자고 했거든",
+      "highlight_word": "바꾸자고",
+      "start_sec": 10.05,
+      "end_sec": 11.56,
+      "duration_sec": 1.51
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_1",
+      "display_text": "그게 세계 기준이",
+      "highlight_word": "세계",
+      "start_sec": 11.56,
+      "end_sec": 12.34,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_1",
+      "display_text": "된 게 올해 3월이야",
+      "highlight_word": "3월이야",
+      "start_sec": 12.34,
+      "end_sec": 13.67,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_2",
+      "display_text": "4월 20일부터는",
+      "highlight_word": "20일부터는",
+      "start_sec": 13.67,
+      "end_sec": 14.68,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 에어부산 화재 뒤 우리나라가 ICAO에 제안 → 올해 3월 세계 기준 → 4월 20일부터 적용",
+      "sentence_group_id": "3단계_2",
+      "display_text": "이 기준대로 바뀌었어",
+      "highlight_word": "바뀌었어",
+      "start_sec": 14.68,
+      "end_sec": 16.1,
+      "duration_sec": 1.42
+    },
+    {
+      "index": 17,
+      "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "기내에선",
+      "highlight_word": "기내에선",
+      "start_sec": 16.1,
+      "end_sec": 16.63,
+      "duration_sec": 0.53
+    },
+    {
+      "index": 18,
+      "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "보조배터리로",
+      "highlight_word": "",
+      "start_sec": 16.63,
+      "end_sec": 17.26,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 19,
+      "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "폰 충전하는 것도",
+      "highlight_word": "충전하는",
+      "start_sec": 17.26,
+      "end_sec": 18.11,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 끝 - 정보로 끝냄(③, 기내에서 보조배터리로 폰 충전도 금지)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "이제 금지야",
+      "highlight_word": "금지야",
+      "start_sec": 18.11,
+      "end_sec": 19.11,
+      "duration_sec": 1.0
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -21.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.71,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.91,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('원래 우리나라는') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.997,
+    "bgm_under_db": -17.5
+  }
+}

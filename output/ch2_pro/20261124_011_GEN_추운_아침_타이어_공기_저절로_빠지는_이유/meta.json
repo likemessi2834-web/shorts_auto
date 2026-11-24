@@ -1,0 +1,182 @@
+{
+  "prod_id": "20261124_011_GEN_추운_아침_타이어_공기_저절로_빠지는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T23:55:11.097743",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "추운 아침 타이어 공기 저절로 빠지는 이유",
+      "description": "타이어 공기 저절로 빠지는 이유\n#타이어공기압 #겨울철차량관리 #자동차꿀팁 #TPMS #운전꿀팁 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리\n· 추운 날엔 타이어 안의 공기가 줄어들어 공기압이 내려감 (AAA: \"추운 날씨엔 타이어 안의 공기가 수축해 압력이 낮아진다\")\n· 콘티넨탈 타이어 한국 홈페이지: 온도가 10°C 떨어지면 공기압이 약 1~2psi(0.07~0.14bar) 떨어짐\n· 한국타이어(2022.12.23): 공기압은 시간이 지나며 자연 감소하고, 겨울엔 수축 현상으로 더 빨리 감소\n· 공기압은 아침 일찍이나 몇 시간 안 탄 뒤 차가울 때 재야 정확 (콘티넨탈) — 달리면 타이어가 데워져 잠깐 높게 나옴 (AAA)\n· 적정 공기압은 운전석 문 안쪽 스티커(또는 주유구 안·차량 설명서)에 적혀 있음\n\n🎬 영상에 못 담은 비하인드\n· 한국타이어: 미끄러지지 말라고 공기압을 평소보다 낮추는 건 절대 금물\n· 겨울에 얼마나 더 넣을지는 의견이 갈림 — 콘티넨탈은 차 제조사 권장값대로, 교통안전공단 관계자(SBS 2023)는 평소보다 10% 정도 올리길 권함\n· 콘티넨탈은 2주마다, AAA는 적어도 한 달에 한 번 점검을 권함\n\n📹 클립 출처: MBCNEWS 「[신선한 경제] \"겨울철, 타이어 공기압 10% 높이세요\"」(2022.01.14), 연합뉴스TV 「한파·폭설에 자동차 안전하게 타려면…전기차도 동상 걸린다」(2023.12.17), 현대자동차 「[매뉴얼] [CAR] 타이어 공기압, 손쉽게 체크하고 안전사고 예방하기!」(2018.02.27)"
+    },
+    "instagram_reels": "타이어 공기 저절로 빠지는 이유\n#타이어공기압 #겨울철차량관리 #자동차꿀팁 #TPMS #운전꿀팁 #릴스",
+    "tiktok": "타이어 공기 저절로 빠지는 이유\n#타이어공기압 #겨울철차량관리 #자동차꿀팁 #TPMS #운전꿀팁",
+    "threads": "타이어 공기 저절로 빠지는 이유",
+    "naver_clip": "타이어 공기 저절로 빠지는 이유\n#타이어공기압 #겨울철차량관리 #자동차꿀팁 #TPMS #운전꿀팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=B-E7QmxbQmo",
+      "start_sec": 64.1,
+      "end_sec": 65.6
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=B-E7QmxbQmo",
+      "start_sec": 64.1,
+      "end_sec": 65.6
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 29.9,
+      "end_sec": 31.7
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 29.9,
+      "end_sec": 31.7
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 4.95,
+      "end_sec": 7.15
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 4.95,
+      "end_sec": 7.15
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 4.95,
+      "end_sec": 7.15
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 7.65,
+      "end_sec": 8.75
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 167.42,
+      "end_sec": 167.95
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 21.0,
+      "end_sec": 21.95
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 10.65,
+      "end_sec": 12.4
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 10.65,
+      "end_sec": 12.4
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 24.5,
+      "end_sec": 26.3
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 54.0,
+      "end_sec": 55.2
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=B-E7QmxbQmo",
+      "start_sec": 67.5,
+      "end_sec": 68.4
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 163.3,
+      "end_sec": 164.4
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=im1TVc0eSp4",
+      "start_sec": 27.05,
+      "end_sec": 28.2
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 132.55,
+      "end_sec": 133.8
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 146.65,
+      "end_sec": 147.35
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 146.65,
+      "end_sec": 147.35
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 70.0,
+      "end_sec": 71.3
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=fVeEi1WRW_Y",
+      "start_sec": 70.0,
+      "end_sec": 71.3
+    }
+  ]
+}

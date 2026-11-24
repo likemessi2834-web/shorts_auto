@@ -1,0 +1,252 @@
+{
+  "voice_preset": "sunhi_bright",
+  "total_duration_sec": 20.31,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "추운 아침엔",
+      "highlight_word": "추운",
+      "start_sec": 0.0,
+      "end_sec": 0.65,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "타이어 공기가",
+      "highlight_word": "",
+      "start_sec": 0.65,
+      "end_sec": 1.26,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "펑크도 안 났는데",
+      "highlight_word": "펑크도",
+      "start_sec": 1.26,
+      "end_sec": 2.01,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "빠져 있어",
+      "highlight_word": "빠져",
+      "start_sec": 2.01,
+      "end_sec": 2.81,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+      "sentence_group_id": "2단계_0",
+      "display_text": "누가 뺀 게 아니라",
+      "highlight_word": "",
+      "start_sec": 2.81,
+      "end_sec": 3.57,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+      "sentence_group_id": "2단계_0",
+      "display_text": "안에 든 공기가",
+      "highlight_word": "공기가",
+      "start_sec": 3.57,
+      "end_sec": 4.22,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+      "sentence_group_id": "2단계_0",
+      "display_text": "추워서 줄어든 거야",
+      "highlight_word": "줄어든",
+      "start_sec": 4.22,
+      "end_sec": 5.41,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 7,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_0",
+      "display_text": "기온이 10도 떨어지면",
+      "highlight_word": "10도",
+      "start_sec": 5.41,
+      "end_sec": 6.41,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_0",
+      "display_text": "공기압이 1~2psi",
+      "highlight_word": "1~2psi",
+      "start_sec": 6.41,
+      "end_sec": 7.92,
+      "duration_sec": 1.51
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_0",
+      "display_text": "내려간대",
+      "highlight_word": "",
+      "start_sec": 7.92,
+      "end_sec": 8.76,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_1",
+      "display_text": "타이어는 원래도",
+      "highlight_word": "",
+      "start_sec": 8.76,
+      "end_sec": 9.58,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_1",
+      "display_text": "조금씩 빠지는데",
+      "highlight_word": "조금씩",
+      "start_sec": 9.58,
+      "end_sec": 10.38,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_1",
+      "display_text": "겨울엔 더 빨리 빠지거든",
+      "highlight_word": "빨리",
+      "start_sec": 10.38,
+      "end_sec": 12.08,
+      "duration_sec": 1.7
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그래서 타이어 회사는",
+      "highlight_word": "회사는",
+      "start_sec": 12.08,
+      "end_sec": 13.16,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_2",
+      "display_text": "아침에 차가울 때",
+      "highlight_word": "차가울",
+      "start_sec": 13.16,
+      "end_sec": 13.93,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_2",
+      "display_text": "재 보라고 해",
+      "highlight_word": "",
+      "start_sec": 13.93,
+      "end_sec": 14.87,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_3",
+      "display_text": "달리고 나면 데워져서",
+      "highlight_word": "데워져서",
+      "start_sec": 14.87,
+      "end_sec": 15.91,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+      "sentence_group_id": "3단계_3",
+      "display_text": "숫자가 높게 나와",
+      "highlight_word": "높게",
+      "start_sec": 15.91,
+      "end_sec": 17.04,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 18,
+      "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "내일 아침엔",
+      "highlight_word": "",
+      "start_sec": 17.04,
+      "end_sec": 17.62,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 19,
+      "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "출발 전에 재서",
+      "highlight_word": "출발",
+      "start_sec": 17.62,
+      "end_sec": 18.38,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "운전석 문 안쪽",
+      "highlight_word": "안쪽",
+      "start_sec": 18.38,
+      "end_sec": 19.28,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "숫자에 맞춰 봐",
+      "highlight_word": "맞춰",
+      "start_sec": 19.28,
+      "end_sec": 20.31,
+      "duration_sec": 1.03
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -21.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.65,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.77,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('누가 뺀 게 아니라') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.999,
+    "bgm_under_db": -18.1
+  }
+}

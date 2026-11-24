@@ -1,0 +1,479 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만: 리바이스 공식 채널(Levi's®, Levi Strauss & Co.)·리바이스 다큐 'The 501 Jean', 뉴욕 현대미술관(MoMA) 'Fashion as Design', CBS Sunday Morning, 회중시계 판매·소개 영상(Your Vintage Watch, GoodOldWatch), 미국 특허 US139,121 원문 그림(구글 특허 스캔). 같은 주제 해설 편집물(Simple Things 등)은 쓰지 않음(L-VIS-026). 숏폼·SNS 없음(국립문서보관소 세로 쇼츠는 박힌 문구·인스타 표시가 있어 안 씀, DEC-036). 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "리바이스 청바지(1873년 리벳 특허 바지)의 작은 시계 주머니와 금속 리벳",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "topic_group": "패션",
+  "search_keywords": {
+    "ko": [
+      "청바지 작은 주머니",
+      "청바지 리벳",
+      "청바지 역사"
+    ],
+    "en": [
+      "jeans watch pocket history",
+      "Levi's rivet patent 1873",
+      "Jacob Davis rivets"
+    ],
+    "zh": [
+      "牛仔裤 小口袋",
+      "牛仔裤 铆钉 由来"
+    ]
+  },
+  "upload_short_title": "청바지 주머니에 쇠단추를 박은 이유",
+  "selected_banner_title": "청바지 주머니에\n쇠단추를 박은 이유",
+  "banner_highlight_word": "쇠단추를",
+  "selected_formula": "F2-2 인물 서사(한 여자의 부탁) / F3-썰B 변형(부탁 → 꺾기: 말 담요 만들던 재단사 → 리벳을 주머니 모서리에 → 편지·특허 → 청바지 생일 → 재꺾기: 금덩이 광부 이야기는 지어낸 것 → 1인칭 결심)",
+  "selection_reason": "A와 같은 청바지의 다른 부분(리벳). 재단사 본인 증언(1874년 소송 기록)과 리바이스 공식 '사실과 과장' 글로 확인. 화면: 리바이스 다큐의 말 담요·리벳 접사·'PAT. MAY 1873' 리벳·특허 원문 그림",
+  "title_candidates": [
+    {
+      "title": "청바지에 작은 주머니가 달린 진짜 이유",
+      "formula": "F1 ④ 이유형(진짜)",
+      "rationale": "(A) 누구나 가진 청바지의 보이는 작은 부분 — 보고 나서 내 바지를 확인하게 됨. 영상이 답함: 회중시계를 넣으라는 시계 주머니(리바이스 공식). 덤: 처음 청바지엔 주머니 넷, 왼쪽 뒷주머니는 1901년"
+    },
+    {
+      "title": "청바지 주머니에 쇠단추를 박은 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(B) 같은 청바지의 다른 부분(리벳). 영상이 답함: 튼튼한 작업 바지 부탁 → 말 담요에 쓰던 리벳을 주머니 모서리에(재단사 증언·리바이스 공식). 꺾기: 금덩이 광부 이야기는 옛 광고 속 지어낸 이야기"
+    },
+    {
+      "title": "청바지 쇠단추가 말 담요에서 온 사연",
+      "formula": "F1 ⑤ 결과 먼저",
+      "rationale": "버림: 약속 낱말(이유·비밀·방법 등)이 없고(DEC-077), 답을 제목에서 먼저 다 말해 버림"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 재단사 이름은 제이콥 데이비스, 미국 네바다주 리노에 살았대요. 1874년 특허 소송 증언에서 이 이야기를 직접 했어요 (미국 국립문서보관소)\n· 특허가 나온 뒤 따라 만든 업체를 고소해 1875년에 이겼대요 (미국 국립문서보관소)\n· 1937년부터는 뒷주머니 리벳을 천으로 덮었는데, 리벳이 가구랑 말안장을 긁는다는 불만 때문이었대요 (리바이스 공식)\n📹 영상 출처(유튜브): Levi's®, Levi Strauss & Co., Levi's 다큐 'The 501 Jean: Stories of an Original', CBS Sunday Morning / 특허 그림: 미국 특허 139,121",
+  "hashtags": [
+    "청바지",
+    "리바이스",
+    "패션",
+    "신기한사실",
+    "역사",
+    "발명"
+  ],
+  "upload_description": "청바지 주머니 쇠단추(리벳), 시작은 한 여자의 부탁이었다\n#청바지 #리바이스 #패션 #신기한사실 #역사 #발명 #쇼츠",
+  "angle_diff_note": "A: 작은 주머니 — 이유 질문 훅 → 원래 이름 시계 주머니 → 1800년대 회중시계 → 처음 청바지 주머니 넷(앞 셋·뒤 오른쪽 하나) → 왼쪽 뒷주머니는 1901년(정보로 끝냄). B: 쇠단추(리벳) — 인물 서사 훅(한 여자의 부탁) → 말 담요 만들던 재단사 → 탁자 위 리벳을 주머니 모서리에 → 리바이 스트라우스에게 편지 → 1873-05-20 특허 = 청바지 생일 → 재꺾기: 금덩이 광부 이야기는 옛 광고 속 지어낸 이야기 → 1인칭 결심",
+  "fact_sources": [
+    {
+      "claim": "1871년 1월, 한 여자가 재단사 제이콥 데이비스에게 남편 바지를 튼튼하게 만들어 달라고 부탁(데이비스 1874년 소송 증언)",
+      "source": "https://prologue.blogs.archives.gov/2010/05/20/forever-in-blue-jeansand-in-court/",
+      "quote": "(국립문서보관소 블로그 요약) In January 1871, a woman asked him to make strong pants for her husband — Davis's deposition in the 1874 infringement case #1211 / 리바이스: 'when asked by a woman — not Alkali Ike — to create workpants for her husband.'"
+    },
+    {
+      "claim": "데이비스는 말 담요를 만들며 리벳으로 고정했고(담요에 끈을 리벳으로 붙임), 그 리벳을 작업 바지에 쓸 생각을 함",
+      "source": "https://www.levistrauss.com/2024/06/11/truth-and-exaggerations-of-lsco/",
+      "quote": "Davis ... was living in Reno, Nevada, at the time and making horse blankets, using rivets to fasten them. Upon the request, Davis was struck with the idea of adding the same rivets to workpants. / NARA: he had used rivets to attach straps to horse blankets and thought to use them on pockets after seeing rivets on a table."
+    },
+    {
+      "claim": "리벳은 주머니 모서리 같은 힘 받는 자리를 튼튼하게 하고 주머니가 뜯어지지 않게 함",
+      "source": "https://www.levistrauss.com/2025/03/24/evolution-of-riveted-denim/",
+      "quote": "the initial U.S. Patent No. 139,121 focused on reinforcing pocket openings with rivets to prevent ripping / (history of denim) put metal rivets at points of strain, like pocket corners"
+    },
+    {
+      "claim": "데이비스는 천을 사던 리바이 스트라우스에게 1872년 편지를 써 같이 특허를 내자고 함(사업 동업자가 필요)",
+      "source": "https://www.levistrauss.com/2019/07/04/the-history-of-denim/",
+      "quote": "...Levi Strauss, from whom he had purchased the cloth to make his riveted pants ... needed a business partner to help get the project rolling / (truth page) Davis wrote to Levi Strauss & Co. in 1872 ... inviting the company to join him in taking out a patent."
+    },
+    {
+      "claim": "1873년 5월 20일 미국 특허 139,121번(주머니 입구 고정 개선) — 데이비스와 리바이 스트라우스 회사",
+      "source": "https://patents.google.com/patent/US139121A/en",
+      "quote": "J. W. DAVIS. Fastening Pocket-Openings. No. 139,121. Patented May 20, 1873. / (리바이스) On May 20, 1873, U.S. Patent 139,121 was granted to Jacob Davis and LS&Co."
+    },
+    {
+      "claim": "리바이스는 1873년 5월 20일을 청바지의 '생일'로 봄",
+      "source": "https://www.levistrauss.com/2019/07/04/the-history-of-denim/",
+      "quote": "We consider May 20, 1873 the \"birthday\" of blue jeans"
+    },
+    {
+      "claim": "금덩이 때문에 주머니가 찢어진 광부(앨칼리 아이크) 이야기는 회사 옛 포스터(1977)·카탈로그(1926) 속 지어낸 이야기",
+      "source": "https://www.levistrauss.com/2024/06/11/truth-and-exaggerations-of-lsco/",
+      "quote": "Myth (1977 poster): Alkali Ike complains that the gold nuggets he carries around are tearing his pockets ... Ike, his torn coat and gold nuggets are fiction."
+    },
+    {
+      "claim": "(고정댓글) 1874년 데이비스와 스트라우스가 따라 만든 업체(A. B. Elfelt 등)를 특허 침해로 고소, 1875년 이김",
+      "source": "https://prologue.blogs.archives.gov/2010/05/20/forever-in-blue-jeansand-in-court/",
+      "quote": "Davis and Levi Strauss sued A. B. Elfelt et al. in 1874 ... The court ruled for the plaintiffs on February 10, 1875"
+    },
+    {
+      "claim": "(고정댓글) 1937년부터 뒷주머니 리벳을 천으로 덮음 — 리벳이 가구·안장을 긁어서",
+      "source": "https://levistrauss.com/2017/01/12/pockets-full-history/",
+      "quote": "In 1937, Levi's began covering back-pocket rivets because many had issues with the copper points scratching furniture and saddles"
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 사실·장면·훅·마무리 다름. A=작은 주머니(시계 주머니·주머니 개수·1901), B=리벳(말 담요·특허·광부 이야기는 지어낸 것). 클립: A=회중시계 영상·MoMA 기록 보관소 청바지·CBS, B=리바이스 다큐 'Riveting Icon'(담요·특허·광부)·'The 501 Jean'(리벳·특허 그림·광부 사진)·Levi's 기록 보관소 1편(리벳·광고)·특허 원문. CBS 영상만 A·B 둘 다 쓰되 구간이 다름(A 199.6초 진열대, B 67.75초 새 501), 나머지 영상은 한쪽에만. 훅 A 이유 질문(F2-4) vs B 인물 서사(F2-2), 마무리 A 정보로 끝냄(③) vs B 1인칭 결심(⑥)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "text": "청바지에 박힌 / 이 쇠단추 / 시작은 / 한 여자의 부탁이었어 /"
+    },
+    {
+      "stage": "1단계: 앞 - 부탁",
+      "text": "1871년 재단사에게 / 남편 작업 바지를 / 튼튼하게 해 달라고 한 거 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "text": "그 재단사는 / 말 담요도 만들던 / 사람이었는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "text": "담요 끈을 / 리벳이라는 쇠단추로 / 박아 붙였거든 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바지에",
+      "text": "탁자 위 리벳을 보고 / 주머니가 안 뜯어지게 / 모서리에 박아 본 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 편지",
+      "text": "재단사는 천을 사던 / 리바이 스트라우스에게 / 같이 특허를 내자고 / 편지를 썼어 /"
+    },
+    {
+      "stage": "3단계: 본문 - 특허",
+      "text": "1873년 5월 20일 / 특허가 나왔는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 청바지 생일",
+      "text": "회사는 이날을 / 청바지 생일로 쳐 /"
+    },
+    {
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "text": "근데 금덩이 때문에 / 광부 주머니가 찢어져서 / 리벳을 달았다는 얘기 /"
+    },
+    {
+      "stage": "3단계: 본문 - 지어낸 이야기",
+      "text": "그건 회사 옛 광고 속 / 지어낸 이야기래 /"
+    },
+    {
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "text": "오늘 입은 청바지 / 쇠단추 몇 개인지 / 세어 봐야겠다 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청바지에 박힌 이 쇠단추 시작은 한 여자의 부탁이었어",
+      "display_text": "청바지에 박힌",
+      "tts_text": "청바지에 박힌",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청바지에 박힌 이 쇠단추 시작은 한 여자의 부탁이었어",
+      "display_text": "이 쇠단추",
+      "tts_text": "이 쇠단추",
+      "highlight_word": "쇠단추",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청바지에 박힌 이 쇠단추 시작은 한 여자의 부탁이었어",
+      "display_text": "시작은",
+      "tts_text": "시작은",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 인물 서사 훅(F2-2)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "청바지에 박힌 이 쇠단추 시작은 한 여자의 부탁이었어",
+      "display_text": "한 여자의 부탁이었어",
+      "tts_text": "한 여자의 부탁이었어",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천팔백칠십일 년 재단사에게 남편 작업 바지를 튼튼하게 해 달라고 한 거",
+      "display_text": "1871년 재단사에게",
+      "tts_text": "천팔백칠십일 년 재단사에게",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천팔백칠십일 년 재단사에게 남편 작업 바지를 튼튼하게 해 달라고 한 거",
+      "display_text": "남편 작업 바지를",
+      "tts_text": "남편 작업 바지를",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 부탁",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천팔백칠십일 년 재단사에게 남편 작업 바지를 튼튼하게 해 달라고 한 거",
+      "display_text": "튼튼하게 해 달라고 한 거",
+      "tts_text": "튼튼하게 해 달라고 한 거",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그 재단사는 말 담요도 만들던 사람이었는데",
+      "display_text": "그 재단사는",
+      "tts_text": "그 재단사는",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그 재단사는 말 담요도 만들던 사람이었는데",
+      "display_text": "말 담요도 만들던",
+      "tts_text": "말 담요도 만들던",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 재단사의 다른 일",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "그 재단사는 말 담요도 만들던 사람이었는데",
+      "display_text": "사람이었는데",
+      "tts_text": "사람이었는데",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "담요 끈을 리벳이라는 쇠단추로 박아 붙였거든",
+      "display_text": "담요 끈을",
+      "tts_text": "담요 끈을",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "담요 끈을 리벳이라는 쇠단추로 박아 붙였거든",
+      "display_text": "리벳이라는 쇠단추로",
+      "tts_text": "리벳이라는 쇠단추로",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 담요 리벳",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "담요 끈을 리벳이라는 쇠단추로 박아 붙였거든",
+      "display_text": "박아 붙였거든",
+      "tts_text": "박아 붙였거든",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "탁자 위 리벳을 보고 주머니가 안 뜯어지게 모서리에 박아 본 거",
+      "display_text": "탁자 위 리벳을 보고",
+      "tts_text": "탁자 위 리벳을 보고",
+      "highlight_word": "리벳을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "탁자 위 리벳을 보고 주머니가 안 뜯어지게 모서리에 박아 본 거",
+      "display_text": "주머니가 안 뜯어지게",
+      "tts_text": "주머니가 안 뜯어지게",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바지에",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "탁자 위 리벳을 보고 주머니가 안 뜯어지게 모서리에 박아 본 거",
+      "display_text": "모서리에 박아 본 거",
+      "tts_text": "모서리에 박아 본 거",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재단사는 천을 사던 리바이 스트라우스에게 같이 특허를 내자고 편지를 썼어",
+      "display_text": "재단사는 천을 사던",
+      "tts_text": "재단사는 천을 사던",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재단사는 천을 사던 리바이 스트라우스에게 같이 특허를 내자고 편지를 썼어",
+      "display_text": "리바이 스트라우스에게",
+      "tts_text": "리바이 스트라우스에게",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재단사는 천을 사던 리바이 스트라우스에게 같이 특허를 내자고 편지를 썼어",
+      "display_text": "같이 특허를 내자고",
+      "tts_text": "같이 특허를 내자고",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 편지",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "재단사는 천을 사던 리바이 스트라우스에게 같이 특허를 내자고 편지를 썼어",
+      "display_text": "편지를 썼어",
+      "tts_text": "편지를 썼어",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "천팔백칠십삼 년 오월 이십 일 특허가 나왔는데",
+      "display_text": "1873년 5월 20일",
+      "tts_text": "천팔백칠십삼 년 오월 이십 일",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 특허",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "천팔백칠십삼 년 오월 이십 일 특허가 나왔는데",
+      "display_text": "특허가 나왔는데",
+      "tts_text": "특허가 나왔는데",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 청바지 생일",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "회사는 이날을 청바지 생일로 쳐",
+      "display_text": "회사는 이날을",
+      "tts_text": "회사는 이날을",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 청바지 생일",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "회사는 이날을 청바지 생일로 쳐",
+      "display_text": "청바지 생일로 쳐",
+      "tts_text": "청바지 생일로 쳐",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "근데 금덩이 때문에 광부 주머니가 찢어져서 리벳을 달았다는 얘기",
+      "display_text": "근데 금덩이 때문에",
+      "tts_text": "근데 금덩이 때문에",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "근데 금덩이 때문에 광부 주머니가 찢어져서 리벳을 달았다는 얘기",
+      "display_text": "광부 주머니가 찢어져서",
+      "tts_text": "광부 주머니가 찢어져서",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 재꺾기: 광부 이야기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "근데 금덩이 때문에 광부 주머니가 찢어져서 리벳을 달았다는 얘기",
+      "display_text": "리벳을 달았다는 얘기",
+      "tts_text": "리벳을 달았다는 얘기",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 지어낸 이야기",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "그건 회사 옛 광고 속 지어낸 이야기래",
+      "display_text": "그건 회사 옛 광고 속",
+      "tts_text": "그건 회사 옛 광고 속",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 지어낸 이야기",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "그건 회사 옛 광고 속 지어낸 이야기래",
+      "display_text": "지어낸 이야기래",
+      "tts_text": "지어낸 이야기래",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "오늘 입은 청바지 쇠단추 몇 개인지 세어 봐야겠다",
+      "display_text": "오늘 입은 청바지",
+      "tts_text": "오늘 입은 청바지",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "오늘 입은 청바지 쇠단추 몇 개인지 세어 봐야겠다",
+      "display_text": "쇠단추 몇 개인지",
+      "tts_text": "쇠단추 몇 개인지",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 1인칭 결심(⑥)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "오늘 입은 청바지 쇠단추 몇 개인지 세어 봐야겠다",
+      "display_text": "세어 봐야겠다",
+      "tts_text": "세어 봐야겠다",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "청바지에 박힌 이 쇠단추 시작은 한 여자의 부탁이었어. 천팔백칠십일 년 재단사에게 남편 작업 바지를 튼튼하게 해 달라고 한 거. 그 재단사는 말 담요도 만들던 사람이었는데. 담요 끈을 리벳이라는 쇠단추로 박아 붙였거든. 탁자 위 리벳을 보고 주머니가 안 뜯어지게 모서리에 박아 본 거. 재단사는 천을 사던 리바이 스트라우스에게 같이 특허를 내자고 편지를 썼어. 천팔백칠십삼 년 오월 이십 일 특허가 나왔는데. 회사는 이날을 청바지 생일로 쳐. 근데 금덩이 때문에 광부 주머니가 찢어져서 리벳을 달았다는 얘기. 그건 회사 옛 광고 속 지어낸 이야기래. 오늘 입은 청바지 쇠단추 몇 개인지 세어 봐야겠다"
+}

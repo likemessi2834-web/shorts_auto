@@ -1,0 +1,405 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(1950년대 뉴스 필름 British Pathé·British Movietone, 영국 정부 기록 영화 'Comet Accident Investigation'). 같은 주제 해설 편집물(Plainly Difficult 등)은 쓰지 않음(L-VIS-026). 숏폼·SNS 없음(DEC-036). 화면 전체에 깔린 워터마크 영상(Reuters)은 쓰지 않음. 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "드 하빌랜드 코멧 1 여객기(1954년 공중 분해 사고)와 비행기 창문 모양",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "topic_group": "역사",
+  "search_keywords": {
+    "ko": [
+      "비행기 창문 둥근 이유",
+      "코멧 여객기 사고",
+      "금속 피로"
+    ],
+    "en": [
+      "why airplane windows are round",
+      "de Havilland Comet water tank test",
+      "Comet 1954 Elba crash"
+    ],
+    "zh": [
+      "飞机 窗户 为什么 圆",
+      "彗星客机 事故"
+    ]
+  },
+  "upload_short_title": "비행기 창문이 둥근 진짜 이유",
+  "selected_banner_title": "비행기 창문이\n둥근 진짜 이유",
+  "banner_highlight_word": "둥근",
+  "selected_formula": "F2 결과 먼저 진술(사건) / F3-썰 원리형 변형(사건 → 두 번째 사고 → 꺾기: 잔해의 시작점은 네모 창 모서리 → 금속 피로 → 원리 네모 vs 둥근 → 바뀐 창 → 한 줄 평 + 훅 회수)",
+  "selection_reason": "T-122 소재 풀 ch1 2위(항공 — 비어 있던 집 밖 소재군). 누구나 본 물건의 보이는 모양 + 걸린 것이 큼(여객기 두 대 공중 분해). 사실은 미국 연방항공청(FAA) 사고 교훈 문서·영국 하원 의사록(1955) 원문으로 확인, 1954년 뉴스 필름(인양 잔해·찢어진 몸통)으로 보여 주기",
+  "title_candidates": [
+    {
+      "title": "비행기 창문이 둥근 진짜 이유",
+      "formula": "F1 ④ 이유형(진짜)",
+      "rationale": "(A) 누구나 본 물건의 보이는 모양. 영상이 답함: 네모 창은 모서리 한 점에 힘이 몰려 금속 피로로 찢어짐, 둥근 창은 힘이 테두리를 따라 흐름(FAA). 걸린 것: 1954년 코멧 두 대 공중 분해"
+    },
+    {
+      "title": "여객기를 통째로 물탱크에 넣은 이유",
+      "formula": "F1 ④ 이유형(이상한 장면)",
+      "rationale": "(B) 같은 사고의 다른 면 — 원인을 찾은 실험. 영상이 답함: 비행 압력을 수천 번 되풀이하려고, 공기면 터지니 물로(FAA). 1,830번째에 네모 창 모서리가 찢어짐"
+    },
+    {
+      "title": "네모 창문 여객기가 하늘에서 부서진 사건",
+      "formula": "F1 ⑤ 결과 먼저",
+      "rationale": "버림: 약속 낱말(이유·비밀 등)이 없고(DEC-077), '네모 창문 때문에'로 읽히면 처음 금이 간 곳(지붕 위 안테나 창)과 어긋날 수 있음"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 처음 금이 간 곳은 승객 창이 아니라 지붕 위 방향 탐지 안테나(ADF) 창이었대요. 이 창도 네모에 가까웠어요 (미국 연방항공청 FAA 사고 교훈 자료)\n· 엘바 사고는 35명, 나폴리 사고는 21명이 모두 숨졌어요. 영국 조사 법원은 엘바 사고 원인을 '금속 피로', 나폴리는 '같은 원인일 수 있다'고 봤대요 (영국 하원 의사록, 1955)\n· 코멧이 다시 여객을 태우고 정기 운항한 건 4년 뒤 코멧 4였대요 (FAA)\n📹 영상 출처(유튜브): British Pathé, The Great British Channel(영국 정부 기록 영화 Comet Accident Investigation, 1954)",
+  "hashtags": [
+    "비행기",
+    "비행기창문",
+    "항공",
+    "신기한사실",
+    "역사",
+    "과학상식"
+  ],
+  "upload_description": "비행기 창문이 네모가 아니라 둥근 데는 이유가 있었다\n#비행기 #비행기창문 #항공 #신기한사실 #역사 #과학상식 #쇼츠",
+  "angle_diff_note": "A: 사고와 원리 — 1954 공중 분해 두 번 → 잔해 시작점(지붕 위 네모 창 모서리) → 금속 피로 → 네모 vs 둥근 힘의 흐름 → 타원 창 → 한 줄 평. B: 원인을 찾은 실험 — 여객기를 물탱크에 → 압력 반복 → 왜 물인가(공기면 터짐, 고쳐서 다시) → 1,830번째 비상구 창 모서리 → 회사 시험 1만 6천 vs 실제 약 1천 → 권유",
+  "fact_sources": [
+    {
+      "claim": "1954-01-10 BOAC 781편 코멧(G-ALYP), 로마→런던, 2만 7천 피트로 오르다 공중 분해, 엘바섬 앞바다, 35명 전원 사망",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "While climbing through 27,000 feet, the plane experienced a sudden in-flight break-up and crashed into the Mediterranean Sea near the Island of Elba. All 35 passengers and crew on board were killed."
+    },
+    {
+      "claim": "코멧 1은 세계 첫 여압 제트 여객기(1952-05-02 첫 운항)",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "The de Havilland DH-106 Comet 1 became the world's first pressurized civilian jet transport with its inaugural flight on May 2, 1952"
+    },
+    {
+      "claim": "1954-04-08 남아공항공 201편 코멧(G-ALYY), 나폴리 앞바다 공중 분해, 21명 전원 사망(엘바 뒤 약 석 달)",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "April 8, 1954 ... While climbing to 35,000 feet, the airplane experienced an in-flight break-up and crashed into the Mediterranean Sea, killing all 21 passengers and crew."
+    },
+    {
+      "claim": "엘바 잔해 중 지붕 위 네모난 ADF(방향 탐지 안테나) 창 두 개가 든 조각이 첫 파손 지점, 금속 피로 흔적. 보고서: 'A.D.F. 창 부근의 피로'",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "the aircraft's Automatic Direction Finder (ADF) windows, also squarish, were recovered within hours. The ADF windows are on the very top of the fuselage ... bore the \"unmistakable fingerprint of fatigue,\" and was determined to be the first fracture of the Elba crash. / \"...caused by structural failure of the pressure cabin in the region of the A.D.F. window, brought about by fatigue.\""
+    },
+    {
+      "claim": "영국 조사 법원(코헨 위원회) 결론: 엘바 사고 원인은 금속 피로로 인한 여압 객실 구조 파손, 나폴리는 같은 원인일 수 있음(잔해 인양 불가)",
+      "source": "https://api.parliament.uk/historic-hansard/commons/1955/feb/16/comet-aircraft-accidents-report-of",
+      "quote": "The court found that the cause of the accident to the Comet wrecked off Elba was the structural failure of the pressure cabin brought about by fatigue. ... it was at least possible that the cause was the same as that of the Elba accident."
+    },
+    {
+      "claim": "창 모서리의 반복되는 응력 주기가 금속을 피로하게 함(날 때마다 여압)",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "the window corners' natural cycles of stress would quickly wear out, or fatigue, the material."
+    },
+    {
+      "claim": "네모에 가까운 창은 모서리에 힘(응력)이 몰려 금속 피로를 일으킴. 둥근·타원 창은 힘이 둥근 테두리를 따라 흘러 덜 쌓임",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "With modern windows, the stress flows freely around the curved edges with minimal build up. But with the Comets' squarish windows, stress cannot smoothly flow around the abrupt corners. This creates stress concentrations."
+    },
+    {
+      "claim": "다음 기종 코멧 1XB부터 창이 네모에서 타원으로 바뀜",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "It wasn't until the next model, the Comet 1XB, that the window shape was changed from squarish to the now-conventional oval shape."
+    },
+    {
+      "claim": "(고정댓글) 코멧이 다시 정기 여객 운항을 한 건 4년 뒤 코멧 4",
+      "source": "https://www.faa.gov/lessonslearned/transport_airplane/accidents/G-ALYV",
+      "quote": "It would take four years for the Comet to conduct commercial airline flights again - this time as the Comet 4."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 사실·장면·훅·마무리 다름. A=사고·잔해·원리(British Pathé 뉴스 필름 + 정부 기록 영화의 지도·지붕 잔해·금속판 구간), B=물탱크 실험·수치(정부 기록 영화의 탱크·작은 통·찢어진 몸통 구간 + British Movietone). 같은 기록 영화는 겹치지 않는 구간만 씀. 훅 A 결과 먼저 진술 vs B 이상한 장면 질문, 마무리 A 한 줄 평+훅 회수(①) vs B 권유(⑧)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "text": "1954년 / 여객기 한 대가 / 하늘에서 통째로 부서졌어 /"
+    },
+    {
+      "stage": "1단계: 앞 - 정체",
+      "text": "세계 첫 제트 여객기 / 코멧이었는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 두 번째",
+      "text": "석 달 뒤엔 / 같은 코멧이 또 부서짐 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 잔해 맞추기",
+      "text": "근데 바다에서 건진 / 조각을 맞춰 봤더니 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 시작점",
+      "text": "금은 지붕 위 / 네모난 창 모서리에서 / 시작됐어 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "text": "날 때마다 몸통이 / 부풀었다 줄면서 / 모서리에 금속 피로가 / 쌓인 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 네모 창",
+      "text": "네모 창은 힘이 / 모서리 한 점에 몰리는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 둥근 창",
+      "text": "둥근 창은 / 힘이 테두리를 따라 흘러가 / 한곳에 안 쌓임 /"
+    },
+    {
+      "stage": "3단계: 본문 - 바뀐 창",
+      "text": "그 뒤 다시 나온 코멧은 / 창을 둥근 타원으로 바꿨어 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평 + 훅 회수(①)",
+      "text": "작은 창 모서리 하나가 / 여객기를 통째로 부쉈네 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "천구백오십사 년 여객기 한 대가 하늘에서 통째로 부서졌어",
+      "display_text": "1954년",
+      "tts_text": "천구백오십사 년",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "천구백오십사 년 여객기 한 대가 하늘에서 통째로 부서졌어",
+      "display_text": "여객기 한 대가",
+      "tts_text": "여객기 한 대가",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "천구백오십사 년 여객기 한 대가 하늘에서 통째로 부서졌어",
+      "display_text": "하늘에서 통째로 부서졌어",
+      "tts_text": "하늘에서 통째로 부서졌어",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "세계 첫 제트 여객기 코멧이었는데",
+      "display_text": "세계 첫 제트 여객기",
+      "tts_text": "세계 첫 제트 여객기",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "세계 첫 제트 여객기 코멧이었는데",
+      "display_text": "코멧이었는데",
+      "tts_text": "코멧이었는데",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 두 번째",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "석 달 뒤엔 같은 코멧이 또 부서짐",
+      "display_text": "석 달 뒤엔",
+      "tts_text": "석 달 뒤엔",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 두 번째",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "석 달 뒤엔 같은 코멧이 또 부서짐",
+      "display_text": "같은 코멧이 또 부서짐",
+      "tts_text": "같은 코멧이 또 부서짐",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 잔해 맞추기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 바다에서 건진 조각을 맞춰 봤더니",
+      "display_text": "근데 바다에서 건진",
+      "tts_text": "근데 바다에서 건진",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 잔해 맞추기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 바다에서 건진 조각을 맞춰 봤더니",
+      "display_text": "조각을 맞춰 봤더니",
+      "tts_text": "조각을 맞춰 봤더니",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "금은 지붕 위 네모난 창 모서리에서 시작됐어",
+      "display_text": "금은 지붕 위",
+      "tts_text": "금은 지붕 위",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "금은 지붕 위 네모난 창 모서리에서 시작됐어",
+      "display_text": "네모난 창 모서리에서",
+      "tts_text": "네모난 창 모서리에서",
+      "highlight_word": "네모난",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "금은 지붕 위 네모난 창 모서리에서 시작됐어",
+      "display_text": "시작됐어",
+      "tts_text": "시작됐어",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "날 때마다 몸통이 부풀었다 줄면서 모서리에 금속 피로가 쌓인 거",
+      "display_text": "날 때마다 몸통이",
+      "tts_text": "날 때마다 몸통이",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "날 때마다 몸통이 부풀었다 줄면서 모서리에 금속 피로가 쌓인 거",
+      "display_text": "부풀었다 줄면서",
+      "tts_text": "부풀었다 줄면서",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "날 때마다 몸통이 부풀었다 줄면서 모서리에 금속 피로가 쌓인 거",
+      "display_text": "모서리에 금속 피로가",
+      "tts_text": "모서리에 금속 피로가",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "날 때마다 몸통이 부풀었다 줄면서 모서리에 금속 피로가 쌓인 거",
+      "display_text": "쌓인 거",
+      "tts_text": "쌓인 거",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 네모 창",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "네모 창은 힘이 모서리 한 점에 몰리는데",
+      "display_text": "네모 창은 힘이",
+      "tts_text": "네모 창은 힘이",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 네모 창",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "네모 창은 힘이 모서리 한 점에 몰리는데",
+      "display_text": "모서리 한 점에 몰리는데",
+      "tts_text": "모서리 한 점에 몰리는데",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "둥근 창은 힘이 테두리를 따라 흘러가 한곳에 안 쌓임",
+      "display_text": "둥근 창은",
+      "tts_text": "둥근 창은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "둥근 창은 힘이 테두리를 따라 흘러가 한곳에 안 쌓임",
+      "display_text": "힘이 테두리를 따라 흘러가",
+      "tts_text": "힘이 테두리를 따라 흘러가",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "둥근 창은 힘이 테두리를 따라 흘러가 한곳에 안 쌓임",
+      "display_text": "한곳에 안 쌓임",
+      "tts_text": "한곳에 안 쌓임",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바뀐 창",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그 뒤 다시 나온 코멧은 창을 둥근 타원으로 바꿨어",
+      "display_text": "그 뒤 다시 나온 코멧은",
+      "tts_text": "그 뒤 다시 나온 코멧은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바뀐 창",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그 뒤 다시 나온 코멧은 창을 둥근 타원으로 바꿨어",
+      "display_text": "창을 둥근 타원으로 바꿨어",
+      "tts_text": "창을 둥근 타원으로 바꿨어",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평 + 훅 회수(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "작은 창 모서리 하나가 여객기를 통째로 부쉈네",
+      "display_text": "작은 창 모서리 하나가",
+      "tts_text": "작은 창 모서리 하나가",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평 + 훅 회수(①)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "작은 창 모서리 하나가 여객기를 통째로 부쉈네",
+      "display_text": "여객기를 통째로 부쉈네",
+      "tts_text": "여객기를 통째로 부쉈네",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "천구백오십사 년 여객기 한 대가 하늘에서 통째로 부서졌어. 세계 첫 제트 여객기 코멧이었는데. 석 달 뒤엔 같은 코멧이 또 부서짐. 근데 바다에서 건진 조각을 맞춰 봤더니. 금은 지붕 위 네모난 창 모서리에서 시작됐어. 날 때마다 몸통이 부풀었다 줄면서 모서리에 금속 피로가 쌓인 거. 네모 창은 힘이 모서리 한 점에 몰리는데. 둥근 창은 힘이 테두리를 따라 흘러가 한곳에 안 쌓임. 그 뒤 다시 나온 코멧은 창을 둥근 타원으로 바꿨어. 작은 창 모서리 하나가 여객기를 통째로 부쉈네"
+}

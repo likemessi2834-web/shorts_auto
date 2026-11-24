@@ -1,0 +1,282 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 26.76,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "1954년",
+      "highlight_word": "",
+      "start_sec": 0.0,
+      "end_sec": 0.98,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "여객기 한 대가",
+      "highlight_word": "",
+      "start_sec": 0.98,
+      "end_sec": 1.62,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 사건 결과 먼저(F2 결과 진술)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "하늘에서 통째로 부서졌어",
+      "highlight_word": "",
+      "start_sec": 1.62,
+      "end_sec": 3.28,
+      "duration_sec": 1.66
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "display_text": "세계 첫 제트 여객기",
+      "highlight_word": "",
+      "start_sec": 3.28,
+      "end_sec": 4.49,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 정체",
+      "sentence_group_id": "1단계_1",
+      "display_text": "코멧이었는데",
+      "highlight_word": "",
+      "start_sec": 4.49,
+      "end_sec": 5.46,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 두 번째",
+      "sentence_group_id": "1단계_2",
+      "display_text": "석 달 뒤엔",
+      "highlight_word": "",
+      "start_sec": 5.46,
+      "end_sec": 6.02,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 두 번째",
+      "sentence_group_id": "1단계_2",
+      "display_text": "같은 코멧이 또 부서짐",
+      "highlight_word": "",
+      "start_sec": 6.02,
+      "end_sec": 7.63,
+      "duration_sec": 1.61
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 잔해 맞추기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 바다에서 건진",
+      "highlight_word": "",
+      "start_sec": 7.63,
+      "end_sec": 8.84,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 잔해 맞추기",
+      "sentence_group_id": "2단계_0",
+      "display_text": "조각을 맞춰 봤더니",
+      "highlight_word": "",
+      "start_sec": 8.84,
+      "end_sec": 10.05,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "display_text": "금은 지붕 위",
+      "highlight_word": "",
+      "start_sec": 10.05,
+      "end_sec": 10.76,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "display_text": "네모난 창 모서리에서",
+      "highlight_word": "네모난",
+      "start_sec": 10.76,
+      "end_sec": 11.76,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 시작점",
+      "sentence_group_id": "2단계_1",
+      "display_text": "시작됐어",
+      "highlight_word": "",
+      "start_sec": 11.76,
+      "end_sec": 12.57,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "display_text": "날 때마다 몸통이",
+      "highlight_word": "",
+      "start_sec": 12.57,
+      "end_sec": 13.42,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "display_text": "부풀었다 줄면서",
+      "highlight_word": "",
+      "start_sec": 13.42,
+      "end_sec": 14.21,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "display_text": "모서리에 금속 피로가",
+      "highlight_word": "",
+      "start_sec": 14.21,
+      "end_sec": 15.28,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 금속 피로",
+      "sentence_group_id": "2단계_2",
+      "display_text": "쌓인 거",
+      "highlight_word": "",
+      "start_sec": 15.28,
+      "end_sec": 16.01,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 네모 창",
+      "sentence_group_id": "3단계_0",
+      "display_text": "네모 창은 힘이",
+      "highlight_word": "",
+      "start_sec": 16.01,
+      "end_sec": 16.85,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 네모 창",
+      "sentence_group_id": "3단계_0",
+      "display_text": "모서리 한 점에 몰리는데",
+      "highlight_word": "",
+      "start_sec": 16.85,
+      "end_sec": 18.35,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "display_text": "둥근 창은",
+      "highlight_word": "",
+      "start_sec": 18.35,
+      "end_sec": 18.93,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "display_text": "힘이 테두리를 따라 흘러가",
+      "highlight_word": "",
+      "start_sec": 18.93,
+      "end_sec": 20.29,
+      "duration_sec": 1.36
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 둥근 창",
+      "sentence_group_id": "3단계_1",
+      "display_text": "한곳에 안 쌓임",
+      "highlight_word": "",
+      "start_sec": 20.29,
+      "end_sec": 21.39,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 바뀐 창",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그 뒤 다시 나온 코멧은",
+      "highlight_word": "",
+      "start_sec": 21.39,
+      "end_sec": 22.45,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 바뀐 창",
+      "sentence_group_id": "3단계_2",
+      "display_text": "창을 둥근 타원으로 바꿨어",
+      "highlight_word": "",
+      "start_sec": 22.45,
+      "end_sec": 24.08,
+      "duration_sec": 1.63
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 끝 - 한 줄 평 + 훅 회수(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "작은 창 모서리 하나가",
+      "highlight_word": "",
+      "start_sec": 24.08,
+      "end_sec": 25.23,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 한 줄 평 + 훅 회수(①)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "여객기를 통째로 부쉈네",
+      "highlight_word": "",
+      "start_sec": 25.23,
+      "end_sec": 26.76,
+      "duration_sec": 1.53
+    }
+  ],
+  "bgm": {
+    "track": "mining_by_moonlight",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.98,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.59,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 바다에서 건진') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.992,
+    "bgm_under_db": -16.8
+  }
+}
