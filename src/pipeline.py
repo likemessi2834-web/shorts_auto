@@ -112,6 +112,15 @@ def build_osmu_captions(script_data: Dict[str, Any], timeline_data: Optional[Dic
     credit = bgm_credit(timeline_data)
     if credit and credit not in desc:
         desc = f"{desc}\n\n🎵 {credit}"
+    # DEC-078: the on-screen '출처' line is off on ch1~3 — credit every source channel + link in the description.
+    seen, src_lines = set(), []
+    for sc in (timeline_data or {}).get("timeline_scenes") or []:
+        ch, url = (sc.get("source_channel") or "").strip(), (sc.get("source_url") or "").strip()
+        if ch and (ch, url) not in seen:
+            seen.add((ch, url))
+            src_lines.append(f"{ch} {url}".strip())
+    if src_lines and "영상 출처" not in desc:
+        desc = f"{desc}\n\n📺 영상 출처: " + " / ".join(src_lines)
     platform = script_data.get("platform_captions") or {}
     return {
         "youtube_shorts": {
