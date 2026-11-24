@@ -684,6 +684,11 @@ def main():
                 ensure_channel(page, acc["youtube"]["handle"], log)
             comment_one(page, Path(args.dir), log, acc["youtube"].get("handle") or "")
         else:
+            if acc["youtube"].get("handle"):  # ch1/ch2 share one Google account: Studio shows only the selected channel
+                ensure_channel(page, acc["youtube"]["handle"], log)
+            if acc["youtube"].get("channel_id"):  # Studio keeps its own selected channel; open it once
+                page.goto(f"https://studio.youtube.com/channel/{acc['youtube']['channel_id']}")
+                page.wait_for_timeout(8000)
             cmd_collect(acc, page, args, log)
         log("done")
     except NeedsUser as e:
