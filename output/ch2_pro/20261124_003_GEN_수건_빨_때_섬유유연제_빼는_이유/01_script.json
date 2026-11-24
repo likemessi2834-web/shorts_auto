@@ -1,0 +1,452 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "수건 세탁 — 섬유유연제를 수건에 쓰지 않는 이유(상명대 강상욱 교수 '리틀약사' 인터뷰 + MBC 뉴스투데이 스마트 리빙) (제휴 링크 없음)",
+  "upload_short_title": "수건 빨 때 섬유유연제 빼는 이유",
+  "selected_banner_title": "수건에 유연제\n넣지 마",
+  "banner_highlight_word": "유연제",
+  "selected_formula": "④ 이유형",
+  "selection_reason": "T-117b: Studio Research 아웃라이어 '수건 빨래에 섬유유연제 넣으면 안 되는 이유'(살리미어 19만·곰주부 68만) 소재. ch2 바로 앞 2편이 음식(고춧가루)이라 생활·청소로 돌림. A는 화학과 교수 설명 + 방송(MBC) 근거의 '유연제 원리' 각도, B는 다른 원본(집터뷰 세탁 30년 차 사장님)의 '널기·냄새' 각도. 훅은 실패의 대가 질문(002 소문 질문과 다름), 마무리는 ① 한 줄 평(001 ③, 002 권유와 다름).",
+  "title_candidates": [
+    {
+      "title": "수건 빨 때 섬유유연제 빼는 이유",
+      "formula": "F1-④",
+      "rationale": "교수 04:06~04:12 \"코팅되면서 약간 소수성으로 바뀐 경우들이 있어요 … 물 흡수하는 게 좀 떨어지는 거예요\" / MBC 01:16~01:22 \"수건에 섬유유연제를 사용하면 실리콘이 섬유의 미세한 공기층을 막아서 흡수력이 떨어지고\""
+    },
+    {
+      "title": "수건이 물을 못 닦는 진짜 이유",
+      "formula": "F1-④",
+      "rationale": "리틀약사 04:20 \"헬스장의 수건들이 물이 안 닦여요\" + 교수 답(흡수 저하)"
+    },
+    {
+      "title": "화학과 교수가 수건에 유연제 안 넣는 비밀",
+      "formula": "F1-②",
+      "rationale": "원본 제목 '화학과 교수가 수건 빨래에 이것 넣지 않는 이유' — 교수 본인이 안 넣는다는 말은 본문에 없어 낚시 위험으로 버림"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "text": "수건으로 닦아도 / 물기가 안 닦인다면? / 범인이 / 섬유유연제일 수 있어 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 부드럽게 하는 원리가 곧 문제",
+      "text": "근데 부드럽게 해 주는 / 그 원리가 문제야 / "
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "text": "상명대 강상욱 교수는 / 유연제 성분이 / 섬유 겉을 / 코팅하듯 덮는대 / 이 코팅 때문에 / 섬유가 물을 / 밀어내는 쪽으로 / 바뀌기도 해서 / 흡수가 덜 된대 / MBC에서도 / 수건이랑 극세사엔 / 유연제를 쓰지 말래 / 실리콘 성분이 / 섬유의 미세한 / 공기층을 막아서 / 흡수력이 떨어진대 / 세제랑 같이 넣으면 / 서로 효과도 떨어져 / 그래서 유연제는 / 헹굼 칸에만 넣는 거고 / "
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 부드러움과 흡수력 맞바꿈)",
+      "text": "부드러움 얻고 / 흡수력 내준 셈이야 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "수건으로 닦아도 물기가 안 닦인다면?",
+      "tts_text": "수건으로 닦아도",
+      "display_text": "수건으로 닦아도",
+      "highlight_word": "수건으로",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "person wiping arm with towel"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "수건으로 닦아도 물기가 안 닦인다면?",
+      "tts_text": "물기가 안 닦인다면?",
+      "display_text": "물기가 안 닦인다면?",
+      "highlight_word": "안 닦인다면?",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "person wiping arm with towel"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "범인이 섬유유연제일 수 있어",
+      "tts_text": "범인이",
+      "display_text": "범인이",
+      "highlight_word": "범인이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "pouring fabric softener into drawer"
+    },
+    {
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "범인이 섬유유연제일 수 있어",
+      "tts_text": "섬유유연제일 수 있어",
+      "display_text": "섬유유연제일 수 있어",
+      "highlight_word": "섬유유연제일",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "pouring fabric softener into drawer"
+    },
+    {
+      "stage": "2단계: 꺾기 - 부드럽게 하는 원리가 곧 문제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 부드럽게 해 주는 그 원리가 문제야",
+      "tts_text": "근데 부드럽게 해 주는",
+      "display_text": "근데 부드럽게 해 주는",
+      "highlight_word": "부드럽게",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "soft fabric soaking"
+    },
+    {
+      "stage": "2단계: 꺾기 - 부드럽게 하는 원리가 곧 문제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 부드럽게 해 주는 그 원리가 문제야",
+      "tts_text": "그 원리가 문제야",
+      "display_text": "그 원리가 문제야",
+      "highlight_word": "원리가",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "soft fabric soaking"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "상명대 강상욱 교수는 유연제 성분이 섬유 겉을 코팅하듯 덮는대",
+      "tts_text": "상명대 강상욱 교수는",
+      "display_text": "상명대 강상욱 교수는",
+      "highlight_word": "강상욱",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor name card"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "상명대 강상욱 교수는 유연제 성분이 섬유 겉을 코팅하듯 덮는대",
+      "tts_text": "유연제 성분이",
+      "display_text": "유연제 성분이",
+      "highlight_word": "성분이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fiber coating diagram"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "상명대 강상욱 교수는 유연제 성분이 섬유 겉을 코팅하듯 덮는대",
+      "tts_text": "섬유 겉을",
+      "display_text": "섬유 겉을",
+      "highlight_word": "겉을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fiber coating diagram"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "상명대 강상욱 교수는 유연제 성분이 섬유 겉을 코팅하듯 덮는대",
+      "tts_text": "코팅하듯 덮는대",
+      "display_text": "코팅하듯 덮는대",
+      "highlight_word": "코팅하듯",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fiber coating diagram"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대",
+      "tts_text": "이 코팅 때문에",
+      "display_text": "이 코팅 때문에",
+      "highlight_word": "코팅",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor explaining"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대",
+      "tts_text": "섬유가 물을",
+      "display_text": "섬유가 물을",
+      "highlight_word": "물을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor explaining"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대",
+      "tts_text": "밀어내는 쪽으로",
+      "display_text": "밀어내는 쪽으로",
+      "highlight_word": "밀어내는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor explaining"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대",
+      "tts_text": "바뀌기도 해서",
+      "display_text": "바뀌기도 해서",
+      "highlight_word": "바뀌기도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor explaining"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대",
+      "tts_text": "흡수가 덜 된대",
+      "display_text": "흡수가 덜 된대",
+      "highlight_word": "덜",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor explaining"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "엠비씨에서도 수건이랑 극세사엔 유연제를 쓰지 말래",
+      "tts_text": "엠비씨에서도",
+      "display_text": "MBC에서도",
+      "highlight_word": "MBC에서도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "towels and microfiber cloth"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "엠비씨에서도 수건이랑 극세사엔 유연제를 쓰지 말래",
+      "tts_text": "수건이랑 극세사엔",
+      "display_text": "수건이랑 극세사엔",
+      "highlight_word": "극세사엔",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "towels and microfiber cloth"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "엠비씨에서도 수건이랑 극세사엔 유연제를 쓰지 말래",
+      "tts_text": "유연제를 쓰지 말래",
+      "display_text": "유연제를 쓰지 말래",
+      "highlight_word": "쓰지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "towels and microfiber cloth"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실리콘 성분이 섬유의 미세한 공기층을 막아서 흡수력이 떨어진대",
+      "tts_text": "실리콘 성분이",
+      "display_text": "실리콘 성분이",
+      "highlight_word": "실리콘",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "towel in drum washer"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실리콘 성분이 섬유의 미세한 공기층을 막아서 흡수력이 떨어진대",
+      "tts_text": "섬유의 미세한",
+      "display_text": "섬유의 미세한",
+      "highlight_word": "미세한",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "towel in drum washer"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실리콘 성분이 섬유의 미세한 공기층을 막아서 흡수력이 떨어진대",
+      "tts_text": "공기층을 막아서",
+      "display_text": "공기층을 막아서",
+      "highlight_word": "공기층을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "front load washer running"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "실리콘 성분이 섬유의 미세한 공기층을 막아서 흡수력이 떨어진대",
+      "tts_text": "흡수력이 떨어진대",
+      "display_text": "흡수력이 떨어진대",
+      "highlight_word": "흡수력이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "front load washer running"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "세제랑 같이 넣으면 서로 효과도 떨어져",
+      "tts_text": "세제랑 같이 넣으면",
+      "display_text": "세제랑 같이 넣으면",
+      "highlight_word": "같이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "detergent drawer"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "세제랑 같이 넣으면 서로 효과도 떨어져",
+      "tts_text": "서로 효과도 떨어져",
+      "display_text": "서로 효과도 떨어져",
+      "highlight_word": "효과도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "detergent drawer"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "그래서 유연제는 헹굼 칸에만 넣는 거고",
+      "tts_text": "그래서 유연제는",
+      "display_text": "그래서 유연제는",
+      "highlight_word": "유연제는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "softener compartment pour"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "그래서 유연제는 헹굼 칸에만 넣는 거고",
+      "tts_text": "헹굼 칸에만 넣는 거고",
+      "display_text": "헹굼 칸에만 넣는 거고",
+      "highlight_word": "헹굼 칸에만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "softener compartment pour"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 부드러움과 흡수력 맞바꿈)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "부드러움 얻고 흡수력 내준 셈이야",
+      "tts_text": "부드러움 얻고",
+      "display_text": "부드러움 얻고",
+      "highlight_word": "부드러움",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "towel pile closeup"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 부드러움과 흡수력 맞바꿈)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "부드러움 얻고 흡수력 내준 셈이야",
+      "tts_text": "흡수력 내준 셈이야",
+      "display_text": "흡수력 내준 셈이야",
+      "highlight_word": "흡수력",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "towel pile closeup"
+    }
+  ],
+  "clean_tts_text": "수건으로 닦아도 물기가 안 닦인다면?. 범인이 섬유유연제일 수 있어. 근데 부드럽게 해 주는 그 원리가 문제야. 상명대 강상욱 교수는 유연제 성분이 섬유 겉을 코팅하듯 덮는대. 이 코팅 때문에 섬유가 물을 밀어내는 쪽으로 바뀌기도 해서 흡수가 덜 된대. 엠비씨에서도 수건이랑 극세사엔 유연제를 쓰지 말래. 실리콘 성분이 섬유의 미세한 공기층을 막아서 흡수력이 떨어진대. 세제랑 같이 넣으면 서로 효과도 떨어져. 그래서 유연제는 헹굼 칸에만 넣는 거고. 부드러움 얻고 흡수력 내준 셈이야.",
+  "pinned_comment_tmi": "📌 영상 속 내용 정리\n· 섬유유연제 핵심 성분은 양이온 계면활성제. 세탁 후 섬유 표면을 코팅하듯 덮어서 부드럽게 함 (상명대 강상욱 교수)\n· 코팅되면서 섬유가 물을 밀어내는 쪽으로 바뀌는 경우가 있어 상대적으로 물 흡수가 떨어짐 — 제품마다 차이는 있음 (강상욱 교수)\n· 수건·극세사 천은 유연제의 실리콘이 섬유의 미세한 공기층을 막아 흡수력이 떨어지니 쓰지 않는 게 좋음 (MBC 뉴스투데이 스마트 리빙)\n· 세제와 유연제를 같이 넣으면 효과가 떨어짐 → 유연제는 헹굼 단계(유연제 칸)에만\n\n🎬 영상에 못 담은 비하인드\n· 고어텍스 등산복·수영복 같은 기능성 옷도 유연제가 미세 기공을 막을 수 있어 쓰지 말라고 함\n· 아기가 입에 무는 손수건·수건은 굳이 유연제를 안 쓰는 게 좋다고 함 (강상욱 교수)\n· 다른 세탁 전문가(집터뷰 출연 세탁 30년 차 사장님)는 '넣더라도 아주 조금만'이라고 함 — 많이 넣으면 물을 당기는 힘이 약해진다는 점은 같음\n\n📹 클립 출처: 리틀약사 「화학과 교수가 수건 빨래에 '이것' 넣지 않는 이유 (강상욱 교수)」, MBCNEWS 「[스마트 리빙] 섬유유연제, 옷에 붓지 마세요 (2020.08.24/뉴스투데이)」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 부드럽게 해 주는 / 그 원리가 문제야",
+      "matched_trigger_words": [
+        "근데",
+        "문제"
+      ],
+      "explanation": "부드럽게 하려고 넣는 유연제의 그 원리(코팅)가 흡수를 막는다는 반전"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "상명대 강상욱 교수는 / 유연제 성분이 / 섬유 겉을 / 코팅하듯 덮는대",
+      "matched_trigger_words": [
+        "교수",
+        "MBC"
+      ],
+      "explanation": "화학과 교수 + 방송 두 출처"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "수건으로 닦아도 / 물기가 안 닦인다면?",
+      "matched_trigger_words": [
+        "수건"
+      ],
+      "explanation": "매일 쓰는 수건, 누구나 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "수건으로 닦아도 / 물기가 안 닦인다면?",
+      "matched_trigger_words": [
+        "물기"
+      ],
+      "explanation": "닦아도 축축한 수건 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "그래서 유연제는 / 헹굼 칸에만 넣는 거고",
+      "matched_trigger_words": [
+        "헹굼"
+      ],
+      "explanation": "바로 바꿀 수 있는 습관"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "수건 섬유유연제",
+      "수건 세탁법",
+      "수건 흡수력"
+    ],
+    "en": [
+      "fabric softener towels absorbency",
+      "why not use fabric softener on towels"
+    ],
+    "zh": [
+      "毛巾 柔顺剂 吸水",
+      "毛巾 洗涤 方法"
+    ]
+  },
+  "hashtags": [
+    "수건",
+    "수건세탁",
+    "섬유유연제",
+    "살림꿀팁",
+    "빨래"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "생활·청소",
+  "angle_diff_note": "A/B 짝(DEC-069). A = 섬유유연제 '원리' 각도: 리틀약사 강상욱 교수(bskTnWP-XUI) 코팅·흡수 저하 + MBC 스마트 리빙(N0Ltdi1O7Uo) 수건·극세사 금지·실리콘 공기층·헹굼 칸. B(20261124_004) = 집터뷰(KHzeTXayrlI) 세탁 30년 차 안형 사장의 '널기·냄새' 각도: 99.9%가 반 접어 넒·접힌 사이 부패·셀룰로스·집게로 걸기·락스로 빨아도 다시 부패·늦게 꺼내기·건조. 원본이 서로 달라 클립 겹침 0, 문장 겹침 0. 레퍼런스 쇼츠는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "닦아도 물이 안 닦이는 수건(훅의 상황)",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=255",
+      "quote": "04:15~04:22 진행자 \"제가 이제 헬스장 다니잖아요 이상하게 헬스장의 수건들이 물이 안 닦여요 물이 흡수가 안되고\" / 화면 \"닦아도 닦아도 물 흡수가 안 되는 수건!\""
+    },
+    {
+      "claim": "유연제 핵심 성분(양이온 계면활성제)이 섬유 표면을 코팅하듯 덮음",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=59",
+      "quote": "00:59~01:15 강상욱 교수 \"섬유유연제의 핵심 원리가 뭐냐면 양이온 계면활성제가 핵심 성분이에요 세탁 후에 섬유 표면에 음전하 띄고 있는 것들이 있는데 그런 것도 이제 덮는 거예요 코팅하면서 … 부드러운 느낌이 나잖아요\""
+    },
+    {
+      "claim": "코팅되며 물을 밀어내는 쪽(소수성)으로 바뀌기도 해 흡수가 덜 됨",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=246",
+      "quote": "04:06~04:12 강상욱 교수 \"실제로 코팅되면서 약간 소수성으로 바뀐 경우들이 있어요 그렇기 때문에 제품마다 좀 차이가 있긴 한데 상대적으로 물 흡수하는 게 좀 떨어지는 거예요\" / 화면 \"상대적으로 물이 덜 흡수 된다!\""
+    },
+    {
+      "claim": "MBC: 수건·극세사엔 유연제 쓰지 않는 게 좋음, 실리콘이 미세한 공기층을 막아 흡수력 저하",
+      "source": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo&t=73",
+      "quote": "01:13~01:35 \"섬유유연제를 넣으면 안되는 소재도 있는데요 실이 가늘고 촘촘한 극세사 천이나 수건에 섬유유연제를 사용하면 실리콘이 섬유의 미세한 공기층을 막아서 옷감의 흡수력이 떨어지고 … 섬유유연제를 사용하지 않는 게 좋습니다\""
+    },
+    {
+      "claim": "세제와 같이 넣으면 효과가 떨어짐",
+      "source": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo&t=25",
+      "quote": "MBC 00:25~00:31 \"세탁 세제와 섬유유연제를 함께 넣으면 두 세제 성분이 섞여 서로 중화되면서 효과가 떨어집니다\" / 교수 02:48~02:51 \"그게 기분 탓이 아니라 실제 세탁 효과가 떨어집니다\""
+    },
+    {
+      "claim": "유연제는 헹굼 단계(유연제 칸)에",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=173",
+      "quote": "02:51~02:59 강상욱 교수 \"항상 뭐라고 돼있냐면 헹굼 단계에서 넣어라 또는 요즘 세탁기가 섬유유연제 넣는 칸이 따로 있어요 넣어놓으면 헹굼 단계에 들어갑니다 세탁할 때는 안 들어가요\" / MBC 00:19 \"헹굼 단계에 사용해야 합니다\""
+    },
+    {
+      "claim": "마무리 한 줄 평(부드러움 얻고 흡수력 내준 셈)",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=59",
+      "quote": "위 두 사실(코팅으로 부드러워짐 01:13 \"부드러운 느낌이 나잖아요\" + 흡수 저하 04:12)을 합친 화자 평. 새 사실 없음"
+    }
+  ],
+  "ab_variant": {
+    "variant": "A",
+    "pair_folder": "20261124_004_GEN_수건_접어서_널면_냄새_나는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 교수·방송의 '유연제 원리(코팅→흡수 저하)', B = 다른 원본(집터뷰 세탁 30년 차 사장님)의 '널기·냄새'. 원본·클립·문장 모두 다름. 훅·⑦·②·⑧·마무리 유형도 다름",
+    "task": "T-117b"
+  }
+}

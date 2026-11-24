@@ -1,0 +1,300 @@
+{
+  "prod_id": "20261124_002_GEN_첫_로봇청소기가_흡입구를_단_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "uploaded",
+  "created_at": "2026-11-24T13:28:10.019514",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "첫 로봇청소기가 흡입구를 단 이유",
+      "description": "첫 룸바는 흡입 없이 쓸기만 할 뻔했다\n#로봇청소기 #룸바 #아이로봇 #발명 #기업비하인드 #과학상식 #쇼츠\n\n🎵 \"Dreamy Flashback\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 이 이야기는 룸바 발명가 조 존스가 IEEE Spectrum에 직접 쓴 글에 나와요\n· 보통 청소기는 1200와트, 그들이 목표로 한 흡입구는 그 0.25%인 3와트 정도였어요\n· 조 존스가 만든 시험용 흡입구는 폭이 약 2밀리미터였고, 실제 좁은 흡입구는 나란한 고무 날 두 장으로 만들었대요\n· 흡입구 가운데에 솔을 둘 수 없어서, 카펫은 솔이 맡고 흡입구는 딱딱한 바닥 먼지를 맡았대요\n· 첫 룸바는 2002년 9월에 나왔어요\n📹 영상 출처(유튜브): Vacuum Wars, Laundry Videos & More, BISSELL, Lance Ulanoff"
+    },
+    "instagram_reels": "첫 로봇청소기가 흡입구를 단 이유\n#로봇청소기 #룸바 #아이로봇 #발명 #기업비하인드 #과학상식 #릴스",
+    "tiktok": "첫 로봇청소기가 흡입구를 단 이유\n#로봇청소기 #룸바 #아이로봇 #발명 #기업비하인드 #과학상식",
+    "threads": "첫 로봇청소기가 흡입구를 단 이유",
+    "naver_clip": "첫 로봇청소기가 흡입구를 단 이유\n#로봇청소기 #룸바 #아이로봇 #발명 #기업비하인드 #과학상식"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 0.0,
+      "end_sec": 0.9
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 0.9,
+      "end_sec": 1.4
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 3.0,
+      "end_sec": 4.03
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 1.2,
+      "end_sec": 2.56
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 2.56,
+      "end_sec": 3.72
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 140.2,
+      "end_sec": 141.12
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 141.12,
+      "end_sec": 141.98
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 141.98,
+      "end_sec": 142.87
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 142.87,
+      "end_sec": 144.21
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ARYR41go_y4",
+      "start_sec": 12.0,
+      "end_sec": 12.77
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ARYR41go_y4",
+      "start_sec": 12.77,
+      "end_sec": 13.72
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=ARYR41go_y4",
+      "start_sec": 13.72,
+      "end_sec": 15.25
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 33.0,
+      "end_sec": 34.22
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 34.22,
+      "end_sec": 34.94
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 34.94,
+      "end_sec": 36.02
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 13.5,
+      "end_sec": 14.34
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 14.34,
+      "end_sec": 15.0
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "start_sec": 15.0,
+      "end_sec": 15.84
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 15.0,
+      "end_sec": 15.79
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 15.79,
+      "end_sec": 16.39
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 16.39,
+      "end_sec": 17.1
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "start_sec": 17.1,
+      "end_sec": 18.48
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 101.2,
+      "end_sec": 101.9
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 101.9,
+      "end_sec": 102.4
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 102.4,
+      "end_sec": 103.13
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 103.13,
+      "end_sec": 104.03
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 104.03,
+      "end_sec": 104.95
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 이유 질문(F2-4) vs B 결과 먼저(F2-8), 마무리 A 한 줄 평 vs B 정보로 끝냄",
+  "angle_diff_note": "첫 룸바의 흡입구: 30W 전기 한계 → 카펫 밀대 방식 → 소비자 조사에서 값 절반 → 10% 전기로 좁은 흡입구. A는 동그란 모양과 탈출",
+  "fact_sources": [
+    {
+      "claim": "#B1 처음 설계는 진공 흡입이 아닌 카펫 스위퍼(밀대 솔) 방식",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "The enabling innovation that made the energy budget work... was cleaning with a carpet sweeper rather than a vacuum."
+    },
+    {
+      "claim": "#B2 글쓴이 = 조 존스(룸바 발명가)",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "byline: Joe Jones"
+    },
+    {
+      "claim": "#B3 로봇 전력 예산 30와트, 보통 청소기 1200와트",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "we could afford to devote about 10 percent of the robot's 30-watt power budget to a vacuum. ... Conventional manual vacuums typically gorged themselves on 1,200 watts of power"
+    },
+    {
+      "claim": "#B4 배터리 전기는 이미 다른 기능에 다 쓰이고 있었음",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "All the electrical power our battery could supply was already spoken for."
+    },
+    {
+      "claim": "#B5 소비자 조사(포커스 그룹)에서 '룸바는 청소기가 아니라 카펫 스위퍼'라고 하자 예상 값을 평균 절반으로 깎음",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "Roomba is a carpet sweeper, not a vacuum. ... On average, focus-group members from all three groups cut their estimates in half."
+    },
+    {
+      "claim": "#B6 전력의 약 10%를 흡입에 쓰기로, 좁은 흡입구",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "we could afford to devote about 10 percent of the robot's 30-watt power budget to a vacuum."
+    },
+    {
+      "claim": "#B7 흡입구는 스퀴지처럼 타일·리놀륨·마루 먼지를 끌어당김",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "Our vacuum operated like a squeegee, pulling dirt from tile, linoleum, and wooden floors."
+    },
+    {
+      "claim": "#B9 (고정댓글) 시험용 흡입구 폭 약 2mm, 고무 날 두 장으로 좁은 흡입구",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "The inlet for my test vacuum was as long as Roomba's brush but only about 2 millimeters wide. ... To form the narrow inlet we used two parallel vanes of rubber."
+    },
+    {
+      "claim": "#B8 (고정댓글) 흡입구 가운데 솔 불가, 카펫은 스위퍼가 맡음 / 목표 3와트",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "we could not put our bristle brush in the middle of the air inlet ... The sweeper mechanism did the heavy lifting when cleaning carpet. ... consuming only 3 W (0.25 percent of 1,200)"
+    }
+  ],
+  "topic_group": "테크",
+  "ab_pair": [
+    "20261124_001_GEN_로봇청소기가_동그란_진짜_이유",
+    "20261124_002_GEN_첫_로봇청소기가_흡입구를_단_이유"
+  ],
+  "voice": {
+    "preset": "hyunsu_ml",
+    "fallback_from": "typecast_ch1"
+  },
+  "clip_sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "channel": "Vacuum Wars"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wIeQUMDxHF4",
+      "channel": "Laundry Videos & More"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ARYR41go_y4",
+      "channel": "BISSELL"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uXMH0AQ-plU",
+      "channel": "Lance Ulanoff"
+    }
+  ],
+  "youtube": {
+    "video_id": "IFcmcUQNHDg",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-28T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/IFcmcUQNHDg"
+  }
+}

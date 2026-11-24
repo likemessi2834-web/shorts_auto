@@ -1,0 +1,353 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 26.98,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "초밥 간장통이",
+      "highlight_word": "간장통",
+      "start_sec": 0.0,
+      "end_sec": 0.79,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "물고기 모양인",
+      "highlight_word": "물고기",
+      "start_sec": 0.79,
+      "end_sec": 1.48,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "진짜 이유?",
+      "highlight_word": "이유",
+      "start_sec": 1.48,
+      "end_sec": 2.35,
+      "duration_sec": 0.87
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1954년 일본에선",
+      "highlight_word": "1954년",
+      "start_sec": 2.35,
+      "end_sec": 3.74,
+      "duration_sec": 1.39
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "display_text": "도시락 간장통이",
+      "highlight_word": "도시락",
+      "start_sec": 3.74,
+      "end_sec": 4.56,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "display_text": "유리나 도자기였는데",
+      "highlight_word": "도자기",
+      "start_sec": 4.56,
+      "end_sec": 5.76,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "display_text": "창업자 와타나베는",
+      "highlight_word": "와타나베",
+      "start_sec": 5.76,
+      "end_sec": 6.73,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "display_text": "한 번 쓰고 끝날 통이",
+      "highlight_word": "한 번",
+      "start_sec": 6.73,
+      "end_sec": 7.73,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "display_text": "비싸고",
+      "highlight_word": "비싸고",
+      "start_sec": 7.73,
+      "end_sec": 8.23,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "display_text": "버릴 때 위험하다고 봤음",
+      "highlight_word": "위험",
+      "start_sec": 8.23,
+      "end_sec": 9.48,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "display_text": "그래서 값싼",
+      "highlight_word": "값싼",
+      "start_sec": 9.48,
+      "end_sec": 10.23,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "display_text": "폴리에틸렌으로",
+      "highlight_word": "폴리에틸렌",
+      "start_sec": 10.23,
+      "end_sec": 10.93,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "display_text": "새로 만들었음",
+      "highlight_word": "새로",
+      "start_sec": 10.93,
+      "end_sec": 11.93,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 처음엔",
+      "highlight_word": "근데",
+      "start_sec": 11.93,
+      "end_sec": 12.67,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "display_text": "물고기 모양도",
+      "highlight_word": "물고기",
+      "start_sec": 12.67,
+      "end_sec": 13.38,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "display_text": "아니었다고",
+      "highlight_word": "아니었다고",
+      "start_sec": 13.38,
+      "end_sec": 14.23,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "display_text": "초밥 하면",
+      "highlight_word": "초밥",
+      "start_sec": 14.23,
+      "end_sec": 14.77,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "display_text": "물고기니까",
+      "highlight_word": "물고기",
+      "start_sec": 14.77,
+      "end_sec": 15.39,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 18,
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "display_text": "초밥집 포장용으로",
+      "highlight_word": "포장용",
+      "start_sec": 15.39,
+      "end_sec": 16.18,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 19,
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "display_text": "물고기 모양을",
+      "highlight_word": "모양",
+      "start_sec": 16.18,
+      "end_sec": 16.79,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 20,
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "display_text": "나중에 만든 거",
+      "highlight_word": "나중에",
+      "start_sec": 16.79,
+      "end_sec": 17.77,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 왜 도미",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그럼 하필",
+      "highlight_word": "하필",
+      "start_sec": 17.77,
+      "end_sec": 18.32,
+      "duration_sec": 0.55
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 왜 도미",
+      "sentence_group_id": "3단계_0",
+      "display_text": "왜 도미일까?",
+      "highlight_word": "도미",
+      "start_sec": 18.32,
+      "end_sec": 19.27,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "고급 생선에",
+      "highlight_word": "고급",
+      "start_sec": 19.27,
+      "end_sec": 19.92,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "생선의 왕이고",
+      "highlight_word": "왕",
+      "start_sec": 19.92,
+      "end_sec": 20.55,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "동글동글 귀엽고",
+      "highlight_word": "동글동글",
+      "start_sec": 20.55,
+      "end_sec": 21.58,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "경사스럽기까지 해서",
+      "highlight_word": "경사",
+      "start_sec": 21.58,
+      "end_sec": 22.48,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "display_text": "골랐다고",
+      "highlight_word": "골랐다고",
+      "start_sec": 22.48,
+      "end_sec": 23.32,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "초밥이라 물고기",
+      "highlight_word": "물고기",
+      "start_sec": 23.32,
+      "end_sec": 24.06,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "왕이라 도미",
+      "highlight_word": "도미",
+      "start_sec": 24.06,
+      "end_sec": 24.79,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "작은 간장통도",
+      "highlight_word": "간장통",
+      "start_sec": 24.79,
+      "end_sec": 25.6,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "대충 만든 게 아니었네",
+      "highlight_word": "대충",
+      "start_sec": 25.6,
+      "end_sec": 26.98,
+      "duration_sec": 1.38
+    }
+  ],
+  "bgm": {
+    "track": "mining_by_moonlight",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.79,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 11.89,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 처음엔') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.993,
+    "bgm_under_db": -16.6
+  }
+}

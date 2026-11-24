@@ -1,0 +1,332 @@
+{
+  "prod_id": "20261124_001_GEN_로봇청소기가_동그란_진짜_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "uploaded",
+  "created_at": "2026-11-24T13:27:02.698922",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "로봇청소기가 동그란 진짜 이유",
+      "description": "로봇청소기가 동그란 건 갇히지 않으려고였다\n#로봇청소기 #룸바 #아이로봇 #생활과학 #발명 #과학상식 #쇼츠\n\n🎵 \"The Builder\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 룸바 발명가 조 존스는 바퀴를 '지름 위에' 달아 언제든 제자리에서 돌 수 있게 했다고 직접 썼어요 (Nautilus, Joe Jones 글)\n· 아이로봇 제품 담당자도 '동그란 로봇은 180도 돌아 들어온 길로 나올 수 있다'고 설명했어요 (America's Test Kitchen)\n· 반대로 D자 모양을 만드는 회사는 구석을 더 잘 닦는다고 내세워요 (같은 기사)\n· 첫 룸바는 2002년 9월에 나왔어요 (IEEE Spectrum)\n📹 영상 출처(유튜브): Poolarity - Life Hacks, BT Build Things - Home Edition, Olive Bowman, John Jarvis, Innovation Studio, Vacuum Wars, ImportantProductInfo"
+    },
+    "instagram_reels": "로봇청소기가 동그란 진짜 이유\n#로봇청소기 #룸바 #아이로봇 #생활과학 #발명 #과학상식 #릴스",
+    "tiktok": "로봇청소기가 동그란 진짜 이유\n#로봇청소기 #룸바 #아이로봇 #생활과학 #발명 #과학상식",
+    "threads": "로봇청소기가 동그란 진짜 이유",
+    "naver_clip": "로봇청소기가 동그란 진짜 이유\n#로봇청소기 #룸바 #아이로봇 #생활과학 #발명 #과학상식"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "start_sec": 18.1,
+      "end_sec": 18.91
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "start_sec": 18.91,
+      "end_sec": 20.2
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 28.0,
+      "end_sec": 28.7
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 28.7,
+      "end_sec": 29.26
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 29.26,
+      "end_sec": 30.25
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "start_sec": 52.0,
+      "end_sec": 52.84
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "start_sec": 52.84,
+      "end_sec": 53.79
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "start_sec": 53.79,
+      "end_sec": 55.19
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 76.0,
+      "end_sec": 76.8
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 76.8,
+      "end_sec": 77.51
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 77.51,
+      "end_sec": 78.79
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "start_sec": 26.0,
+      "end_sec": 27.09
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "start_sec": 27.09,
+      "end_sec": 28.33
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 84.0,
+      "end_sec": 85.3
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "start_sec": 85.3,
+      "end_sec": 86.58
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Em5u72eYk4w",
+      "start_sec": 35.0,
+      "end_sec": 35.52
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Em5u72eYk4w",
+      "start_sec": 35.52,
+      "end_sec": 36.49
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Em5u72eYk4w",
+      "start_sec": 36.49,
+      "end_sec": 37.12
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Em5u72eYk4w",
+      "start_sec": 37.12,
+      "end_sec": 38.16
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "start_sec": 16.0,
+      "end_sec": 16.71
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "start_sec": 16.71,
+      "end_sec": 17.24
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 49.9,
+      "end_sec": 50.47
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "start_sec": 50.47,
+      "end_sec": 51.82
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ahfBQJlBIk",
+      "start_sec": 4.5,
+      "end_sec": 5.27
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ahfBQJlBIk",
+      "start_sec": 5.27,
+      "end_sec": 6.11
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=3ahfBQJlBIk",
+      "start_sec": 6.11,
+      "end_sec": 7.1
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "start_sec": 40.0,
+      "end_sec": 40.73
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "start_sec": 40.73,
+      "end_sec": 41.99
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "start_sec": 41.99,
+      "end_sec": 42.99
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "start_sec": 24.0,
+      "end_sec": 24.54
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "start_sec": 24.54,
+      "end_sec": 25.33
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "start_sec": 25.33,
+      "end_sec": 26.51
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 이유 질문(F2-4) vs B 결과 먼저(F2-8), 마무리 A 한 줄 평 vs B 정보로 끝냄",
+  "angle_diff_note": "모양의 이유: 구석 의심 → D자는 잘 갇힘 → 제자리 회전 탈출 → 발명가 설계. B는 전기 한계·소비자 조사·흡입구 이야기",
+  "fact_sources": [
+    {
+      "claim": "#A1 D자 모양 로봇을 만드는 회사(Neato)는 구석을 동그란 로봇보다 잘 닦는다고 주장",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "Neato claim[s] that their D-shaped robots do a better job getting into corners than a round robot."
+    },
+    {
+      "claim": "#A2 그 모양은 어떤 곳에서 빠져나오기 어렵다(아이로봇 제품 담당 Brent Hild)",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "The geometry of the form factor makes it difficult to get out of certain environments."
+    },
+    {
+      "claim": "#A3 America's Test Kitchen 시험에서 D자 로봇이 자주 끼어 계속 꺼내 줘야 했음",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "a D-shaped robot routinely got stuck, pretty much negating any of its vacuuming prowess. ... We had to rescue it on the regular."
+    },
+    {
+      "claim": "#A4 동그란 로봇은 180도 돌아 들어온 길로 나올 수 있음",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "a round robot can rotate 180 degrees and come out the way it went in."
+    },
+    {
+      "claim": "#A5 조 존스: 룸바를 둥글게, 구동 바퀴를 지름 위에 — 언제든 제자리에서 돌아 물체에서 빠져나옴, 다른 모양은 이렇게 단순하고 확실한 방법이 안 됨",
+      "source": "https://nautil.us/dont-fear-the-robot-237802/",
+      "quote": "The first imperative we satisfied in part by making Roomba round with its drive wheels on the diameter. The huge advantage of this shape is that Roomba can always spin in place to escape from an object. No other shape enables such a simple, reliable strategy."
+    },
+    {
+      "claim": "#A6 첫 룸바 2002년 9월 출시(고정댓글)",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "iRobot released its first production version of the Roomba in September 2002."
+    }
+  ],
+  "topic_group": "테크",
+  "ab_pair": [
+    "20261124_001_GEN_로봇청소기가_동그란_진짜_이유",
+    "20261124_002_GEN_첫_로봇청소기가_흡입구를_단_이유"
+  ],
+  "voice": {
+    "preset": "hyunsu_ml",
+    "fallback_from": "typecast_ch1"
+  },
+  "clip_sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=O4H6p6CtSB4",
+      "channel": "Poolarity - Life Hacks"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=yeayRIg6i38",
+      "channel": "BT Build Things - Home Edition"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=goelZkoL0VQ",
+      "channel": "Olive Bowman"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Em5u72eYk4w",
+      "channel": "John Jarvis"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=L72w43m9VhI",
+      "channel": "Innovation Studio"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YLWSXVS71Js",
+      "channel": "Vacuum Wars"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3ahfBQJlBIk",
+      "channel": "ImportantProductInfo"
+    }
+  ],
+  "youtube": {
+    "video_id": "25nDcq0BlsA",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-28T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/25nDcq0BlsA"
+  }
+}

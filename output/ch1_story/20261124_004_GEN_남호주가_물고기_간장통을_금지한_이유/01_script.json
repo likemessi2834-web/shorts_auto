@@ -1,0 +1,451 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(호주 방송 ABC NEWS·Sunrise, 호주 제작자 The TOTI 영상). 숏폼·SNS 워터마크 구간 금지(DEC-036). 자막 카드가 박힌 재업로드 채널(BBC World News 이름의 비공식 채널)은 쓰지 않음. 원본 아래 20%는 렌더러가 잘라 냄(DEC-078)",
+  "product_name": "물고기 모양 간장통(일본 이름 쇼유타이·란차무, 아사히소교)",
+  "topic_group": "음식",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "물고기 간장통 금지",
+      "남호주 플라스틱 금지",
+      "초밥 간장통"
+    ],
+    "en": [
+      "South Australia soy sauce fish ban",
+      "soy sauce fish plastic",
+      "single-use plastic ban"
+    ],
+    "zh": [
+      "南澳 禁止 鱼形酱油瓶",
+      "鱼形酱油瓶 塑料"
+    ]
+  },
+  "upload_short_title": "남호주가 물고기 간장통을 금지한 이유",
+  "selected_banner_title": "남호주가 물고기 간장통을 금지한 이유",
+  "banner_highlight_word": "금지한",
+  "selected_formula": "F2-8 결과 먼저 / F3-썰A 원인 반전(금지 결과 → 꺾기: 봉지는 허용 → 왜 → 장관 설명 → 물고기 모양 → 대신 → 정보 꼬리)",
+  "selection_reason": "같은 간장통의 최신 사건(세계 첫 금지)을 결과부터 말하고, '같은 플라스틱인데 왜 통은 막고 봉지는 둘까'으로 궁금증을 옮겨 장관 발언으로 갚음. 호주 방송 화면이 풍부함",
+  "title_candidates": [
+    {
+      "title": "초밥 간장통이 물고기 모양인 진짜 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(A) Studio 리서치 외부 인기 주제(썰존 372만) 그대로의 약속, 영상이 답함(초밥 포장용·도미를 고른 이유)"
+    },
+    {
+      "title": "남호주가 물고기 간장통을 금지한 이유",
+      "formula": "F1 ④ 이유형 + ⑤ 결과 먼저",
+      "rationale": "(B) 같은 물고기 간장통의 다른 각도: 2025년 세계 첫 금지, 봉지는 허용"
+    },
+    {
+      "title": "처음엔 물고기가 아니었던 간장통",
+      "formula": "F1 ① 상식 파괴",
+      "rationale": "버림: 약속 낱말이 없고(DEC-077), A 본문의 꺾기로 들어감"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 금지는 뚜껑·마개가 달린 30ml 미만 플라스틱 간장통이 대상, 판매·제공이 막히고 이미 가진 걸 쓰는 건 괜찮대요 (남호주 정부)\n· 같은 날 요구르트 숟가락·주스 빨대처럼 포장에 붙은 플라스틱도 함께 금지됐어요 (남호주 정부)\n· 남호주는 2009년 비닐 쇼핑백도 호주에서 가장 먼저 금지한 주예요 (RNZ)\n· 물고기 간장통은 1954년 일본 아사히소교 창업자 와타나베 테루오가 만들었고, 회사는 2024년 취재에서 친환경 제품을 연구 중이라고 답했어요 (라디오 간사이)\n📹 영상 출처(유튜브): Sunrise, ABC NEWS (Australia), The TOTI",
+  "hashtags": [
+    "간장통",
+    "초밥",
+    "호주",
+    "플라스틱",
+    "환경",
+    "생활상식"
+  ],
+  "upload_description": "남호주가 2025년 물고기 모양 간장통을 금지한 이유, 봉지는 왜 괜찮은지\n#간장통 #초밥 #호주 #플라스틱 #환경 #생활상식 #쇼츠",
+  "angle_diff_note": "금지의 이유: 세계 첫 금지 → 봉지는 허용 → 장관 설명(가볍고 덜 낭비) → 물고기 모양이라 바다 생물이 먹으려 듦 → 큰 병 → 만든 회사 연구. A는 모양의 탄생 이유",
+  "fact_sources": [
+    {
+      "claim": "#B1 2025년 9월 1일부터 뚜껑·캡·마개 달린 30ml 미만 플라스틱 물고기 간장통 금지",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "from 1 September, 2025. From Monday, any plastic fish containers with a lid, cap or stopper, containing less than 30ml of soy sauce will be banned."
+    },
+    {
+      "claim": "#B2 판매·제공 금지, 개인이 이미 가진 것 사용은 해당 없음(고정댓글)",
+      "source": "https://www.weare.sa.gov.au/news/soy-sauce-fish-are-off-the-menu",
+      "quote": "Those tiny fish-shaped bottles (and similar rigid plastic containers under 30ml) commonly included with sushi are being phased out. … The ban covers sale and supply, not personal use of items already owned."
+    },
+    {
+      "claim": "#B3 세계 첫 금지",
+      "source": "https://en.wikipedia.org/wiki/Soy_sauce_fish",
+      "quote": "South Australia became the first place in the world to ban soy sauce fish … (Sunrise 방송 화면 띠: 'Government to ban fish-shaped soy sauce containers in world-first move' https://www.youtube.com/watch?v=5ldkhxQeVS0)"
+    },
+    {
+      "claim": "#B4 초밥집에서 플라스틱 봉지(사셰)는 계속 허용",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "plastic sachets will also be allowed in sushi shops instead."
+    },
+    {
+      "claim": "#B5 환경 장관 수전 클로즈: 봉지는 훨씬 가볍고 버리기 쉽고 훨씬 덜 낭비",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "They are still plastics, but they're much lighter weight, much easier to dispose, and a lot less wasteful."
+    },
+    {
+      "claim": "#B6 장관(같은 기자회견): 물고기처럼 생겨서 바다 생물이 먹고 싶어 할 수 있음",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "You can imagine there is sea life that would want to eat something that looks a bit like a fish."
+    },
+    {
+      "claim": "#B7 가게가 큰 병이나 디스펜서로 간장을 내놓길 바람",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "While it's hoped businesses will focus on providing bulk bottles or dispensers of soy sauce in store"
+    },
+    {
+      "claim": "#B8 만든 일본 회사(아사히소교): 친환경 란차무가 나올 수 있다, 조사·연구 계속 중(2024년 2월 기사)",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "「エコなランチャームが誕生する可能性がある」と同社は回答。目下、調査・研究を継続中とのことでした。"
+    },
+    {
+      "claim": "#B9 남호주 2009년 비닐 쇼핑백 처음 금지(고정댓글)",
+      "source": "https://www.rnz.co.nz/news/world/571760/south-australia-bans-fish-shaped-plastic-soy-sauce-containers",
+      "quote": "In 2009, South Australia became the first state to ban lightweight plastic shopping bags."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 이유 질문(F2-4) vs B 결과 먼저(F2-8), 마무리 A 한 줄 평(①) vs B 정보로 끝냄(③)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "text": "초밥에 딸려 오던 / 물고기 간장통 / 이제 남호주에선 / 나눠 주면 안 됨 /"
+    },
+    {
+      "stage": "1단계: 앞 - 언제·무엇",
+      "text": "2025년 9월부터 / 30ml도 안 되는 / 뚜껑 달린 간장통을 / 법으로 막았는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 세계 처음",
+      "text": "세계에서 / 처음이라고 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 봉지는 허용",
+      "text": "근데 비닐 간장 봉지는 / 그대로 줘도 됨 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "text": "같은 플라스틱인데 / 왜 통은 막고 / 봉지는 둘까? /"
+    },
+    {
+      "stage": "3단계: 본문 - 장관 설명",
+      "text": "환경 장관 말로는 / 봉지가 훨씬 가볍고 / 버리기도 쉽고 / 낭비도 덜하다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "text": "게다가 생긴 게 / 물고기 같아서 / 바다 생물이 / 먹으려 들 수도 / 있다는 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 대신",
+      "text": "정부는 가게에 / 큰 간장병을 / 두길 바라는 입장 /"
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "text": "처음 만든 일본 회사도 / 친환경 간장통을 / 연구하고 있다고 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥에 딸려 오던 물고기 간장통 이제 남호주에선 나눠 주면 안 됨",
+      "display_text": "초밥에 딸려 오던",
+      "tts_text": "초밥에 딸려 오던",
+      "highlight_word": "초밥",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥에 딸려 오던 물고기 간장통 이제 남호주에선 나눠 주면 안 됨",
+      "display_text": "물고기 간장통",
+      "tts_text": "물고기 간장통",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥에 딸려 오던 물고기 간장통 이제 남호주에선 나눠 주면 안 됨",
+      "display_text": "이제 남호주에선",
+      "tts_text": "이제 남호주에선",
+      "highlight_word": "남호주",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥에 딸려 오던 물고기 간장통 이제 남호주에선 나눠 주면 안 됨",
+      "display_text": "나눠 주면 안 됨",
+      "tts_text": "나눠 주면 안 됨",
+      "highlight_word": "안 됨",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이십오 년 구 월부터 삼십 밀리리터도 안 되는 뚜껑 달린 간장통을 법으로 막았는데",
+      "display_text": "2025년 9월부터",
+      "tts_text": "이천이십오 년 구 월부터",
+      "highlight_word": "2025년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이십오 년 구 월부터 삼십 밀리리터도 안 되는 뚜껑 달린 간장통을 법으로 막았는데",
+      "display_text": "30ml도 안 되는",
+      "tts_text": "삼십 밀리리터도 안 되는",
+      "highlight_word": "30ml",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이십오 년 구 월부터 삼십 밀리리터도 안 되는 뚜껑 달린 간장통을 법으로 막았는데",
+      "display_text": "뚜껑 달린 간장통을",
+      "tts_text": "뚜껑 달린 간장통을",
+      "highlight_word": "뚜껑",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "이천이십오 년 구 월부터 삼십 밀리리터도 안 되는 뚜껑 달린 간장통을 법으로 막았는데",
+      "display_text": "법으로 막았는데",
+      "tts_text": "법으로 막았는데",
+      "highlight_word": "막았는데",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 세계 처음",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "세계에서 처음이라고",
+      "display_text": "세계에서",
+      "tts_text": "세계에서",
+      "highlight_word": "세계",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 세계 처음",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "세계에서 처음이라고",
+      "display_text": "처음이라고",
+      "tts_text": "처음이라고",
+      "highlight_word": "처음",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 봉지는 허용",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 비닐 간장 봉지는 그대로 줘도 됨",
+      "display_text": "근데 비닐 간장 봉지는",
+      "tts_text": "근데 비닐 간장 봉지는",
+      "highlight_word": "봉지",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 봉지는 허용",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 비닐 간장 봉지는 그대로 줘도 됨",
+      "display_text": "그대로 줘도 됨",
+      "tts_text": "그대로 줘도 됨",
+      "highlight_word": "그대로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "같은 플라스틱인데 왜 통은 막고 봉지는 둘까?",
+      "display_text": "같은 플라스틱인데",
+      "tts_text": "같은 플라스틱인데",
+      "highlight_word": "플라스틱",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "같은 플라스틱인데 왜 통은 막고 봉지는 둘까?",
+      "display_text": "왜 통은 막고",
+      "tts_text": "왜 통은 막고",
+      "highlight_word": "통은",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "같은 플라스틱인데 왜 통은 막고 봉지는 둘까?",
+      "display_text": "봉지는 둘까?",
+      "tts_text": "봉지는 둘까?",
+      "highlight_word": "봉지",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "환경 장관 말로는 봉지가 훨씬 가볍고 버리기도 쉽고 낭비도 덜하다고",
+      "display_text": "환경 장관 말로는",
+      "tts_text": "환경 장관 말로는",
+      "highlight_word": "환경 장관",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "환경 장관 말로는 봉지가 훨씬 가볍고 버리기도 쉽고 낭비도 덜하다고",
+      "display_text": "봉지가 훨씬 가볍고",
+      "tts_text": "봉지가 훨씬 가볍고",
+      "highlight_word": "가볍고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "환경 장관 말로는 봉지가 훨씬 가볍고 버리기도 쉽고 낭비도 덜하다고",
+      "display_text": "버리기도 쉽고",
+      "tts_text": "버리기도 쉽고",
+      "highlight_word": "쉽고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "환경 장관 말로는 봉지가 훨씬 가볍고 버리기도 쉽고 낭비도 덜하다고",
+      "display_text": "낭비도 덜하다고",
+      "tts_text": "낭비도 덜하다고",
+      "highlight_word": "낭비",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거",
+      "display_text": "게다가 생긴 게",
+      "tts_text": "게다가 생긴 게",
+      "highlight_word": "게다가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거",
+      "display_text": "물고기 같아서",
+      "tts_text": "물고기 같아서",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거",
+      "display_text": "바다 생물이",
+      "tts_text": "바다 생물이",
+      "highlight_word": "바다 생물",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거",
+      "display_text": "먹으려 들 수도",
+      "tts_text": "먹으려 들 수도",
+      "highlight_word": "먹으려",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거",
+      "display_text": "있다는 거",
+      "tts_text": "있다는 거",
+      "highlight_word": "있다는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "정부는 가게에 큰 간장병을 두길 바라는 입장",
+      "display_text": "정부는 가게에",
+      "tts_text": "정부는 가게에",
+      "highlight_word": "가게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "정부는 가게에 큰 간장병을 두길 바라는 입장",
+      "display_text": "큰 간장병을",
+      "tts_text": "큰 간장병을",
+      "highlight_word": "큰 간장병",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "정부는 가게에 큰 간장병을 두길 바라는 입장",
+      "display_text": "두길 바라는 입장",
+      "tts_text": "두길 바라는 입장",
+      "highlight_word": "바라는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "처음 만든 일본 회사도 친환경 간장통을 연구하고 있다고",
+      "display_text": "처음 만든 일본 회사도",
+      "tts_text": "처음 만든 일본 회사도",
+      "highlight_word": "일본 회사",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "처음 만든 일본 회사도 친환경 간장통을 연구하고 있다고",
+      "display_text": "친환경 간장통을",
+      "tts_text": "친환경 간장통을",
+      "highlight_word": "친환경",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "처음 만든 일본 회사도 친환경 간장통을 연구하고 있다고",
+      "display_text": "연구하고 있다고",
+      "tts_text": "연구하고 있다고",
+      "highlight_word": "연구",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "초밥에 딸려 오던 물고기 간장통 이제 남호주에선 나눠 주면 안 됨. 이천이십오 년 구 월부터 삼십 밀리리터도 안 되는 뚜껑 달린 간장통을 법으로 막았는데. 세계에서 처음이라고. 근데 비닐 간장 봉지는 그대로 줘도 됨. 같은 플라스틱인데 왜 통은 막고 봉지는 둘까?. 환경 장관 말로는 봉지가 훨씬 가볍고 버리기도 쉽고 낭비도 덜하다고. 게다가 생긴 게 물고기 같아서 바다 생물이 먹으려 들 수도 있다는 거. 정부는 가게에 큰 간장병을 두길 바라는 입장. 처음 만든 일본 회사도 친환경 간장통을 연구하고 있다고"
+}

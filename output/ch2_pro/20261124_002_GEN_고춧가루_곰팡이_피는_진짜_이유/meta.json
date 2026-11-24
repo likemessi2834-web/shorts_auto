@@ -1,0 +1,258 @@
+{
+  "prod_id": "20261124_002_GEN_고춧가루_곰팡이_피는_진짜_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "uploaded",
+  "created_at": "2026-11-24T13:25:08.682580",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "고춧가루에 곰팡이 피는 진짜 이유",
+      "description": "냉동실 고춧가루 큰일 난다고?\n#고춧가루 #고춧가루보관 #곰팡이 #김장 #살림꿀팁 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 (소탐대실 취재, 순천대 김중범 교수)\n· '고춧가루 냉동실에 넣으면 큰일 난다'는 말의 근거는 농촌진흥청 실험(2019 보도자료) — 영하 20도·0도에 둔 고춧가루에서 10도보다 곰팡이가 많이 나온 구간이 있었음\n· 연구원 답변: 낮은 온도에서 곰팡이가 새로 생긴 게 아니라, 고춧가루에 이미 있던 곰팡이 포자·균사가 얼어서 죽지 않고 보존된 것\n· 김중범 교수: 곰팡이가 자라는 데 중요한 조건은 온도·공기·습도 세 가지. 곰팡이는 공기가 있어야 자라는 균이라 공기를 막으면 자라지 못함\n· 공기와 습도만 막으면 온도와 상관없이 곰팡이가 새로 생기지 않음. 곰팡이에 오염되지 않은 고춧가루라면, 품질(매운맛·색깔)을 생각할 때 빛이 차단되는 냉동 보관이 더 낫다고 함. 오염됐다고 가정하면 공기·습기를 막고 상온에 두는 쪽이 곰팡이로부터 조금 더 안전하다고 함\n· 하얗게 또는 까맣게 곰팡이가 핀 식품은 먹지 말고 전부 버리기 — 포자가 전체에 퍼져 있을 수 있음\n\n🎬 영상에 못 담은 비하인드\n· 연구원에게 다시 물어보니 25도·30도에서도 곰팡이 양은 10도와 비슷했다고 함\n· 교수 설명: 곰팡이를 일부러 묻히고 공기·습기를 막은 실험에서는 냉동한 곳에서 곰팡이가 죽지 않고 남았고, 상온에서는 사라짐\n· 취재진은 지퍼백에 나눠 담아 밀폐 용기에 넣고 냉동실에 두기로 함\n\n📹 클립 출처: 소탐대실 「[ENG] This Video Ends the Chili Powder Storage Debate」"
+    },
+    "instagram_reels": "냉동실 고춧가루 큰일 난다고?\n#고춧가루 #고춧가루보관 #곰팡이 #김장 #살림꿀팁 #릴스",
+    "tiktok": "냉동실 고춧가루 큰일 난다고?\n#고춧가루 #고춧가루보관 #곰팡이 #김장 #살림꿀팁",
+    "threads": "냉동실 고춧가루 큰일 난다고?",
+    "naver_clip": "냉동실 고춧가루 큰일 난다고?\n#고춧가루 #고춧가루보관 #곰팡이 #김장 #살림꿀팁"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 8.0,
+      "end_sec": 9.99
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 8.0,
+      "end_sec": 9.99
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 12.5,
+      "end_sec": 13.57
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 52.0,
+      "end_sec": 52.62
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 57.0,
+      "end_sec": 58.47
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 75.85,
+      "end_sec": 77.59
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 75.85,
+      "end_sec": 77.59
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 128.0,
+      "end_sec": 129.69
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 132.0,
+      "end_sec": 132.73
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 135.7,
+      "end_sec": 136.83
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 256.0,
+      "end_sec": 258.72
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 256.0,
+      "end_sec": 258.72
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 256.0,
+      "end_sec": 258.72
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 377.0,
+      "end_sec": 382.28
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 377.0,
+      "end_sec": 382.28
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 377.0,
+      "end_sec": 382.28
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 377.0,
+      "end_sec": 382.28
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 377.0,
+      "end_sec": 382.28
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 467.85,
+      "end_sec": 470.54
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 467.85,
+      "end_sec": 470.54
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 467.85,
+      "end_sec": 470.54
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 619.0,
+      "end_sec": 620.44
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 619.0,
+      "end_sec": 620.44
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 592.0,
+      "end_sec": 594.41
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 592.0,
+      "end_sec": 594.41
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 610.15,
+      "end_sec": 612.68
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 610.15,
+      "end_sec": 612.68
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 523.0,
+      "end_sec": 525.89
+    },
+    {
+      "slot": 28,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 523.0,
+      "end_sec": 525.89
+    },
+    {
+      "slot": 29,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 523.0,
+      "end_sec": 525.89
+    },
+    {
+      "slot": 30,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 615.47,
+      "end_sec": 617.74
+    },
+    {
+      "slot": 31,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=YAjrXx325w4",
+      "start_sec": 615.47,
+      "end_sec": 617.74
+    }
+  ],
+  "youtube": {
+    "video_id": "JmH_nXFmkWw",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-11-27T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/JmH_nXFmkWw"
+  }
+}
