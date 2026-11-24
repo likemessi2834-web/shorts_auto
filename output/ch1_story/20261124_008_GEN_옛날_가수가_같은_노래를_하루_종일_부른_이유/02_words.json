@@ -1,0 +1,356 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 32.36,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "display_text": "백 년도 더 전",
+      "highlight_word": "백 년",
+      "start_sec": 0.0,
+      "end_sec": 0.81,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "display_text": "인기 가수들은",
+      "highlight_word": "가수",
+      "start_sec": 0.81,
+      "end_sec": 1.4,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "display_text": "같은 노래를",
+      "highlight_word": "같은",
+      "start_sec": 1.4,
+      "end_sec": 2.12,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "display_text": "하루 종일 불렀어",
+      "highlight_word": "하루 종일",
+      "start_sec": 2.12,
+      "end_sec": 3.04,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "display_text": "녹음할 땐",
+      "highlight_word": "녹음",
+      "start_sec": 3.04,
+      "end_sec": 3.58,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "display_text": "나팔 몇 개 앞에 서서",
+      "highlight_word": "나팔",
+      "start_sec": 3.58,
+      "end_sec": 4.5,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "display_text": "노래했는데",
+      "highlight_word": "노래했는데",
+      "start_sec": 4.5,
+      "end_sec": 5.35,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 원음: 나팔 앞 녹음 재연",
+      "sentence_group_id": "1단계_2",
+      "display_text": "(나팔 앞 녹음 재연)",
+      "highlight_word": "재연",
+      "start_sec": 5.35,
+      "end_sec": 8.55,
+      "duration_sec": 3.2,
+      "original_audio": true
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "display_text": "한 번 부를 때마다",
+      "highlight_word": "한 번",
+      "start_sec": 8.55,
+      "end_sec": 9.28,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "display_text": "원통은 몇 개씩만",
+      "highlight_word": "몇 개씩만",
+      "start_sec": 9.28,
+      "end_sec": 10.17,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "display_text": "나왔거든",
+      "highlight_word": "나왔거든",
+      "start_sec": 10.17,
+      "end_sec": 10.95,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 복사 불가",
+      "sentence_group_id": "1단계_4",
+      "display_text": "원통을 복사할",
+      "highlight_word": "복사",
+      "start_sec": 10.95,
+      "end_sec": 11.73,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 12,
+      "stage": "1단계: 앞 - 복사 불가",
+      "sentence_group_id": "1단계_4",
+      "display_text": "방법이 없었으니까",
+      "highlight_word": "없었으니까",
+      "start_sec": 11.73,
+      "end_sec": 12.96,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 13,
+      "stage": "1단계: 앞 - 2분",
+      "sentence_group_id": "1단계_5",
+      "display_text": "게다가 원통 하나엔",
+      "highlight_word": "하나엔",
+      "start_sec": 12.96,
+      "end_sec": 13.95,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 14,
+      "stage": "1단계: 앞 - 2분",
+      "sentence_group_id": "1단계_5",
+      "display_text": "고작 2분 안팎",
+      "highlight_word": "2분",
+      "start_sec": 13.95,
+      "end_sec": 15.05,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 15,
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "display_text": "주문이 밀린 노래는",
+      "highlight_word": "주문",
+      "start_sec": 15.05,
+      "end_sec": 16.0,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 16,
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "display_text": "몇 시간이고",
+      "highlight_word": "몇 시간",
+      "start_sec": 16.0,
+      "end_sec": 16.6,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 17,
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "display_text": "다시 불러야 했던 거",
+      "highlight_word": "다시",
+      "start_sec": 16.6,
+      "end_sec": 17.82,
+      "duration_sec": 1.22
+    },
+    {
+      "index": 18,
+      "stage": "2단계: 꺾기 - 베끼는 기술",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 원통을 베끼는",
+      "highlight_word": "베끼는",
+      "start_sec": 17.82,
+      "end_sec": 18.87,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 19,
+      "stage": "2단계: 꺾기 - 베끼는 기술",
+      "sentence_group_id": "2단계_0",
+      "display_text": "기술이 하나둘 나오더니",
+      "highlight_word": "기술",
+      "start_sec": 18.87,
+      "end_sec": 20.36,
+      "duration_sec": 1.49
+    },
+    {
+      "index": 20,
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "display_text": "1900년대 초엔",
+      "highlight_word": "1900년대",
+      "start_sec": 20.36,
+      "end_sec": 21.3,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 21,
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "display_text": "아예 쇠 틀로",
+      "highlight_word": "쇠 틀",
+      "start_sec": 21.3,
+      "end_sec": 21.98,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 22,
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "display_text": "찍어 내기 시작함",
+      "highlight_word": "찍어",
+      "start_sec": 21.98,
+      "end_sec": 23.03,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 찍는 법: 틀 뜨기",
+      "sentence_group_id": "3단계_0",
+      "display_text": "방법은 녹음한 원통으로",
+      "highlight_word": "방법",
+      "start_sec": 23.03,
+      "end_sec": 24.24,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 찍는 법: 틀 뜨기",
+      "sentence_group_id": "3단계_0",
+      "display_text": "쇠 틀을 뜨는 것",
+      "highlight_word": "쇠 틀",
+      "start_sec": 24.24,
+      "end_sec": 25.2,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 찍는 법: 데우기",
+      "sentence_group_id": "3단계_1",
+      "display_text": "빈 원통을 넣고 데우면",
+      "highlight_word": "데우면",
+      "start_sec": 25.2,
+      "end_sec": 26.23,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 찍는 법: 데우기",
+      "sentence_group_id": "3단계_1",
+      "display_text": "홈이 그대로 찍혔어",
+      "highlight_word": "그대로",
+      "start_sec": 26.23,
+      "end_sec": 27.48,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "display_text": "틀 하나로 하루에",
+      "highlight_word": "하루에",
+      "start_sec": 27.48,
+      "end_sec": 28.42,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "display_text": "120~150개씩",
+      "highlight_word": "120~150개씩",
+      "start_sec": 28.42,
+      "end_sec": 29.55,
+      "duration_sec": 1.13
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "display_text": "나왔다고",
+      "highlight_word": "나왔다고",
+      "start_sec": 29.55,
+      "end_sec": 30.33,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그제야 가수 목도",
+      "highlight_word": "목도",
+      "start_sec": 30.33,
+      "end_sec": 31.29,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "좀 쉴 수 있었네",
+      "highlight_word": "쉴 수",
+      "start_sec": 31.29,
+      "end_sec": 32.36,
+      "duration_sec": 1.07
+    }
+  ],
+  "bgm": {
+    "track": "thinking_music",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.81,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 17.78,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 원통을 베끼는') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [
+    5.35
+  ],
+  "mix_stats": {
+    "bgm_on_speech": 0.894,
+    "bgm_under_db": -18.5
+  }
+}
