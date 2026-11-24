@@ -1,0 +1,196 @@
+{
+  "prod_id": "20261124_009_GEN_소방관이_전기장판_접지_말라는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T22:13:37.730297",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "소방관이 전기장판 접지 말라는 이유",
+      "description": "전기장판은 접지 말고 말아\n#전기장판 #전기장판보관 #화재예방 #겨울꿀팁 #소방관 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리\n· MBC 실험: 접은 채로 켜고 30분 뒤 접힌 부분이 펴진 부분보다 약 3배 높은 60도\n· KBS 경남·의령소방서 실험에서도 안 접힌 곳 30도 안팎, 접힌 곳 60도 넘음 (두 배 가까이)\n· 장기간 접어서 보관하면 안쪽 열선이 상할 수 있음 (국가기술표준원·한국소비자원 2023년 주의보도 같은 내용)\n· MBC 실험: 접었다 폈다 해서 열선이 꼬이면 그 부분 온도가 2배 더 오름, 심하면 열선이 벗겨지거나 끊어져 불이 날 수 있음\n· 의령119안전센터 소방관: 보관할 땐 둥글게 말아서, 그리고 세워서\n\n🎬 영상에 못 담은 비하인드\n· 행정안전부(2026.11.18): 바닥면이 접히거나 무거운 물체에 눌리지 않게, 이불을 과하게 덮어 열이 쌓이지 않게\n· 라텍스처럼 열이 빠지지 않는 침구와 같이 쓰지 말고, 외출할 땐 전원선을 뽑기\n· 전기장판에 불이 나면 물은 누전 위험 → 집에 있는 소화기로\n\n📹 클립 출처: KBS News 「조만간 꺼내 쓸 전기장판…이렇게 보관하면 화재 확률 높아진다」(2023.11.23), MBCNEWS 「전기장판 접어 쓰자 순식간에 온도 치솟아」(2022.12.19)"
+    },
+    "instagram_reels": "전기장판은 접지 말고 말아\n#전기장판 #전기장판보관 #화재예방 #겨울꿀팁 #소방관 #릴스",
+    "tiktok": "전기장판은 접지 말고 말아\n#전기장판 #전기장판보관 #화재예방 #겨울꿀팁 #소방관",
+    "threads": "전기장판은 접지 말고 말아",
+    "naver_clip": "전기장판은 접지 말고 말아\n#전기장판 #전기장판보관 #화재예방 #겨울꿀팁 #소방관"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 69.15,
+      "end_sec": 71.15
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 69.15,
+      "end_sec": 71.15
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 62.0,
+      "end_sec": 62.62
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 64.8,
+      "end_sec": 66.15
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 57.0,
+      "end_sec": 59.4
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 57.0,
+      "end_sec": 59.4
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 84.0,
+      "end_sec": 85.98
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 84.0,
+      "end_sec": 85.98
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 81.0,
+      "end_sec": 83.5
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 81.0,
+      "end_sec": 83.5
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 81.0,
+      "end_sec": 83.5
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 71.6,
+      "end_sec": 73.2
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 71.6,
+      "end_sec": 73.2
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 74.0,
+      "end_sec": 76.08
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 74.0,
+      "end_sec": 76.08
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 76.55,
+      "end_sec": 78.1
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 76.55,
+      "end_sec": 78.1
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 118.0,
+      "end_sec": 119.17
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 89.3,
+      "end_sec": 90.45
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 99.0,
+      "end_sec": 100.7
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bLLfrREfYPE",
+      "start_sec": 99.0,
+      "end_sec": 100.7
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 87.0,
+      "end_sec": 89.18
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 87.0,
+      "end_sec": 89.18
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Hxq84A1tE64",
+      "start_sec": 87.0,
+      "end_sec": 89.18
+    }
+  ]
+}

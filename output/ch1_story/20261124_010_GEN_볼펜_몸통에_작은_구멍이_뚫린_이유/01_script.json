@@ -1,0 +1,351 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(기업 공식 BIC Group Official, 보도 Inside Edition·CGTN, 원 촬영 리뷰·접사 채널). 같은 주제 해설 편집물(Business Insider 그래픽·Primal Space 등)은 쓰지 않음(L-VIS-026). 숏폼·SNS 없음(DEC-036). 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "볼펜(BIC 크리스탈) 뚜껑 구멍·몸통 구멍",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "볼펜 뚜껑 구멍",
+      "볼펜 몸통 구멍",
+      "빅 크리스탈 볼펜"
+    ],
+    "en": [
+      "pen cap hole",
+      "BIC Cristal barrel hole",
+      "ballpoint pen factory"
+    ],
+    "zh": [
+      "笔帽 小孔",
+      "圆珠笔 笔杆 小孔"
+    ]
+  },
+  "topic_group": "생활·청소",
+  "upload_short_title": "볼펜 몸통에 작은 구멍이 뚫린 이유",
+  "selected_banner_title": "볼펜 몸통에\n작은 구멍이 뚫린 이유",
+  "banner_highlight_word": "구멍",
+  "selected_formula": "F2-3 변형 숨은 디테일 공개(두 번째 구멍) / F3-썰 원리형(위치 → 질문 → 꺾기: 공기 압력 → 잉크 흐름 → 안 보이는 구멍 → 펜 끝 구슬 → 정보로 끝)",
+  "selection_reason": "A와 같은 볼펜의 다른 구멍. 내 볼펜을 바로 확인하게 되는 디테일. BIC FAQ 원문으로 확인, 펜 끝 접사·공장 구슬 장면으로 보여 주기",
+  "title_candidates": [
+    {
+      "title": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유",
+      "formula": "F1 ④ 이유형(진짜)",
+      "rationale": "(A) 누구나 가진 물건의 작은 부분(T-122 진단 5). 영상이 답함: 삼켰을 때 숨길이 다 막히지 않게(BIC FAQ, ISO 11540). 걸린 것이 아이 목숨(영국 의회 기록 10명 전부 아이)"
+    },
+    {
+      "title": "볼펜 몸통에 작은 구멍이 뚫린 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(B) 같은 볼펜의 다른 구멍: 안팎 공기 압력을 같게 해 잉크가 펜 끝으로 흐름(BIC FAQ). 뚜껑 구멍과 사실·장면·훅·마무리 모두 다름"
+    },
+    {
+      "title": "아이 목숨 때문에 생긴 볼펜 구멍",
+      "formula": "F1 ⑤ 결과 먼저",
+      "rationale": "버림: 약속 낱말(이유·비밀 등)이 없고(DEC-077), '목숨 때문에 생긴'은 원문이 직접 인과를 말하지 않음(영국 사망 기록과 기준 제정의 인과는 2차 기사만)"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 빅은 이 몸통 구멍을 '벤팅 시스템(공기 통하는 장치)'이라고 부른대요 (BIC 자주 묻는 질문)\n· 뚜껑 끝 구멍은 이유가 또 달라요 — 잘못 삼켰을 때 숨길이 완전히 막히지 않게 하려는 거래요 (BIC)\n· 펜 끝 구슬은 탄화물 가루로 만든대요 (BIC 공장 영상)\n📹 영상 출처(유튜브): BIC Group Official, Ery The Station Ery Life, Super Up Close, Always Analog",
+  "hashtags": [
+    "볼펜",
+    "생활상식",
+    "신기한과학",
+    "문구",
+    "공장",
+    "신기한사실"
+  ],
+  "upload_description": "뚜껑 말고 볼펜에 뚫린 두 번째 구멍, 어디 있는지 알아?\n#볼펜 #생활상식 #신기한과학 #문구 #공장 #신기한사실 #쇼츠",
+  "angle_diff_note": "A: 뚜껑 끝 구멍 — 교실 사건 → 영국 기록 전부 아이 → 숨길 → 국제 기준 → 다짐. B: 몸통 옆 구멍 — 두 번째 구멍 → 공기 압력 → 잉크 흐름 → 안 보이는 구멍 → 펜 끝 구슬 → 2km",
+  "fact_sources": [
+    {
+      "claim": "#1 BIC 크리스탈 몸통의 구멍은 펜 안과 밖의 공기 압력을 같게 해 잉크가 펜 끝으로 흐르게 함",
+      "source": "https://web.archive.org/web/20191226042743/https://www.bicworld.com/en/faq",
+      "quote": "The hole on the barrel creates the same level of air pressure inside and outside of the pen, allowing the ink to flow into the point. This is called a \"venting system.\""
+    },
+    {
+      "claim": "#2 어떤 볼펜은 이 장치가 덜 보이게 펜 끝 가까이에 있음",
+      "source": "https://web.archive.org/web/20191226042743/https://www.bicworld.com/en/faq",
+      "quote": "Some ballpoint pens may have less visible venting systems, for instance, close to the point of the pen."
+    },
+    {
+      "claim": "#3 펜 끝 구슬: 탄화물 가루로 만든 완전히 둥근 구슬, 다이아몬드에 버금가게 단단함(BIC 공식 공장 영상 화면 글자)",
+      "source": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "quote": "From carbide powder (0:42) ... PERFECTLY ROUND spheres (1:04) ... Almost harder than DIAMOND (1:08~1:11)"
+    },
+    {
+      "claim": "#4 BIC 볼펜 한 자루로 2km 넘게 씀",
+      "source": "https://web.archive.org/web/20191226042743/https://www.bicworld.com/en/faq",
+      "quote": "Each BIC ® ballpoint pen produces more than 1.2 miles (2 kilometers) of writing."
+    },
+    {
+      "claim": "#5 (고정댓글) 뚜껑 구멍은 다른 이유 — 숨길이 완전히 막히지 않게",
+      "source": "https://web.archive.org/web/20191226042743/https://www.bicworld.com/en/faq",
+      "quote": "The reason that some BIC ® pens have a hole in their cap is to prevent the cap from completely obstructing the airway if accidently inhaled."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 사실·장면·훅·마무리 다름. A=뚜껑 구멍(안전), B=몸통 구멍(잉크). 클립 A는 Inside Edition·CGTN·BIC 공장 뚜껑 구간, B는 원 촬영 리뷰·접사·BIC 공장 잉크·구슬 구간(같은 구간 재사용 없음). 훅 A 이유 질문(F2-4) vs B 숨은 디테일 공개, 마무리 A 1인칭 다짐(⑥) vs B 정보로 끝(③)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 숨은 디테일 공개 훅(F2-3 변형)",
+      "text": "뚜껑 말고 / 볼펜에 뚫린 / 두 번째 구멍 /"
+    },
+    {
+      "stage": "1단계: 앞 - 위치",
+      "text": "투명한 몸통 옆에 / 작은 구멍이 하나 있음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 질문(⑩)",
+      "text": "이건 또 왜 뚫었을까? /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기",
+      "text": "이 구멍으로 / 공기가 드나들거든 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원리",
+      "text": "그래서 볼펜 안팎 / 공기 압력이 똑같아짐 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 잉크가 흐름",
+      "text": "그래야 잉크가 / 펜 끝까지 / 흘러 내려온다는 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 안 보이는 구멍",
+      "text": "구멍이 안 보이는 볼펜은 / 펜 끝 가까이에 / 숨겨 둔 경우도 있다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 펜 끝 구슬",
+      "text": "그 펜 끝에 박힌 구슬은 / 다이아몬드에 버금갈 만큼 / 단단함 /"
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "text": "빅 볼펜 한 자루로 / 2km 넘게 / 줄을 그을 수 있다고 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 숨은 디테일 공개 훅(F2-3 변형)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "뚜껑 말고 볼펜에 뚫린 두 번째 구멍",
+      "display_text": "뚜껑 말고",
+      "tts_text": "뚜껑 말고",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 숨은 디테일 공개 훅(F2-3 변형)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "뚜껑 말고 볼펜에 뚫린 두 번째 구멍",
+      "display_text": "볼펜에 뚫린",
+      "tts_text": "볼펜에 뚫린",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 숨은 디테일 공개 훅(F2-3 변형)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "뚜껑 말고 볼펜에 뚫린 두 번째 구멍",
+      "display_text": "두 번째 구멍",
+      "tts_text": "두 번째 구멍",
+      "highlight_word": "두 번째",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 위치",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명한 몸통 옆에 작은 구멍이 하나 있음",
+      "display_text": "투명한 몸통 옆에",
+      "tts_text": "투명한 몸통 옆에",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 위치",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "투명한 몸통 옆에 작은 구멍이 하나 있음",
+      "display_text": "작은 구멍이 하나 있음",
+      "tts_text": "작은 구멍이 하나 있음",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 질문(⑩)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "이건 또 왜 뚫었을까?",
+      "display_text": "이건 또 왜 뚫었을까?",
+      "tts_text": "이건 또 왜 뚫었을까?",
+      "highlight_word": "",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이 구멍으로 공기가 드나들거든",
+      "display_text": "이 구멍으로",
+      "tts_text": "이 구멍으로",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 공기",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "이 구멍으로 공기가 드나들거든",
+      "display_text": "공기가 드나들거든",
+      "tts_text": "공기가 드나들거든",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 원리",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 볼펜 안팎 공기 압력이 똑같아짐",
+      "display_text": "그래서 볼펜 안팎",
+      "tts_text": "그래서 볼펜 안팎",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 원리",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "그래서 볼펜 안팎 공기 압력이 똑같아짐",
+      "display_text": "공기 압력이 똑같아짐",
+      "tts_text": "공기 압력이 똑같아짐",
+      "highlight_word": "공기 압력",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 잉크가 흐름",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래야 잉크가 펜 끝까지 흘러 내려온다는 거",
+      "display_text": "그래야 잉크가",
+      "tts_text": "그래야 잉크가",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 잉크가 흐름",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래야 잉크가 펜 끝까지 흘러 내려온다는 거",
+      "display_text": "펜 끝까지",
+      "tts_text": "펜 끝까지",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 잉크가 흐름",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "그래야 잉크가 펜 끝까지 흘러 내려온다는 거",
+      "display_text": "흘러 내려온다는 거",
+      "tts_text": "흘러 내려온다는 거",
+      "highlight_word": "",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 안 보이는 구멍",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "구멍이 안 보이는 볼펜은 펜 끝 가까이에 숨겨 둔 경우도 있다고",
+      "display_text": "구멍이 안 보이는 볼펜은",
+      "tts_text": "구멍이 안 보이는 볼펜은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 안 보이는 구멍",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "구멍이 안 보이는 볼펜은 펜 끝 가까이에 숨겨 둔 경우도 있다고",
+      "display_text": "펜 끝 가까이에",
+      "tts_text": "펜 끝 가까이에",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 안 보이는 구멍",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "구멍이 안 보이는 볼펜은 펜 끝 가까이에 숨겨 둔 경우도 있다고",
+      "display_text": "숨겨 둔 경우도 있다고",
+      "tts_text": "숨겨 둔 경우도 있다고",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 펜 끝 구슬",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 펜 끝에 박힌 구슬은 다이아몬드에 버금갈 만큼 단단함",
+      "display_text": "그 펜 끝에 박힌 구슬은",
+      "tts_text": "그 펜 끝에 박힌 구슬은",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 펜 끝 구슬",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 펜 끝에 박힌 구슬은 다이아몬드에 버금갈 만큼 단단함",
+      "display_text": "다이아몬드에 버금갈 만큼",
+      "tts_text": "다이아몬드에 버금갈 만큼",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 펜 끝 구슬",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "그 펜 끝에 박힌 구슬은 다이아몬드에 버금갈 만큼 단단함",
+      "display_text": "단단함",
+      "tts_text": "단단함",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "빅 볼펜 한 자루로 이 킬로미터 넘게 줄을 그을 수 있다고",
+      "display_text": "빅 볼펜 한 자루로",
+      "tts_text": "빅 볼펜 한 자루로",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "빅 볼펜 한 자루로 이 킬로미터 넘게 줄을 그을 수 있다고",
+      "display_text": "2km 넘게",
+      "tts_text": "이 킬로미터 넘게",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "빅 볼펜 한 자루로 이 킬로미터 넘게 줄을 그을 수 있다고",
+      "display_text": "줄을 그을 수 있다고",
+      "tts_text": "줄을 그을 수 있다고",
+      "highlight_word": "",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "뚜껑 말고 볼펜에 뚫린 두 번째 구멍. 투명한 몸통 옆에 작은 구멍이 하나 있음. 이건 또 왜 뚫었을까?. 이 구멍으로 공기가 드나들거든. 그래서 볼펜 안팎 공기 압력이 똑같아짐. 그래야 잉크가 펜 끝까지 흘러 내려온다는 거. 구멍이 안 보이는 볼펜은 펜 끝 가까이에 숨겨 둔 경우도 있다고. 그 펜 끝에 박힌 구슬은 다이아몬드에 버금갈 만큼 단단함. 빅 볼펜 한 자루로 이 킬로미터 넘게 줄을 그을 수 있다고"
+}
