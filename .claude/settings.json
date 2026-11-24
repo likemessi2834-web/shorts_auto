@@ -26,6 +26,11 @@
             "type": "command",
             "command": "git pull --ff-only --quiet origin main || echo \"[SessionStart] git pull 실패: 수동으로 확인 필요\"",
             "timeout": 60
+          },
+          {
+            "type": "command",
+            "command": "python3 src/rx_next.py --brief 2>/dev/null || python src/rx_next.py --brief 2>/dev/null || echo \"[RX 대기열] 확인 실패: python으로 src/rx_next.py --brief 실행 필요\"",
+            "timeout": 20
           }
         ]
       }
