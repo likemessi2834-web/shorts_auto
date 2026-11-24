@@ -268,7 +268,7 @@ def kr_date(d: dt.date) -> str:
 def upload_one(page, ch: str, file: Path, v: dict, when: dt.datetime, log: Log) -> str:
     page.goto(f"https://studio.youtube.com/channel/{ch}/videos/upload?d=ud")
     page.wait_for_timeout(8000)
-    page.locator("input[type=file]").first.set_input_files(str(file))
+    page.locator("input[type=file]").first.set_input_files(str(file), timeout=240000)  # ~2s/MB over CDP
     root = page.locator("ytcp-uploads-dialog")
     link = root.locator("a[href*='youtube.com/shorts/'], a[href*='youtu.be/']").first
     try:
@@ -678,6 +678,8 @@ def main():
         if args.command == "setup":
             cmd_setup(acc, page, log)
         elif args.command == "publish":
+            if acc["youtube"].get("handle"):  # shared Google account: upload must go to the owner channel
+                ensure_channel(page, acc["youtube"]["handle"], log)
             cmd_publish(acc, page, args, log)
         elif args.command == "comment":
             if acc["youtube"].get("handle"):
