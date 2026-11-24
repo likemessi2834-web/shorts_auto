@@ -1,0 +1,153 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T11:13:04+09:00",
+   "steps": [
+    {
+     "t": "11:13:25",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:14:38",
+     "msg": "FAILED",
+     "error": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\").first\n    - locator resolved to <input multiple type=\"file\" tabindex=\"-1\" name=\"Filedata\" aria-hidden=\"true\"/>\n",
+     "shot": null
+    }
+   ]
+  },
+  {
+   "started": "2026-11-24T11:15:01+09:00",
+   "steps": [
+    {
+     "t": "11:16:59",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "11:16:59",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:18:15",
+     "msg": "FAILED",
+     "error": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\").first\n    - locator resolved to <input multiple type=\"file\" tabindex=\"-1\" name=\"Filedata\" aria-hidden=\"true\"/>\n",
+     "shot": null
+    }
+   ]
+  },
+  {
+   "started": "2026-11-24T11:22:56+09:00",
+   "steps": [
+    {
+     "t": "11:23:35",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "11:23:35",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:24:40",
+     "msg": "FAILED",
+     "error": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\").first\n    - locator resolved to <input multiple type=\"file\" tabindex=\"-1\" name=\"Filedata\" aria-hidden=\"true\"/>\n",
+     "shot": "output\\ch2_pro\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-24T11:26:29+09:00",
+   "steps": [
+    {
+     "t": "11:27:05",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "11:27:05",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:28:09",
+     "msg": "FAILED",
+     "error": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\").first\n    - locator resolved to <input multiple type=\"file\" tabindex=\"-1\" name=\"Filedata\" aria-hidden=\"true\"/>\n",
+     "shot": "output\\ch2_pro\\20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것\\yt_publisher_fail.png"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-24T11:29:24+09:00",
+   "steps": [
+    {
+     "t": "11:30:04",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "11:30:04",
+     "msg": "plan",
+     "day": "2026-11-25",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "11:31:13",
+     "msg": "uploaded",
+     "video_id": "L4KUXnLkvl4",
+     "is_short": true
+    },
+    {
+     "t": "11:32:13",
+     "msg": "scheduled",
+     "dir": "20261113_004_GEN_챔피언_바리스타가_머신_대신_쓰는_것",
+     "video_id": "L4KUXnLkvl4",
+     "schedule": "2026. 11. 25. 오전 11:00"
+    },
+    {
+     "t": "11:34:28",
+     "msg": "uploaded",
+     "video_id": "u4Cwv6j6fSI",
+     "is_short": true
+    },
+    {
+     "t": "11:35:28",
+     "msg": "scheduled",
+     "dir": "20261115_008_GEN_머신_없이_하는_라떼아트_연습",
+     "video_id": "u4Cwv6j6fSI",
+     "schedule": "2026. 11. 25. 오후 6:00"
+    },
+    {
+     "t": "11:35:28",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

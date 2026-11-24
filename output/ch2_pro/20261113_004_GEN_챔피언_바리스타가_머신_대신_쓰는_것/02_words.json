@@ -1,6 +1,6 @@
 {
-  "voice_preset": "typecast_ch2",
-  "total_duration_sec": 25.18,
+  "voice_preset": "sunhi_bright",
+  "total_duration_sec": 33.92,
   "aligned_captions": [
     {
       "index": 0,
@@ -9,8 +9,8 @@
       "display_text": "챔피언 바리스타가",
       "highlight_word": "챔피언",
       "start_sec": 0.0,
-      "end_sec": 0.98,
-      "duration_sec": 0.98
+      "end_sec": 1.04,
+      "duration_sec": 1.04
     },
     {
       "index": 1,
@@ -18,9 +18,9 @@
       "sentence_group_id": "1단계_0",
       "display_text": "머신 대신 쓰는 이거",
       "highlight_word": "이거",
-      "start_sec": 0.98,
-      "end_sec": 1.86,
-      "duration_sec": 0.88
+      "start_sec": 1.04,
+      "end_sec": 2.47,
+      "duration_sec": 1.43
     },
     {
       "index": 2,
@@ -28,9 +28,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "라떼아트 연습엔",
       "highlight_word": "연습엔",
-      "start_sec": 1.86,
-      "end_sec": 2.73,
-      "duration_sec": 0.87
+      "start_sec": 2.47,
+      "end_sec": 3.41,
+      "duration_sec": 0.94
     },
     {
       "index": 3,
@@ -38,9 +38,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "커피 머신이 꼭",
       "highlight_word": "머신이",
-      "start_sec": 2.73,
-      "end_sec": 3.33,
-      "duration_sec": 0.6
+      "start_sec": 3.41,
+      "end_sec": 4.26,
+      "duration_sec": 0.85
     },
     {
       "index": 4,
@@ -48,9 +48,9 @@
       "sentence_group_id": "1단계_1",
       "display_text": "있어야 하는 줄 알았는데",
       "highlight_word": "알았는데",
-      "start_sec": 3.33,
-      "end_sec": 4.42,
-      "duration_sec": 1.09
+      "start_sec": 4.26,
+      "end_sec": 5.75,
+      "duration_sec": 1.49
     },
     {
       "index": 5,
@@ -58,9 +58,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "라떼아트 챔피언",
       "highlight_word": "챔피언",
-      "start_sec": 4.42,
-      "end_sec": 5.14,
-      "duration_sec": 0.72
+      "start_sec": 5.75,
+      "end_sec": 6.71,
+      "duration_sec": 0.96
     },
     {
       "index": 6,
@@ -68,9 +68,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "이지유 바리스타는",
       "highlight_word": "이지유",
-      "start_sec": 5.14,
-      "end_sec": 6.01,
-      "duration_sec": 0.87
+      "start_sec": 6.71,
+      "end_sec": 7.67,
+      "duration_sec": 0.96
     },
     {
       "index": 7,
@@ -78,9 +78,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "커피 우리는",
       "highlight_word": "우리는",
-      "start_sec": 6.01,
-      "end_sec": 6.47,
-      "duration_sec": 0.46
+      "start_sec": 7.67,
+      "end_sec": 8.48,
+      "duration_sec": 0.81
     },
     {
       "index": 8,
@@ -88,9 +88,9 @@
       "sentence_group_id": "2단계_0",
       "display_text": "프렌치프레스로 거품을 냄",
       "highlight_word": "프렌치프레스로",
-      "start_sec": 6.47,
-      "end_sec": 7.65,
-      "duration_sec": 1.18
+      "start_sec": 8.48,
+      "end_sec": 10.31,
+      "duration_sec": 1.83
     },
     {
       "index": 9,
@@ -98,9 +98,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "누르는 거름망이",
       "highlight_word": "거름망이",
-      "start_sec": 7.65,
-      "end_sec": 8.52,
-      "duration_sec": 0.87
+      "start_sec": 10.31,
+      "end_sec": 11.32,
+      "duration_sec": 1.01
     },
     {
       "index": 10,
@@ -108,9 +108,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "스팀 노즐 역할을",
       "highlight_word": "노즐",
-      "start_sec": 8.52,
-      "end_sec": 9.17,
-      "duration_sec": 0.65
+      "start_sec": 11.32,
+      "end_sec": 12.27,
+      "duration_sec": 0.95
     },
     {
       "index": 11,
@@ -118,9 +118,9 @@
       "sentence_group_id": "2단계_1",
       "display_text": "대신하는 거",
       "highlight_word": "대신하는",
-      "start_sec": 9.17,
-      "end_sec": 9.71,
-      "duration_sec": 0.54
+      "start_sec": 12.27,
+      "end_sec": 13.21,
+      "duration_sec": 0.94
     },
     {
       "index": 12,
@@ -128,9 +128,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "우유를 전자레인지에",
       "highlight_word": "전자레인지에",
-      "start_sec": 9.71,
-      "end_sec": 10.56,
-      "duration_sec": 0.85
+      "start_sec": 13.21,
+      "end_sec": 14.39,
+      "duration_sec": 1.18
     },
     {
       "index": 13,
@@ -138,9 +138,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "1분 30초 데우고",
       "highlight_word": "1분",
-      "start_sec": 10.56,
-      "end_sec": 11.63,
-      "duration_sec": 1.07
+      "start_sec": 14.39,
+      "end_sec": 15.75,
+      "duration_sec": 1.36
     },
     {
       "index": 14,
@@ -148,9 +148,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "여덟 번 펌프질해서",
       "highlight_word": "여덟",
-      "start_sec": 11.63,
-      "end_sec": 12.52,
-      "duration_sec": 0.89
+      "start_sec": 15.75,
+      "end_sec": 16.9,
+      "duration_sec": 1.15
     },
     {
       "index": 15,
@@ -158,9 +158,9 @@
       "sentence_group_id": "3단계_0",
       "display_text": "공기를 넣어 주기",
       "highlight_word": "공기를",
-      "start_sec": 12.52,
-      "end_sec": 13.32,
-      "duration_sec": 0.8
+      "start_sec": 16.9,
+      "end_sec": 18.19,
+      "duration_sec": 1.29
     },
     {
       "index": 16,
@@ -168,9 +168,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "거름망을 가운데까지 내려서",
       "highlight_word": "가운데까지",
-      "start_sec": 13.32,
-      "end_sec": 14.52,
-      "duration_sec": 1.2
+      "start_sec": 18.19,
+      "end_sec": 19.73,
+      "duration_sec": 1.54
     },
     {
       "index": 17,
@@ -178,9 +178,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "빠르게 위아래로 치면",
       "highlight_word": "빠르게",
-      "start_sec": 14.52,
-      "end_sec": 15.57,
-      "duration_sec": 1.05
+      "start_sec": 19.73,
+      "end_sec": 20.87,
+      "duration_sec": 1.14
     },
     {
       "index": 18,
@@ -188,9 +188,9 @@
       "sentence_group_id": "3단계_1",
       "display_text": "광택 나는 거품이 되네",
       "highlight_word": "광택",
-      "start_sec": 15.57,
-      "end_sec": 16.63,
-      "duration_sec": 1.06
+      "start_sec": 20.87,
+      "end_sec": 22.47,
+      "duration_sec": 1.6
     },
     {
       "index": 19,
@@ -198,9 +198,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "에스프레소 대신",
       "highlight_word": "에스프레소",
-      "start_sec": 16.63,
-      "end_sec": 17.43,
-      "duration_sec": 0.8
+      "start_sec": 22.47,
+      "end_sec": 23.44,
+      "duration_sec": 0.97
     },
     {
       "index": 20,
@@ -208,9 +208,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "초코 파우더를 뿌려서",
       "highlight_word": "초코",
-      "start_sec": 17.43,
-      "end_sec": 18.49,
-      "duration_sec": 1.06
+      "start_sec": 23.44,
+      "end_sec": 24.73,
+      "duration_sec": 1.29
     },
     {
       "index": 21,
@@ -218,9 +218,9 @@
       "sentence_group_id": "3단계_2",
       "display_text": "그림 연습을 함",
       "highlight_word": "그림",
-      "start_sec": 18.49,
-      "end_sec": 19.3,
-      "duration_sec": 0.81
+      "start_sec": 24.73,
+      "end_sec": 26.08,
+      "duration_sec": 1.35
     },
     {
       "index": 22,
@@ -228,9 +228,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "그림이 안 나오면",
       "highlight_word": "안",
-      "start_sec": 19.3,
-      "end_sec": 20.29,
-      "duration_sec": 0.99
+      "start_sec": 26.08,
+      "end_sec": 26.97,
+      "duration_sec": 0.89
     },
     {
       "index": 23,
@@ -238,9 +238,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "두세 번만 더 펌프질해서",
       "highlight_word": "두세",
-      "start_sec": 20.29,
-      "end_sec": 21.51,
-      "duration_sec": 1.22
+      "start_sec": 26.97,
+      "end_sec": 28.52,
+      "duration_sec": 1.55
     },
     {
       "index": 24,
@@ -248,9 +248,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "한 번 데운 우유로",
       "highlight_word": "한",
-      "start_sec": 21.51,
-      "end_sec": 22.23,
-      "duration_sec": 0.72
+      "start_sec": 28.52,
+      "end_sec": 29.52,
+      "duration_sec": 1.0
     },
     {
       "index": 25,
@@ -258,9 +258,9 @@
       "sentence_group_id": "3단계_3",
       "display_text": "열 번 넘게 그린대",
       "highlight_word": "열",
-      "start_sec": 22.23,
-      "end_sec": 23.18,
-      "duration_sec": 0.95
+      "start_sec": 29.52,
+      "end_sec": 31.07,
+      "duration_sec": 1.55
     },
     {
       "index": 26,
@@ -268,9 +268,9 @@
       "sentence_group_id": "4단계_0",
       "display_text": "이제 프렌치프레스로",
       "highlight_word": "프렌치프레스로",
-      "start_sec": 23.18,
-      "end_sec": 24.18,
-      "duration_sec": 1.0
+      "start_sec": 31.07,
+      "end_sec": 32.22,
+      "duration_sec": 1.15
     },
     {
       "index": 27,
@@ -278,11 +278,15 @@
       "sentence_group_id": "4단계_0",
       "display_text": "커피만 내리진 않을 거야",
       "highlight_word": "커피만",
-      "start_sec": 24.18,
-      "end_sec": 25.18,
-      "duration_sec": 1.0
+      "start_sec": 32.22,
+      "end_sec": 33.92,
+      "duration_sec": 1.7
     }
   ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
   "sfx_events": [
     {
       "time_sec": 0.02,
@@ -290,23 +294,19 @@
       "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
     },
     {
-      "time_sec": 0.98,
+      "time_sec": 1.04,
       "sfx_type": "light_on_chime",
       "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
     },
     {
-      "time_sec": 4.38,
+      "time_sec": 5.71,
       "sfx_type": "pivot_whoosh",
       "context_reason": "2단계 반전 전환 ('라떼아트 챔피언') 모멘텀 전환 후시(Whoosh)"
     }
   ],
-  "bgm": {
-    "track": "monkeys_spinning_monkeys",
-    "under_db": -18.0
-  },
   "original_audio_slots": [],
   "mix_stats": {
-    "bgm_on_speech": 0.981,
-    "bgm_under_db": -14.5
+    "bgm_on_speech": 0.998,
+    "bgm_under_db": -15.4
   }
 }
