@@ -1,0 +1,395 @@
+{
+ "account_code": "ch2_pro",
+ "category_type": "GENERAL",
+ "product_name": "겨울철 타이어 공기압 자연 감소 — 타이어 회사(콘티넨탈 한국·한국타이어)·AAA 안내 (제휴 링크 없음)",
+ "upload_short_title": "추운 아침 타이어 공기 저절로 빠지는 이유",
+ "selected_banner_title": "타이어 공기\n저절로 빠지는 이유",
+ "banner_highlight_word": "저절로",
+ "selected_formula": "④ 이유형",
+ "selection_reason": "T-124: T-122 소재 풀 ch2 4위(자동차, 11월 말 첫 추위). 바로 앞 2편이 안전·소방이라 소재군을 자동차로 돌림. 화면으로 증명되는 것: 눈 덮인 차·눈길 주행, 공기 주입기 숫자(28→33), 운전석 문 안쪽 공기압 스티커. 훅은 상황 공감(앞 009 결과 먼저·010 지시와 다름), 마무리 ⑧ 권유(010 ③·B ①과 다름).",
+ "title_candidates": [
+  {
+   "title": "추운 아침 타이어 공기 저절로 빠지는 이유",
+   "formula": "F1-④",
+   "rationale": "약속 = 이유(DEC-077). 영상이 답함: 안의 공기가 추위에 줄어듦, 10도에 1~2psi, 겨울엔 더 빨리 → 아침에 차가울 때 재서 문 안쪽 숫자에. 소재 이름이 그대로라 검색에도 맞음"
+  },
+  {
+   "title": "타이어 회사가 공기압은 아침에 재라는 이유",
+   "formula": "F1-④",
+   "rationale": "프로(타이어 회사)를 앞에 세웠지만 몸통 앞 절반(왜 빠지나)이 제목에서 빠짐"
+  },
+  {
+   "title": "겨울 아침 타이어 경고등이 켜지는 비밀",
+   "formula": "F1-비밀",
+   "rationale": "경고등 화면 원본이 없고(직접 촬영 필요) 경고등이 켜지는 기준은 영상에서 답하지 않음 → 약속과 어긋남"
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+   "text": "추운 아침엔 / 타이어 공기가 / 펑크도 안 났는데 / 빠져 있어 / "
+  },
+  {
+   "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+   "text": "누가 뺀 게 아니라 / 안에 든 공기가 / 추워서 줄어든 거야 / "
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "text": "기온이 10도 떨어지면 / 공기압이 1~2psi / 내려간대 / 타이어는 원래도 / 조금씩 빠지는데 / 겨울엔 더 빨리 빠지거든 / 그래서 타이어 회사는 / 아침에 차가울 때 / 재 보라고 해 / 달리고 나면 데워져서 / 숫자가 높게 나와 / "
+  },
+  {
+   "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+   "text": "내일 아침엔 / 출발 전에 재서 / 운전석 문 안쪽 / 숫자에 맞춰 봐 / "
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "추운 아침엔 타이어 공기가 펑크도 안 났는데 빠져 있어",
+   "tts_text": "추운 아침엔",
+   "display_text": "추운 아침엔",
+   "highlight_word": "추운",
+   "visual_stage_tag": "hook_impact",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "추운 아침엔 타이어 공기가 펑크도 안 났는데 빠져 있어",
+   "tts_text": "타이어 공기가",
+   "display_text": "타이어 공기가",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "추운 아침엔 타이어 공기가 펑크도 안 났는데 빠져 있어",
+   "tts_text": "펑크도 안 났는데",
+   "display_text": "펑크도 안 났는데",
+   "highlight_word": "펑크도",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "1단계: 앞 - 상황 공감 훅(추운 아침 펑크도 아닌데 공기가 빠짐)",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "추운 아침엔 타이어 공기가 펑크도 안 났는데 빠져 있어",
+   "tts_text": "빠져 있어",
+   "display_text": "빠져 있어",
+   "highlight_word": "빠져",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "누가 뺀 게 아니라 안에 든 공기가 추워서 줄어든 거야",
+   "tts_text": "누가 뺀 게 아니라",
+   "display_text": "누가 뺀 게 아니라",
+   "highlight_word": "",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "누가 뺀 게 아니라 안에 든 공기가 추워서 줄어든 거야",
+   "tts_text": "안에 든 공기가",
+   "display_text": "안에 든 공기가",
+   "highlight_word": "공기가",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "2단계: 꺾기 - 누가 뺀 게 아니라 안의 공기가 추워서 줄어듦",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "누가 뺀 게 아니라 안에 든 공기가 추워서 줄어든 거야",
+   "tts_text": "추워서 줄어든 거야",
+   "display_text": "추워서 줄어든 거야",
+   "highlight_word": "줄어든",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "기온이 십 도 떨어지면 공기압이 일에서 이 피에스아이 내려간대",
+   "tts_text": "기온이 십 도 떨어지면",
+   "display_text": "기온이 10도 떨어지면",
+   "highlight_word": "10도",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "기온이 십 도 떨어지면 공기압이 일에서 이 피에스아이 내려간대",
+   "tts_text": "공기압이 일에서 이 피에스아이",
+   "display_text": "공기압이 1~2psi",
+   "highlight_word": "1~2psi",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "기온이 십 도 떨어지면 공기압이 일에서 이 피에스아이 내려간대",
+   "tts_text": "내려간대",
+   "display_text": "내려간대",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "타이어는 원래도 조금씩 빠지는데 겨울엔 더 빨리 빠지거든",
+   "tts_text": "타이어는 원래도",
+   "display_text": "타이어는 원래도",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "타이어는 원래도 조금씩 빠지는데 겨울엔 더 빨리 빠지거든",
+   "tts_text": "조금씩 빠지는데",
+   "display_text": "조금씩 빠지는데",
+   "highlight_word": "조금씩",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "타이어는 원래도 조금씩 빠지는데 겨울엔 더 빨리 빠지거든",
+   "tts_text": "겨울엔 더 빨리 빠지거든",
+   "display_text": "겨울엔 더 빨리 빠지거든",
+   "highlight_word": "빨리",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 타이어 회사는 아침에 차가울 때 재 보라고 해",
+   "tts_text": "그래서 타이어 회사는",
+   "display_text": "그래서 타이어 회사는",
+   "highlight_word": "회사는",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 타이어 회사는 아침에 차가울 때 재 보라고 해",
+   "tts_text": "아침에 차가울 때",
+   "display_text": "아침에 차가울 때",
+   "highlight_word": "차가울",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 타이어 회사는 아침에 차가울 때 재 보라고 해",
+   "tts_text": "재 보라고 해",
+   "display_text": "재 보라고 해",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "달리고 나면 데워져서 숫자가 높게 나와",
+   "tts_text": "달리고 나면 데워져서",
+   "display_text": "달리고 나면 데워져서",
+   "highlight_word": "데워져서",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "3단계: 본문 - 10도에 1~2psi → 원래도 빠지는데 겨울엔 더 빨리 → 타이어 회사: 아침에 차가울 때 재기 → 달리면 높게 나옴",
+   "sentence_group_id": "3단계_3",
+   "full_sentence_tts": "달리고 나면 데워져서 숫자가 높게 나와",
+   "tts_text": "숫자가 높게 나와",
+   "display_text": "숫자가 높게 나와",
+   "highlight_word": "높게",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "내일 아침엔 출발 전에 재서 운전석 문 안쪽 숫자에 맞춰 봐",
+   "tts_text": "내일 아침엔",
+   "display_text": "내일 아침엔",
+   "highlight_word": "",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "내일 아침엔 출발 전에 재서 운전석 문 안쪽 숫자에 맞춰 봐",
+   "tts_text": "출발 전에 재서",
+   "display_text": "출발 전에 재서",
+   "highlight_word": "출발",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "내일 아침엔 출발 전에 재서 운전석 문 안쪽 숫자에 맞춰 봐",
+   "tts_text": "운전석 문 안쪽",
+   "display_text": "운전석 문 안쪽",
+   "highlight_word": "안쪽",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  },
+  {
+   "stage": "4단계: 끝 - 권유(⑧, 내일 아침 출발 전에 재서 문 안쪽 숫자에 맞추기)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "내일 아침엔 출발 전에 재서 운전석 문 안쪽 숫자에 맞춰 봐",
+   "tts_text": "숫자에 맞춰 봐",
+   "display_text": "숫자에 맞춰 봐",
+   "highlight_word": "맞춰",
+   "visual_stage_tag": "landing_use",
+   "visual_query": ""
+  }
+ ],
+ "clean_tts_text": "추운 아침엔 타이어 공기가 펑크도 안 났는데 빠져 있어. 누가 뺀 게 아니라 안에 든 공기가 추워서 줄어든 거야. 기온이 십 도 떨어지면 공기압이 일에서 이 피에스아이 내려간대. 타이어는 원래도 조금씩 빠지는데 겨울엔 더 빨리 빠지거든. 그래서 타이어 회사는 아침에 차가울 때 재 보라고 해. 달리고 나면 데워져서 숫자가 높게 나와. 내일 아침엔 출발 전에 재서 운전석 문 안쪽 숫자에 맞춰 봐.",
+ "pinned_comment_tmi": "📌 영상 속 내용 정리\n· 추운 날엔 타이어 안의 공기가 줄어들어 공기압이 내려감 (AAA: \"추운 날씨엔 타이어 안의 공기가 수축해 압력이 낮아진다\")\n· 콘티넨탈 타이어 한국 홈페이지: 온도가 10°C 떨어지면 공기압이 약 1~2psi(0.07~0.14bar) 떨어짐\n· 한국타이어(2022.12.23): 공기압은 시간이 지나며 자연 감소하고, 겨울엔 수축 현상으로 더 빨리 감소\n· 공기압은 아침 일찍이나 몇 시간 안 탄 뒤 차가울 때 재야 정확 (콘티넨탈) — 달리면 타이어가 데워져 잠깐 높게 나옴 (AAA)\n· 적정 공기압은 운전석 문 안쪽 스티커(또는 주유구 안·차량 설명서)에 적혀 있음\n\n🎬 영상에 못 담은 비하인드\n· 한국타이어: 미끄러지지 말라고 공기압을 평소보다 낮추는 건 절대 금물\n· 겨울에 얼마나 더 넣을지는 의견이 갈림 — 콘티넨탈은 차 제조사 권장값대로, 교통안전공단 관계자(SBS 2023)는 평소보다 10% 정도 올리길 권함\n· 콘티넨탈은 2주마다, AAA는 적어도 한 달에 한 번 점검을 권함\n\n📹 클립 출처: MBCNEWS 「[신선한 경제] \"겨울철, 타이어 공기압 10% 높이세요\"」(2022.01.14), 연합뉴스TV 「한파·폭설에 자동차 안전하게 타려면…전기차도 동상 걸린다」(2023.12.17), 현대자동차 「[매뉴얼] [CAR] 타이어 공기압, 손쉽게 체크하고 안전사고 예방하기!」(2018.02.27)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "누가 뺀 게 아니라 / 안에 든 공기가 / 추워서 줄어든 거야",
+   "matched_trigger_words": [
+    "줄어든"
+   ],
+   "explanation": "펑크가 아니라 날씨 때문이라는 반전"
+  },
+  "T_Trust": {
+   "label": "Trust",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "그래서 타이어 회사는 / 아침에 차가울 때 / 재 보라고 해",
+   "matched_trigger_words": [
+    "타이어 회사"
+   ],
+   "explanation": "타이어 회사 안내 + 10도에 1~2psi 수치"
+  },
+  "O_Ownership": {
+   "label": "Ownership",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "추운 아침엔 / 타이어 공기가",
+   "matched_trigger_words": [
+    "추운 아침"
+   ],
+   "explanation": "차 있는 사람 누구나 겪는 아침"
+  },
+  "R_Relatability": {
+   "label": "Relatability",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "펑크도 안 났는데 / 빠져 있어",
+   "matched_trigger_words": [
+    "빠져"
+   ],
+   "explanation": "경고등·바람 빠진 타이어 경험"
+  },
+  "Y_Yearning": {
+   "label": "Yearning",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "내일 아침엔 / 출발 전에 재서",
+   "matched_trigger_words": [
+    "내일 아침"
+   ],
+   "explanation": "바로 해 볼 한 동작"
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "겨울 타이어 공기압",
+   "타이어 공기압 경고등 추위",
+   "타이어 공기 빠짐 겨울"
+  ],
+  "en": [
+   "tire pressure cold weather drop",
+   "why tire pressure drops in winter"
+  ],
+  "zh": [
+   "冬季 胎压 下降",
+   "胎压 低温"
+  ]
+ },
+ "hashtags": [
+  "타이어공기압",
+  "겨울철차량관리",
+  "자동차꿀팁",
+  "TPMS",
+  "운전꿀팁"
+ ],
+ "has_affiliate": false,
+ "bgm_mood": "light_bright",
+ "topic_group": "자동차",
+ "angle_diff_note": "A/B 짝(DEC-069). A = 왜 저절로 빠지나(공기가 추위에 줄어듦, 10도에 1~2psi, 겨울엔 더 빨리) + 언제·어떻게 재나(아침 차가울 때, 문 안쪽 스티커) — MBC 2022·연합뉴스TV 2023·현대자동차 2018 화면. B(012) = 얼마나 넣나(SBS 2023 젖은 길 급정거 시험: 기준 30.9m·빠진 차 33.1m·20% 더 넣은 차 33m → 교통안전공단 10%쯤) — SBS 화면만. 원본·클립·사실·훅(상황 공감 vs 질문)·마무리(⑧ vs ①) 모두 다름, 문장 겹침 0.",
+ "fact_sources": [
+  {
+   "claim": "추운 날씨엔 타이어 안의 공기가 수축해 공기압이 낮아짐",
+   "source": "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure",
+   "quote": "AAA Club Alliance: \"In cold weather, the air inside your tires contracts, which lowers the pressure.\""
+  },
+  {
+   "claim": "온도가 10°C 떨어지면 공기압이 1~2psi 떨어짐",
+   "source": "https://www.continental-tires.com/kr/ko/tire-knowledge/tire-pressure-in-winter.html",
+   "quote": "콘티넨탈 타이어 한국: \"일반적으로, 온도가 10°C 떨어지면 타이어의 공기압은 0.07~0.14bar 또는 제곱인치당(PSI) 1~2파운드 떨어집니다.\" (참고: Goodyear 2010-11-18 \"1-2 pounds for every 10 degrees\", AAA \"about 1 PSI for every 10-degree Fahrenheit drop\")"
+  },
+  {
+   "claim": "공기압은 시간이 지나며 자연 감소, 겨울엔 수축 현상으로 더 빨리 감소",
+   "source": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.627641.html",
+   "quote": "한국타이어 2022-12-23: \"타이어 공기압은 시간이 지남에 따라 자연 감소하며 겨울철에는 수축현상으로 인해 더욱 빨리 감소한다.\""
+  },
+  {
+   "claim": "타이어 회사: 아침 일찍·몇 시간 안 탔을 때(차가울 때) 재야 정확",
+   "source": "https://www.continental-tires.com/kr/ko/tire-knowledge/tire-pressure-in-winter.html",
+   "quote": "\"타이어가 차가운지 확인하십시오.\" / \"아침 일찍 또는 몇 시간 동안 사용하지 않았을 때 공기압을 확인하면 더 정확한 값을 얻을 수 있습니다.\""
+  },
+  {
+   "claim": "달리고 나면 타이어가 데워져 공기압이 잠깐 높게 나옴",
+   "source": "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure",
+   "quote": "AAA: \"It's best to check pressure when tires are 'cold,' meaning the vehicle hasn't been driven for at least three hours\" — 달리면 타이어가 데워져 압력이 잠깐 올라감"
+  },
+  {
+   "claim": "적정 공기압은 운전석 문 안쪽(주유구 안·차량 매뉴얼)에",
+   "source": "https://www.youtube.com/watch?v=fVeEi1WRW_Y&t=69",
+   "quote": "현대자동차 영상 01:09~01:14 \"차량 운전석에 안쪽이나 연료 주입구 안 쪽 … 차량 매뉴얼에 쓰여 있으니까\" / 화면 스티커 kPa(psi) 표"
+  },
+  {
+   "claim": "(⑧) 미끄럼 방지로 공기압을 낮추는 건 금물",
+   "source": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.627641.html",
+   "quote": "\"특히 미끄러짐 방지를 목적으로 타이어 공기압을 평소보다 낮추는 것은 절대 금물이다.\""
+  },
+  {
+   "claim": "(⑧) 교통안전공단 관계자: 겨울엔 평소보다 10% 정도",
+   "source": "https://www.youtube.com/watch?v=n9Tg6Hf-3hM&t=89",
+   "quote": "SBS 2023-12-30 박승호 TS한국교통안전공단 교육운영처장(화면 자막) \"기온이 떨어지기 때문에 평상시 타고 다니는 공기압보다 겨울철엔 10% 정도 올려주는 것이 좋습니다\""
+  }
+ ],
+ "ab_variant": {
+  "variant": "A",
+  "pair_folder": "20261124_012_GEN_겨울_타이어_공기_10퍼센트만_더_넣는_이유",
+  "compare_variable": "각도·본문·클립(DEC-069): A = 왜 저절로 빠지나 + 언제·어떻게 재나, B = 얼마나 넣나(낮아도 많아도 제동거리 늘어남). 원본(A: MBC·연합·현대 / B: SBS)·클립·문장·훅(상황 공감 vs 질문)·⑦·②·⑧·마무리(⑧ 권유 vs ① 한 줄 평) 모두 다름",
+  "task": "T-124"
+ }
+}

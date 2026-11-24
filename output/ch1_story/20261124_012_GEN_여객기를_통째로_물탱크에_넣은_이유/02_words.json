@@ -1,0 +1,352 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 32.02,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 이상한 장면 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "여객기를 통째로",
+      "highlight_word": "",
+      "start_sec": 0.0,
+      "end_sec": 0.88,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 이상한 장면 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "물탱크에 넣은 실험?",
+      "highlight_word": "물탱크에",
+      "start_sec": 0.88,
+      "end_sec": 2.06,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "display_text": "영국 조사단이",
+      "highlight_word": "",
+      "start_sec": 2.06,
+      "end_sec": 2.84,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1954년에 진짜로 한",
+      "highlight_word": "",
+      "start_sec": 2.84,
+      "end_sec": 4.16,
+      "duration_sec": 1.32
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 진짜 있었던 일",
+      "sentence_group_id": "1단계_1",
+      "display_text": "일이야",
+      "highlight_word": "",
+      "start_sec": 4.16,
+      "end_sec": 4.78,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "display_text": "코멧 여객기가 하늘에서",
+      "highlight_word": "",
+      "start_sec": 4.78,
+      "end_sec": 5.9,
+      "duration_sec": 1.12
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "display_text": "잇달아 부서지자",
+      "highlight_word": "",
+      "start_sec": 5.9,
+      "end_sec": 6.48,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "display_text": "같은 기종 한 대를",
+      "highlight_word": "",
+      "start_sec": 6.48,
+      "end_sec": 7.46,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 왜 시작했나",
+      "sentence_group_id": "1단계_2",
+      "display_text": "탱크에 가라앉힌 거",
+      "highlight_word": "",
+      "start_sec": 7.46,
+      "end_sec": 8.72,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "비행기 안에 물을 채워",
+      "highlight_word": "",
+      "start_sec": 8.72,
+      "end_sec": 9.74,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "압력을 올렸다 내렸다",
+      "highlight_word": "",
+      "start_sec": 9.74,
+      "end_sec": 10.57,
+      "duration_sec": 0.83
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 실험 방법",
+      "sentence_group_id": "1단계_3",
+      "display_text": "비행을 흉내 냈는데",
+      "highlight_word": "",
+      "start_sec": 10.57,
+      "end_sec": 11.88,
+      "duration_sec": 1.31
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 왜 물이었나(⑩)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 왜 하필",
+      "highlight_word": "",
+      "start_sec": 11.88,
+      "end_sec": 12.81,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 왜 물이었나(⑩)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "물이었을까?",
+      "highlight_word": "",
+      "start_sec": 12.81,
+      "end_sec": 13.67,
+      "duration_sec": 0.86
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "display_text": "공기를 넣었다면",
+      "highlight_word": "",
+      "start_sec": 13.67,
+      "end_sec": 14.51,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "display_text": "하늘에서처럼",
+      "highlight_word": "",
+      "start_sec": 14.51,
+      "end_sec": 15.16,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 공기였다면",
+      "sentence_group_id": "2단계_1",
+      "display_text": "터져 버렸을 거래",
+      "highlight_word": "",
+      "start_sec": 15.16,
+      "end_sec": 16.22,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "display_text": "물로 하면 찢어져도",
+      "highlight_word": "",
+      "start_sec": 16.22,
+      "end_sec": 17.19,
+      "duration_sec": 0.97
+    },
+    {
+      "index": 18,
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "display_text": "훨씬 안전하고",
+      "highlight_word": "",
+      "start_sec": 17.19,
+      "end_sec": 17.9,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 19,
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "display_text": "고쳐서",
+      "highlight_word": "",
+      "start_sec": 17.9,
+      "end_sec": 18.4,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 20,
+      "stage": "2단계: 꺾기 - 물이라서",
+      "sentence_group_id": "2단계_2",
+      "display_text": "또 시험할 수 있었음",
+      "highlight_word": "",
+      "start_sec": 18.4,
+      "end_sec": 19.59,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 피크: 가짜 비행 1,830번",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그렇게 가짜 비행을",
+      "highlight_word": "",
+      "start_sec": 19.59,
+      "end_sec": 20.61,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 피크: 가짜 비행 1,830번",
+      "sentence_group_id": "3단계_0",
+      "display_text": "1,830번 했더니",
+      "highlight_word": "",
+      "start_sec": 20.61,
+      "end_sec": 21.98,
+      "duration_sec": 1.37
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 찢어진 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "찢어진 곳은",
+      "highlight_word": "",
+      "start_sec": 21.98,
+      "end_sec": 22.66,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 찢어진 자리",
+      "sentence_group_id": "3단계_1",
+      "display_text": "비상구 네모 창 모서리",
+      "highlight_word": "모서리",
+      "start_sec": 22.66,
+      "end_sec": 24.19,
+      "duration_sec": 1.53
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 회사 시험과 실제",
+      "sentence_group_id": "3단계_2",
+      "display_text": "만든 회사 시험에선",
+      "highlight_word": "",
+      "start_sec": 24.19,
+      "end_sec": 25.19,
+      "duration_sec": 1.0
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 회사 시험과 실제",
+      "sentence_group_id": "3단계_2",
+      "display_text": "만 6천 번을 버텼는데",
+      "highlight_word": "",
+      "start_sec": 25.19,
+      "end_sec": 26.69,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "display_text": "실제 코멧은",
+      "highlight_word": "",
+      "start_sec": 26.69,
+      "end_sec": 27.46,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "display_text": "천 번쯤 날면",
+      "highlight_word": "",
+      "start_sec": 27.46,
+      "end_sec": 28.2,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 실제 수명",
+      "sentence_group_id": "3단계_3",
+      "display_text": "창 모서리부터 갈라졌던 거",
+      "highlight_word": "",
+      "start_sec": 28.2,
+      "end_sec": 29.82,
+      "duration_sec": 1.62
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 권유(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "다음에 비행기 타면",
+      "highlight_word": "",
+      "start_sec": 29.82,
+      "end_sec": 30.8,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 권유(⑧)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "창 모서리 한번 봐 봐",
+      "highlight_word": "",
+      "start_sec": 30.8,
+      "end_sec": 32.02,
+      "duration_sec": 1.22
+    }
+  ],
+  "bgm": {
+    "track": "the_builder",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.88,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 11.84,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 왜 하필') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.998,
+    "bgm_under_db": -15.9
+  }
+}

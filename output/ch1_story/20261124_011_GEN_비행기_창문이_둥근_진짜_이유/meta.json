@@ -1,0 +1,203 @@
+{
+  "prod_id": "20261124_011_GEN_비행기_창문이_둥근_진짜_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T23:57:02.287705",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "비행기 창문이 둥근 진짜 이유",
+      "description": "비행기 창문이 네모가 아니라 둥근 데는 이유가 있었다\n#비행기 #비행기창문 #항공 #신기한사실 #역사 #과학상식 #쇼츠\n\n🎵 \"Mining by Moonlight\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 처음 금이 간 곳은 승객 창이 아니라 지붕 위 방향 탐지 안테나(ADF) 창이었대요. 이 창도 네모에 가까웠어요 (미국 연방항공청 FAA 사고 교훈 자료)\n· 엘바 사고는 35명, 나폴리 사고는 21명이 모두 숨졌어요. 영국 조사 법원은 엘바 사고 원인을 '금속 피로', 나폴리는 '같은 원인일 수 있다'고 봤대요 (영국 하원 의사록, 1955)\n· 코멧이 다시 여객을 태우고 정기 운항한 건 4년 뒤 코멧 4였대요 (FAA)\n📹 영상 출처(유튜브): British Pathé, The Great British Channel(영국 정부 기록 영화 Comet Accident Investigation, 1954)"
+    },
+    "instagram_reels": "비행기 창문이 둥근 진짜 이유\n#비행기 #비행기창문 #항공 #신기한사실 #역사 #과학상식 #릴스",
+    "tiktok": "비행기 창문이 둥근 진짜 이유\n#비행기 #비행기창문 #항공 #신기한사실 #역사 #과학상식",
+    "threads": "비행기 창문이 둥근 진짜 이유",
+    "naver_clip": "비행기 창문이 둥근 진짜 이유\n#비행기 #비행기창문 #항공 #신기한사실 #역사 #과학상식"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 36.0,
+      "end_sec": 36.98
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 36.98,
+      "end_sec": 37.62
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aHbyOqE0q3o",
+      "start_sec": 59.0,
+      "end_sec": 60.66
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 5.2,
+      "end_sec": 6.41
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 10.0,
+      "end_sec": 10.97
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 103.0,
+      "end_sec": 103.56
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 103.56,
+      "end_sec": 105.17
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=aHbyOqE0q3o",
+      "start_sec": 68.9,
+      "end_sec": 70.11
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1092.0,
+      "end_sec": 1093.21
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1759.3,
+      "end_sec": 1760.01
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1821.0,
+      "end_sec": 1822.0
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1822.0,
+      "end_sec": 1822.81
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 210.0,
+      "end_sec": 210.85
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=Rhyvt-rhm2w",
+      "start_sec": 210.85,
+      "end_sec": 211.64
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1742.7,
+      "end_sec": 1743.77
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1743.77,
+      "end_sec": 1744.5
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1791.0,
+      "end_sec": 1791.84
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1791.84,
+      "end_sec": 1793.34
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OcMYPyhzoHI",
+      "start_sec": 87.8,
+      "end_sec": 88.38
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OcMYPyhzoHI",
+      "start_sec": 88.38,
+      "end_sec": 89.74
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OcMYPyhzoHI",
+      "start_sec": 89.74,
+      "end_sec": 90.84
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OcMYPyhzoHI",
+      "start_sec": 44.2,
+      "end_sec": 45.26
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=OcMYPyhzoHI",
+      "start_sec": 45.26,
+      "end_sec": 46.89
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1746.5,
+      "end_sec": 1747.65
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=mcxBsOoAMvY",
+      "start_sec": 1747.65,
+      "end_sec": 1749.18
+    }
+  ]
+}
