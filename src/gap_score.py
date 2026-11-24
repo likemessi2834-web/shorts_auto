@@ -28,6 +28,8 @@ FFMPEG = str(_BIN) if _BIN.is_file() and _BIN.stat().st_size > 1_000_000 else "f
 CAT_DIR = {"패션": "fashion", "육아": "kids", "반려동물": "pet", "뷰티": "beauty", "기업·인물 사건": "biz",
            "음식": "food", "생활·청소": "life", "테크": "tech"}
 HANGUL = re.compile(r"[가-힣]")
+# relation_check.py 키 중 우리·레퍼런스를 같은 방식으로 재는 것만(rx33_motion_cps는 말 속도 출처가 달라 표에서 뺌)
+RX_KEYS = ["rx04_gap_lift", "rx13_tone_sd", "rx26_sat", "rx26_warm", "rx27_cut_jump", "rx33_motion", "rx34_empty", "rx36_band", "rx41_title_first"]
 
 
 # ---------- 레퍼런스 ----------
@@ -68,6 +70,15 @@ def _ref_rows() -> List[Dict[str, Any]]:
             for r in csv.DictReader(f, delimiter="\t"):
                 if r["id"] in rows:
                     rows[r["id"]].update(bgm_on_speech=_f(r["bgm_on_speech"]), bgm_under_db=_f(r["bgm_under_db"]))
+    rx = EV / "RX" / "rx_refs.tsv"  # 요소 사이 관계(taxonomy 9-11, src/relation_check.py) — 학습 때 계속 늘어난다
+    if rx.exists():
+        with rx.open(encoding="utf-8") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                vals = {k: _f(r.get(k)) for k in RX_KEYS}
+                if r["id"] in rows:
+                    rows[r["id"]].update(vals)
+                elif r.get("grp") in ("상위", "비교"):
+                    rows[r["id"]] = {"cat": r.get("cat") or "", "grp": r["grp"], **vals}
     f0 = EV / "T-099" / "f0_brightness.tsv"
     if f0.exists():
         with f0.open(encoding="utf-8") as f:
@@ -134,6 +145,11 @@ def measure_ours(out_dir: Path) -> Dict[str, Any]:
     if len(raw) == 108 * 192:
         a = np.frombuffer(raw, dtype=np.uint8).reshape(192, 108)[60:150].astype(float)
         x["f0_mid"], x["f0_dark"] = round(float(a.mean()), 1), round(float((a < 40).mean()), 3)
+    try:  # 요소 사이 관계(RX) — 측정 실패해도 나머지 표는 낸다
+        import relation_check
+        x.update({k: v for k, v in relation_check.measure_ours(out_dir).items() if k in RX_KEYS})
+    except Exception as e:
+        x["rx_error"] = str(e)[:120]
     return x
 
 
@@ -150,6 +166,16 @@ ITEMS = [  # key, 이름, 근거 finding/자료
     ("cuts_per10", "장면 바뀜 /10초", "meta avg_cut(탐지 도구 한계 FD-0025) · 우리=슬롯 클립 바뀜"),
     ("f0_mid", "0초 화면 가운데 밝기", "FD-0022"), ("f0_dark", "0초 어두운 픽셀 비율", "FD-0022"),
     ("dur", "길이(초)", "meta dur"),
+    # 요소 사이 관계(T-105, taxonomy 9-11). 상위 vs 비교군 차이 없음(2026-11-24, 315편) → 성과 근거 없는 맥락 안내
+    ("rx04_gap_lift", "RX-04 쉼 구간 소리 − 말 구간(dB)", "RX · relation_check"),
+    ("rx13_tone_sd", "RX-13 1초별 밝기 변화(표준편차)", "RX"),
+    ("rx26_sat", "RX-26 가운데 화면 채도", "RX"),
+    ("rx26_warm", "RX-26 가운데 화면 따뜻함(R−B)", "RX"),
+    ("rx27_cut_jump", "RX-27 컷 앞뒤 색 차이", "RX"),
+    ("rx33_motion", "RX-33 화면 움직임", "RX"),
+    ("rx34_empty", "RX-34 빈 공간 비율", "RX"),
+    ("rx36_band", "RX-36 흐린 띠·레터박스 비율", "RX"),
+    ("rx41_title_first", "RX-41 제목↔첫 문장 겹침", "RX"),
 ]
 
 
