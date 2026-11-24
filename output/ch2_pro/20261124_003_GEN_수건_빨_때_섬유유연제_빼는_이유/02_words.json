@@ -1,0 +1,318 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 26.3,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_0",
+      "display_text": "수건으로 닦아도",
+      "highlight_word": "수건으로",
+      "start_sec": 0.0,
+      "end_sec": 0.81,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_0",
+      "display_text": "물기가 안 닦인다면?",
+      "highlight_word": "안 닦인다면?",
+      "start_sec": 0.81,
+      "end_sec": 2.11,
+      "duration_sec": 1.3
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_1",
+      "display_text": "범인이",
+      "highlight_word": "범인이",
+      "start_sec": 2.11,
+      "end_sec": 2.61,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 실패의 대가 질문 훅(물기가 안 닦이는 수건) + 범인 예고",
+      "sentence_group_id": "1단계_1",
+      "display_text": "섬유유연제일 수 있어",
+      "highlight_word": "섬유유연제일",
+      "start_sec": 2.61,
+      "end_sec": 3.78,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 부드럽게 하는 원리가 곧 문제",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 부드럽게 해 주는",
+      "highlight_word": "부드럽게",
+      "start_sec": 3.78,
+      "end_sec": 4.76,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 부드럽게 하는 원리가 곧 문제",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그 원리가 문제야",
+      "highlight_word": "원리가",
+      "start_sec": 4.76,
+      "end_sec": 5.9,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 6,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "display_text": "상명대 강상욱 교수는",
+      "highlight_word": "강상욱",
+      "start_sec": 5.9,
+      "end_sec": 7.15,
+      "duration_sec": 1.25
+    },
+    {
+      "index": 7,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "display_text": "유연제 성분이",
+      "highlight_word": "성분이",
+      "start_sec": 7.15,
+      "end_sec": 7.85,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 8,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "display_text": "섬유 겉을",
+      "highlight_word": "겉을",
+      "start_sec": 7.85,
+      "end_sec": 8.35,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_0",
+      "display_text": "코팅하듯 덮는대",
+      "highlight_word": "코팅하듯",
+      "start_sec": 8.35,
+      "end_sec": 9.45,
+      "duration_sec": 1.1
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "display_text": "이 코팅 때문에",
+      "highlight_word": "코팅",
+      "start_sec": 9.45,
+      "end_sec": 10.21,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "display_text": "섬유가 물을",
+      "highlight_word": "물을",
+      "start_sec": 10.21,
+      "end_sec": 10.9,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "display_text": "밀어내는 쪽으로",
+      "highlight_word": "밀어내는",
+      "start_sec": 10.9,
+      "end_sec": 11.53,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바뀌기도 해서",
+      "highlight_word": "바뀌기도",
+      "start_sec": 11.53,
+      "end_sec": 12.19,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_1",
+      "display_text": "흡수가 덜 된대",
+      "highlight_word": "덜",
+      "start_sec": 12.19,
+      "end_sec": 13.4,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "display_text": "MBC에서도",
+      "highlight_word": "MBC에서도",
+      "start_sec": 13.4,
+      "end_sec": 14.09,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "display_text": "수건이랑 극세사엔",
+      "highlight_word": "극세사엔",
+      "start_sec": 14.09,
+      "end_sec": 15.01,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_2",
+      "display_text": "유연제를 쓰지 말래",
+      "highlight_word": "쓰지",
+      "start_sec": 15.01,
+      "end_sec": 16.28,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "display_text": "실리콘 성분이",
+      "highlight_word": "실리콘",
+      "start_sec": 16.28,
+      "end_sec": 17.05,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "display_text": "섬유의 미세한",
+      "highlight_word": "미세한",
+      "start_sec": 17.05,
+      "end_sec": 17.69,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "display_text": "공기층을 막아서",
+      "highlight_word": "공기층을",
+      "start_sec": 17.69,
+      "end_sec": 18.47,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_3",
+      "display_text": "흡수력이 떨어진대",
+      "highlight_word": "흡수력이",
+      "start_sec": 18.47,
+      "end_sec": 19.73,
+      "duration_sec": 1.26
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_4",
+      "display_text": "세제랑 같이 넣으면",
+      "highlight_word": "같이",
+      "start_sec": 19.73,
+      "end_sec": 20.69,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_4",
+      "display_text": "서로 효과도 떨어져",
+      "highlight_word": "효과도",
+      "start_sec": 20.69,
+      "end_sec": 22.1,
+      "duration_sec": 1.41
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_5",
+      "display_text": "그래서 유연제는",
+      "highlight_word": "유연제는",
+      "start_sec": 22.1,
+      "end_sec": 22.89,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 교수 설명(코팅 → 흡수 저하) → MBC(수건·극세사엔 쓰지 말 것, 실리콘이 공기층 막음) → 세제와 섞으면 효과 저하 → 헹굼 칸",
+      "sentence_group_id": "3단계_5",
+      "display_text": "헹굼 칸에만 넣는 거고",
+      "highlight_word": "헹굼 칸에만",
+      "start_sec": 22.89,
+      "end_sec": 24.33,
+      "duration_sec": 1.44
+    },
+    {
+      "index": 26,
+      "stage": "4단계: 끝 - 한 줄 평(①, 부드러움과 흡수력 맞바꿈)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "부드러움 얻고",
+      "highlight_word": "부드러움",
+      "start_sec": 24.33,
+      "end_sec": 25.07,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 끝 - 한 줄 평(①, 부드러움과 흡수력 맞바꿈)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "흡수력 내준 셈이야",
+      "highlight_word": "흡수력",
+      "start_sec": 25.07,
+      "end_sec": 26.3,
+      "duration_sec": 1.23
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.81,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 3.74,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 부드럽게 해 ') 모멘텀 전환 후시(Whoosh)"
+    },
+    {
+      "time_sec": 4.76,
+      "sfx_type": "proof_ding",
+      "context_reason": "3단계 핵심 팩트/수치 증거 ('그 원리가 문제야') 강조 띵(Ding)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.984,
+    "bgm_under_db": -14.9
+  }
+}

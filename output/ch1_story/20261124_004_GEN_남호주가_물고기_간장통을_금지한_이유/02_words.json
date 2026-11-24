@@ -1,0 +1,333 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 26.75,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "초밥에 딸려 오던",
+      "highlight_word": "초밥",
+      "start_sec": 0.0,
+      "end_sec": 0.72,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "물고기 간장통",
+      "highlight_word": "물고기",
+      "start_sec": 0.72,
+      "end_sec": 1.74,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이제 남호주에선",
+      "highlight_word": "남호주",
+      "start_sec": 1.74,
+      "end_sec": 2.46,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 결과 먼저(F2-8)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "나눠 주면 안 됨",
+      "highlight_word": "안 됨",
+      "start_sec": 2.46,
+      "end_sec": 3.36,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "display_text": "2025년 9월부터",
+      "highlight_word": "2025년",
+      "start_sec": 3.36,
+      "end_sec": 4.55,
+      "duration_sec": 1.19
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "display_text": "30ml도 안 되는",
+      "highlight_word": "30ml",
+      "start_sec": 4.55,
+      "end_sec": 5.5,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "display_text": "뚜껑 달린 간장통을",
+      "highlight_word": "뚜껑",
+      "start_sec": 5.5,
+      "end_sec": 6.42,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 언제·무엇",
+      "sentence_group_id": "1단계_1",
+      "display_text": "법으로 막았는데",
+      "highlight_word": "막았는데",
+      "start_sec": 6.42,
+      "end_sec": 7.4,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 세계 처음",
+      "sentence_group_id": "1단계_2",
+      "display_text": "세계에서",
+      "highlight_word": "세계",
+      "start_sec": 7.4,
+      "end_sec": 7.99,
+      "duration_sec": 0.59
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 세계 처음",
+      "sentence_group_id": "1단계_2",
+      "display_text": "처음이라고",
+      "highlight_word": "처음",
+      "start_sec": 7.99,
+      "end_sec": 8.9,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 봉지는 허용",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 비닐 간장 봉지는",
+      "highlight_word": "봉지",
+      "start_sec": 8.9,
+      "end_sec": 10.24,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 봉지는 허용",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그대로 줘도 됨",
+      "highlight_word": "그대로",
+      "start_sec": 10.24,
+      "end_sec": 11.27,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "display_text": "같은 플라스틱인데",
+      "highlight_word": "플라스틱",
+      "start_sec": 11.27,
+      "end_sec": 12.25,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "display_text": "왜 통은 막고",
+      "highlight_word": "통은",
+      "start_sec": 12.25,
+      "end_sec": 12.9,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 왜 통만",
+      "sentence_group_id": "2단계_1",
+      "display_text": "봉지는 둘까?",
+      "highlight_word": "봉지",
+      "start_sec": 12.9,
+      "end_sec": 13.85,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "display_text": "환경 장관 말로는",
+      "highlight_word": "환경 장관",
+      "start_sec": 13.85,
+      "end_sec": 14.75,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "display_text": "봉지가 훨씬 가볍고",
+      "highlight_word": "가볍고",
+      "start_sec": 14.75,
+      "end_sec": 15.74,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "display_text": "버리기도 쉽고",
+      "highlight_word": "쉽고",
+      "start_sec": 15.74,
+      "end_sec": 16.53,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 장관 설명",
+      "sentence_group_id": "3단계_0",
+      "display_text": "낭비도 덜하다고",
+      "highlight_word": "낭비",
+      "start_sec": 16.53,
+      "end_sec": 17.61,
+      "duration_sec": 1.08
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "display_text": "게다가 생긴 게",
+      "highlight_word": "게다가",
+      "start_sec": 17.61,
+      "end_sec": 18.38,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "display_text": "물고기 같아서",
+      "highlight_word": "물고기",
+      "start_sec": 18.38,
+      "end_sec": 19.04,
+      "duration_sec": 0.66
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "display_text": "바다 생물이",
+      "highlight_word": "바다 생물",
+      "start_sec": 19.04,
+      "end_sec": 19.73,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "display_text": "먹으려 들 수도",
+      "highlight_word": "먹으려",
+      "start_sec": 19.73,
+      "end_sec": 20.27,
+      "duration_sec": 0.54
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 물고기 모양",
+      "sentence_group_id": "3단계_1",
+      "display_text": "있다는 거",
+      "highlight_word": "있다는",
+      "start_sec": 20.27,
+      "end_sec": 21.05,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "display_text": "정부는 가게에",
+      "highlight_word": "가게",
+      "start_sec": 21.05,
+      "end_sec": 21.82,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "display_text": "큰 간장병을",
+      "highlight_word": "큰 간장병",
+      "start_sec": 21.82,
+      "end_sec": 22.5,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 대신",
+      "sentence_group_id": "3단계_2",
+      "display_text": "두길 바라는 입장",
+      "highlight_word": "바라는",
+      "start_sec": 22.5,
+      "end_sec": 23.59,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 27,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "처음 만든 일본 회사도",
+      "highlight_word": "일본 회사",
+      "start_sec": 23.59,
+      "end_sec": 24.82,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 28,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "친환경 간장통을",
+      "highlight_word": "친환경",
+      "start_sec": 24.82,
+      "end_sec": 25.77,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 29,
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "연구하고 있다고",
+      "highlight_word": "연구",
+      "start_sec": 25.77,
+      "end_sec": 26.75,
+      "duration_sec": 0.98
+    }
+  ],
+  "bgm": {
+    "track": "investigations",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.72,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 8.86,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 비닐 간장 봉') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.821,
+    "bgm_under_db": -18.9
+  }
+}

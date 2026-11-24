@@ -1,0 +1,272 @@
+{
+  "prod_id": "20261124_003_GEN_수건_빨_때_섬유유연제_빼는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T14:08:29.100258",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "수건 빨 때 섬유유연제 빼는 이유",
+      "description": "수건에 유연제 넣지 마\n#수건 #수건세탁 #섬유유연제 #살림꿀팁 #빨래 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리\n· 섬유유연제 핵심 성분은 양이온 계면활성제. 세탁 후 섬유 표면을 코팅하듯 덮어서 부드럽게 함 (상명대 강상욱 교수)\n· 코팅되면서 섬유가 물을 밀어내는 쪽으로 바뀌는 경우가 있어 상대적으로 물 흡수가 떨어짐 — 제품마다 차이는 있음 (강상욱 교수)\n· 수건·극세사 천은 유연제의 실리콘이 섬유의 미세한 공기층을 막아 흡수력이 떨어지니 쓰지 않는 게 좋음 (MBC 뉴스투데이 스마트 리빙)\n· 세제와 유연제를 같이 넣으면 효과가 떨어짐 → 유연제는 헹굼 단계(유연제 칸)에만\n\n🎬 영상에 못 담은 비하인드\n· 고어텍스 등산복·수영복 같은 기능성 옷도 유연제가 미세 기공을 막을 수 있어 쓰지 말라고 함\n· 아기가 입에 무는 손수건·수건은 굳이 유연제를 안 쓰는 게 좋다고 함 (강상욱 교수)\n· 다른 세탁 전문가(집터뷰 출연 세탁 30년 차 사장님)는 '넣더라도 아주 조금만'이라고 함 — 많이 넣으면 물을 당기는 힘이 약해진다는 점은 같음\n\n📹 클립 출처: 리틀약사 「화학과 교수가 수건 빨래에 '이것' 넣지 않는 이유 (강상욱 교수)」, MBCNEWS 「[스마트 리빙] 섬유유연제, 옷에 붓지 마세요 (2020.08.24/뉴스투데이)」"
+    },
+    "instagram_reels": "수건에 유연제 넣지 마\n#수건 #수건세탁 #섬유유연제 #살림꿀팁 #빨래 #릴스",
+    "tiktok": "수건에 유연제 넣지 마\n#수건 #수건세탁 #섬유유연제 #살림꿀팁 #빨래",
+    "threads": "수건에 유연제 넣지 마",
+    "naver_clip": "수건에 유연제 넣지 마\n#수건 #수건세탁 #섬유유연제 #살림꿀팁 #빨래"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 260.0,
+      "end_sec": 262.21
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 260.0,
+      "end_sec": 262.21
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 35.0,
+      "end_sec": 36.77
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 35.0,
+      "end_sec": 36.77
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 29.0,
+      "end_sec": 31.22
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 29.0,
+      "end_sec": 31.22
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 57.85,
+      "end_sec": 59.15
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 65.5,
+      "end_sec": 67.9
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 65.5,
+      "end_sec": 67.9
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 65.5,
+      "end_sec": 67.9
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 246.0,
+      "end_sec": 250.05
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 246.0,
+      "end_sec": 250.05
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 246.0,
+      "end_sec": 250.05
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 246.0,
+      "end_sec": 250.05
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 246.0,
+      "end_sec": 250.05
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 73.45,
+      "end_sec": 76.25
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 73.45,
+      "end_sec": 76.25
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 73.45,
+      "end_sec": 76.25
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 80.0,
+      "end_sec": 80.85
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 83.45,
+      "end_sec": 86.2
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 83.45,
+      "end_sec": 86.2
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 83.45,
+      "end_sec": 86.2
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 32.0,
+      "end_sec": 34.47
+    },
+    {
+      "slot": 23,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 32.0,
+      "end_sec": 34.47
+    },
+    {
+      "slot": 24,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 175.0,
+      "end_sec": 177.33
+    },
+    {
+      "slot": 25,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=bskTnWP-XUI",
+      "start_sec": 175.0,
+      "end_sec": 177.33
+    },
+    {
+      "slot": 26,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 76.35,
+      "end_sec": 78.42
+    },
+    {
+      "slot": 27,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo",
+      "start_sec": 76.35,
+      "end_sec": 78.42
+    }
+  ],
+  "ab_variant": {
+    "variant": "A",
+    "pair_folder": "20261124_004_GEN_수건_접어서_널면_냄새_나는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 교수·방송의 '유연제 원리(코팅→흡수 저하)', B = 다른 원본(집터뷰 세탁 30년 차 사장님)의 '널기·냄새'. 원본·클립·문장 모두 다름. 훅·⑦·②·⑧·마무리 유형도 다름",
+    "task": "T-117b"
+  },
+  "angle_diff_note": "A/B 짝(DEC-069). A = 섬유유연제 '원리' 각도: 리틀약사 강상욱 교수(bskTnWP-XUI) 코팅·흡수 저하 + MBC 스마트 리빙(N0Ltdi1O7Uo) 수건·극세사 금지·실리콘 공기층·헹굼 칸. B(20261124_004) = 집터뷰(KHzeTXayrlI) 세탁 30년 차 안형 사장의 '널기·냄새' 각도: 99.9%가 반 접어 넒·접힌 사이 부패·셀룰로스·집게로 걸기·락스로 빨아도 다시 부패·늦게 꺼내기·건조. 원본이 서로 달라 클립 겹침 0, 문장 겹침 0. 레퍼런스 쇼츠는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "닦아도 물이 안 닦이는 수건(훅의 상황)",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=255",
+      "quote": "04:15~04:22 진행자 \"제가 이제 헬스장 다니잖아요 이상하게 헬스장의 수건들이 물이 안 닦여요 물이 흡수가 안되고\" / 화면 \"닦아도 닦아도 물 흡수가 안 되는 수건!\""
+    },
+    {
+      "claim": "유연제 핵심 성분(양이온 계면활성제)이 섬유 표면을 코팅하듯 덮음",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=59",
+      "quote": "00:59~01:15 강상욱 교수 \"섬유유연제의 핵심 원리가 뭐냐면 양이온 계면활성제가 핵심 성분이에요 세탁 후에 섬유 표면에 음전하 띄고 있는 것들이 있는데 그런 것도 이제 덮는 거예요 코팅하면서 … 부드러운 느낌이 나잖아요\""
+    },
+    {
+      "claim": "코팅되며 물을 밀어내는 쪽(소수성)으로 바뀌기도 해 흡수가 덜 됨",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=246",
+      "quote": "04:06~04:12 강상욱 교수 \"실제로 코팅되면서 약간 소수성으로 바뀐 경우들이 있어요 그렇기 때문에 제품마다 좀 차이가 있긴 한데 상대적으로 물 흡수하는 게 좀 떨어지는 거예요\" / 화면 \"상대적으로 물이 덜 흡수 된다!\""
+    },
+    {
+      "claim": "MBC: 수건·극세사엔 유연제 쓰지 않는 게 좋음, 실리콘이 미세한 공기층을 막아 흡수력 저하",
+      "source": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo&t=73",
+      "quote": "01:13~01:35 \"섬유유연제를 넣으면 안되는 소재도 있는데요 실이 가늘고 촘촘한 극세사 천이나 수건에 섬유유연제를 사용하면 실리콘이 섬유의 미세한 공기층을 막아서 옷감의 흡수력이 떨어지고 … 섬유유연제를 사용하지 않는 게 좋습니다\""
+    },
+    {
+      "claim": "세제와 같이 넣으면 효과가 떨어짐",
+      "source": "https://www.youtube.com/watch?v=N0Ltdi1O7Uo&t=25",
+      "quote": "MBC 00:25~00:31 \"세탁 세제와 섬유유연제를 함께 넣으면 두 세제 성분이 섞여 서로 중화되면서 효과가 떨어집니다\" / 교수 02:48~02:51 \"그게 기분 탓이 아니라 실제 세탁 효과가 떨어집니다\""
+    },
+    {
+      "claim": "유연제는 헹굼 단계(유연제 칸)에",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=173",
+      "quote": "02:51~02:59 강상욱 교수 \"항상 뭐라고 돼있냐면 헹굼 단계에서 넣어라 또는 요즘 세탁기가 섬유유연제 넣는 칸이 따로 있어요 넣어놓으면 헹굼 단계에 들어갑니다 세탁할 때는 안 들어가요\" / MBC 00:19 \"헹굼 단계에 사용해야 합니다\""
+    },
+    {
+      "claim": "마무리 한 줄 평(부드러움 얻고 흡수력 내준 셈)",
+      "source": "https://www.youtube.com/watch?v=bskTnWP-XUI&t=59",
+      "quote": "위 두 사실(코팅으로 부드러워짐 01:13 \"부드러운 느낌이 나잖아요\" + 흡수 저하 04:12)을 합친 화자 평. 새 사실 없음"
+    }
+  ],
+  "voice": {
+    "preset": "sunhi_bright",
+    "fallback_from": "typecast_ch2"
+  }
+}

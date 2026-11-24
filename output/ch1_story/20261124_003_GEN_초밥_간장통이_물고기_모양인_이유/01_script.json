@@ -1,0 +1,461 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(일본 방송 뉴스 닛테레·ANN, 쓰키지 손질 영상, 잡화 수집가 시연, 손 사용 영상). 숏폼·SNS 워터마크 구간 금지(DEC-036). 같은 주제 경쟁 편집물(유쿠리 해설·슬라이드형 Re:News)은 쓰지 않음(L-VIS-026). 원본 아래 20%는 렌더러가 잘라 냄(DEC-078)",
+  "product_name": "물고기 모양 간장통(일본 이름 쇼유타이·란차무, 아사히소교)",
+  "topic_group": "음식",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "물고기 간장통 이유",
+      "초밥 간장통",
+      "도시락 간장 용기"
+    ],
+    "en": [
+      "soy sauce fish history",
+      "shoyu-tai container",
+      "soy sauce fish demo"
+    ],
+    "zh": [
+      "鱼形酱油瓶 由来",
+      "寿司 鱼形酱油 演示"
+    ]
+  },
+  "upload_short_title": "초밥 간장통이 물고기 모양인 진짜 이유",
+  "selected_banner_title": "초밥 간장통이 물고기 모양인 진짜 이유",
+  "banner_highlight_word": "물고기",
+  "selected_formula": "F2-4 이유 질문 / F3-썰A 탄생 비화(그 전 불편 → 새 재료 → 꺾기: 처음엔 물고기 아님 → 이유 → 한 줄 평)",
+  "selection_reason": "누구나 본 물건의 모양 이유를 묻고, 만든 회사가 직접 답한 이유(초밥 포장용 → 도미를 고른 네 가지)로 갚음. 손으로 짜는 장면·초밥 포장·도미를 화면으로 보여 줄 수 있음",
+  "title_candidates": [
+    {
+      "title": "초밥 간장통이 물고기 모양인 진짜 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(A) Studio 리서치 외부 인기 주제(썰존 372만) 그대로의 약속, 영상이 답함(초밥 포장용·도미를 고른 이유)"
+    },
+    {
+      "title": "남호주가 물고기 간장통을 금지한 이유",
+      "formula": "F1 ④ 이유형 + ⑤ 결과 먼저",
+      "rationale": "(B) 같은 물고기 간장통의 다른 각도: 2025년 세계 첫 금지, 봉지는 허용"
+    },
+    {
+      "title": "처음엔 물고기가 아니었던 간장통",
+      "formula": "F1 ① 상식 파괴",
+      "rationale": "버림: 약속 낱말이 없고(DEC-077), A 본문의 꺾기로 들어감"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 이 간장통 이름은 '란차무(ランチャーム)' — '점심을 매력 있게(lunch + charming)'라는 문구에서 나왔대요 (라디오 간사이 2024 취재)\n· 처음 만든 곳은 일본 오사카의 아사히소교, 창업자 와타나베 테루오가 1954년에 만들었어요 (같은 기사)\n· 첫 주문은 백화점에서 왔고, 그 뒤 일본 전국으로 퍼졌대요 (같은 기사)\n· 잔치용 금색 도미, 돈가스 소스용 돼지 모양도 있어요 (같은 기사)\n📹 영상 출처(유튜브): HowToDoYourself, ANN뉴스, 닛테레 NEWS, 오모시로 잡화 컬렉터, cabezon Nakamura",
+  "hashtags": [
+    "간장통",
+    "초밥",
+    "도시락",
+    "일본",
+    "발명",
+    "생활상식"
+  ],
+  "upload_description": "초밥에 딸려 오는 간장통이 물고기, 그것도 도미 모양인 이유\n#간장통 #초밥 #도시락 #일본 #발명 #생활상식 #쇼츠",
+  "angle_diff_note": "모양의 이유: 유리·도자기 → 폴리에틸렌 → 처음엔 물고기 아님 → 초밥 포장용 → 도미를 고른 이유. B는 2025년 남호주 금지와 그 이유(봉지는 허용)",
+  "fact_sources": [
+    {
+      "claim": "#A1 1954년 창업자 와타나베 테루오의 발상이 개발 계기, 당시 도시락 조미료 통은 유리·도자기가 주류",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "1954年、創業者である渡辺輝夫氏のある“ひらめき”が開発のきっかけとなりました。当時の弁当用調味料入れはガラスや陶器が主流だったのですが"
+    },
+    {
+      "claim": "#A2 쓰고 버리는데 유리·도자기는 비싸고 버릴 때도 위험 → 경제적인 폴리에틸렌으로 작은 조미료 통",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "「使い捨てなのにガラスや陶器は高価であり、捨てる時も危険である」そして「これからは経済的なポリエチレンの時代になる」と発想し、研究や試行錯誤を重ねポリエチレン製の小型調味料容器がついに誕生しました。"
+    },
+    {
+      "claim": "#A3 개발 당시엔 물고기 모양이 아니었고, 나중에 초밥집 포장에 넣으려고 물고기 모양을 만듦('초밥 하면 물고기')",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "開発当時は魚型ではなかったそうですが、後に寿司屋の持ち帰りに添えられることを目的とした魚型のランチャームを作りました。「寿司といえば魚」ということから魚型のアイデアが生まれ"
+    },
+    {
+      "claim": "#A4 도미를 고른 이유: 고급 생선, 생선의 왕, 동그랗고 귀여운 모양, 경사스러움",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "「高級魚」「魚の王様」「丸みを帯びた愛らしい形状」「めでたい」など様々な理由から、型となる魚は鯛が選ばれたとのことでした。"
+    },
+    {
+      "claim": "#A5 아사히소교(旭創業) 개발, 이름 란차무(고정댓글)",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "開発したのは『旭創業』（大阪市住吉区）という事が判明 … 「ランチ（昼食）をチャーミングに」というキャッチフレーズから「ランチャーム」と命名されたのです。"
+    },
+    {
+      "claim": "#A6 첫 주문은 백화점, 이후 전국으로(고정댓글)",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "ランチャーム発注の一番乗りは百貨店でした。それを引き金にするように日本各地から注文が殺到"
+    },
+    {
+      "claim": "#A7 금색 란차무·돼지 모양(고정댓글)",
+      "source": "https://jocr.jp/raditopi/2024/02/26/557969/",
+      "quote": "お祝いや高級料理の際には「金色のランチャーム」、とんかつ用のソース入れとして「ブタのランチャーム」"
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 이유 질문(F2-4) vs B 결과 먼저(F2-8), 마무리 A 한 줄 평(①) vs B 정보로 끝냄(③)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "text": "초밥 간장통이 / 물고기 모양인 / 진짜 이유? /"
+    },
+    {
+      "stage": "1단계: 앞 - 그 전엔",
+      "text": "1954년 일본에선 / 도시락 간장통이 / 유리나 도자기였는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "text": "창업자 와타나베는 / 한 번 쓰고 끝날 통이 / 비싸고 / 버릴 때 위험하다고 봤음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 새 재료",
+      "text": "그래서 값싼 / 폴리에틸렌으로 / 새로 만들었음 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "text": "근데 처음엔 / 물고기 모양도 / 아니었다고 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "text": "초밥 하면 / 물고기니까 / 초밥집 포장용으로 / 물고기 모양을 / 나중에 만든 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 왜 도미",
+      "text": "그럼 하필 / 왜 도미일까? /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "text": "고급 생선에 / 생선의 왕이고 / 동글동글 귀엽고 / 경사스럽기까지 해서 / 골랐다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "text": "초밥이라 물고기 / 왕이라 도미 / 작은 간장통도 / 대충 만든 게 아니었네 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥 간장통이 물고기 모양인 진짜 이유?",
+      "display_text": "초밥 간장통이",
+      "tts_text": "초밥 간장통이",
+      "highlight_word": "간장통",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥 간장통이 물고기 모양인 진짜 이유?",
+      "display_text": "물고기 모양인",
+      "tts_text": "물고기 모양인",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "초밥 간장통이 물고기 모양인 진짜 이유?",
+      "display_text": "진짜 이유?",
+      "tts_text": "진짜 이유?",
+      "highlight_word": "이유",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백오십사 년 일본에선 도시락 간장통이 유리나 도자기였는데",
+      "display_text": "1954년 일본에선",
+      "tts_text": "천구백오십사 년 일본에선",
+      "highlight_word": "1954년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백오십사 년 일본에선 도시락 간장통이 유리나 도자기였는데",
+      "display_text": "도시락 간장통이",
+      "tts_text": "도시락 간장통이",
+      "highlight_word": "도시락",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 그 전엔",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "천구백오십사 년 일본에선 도시락 간장통이 유리나 도자기였는데",
+      "display_text": "유리나 도자기였는데",
+      "tts_text": "유리나 도자기였는데",
+      "highlight_word": "도자기",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "창업자 와타나베는 한 번 쓰고 끝날 통이 비싸고 버릴 때 위험하다고 봤음",
+      "display_text": "창업자 와타나베는",
+      "tts_text": "창업자 와타나베는",
+      "highlight_word": "와타나베",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "창업자 와타나베는 한 번 쓰고 끝날 통이 비싸고 버릴 때 위험하다고 봤음",
+      "display_text": "한 번 쓰고 끝날 통이",
+      "tts_text": "한 번 쓰고 끝날 통이",
+      "highlight_word": "한 번",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "창업자 와타나베는 한 번 쓰고 끝날 통이 비싸고 버릴 때 위험하다고 봤음",
+      "display_text": "비싸고",
+      "tts_text": "비싸고",
+      "highlight_word": "비싸고",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 만든 사람의 불편",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "창업자 와타나베는 한 번 쓰고 끝날 통이 비싸고 버릴 때 위험하다고 봤음",
+      "display_text": "버릴 때 위험하다고 봤음",
+      "tts_text": "버릴 때 위험하다고 봤음",
+      "highlight_word": "위험",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 값싼 폴리에틸렌으로 새로 만들었음",
+      "display_text": "그래서 값싼",
+      "tts_text": "그래서 값싼",
+      "highlight_word": "값싼",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 값싼 폴리에틸렌으로 새로 만들었음",
+      "display_text": "폴리에틸렌으로",
+      "tts_text": "폴리에틸렌으로",
+      "highlight_word": "폴리에틸렌",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 새 재료",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "그래서 값싼 폴리에틸렌으로 새로 만들었음",
+      "display_text": "새로 만들었음",
+      "tts_text": "새로 만들었음",
+      "highlight_word": "새로",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 처음엔 물고기 모양도 아니었다고",
+      "display_text": "근데 처음엔",
+      "tts_text": "근데 처음엔",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 처음엔 물고기 모양도 아니었다고",
+      "display_text": "물고기 모양도",
+      "tts_text": "물고기 모양도",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 처음엔 물고기가 아님",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 처음엔 물고기 모양도 아니었다고",
+      "display_text": "아니었다고",
+      "tts_text": "아니었다고",
+      "highlight_word": "아니었다고",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거",
+      "display_text": "초밥 하면",
+      "tts_text": "초밥 하면",
+      "highlight_word": "초밥",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거",
+      "display_text": "물고기니까",
+      "tts_text": "물고기니까",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거",
+      "display_text": "초밥집 포장용으로",
+      "tts_text": "초밥집 포장용으로",
+      "highlight_word": "포장용",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거",
+      "display_text": "물고기 모양을",
+      "tts_text": "물고기 모양을",
+      "highlight_word": "모양",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 초밥 포장용",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거",
+      "display_text": "나중에 만든 거",
+      "tts_text": "나중에 만든 거",
+      "highlight_word": "나중에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 왜 도미",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그럼 하필 왜 도미일까?",
+      "display_text": "그럼 하필",
+      "tts_text": "그럼 하필",
+      "highlight_word": "하필",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 왜 도미",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그럼 하필 왜 도미일까?",
+      "display_text": "왜 도미일까?",
+      "tts_text": "왜 도미일까?",
+      "highlight_word": "도미",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고",
+      "display_text": "고급 생선에",
+      "tts_text": "고급 생선에",
+      "highlight_word": "고급",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고",
+      "display_text": "생선의 왕이고",
+      "tts_text": "생선의 왕이고",
+      "highlight_word": "왕",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고",
+      "display_text": "동글동글 귀엽고",
+      "tts_text": "동글동글 귀엽고",
+      "highlight_word": "동글동글",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고",
+      "display_text": "경사스럽기까지 해서",
+      "tts_text": "경사스럽기까지 해서",
+      "highlight_word": "경사",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 도미를 고른 이유",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고",
+      "display_text": "골랐다고",
+      "tts_text": "골랐다고",
+      "highlight_word": "골랐다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "초밥이라 물고기 왕이라 도미 작은 간장통도 대충 만든 게 아니었네",
+      "display_text": "초밥이라 물고기",
+      "tts_text": "초밥이라 물고기",
+      "highlight_word": "물고기",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "초밥이라 물고기 왕이라 도미 작은 간장통도 대충 만든 게 아니었네",
+      "display_text": "왕이라 도미",
+      "tts_text": "왕이라 도미",
+      "highlight_word": "도미",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "초밥이라 물고기 왕이라 도미 작은 간장통도 대충 만든 게 아니었네",
+      "display_text": "작은 간장통도",
+      "tts_text": "작은 간장통도",
+      "highlight_word": "간장통",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "초밥이라 물고기 왕이라 도미 작은 간장통도 대충 만든 게 아니었네",
+      "display_text": "대충 만든 게 아니었네",
+      "tts_text": "대충 만든 게 아니었네",
+      "highlight_word": "대충",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "초밥 간장통이 물고기 모양인 진짜 이유?. 천구백오십사 년 일본에선 도시락 간장통이 유리나 도자기였는데. 창업자 와타나베는 한 번 쓰고 끝날 통이 비싸고 버릴 때 위험하다고 봤음. 그래서 값싼 폴리에틸렌으로 새로 만들었음. 근데 처음엔 물고기 모양도 아니었다고. 초밥 하면 물고기니까 초밥집 포장용으로 물고기 모양을 나중에 만든 거. 그럼 하필 왜 도미일까?. 고급 생선에 생선의 왕이고 동글동글 귀엽고 경사스럽기까지 해서 골랐다고. 초밥이라 물고기 왕이라 도미 작은 간장통도 대충 만든 게 아니었네"
+}
