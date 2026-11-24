@@ -25,13 +25,13 @@ VOICE_PRESETS = {
     # FB-037/039 (T-094): InJoon reads questions with a falling end (-4.6 semitones measured); Hyunsu rises (+4.7).
     "hyunsu_ml": {
         "voice": "ko-KR-HyunsuMultilingualNeural",
-        "rate": "+40%",
+        "rate": "+65%",
         "pitch": "+0Hz",
         "description": "의문문 끝이 올라가는 남성 보이스(T-094 측정). 쉼 보존 정렬과 함께 약 7.0글자/초",
     },
     "sunhi_bright": {
         "voice": "ko-KR-SunHiNeural",
-        "rate": "+20%",
+        "rate": "+45%",
         "pitch": "+2Hz",
         "description": "또렷하고 친근하게 썰을 풀어주는 여성 쇼츠 특화 보이스 (1.2배속 프리셋)",
     },
@@ -51,23 +51,24 @@ VOICE_PRESETS = {
         "remove_silence_ms": None,  # None = no server-side pause trimming (keeps timestamps simple)
         "description": "타입캐스트 시험 보이스 (smart 감정, 1.15배속) — voice_id 선택 후 사용",
     },
+    # 2026-11-24 user "조금 더 빠르게": ch1~3 voices and their free fallbacks ~18% faster than T-074 (hyunsu +65%, sunhi +45%, typecast tempo x1.18).
     # T-074: account voices (orchestrator pick from the user's shortlist). tempo = measured on the hotpack new A
     # paragraph at tempo 1.0, scaled to ~8.2 syllables/s (learning/patterns/audio.md A-5: refs 7.39~9.10), then corrected
     # by the first rendered videos (ch1 8.95, ch2 8.59, ch3 8.69 syl/s at the first tempos). Spare voices: same average factor.
     # emotion None = smart emotion with prev/next sentence context.
     "typecast_ch1": {
         "engine": "typecast", "fallback": "hyunsu_ml", "voice_id": "tc_632293f759d649937b97f323", "model": "ssfm-v31",
-        "tempo": 1.18, "pitch": 0, "remove_silence_ms": None,
+        "tempo": 1.39, "pitch": 0, "remove_silence_ms": None,
         "description": "ch1 발견상점: 진우(다큐·스토리텔링), 약 8.2음절/초",
     },
     "typecast_ch2": {
         "engine": "typecast", "fallback": "sunhi_bright", "voice_id": "tc_68f9c6a72f0f04a417bb136f", "model": "ssfm-v31",
-        "tempo": 1.53, "pitch": 0, "remove_silence_ms": None,
+        "tempo": 1.80, "pitch": 0, "remove_silence_ms": None,
         "description": "ch2 프로의비밀템: 문정(설명형), 약 8.2음절/초",
     },
     "typecast_ch3": {
         "engine": "typecast", "fallback": "hyunsu_ml", "voice_id": "tc_6059dad0b83880769a50502f", "model": "ssfm-v31",
-        "tempo": 1.24, "pitch": 0, "remove_silence_ms": None,
+        "tempo": 1.46, "pitch": 0, "remove_silence_ms": None,
         "description": "ch3 품절대란템: 박창수(쇼츠), 약 8.2음절/초",
     },
     "typecast_piljae": {
