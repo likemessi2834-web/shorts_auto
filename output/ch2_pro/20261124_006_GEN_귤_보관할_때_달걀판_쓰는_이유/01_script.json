@@ -1,0 +1,441 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "귤 보관 — 달걀판으로 귤끼리 닿지 않게(MBN 알토란 과일 가게 사장님 배성기) + MBC 뉴스투데이 와글와글 플러스 (제휴 링크 없음)",
+  "upload_short_title": "귤 보관할 때 달걀판 쓰는 이유",
+  "selected_banner_title": "귤은 달걀판에\n보관해",
+  "banner_highlight_word": "달걀판에",
+  "selected_formula": "④ 이유형",
+  "selection_reason": "T-118b B: A(셰프 기간별 보관)와 같은 귤 보관 소재, 다른 원본·각도. MBN 알토란 '연 매출 80억 과일 가게 노하우' 사장님의 달걀판 보관 + MBC 뉴스투데이(2026.01) '귤끼리 부딪혀 생기는 수분'·'곰팡이 귤은 통째로 버려야'. 훅은 금지 명령(A 결과 먼저와 다름), 마무리는 ① 한 줄 평(A ④와 다름, 003 ①은 \"~셈\" 뼈대라 문장 뼈대 다름).",
+  "title_candidates": [
+    {
+      "title": "귤 보관할 때 달걀판 쓰는 이유",
+      "formula": "F1-④",
+      "rationale": "MBN 화면 \"귤끼리 닿으면 무를 가능성 높음\" \"달걀판에 서로 닿지 않도록 한 칸씩 떼서 귤을 올린다\" — 영상이 이유와 방법을 둘 다 보여 줌"
+    },
+    {
+      "title": "귤 상자째 두면 빨리 상하는 이유",
+      "formula": "F1-④",
+      "rationale": "MBC 00:17~00:27 \"봉지나 상자로 겨울철에 귤을 보관하면 곰팡이가 빨리 생길 수 있기 때문 … 귤끼리 부딪혀 생기는 수분 때문에\" — 몸통이 달걀판이라 해법이 제목에 안 드러남"
+    },
+    {
+      "title": "과일 가게 사장님의 귤 보관 비밀",
+      "formula": "F1-②",
+      "rationale": "원본 제목 '연 매출 80억 사장님의 귤 보관 꿀팁' — 매출 숫자는 쓰지 않음(R-03 취지), MBC 사실이 섞여 '사장님 비밀'만으로는 범위가 넓음"
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "text": "귤 상자째 / 그냥 두지 마 / 귤끼리 닿아 있으면 / 잘 무르거든 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "text": "부딪힌 자리에 / 생기는 수분 때문에 / 상하기 쉽대 / "
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "text": "그래서 과일 가게 / 사장님은 / 달걀판을 써 / 한 칸씩 떼서 / 귤을 하나씩 올려 / 층을 쌓을 땐 / 달걀판을 뒤집어 덮어 / 그래야 아래층 귤이 / 안 눌린대 / 달걀판이 없으면 / 종이로 하나씩 감싸도 돼 / 곰팡이 핀 데만 / 떼고 먹는 것도 / 조심해 / 안 보이는 곳에 / 곰팡이가 남을 수 있어서 / 통째로 버려야 한대 / "
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 귤도 거리두기)",
+      "text": "귤도 거리두기가 / 필요한 거야 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "귤 상자째 그냥 두지 마",
+      "tts_text": "귤 상자째",
+      "display_text": "귤 상자째",
+      "highlight_word": "상자째",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "tangerine box packed tightly"
+    },
+    {
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "귤 상자째 그냥 두지 마",
+      "tts_text": "그냥 두지 마",
+      "display_text": "그냥 두지 마",
+      "highlight_word": "두지 마",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "tangerine box packed tightly"
+    },
+    {
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "귤끼리 닿아 있으면 잘 무르거든",
+      "tts_text": "귤끼리 닿아 있으면",
+      "display_text": "귤끼리 닿아 있으면",
+      "highlight_word": "닿아",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "tangerines touching each other in box"
+    },
+    {
+      "stage": "1단계: 앞 - 금지 명령 훅(상자째 두지 마) + 이유 한 줄",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "귤끼리 닿아 있으면 잘 무르거든",
+      "tts_text": "잘 무르거든",
+      "display_text": "잘 무르거든",
+      "highlight_word": "무르거든",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "tangerines touching each other in box"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "부딪힌 자리에 생기는 수분 때문에 상하기 쉽대",
+      "tts_text": "부딪힌 자리에",
+      "display_text": "부딪힌 자리에",
+      "highlight_word": "부딪힌",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "close up tangerines pressed together"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "부딪힌 자리에 생기는 수분 때문에 상하기 쉽대",
+      "tts_text": "생기는 수분 때문에",
+      "display_text": "생기는 수분 때문에",
+      "highlight_word": "수분",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "close up tangerines pressed together"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인은 맞닿은 자리의 수분",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "부딪힌 자리에 생기는 수분 때문에 상하기 쉽대",
+      "tts_text": "상하기 쉽대",
+      "display_text": "상하기 쉽대",
+      "highlight_word": "상하기",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "close up tangerines pressed together"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그래서 과일 가게 사장님은 달걀판을 써",
+      "tts_text": "그래서 과일 가게",
+      "display_text": "그래서 과일 가게",
+      "highlight_word": "과일 가게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fruit shop owner on TV show with egg tray"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그래서 과일 가게 사장님은 달걀판을 써",
+      "tts_text": "사장님은",
+      "display_text": "사장님은",
+      "highlight_word": "사장님은",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fruit shop owner on TV show with egg tray"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "그래서 과일 가게 사장님은 달걀판을 써",
+      "tts_text": "달걀판을 써",
+      "display_text": "달걀판을 써",
+      "highlight_word": "달걀판",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "fruit shop owner on TV show with egg tray"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 칸씩 떼서 귤을 하나씩 올려",
+      "tts_text": "한 칸씩 떼서",
+      "display_text": "한 칸씩 떼서",
+      "highlight_word": "한 칸씩",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "placing tangerines one per cell skipping cells"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "한 칸씩 떼서 귤을 하나씩 올려",
+      "tts_text": "귤을 하나씩 올려",
+      "display_text": "귤을 하나씩 올려",
+      "highlight_word": "하나씩",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "placing tangerines one per cell skipping cells"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "층을 쌓을 땐 달걀판을 뒤집어 덮어",
+      "tts_text": "층을 쌓을 땐",
+      "display_text": "층을 쌓을 땐",
+      "highlight_word": "층을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "covering with upside-down egg tray"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "층을 쌓을 땐 달걀판을 뒤집어 덮어",
+      "tts_text": "달걀판을 뒤집어 덮어",
+      "display_text": "달걀판을 뒤집어 덮어",
+      "highlight_word": "뒤집어",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "covering with upside-down egg tray"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래야 아래층 귤이 안 눌린대",
+      "tts_text": "그래야 아래층 귤이",
+      "display_text": "그래야 아래층 귤이",
+      "highlight_word": "아래층",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "stacked egg trays with tangerines"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래야 아래층 귤이 안 눌린대",
+      "tts_text": "안 눌린대",
+      "display_text": "안 눌린대",
+      "highlight_word": "안 눌린대",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "stacked egg trays with tangerines"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "달걀판이 없으면 종이로 하나씩 감싸도 돼",
+      "tts_text": "달걀판이 없으면",
+      "display_text": "달걀판이 없으면",
+      "highlight_word": "없으면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wrapping tangerine in newspaper"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "달걀판이 없으면 종이로 하나씩 감싸도 돼",
+      "tts_text": "종이로 하나씩 감싸도 돼",
+      "display_text": "종이로 하나씩 감싸도 돼",
+      "highlight_word": "감싸도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "wrapping tangerine in newspaper"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "곰팡이 핀 데만 떼고 먹는 것도 조심해",
+      "tts_text": "곰팡이 핀 데만",
+      "display_text": "곰팡이 핀 데만",
+      "highlight_word": "곰팡이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "peeling tangerine with mold"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "곰팡이 핀 데만 떼고 먹는 것도 조심해",
+      "tts_text": "떼고 먹는 것도",
+      "display_text": "떼고 먹는 것도",
+      "highlight_word": "떼고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "peeling tangerine with mold"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "곰팡이 핀 데만 떼고 먹는 것도 조심해",
+      "tts_text": "조심해",
+      "display_text": "조심해",
+      "highlight_word": "조심해",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "peeling tangerine with mold"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "안 보이는 곳에 곰팡이가 남을 수 있어서 통째로 버려야 한대",
+      "tts_text": "안 보이는 곳에",
+      "display_text": "안 보이는 곳에",
+      "highlight_word": "안 보이는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "throwing away moldy tangerine into bin"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "안 보이는 곳에 곰팡이가 남을 수 있어서 통째로 버려야 한대",
+      "tts_text": "곰팡이가 남을 수 있어서",
+      "display_text": "곰팡이가 남을 수 있어서",
+      "highlight_word": "",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "throwing away moldy tangerine into bin"
+    },
+    {
+      "stage": "3단계: 본문 - 과일 가게 사장님 달걀판 → 한 칸씩 떼기 → 뒤집어 덮기(이유) → 재꺾기(곰팡이 부분만 떼기 금지)",
+      "sentence_group_id": "3단계_6",
+      "full_sentence_tts": "안 보이는 곳에 곰팡이가 남을 수 있어서 통째로 버려야 한대",
+      "tts_text": "통째로 버려야 한대",
+      "display_text": "통째로 버려야 한대",
+      "highlight_word": "통째로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "throwing away moldy tangerine into bin"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 귤도 거리두기)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "귤도 거리두기가 필요한 거야",
+      "tts_text": "귤도 거리두기가",
+      "display_text": "귤도 거리두기가",
+      "highlight_word": "거리두기",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "tangerines spaced on egg tray"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①, 귤도 거리두기)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "귤도 거리두기가 필요한 거야",
+      "tts_text": "필요한 거야",
+      "display_text": "필요한 거야",
+      "highlight_word": "필요한",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "tangerines spaced on egg tray"
+    }
+  ],
+  "clean_tts_text": "귤 상자째 그냥 두지 마. 귤끼리 닿아 있으면 잘 무르거든. 부딪힌 자리에 생기는 수분 때문에 상하기 쉽대. 그래서 과일 가게 사장님은 달걀판을 써. 한 칸씩 떼서 귤을 하나씩 올려. 층을 쌓을 땐 달걀판을 뒤집어 덮어. 그래야 아래층 귤이 안 눌린대. 달걀판이 없으면 종이로 하나씩 감싸도 돼. 곰팡이 핀 데만 떼고 먹는 것도 조심해. 안 보이는 곳에 곰팡이가 남을 수 있어서 통째로 버려야 한대. 귤도 거리두기가 필요한 거야.",
+  "pinned_comment_tmi": "📌 영상 속 내용 정리\n· 귤끼리 닿으면 무를 가능성이 높음 → 달걀판에 서로 닿지 않도록 한 칸씩 떼서 귤을 올림 (MBN 알토란 과일 가게 사장님 배성기)\n· 층을 쌓아 보관할 땐 달걀판을 뒤집어 덮어야 아래층 귤이 눌리지 않음 (같은 방송)\n· 상자째 함께 두면 귤끼리 부딪혀 생기는 수분 때문에 쉽게 상할 수 있음 → 간격을 두거나 종이·신문지로 감싸고, 상자 바닥엔 신문지나 키친타월 (MBC 뉴스투데이 2026.01.23)\n· 곰팡이 핀 부분만 도려내고 먹지 말 것 — 눈에 보이는 곰팡이를 없애도 남아 있을 위험이 있어 그 귤은 버려야 함 (MBC)\n\n🎬 영상에 못 담은 비하인드\n· 사장님은 넣기 전에 무른 귤은 반드시 빼고, 소금물로 씻은 뒤 물기를 완벽히 없애라고 함\n· 한라봉 같은 큰 만감류는 상자에 신문지를 지그재그로 접어 넣고 그 사이에 하나씩 (신문지가 없으면 키친타올)\n· 다른 방법: 김대석 셰프는 베이킹소다·식초 물에 10분 담갔다 헹궈 말린 뒤 키친타올 깐 상자에 틈 있게 쌓아 서늘한 곳에 둠 (원본마다 세척법이 다름)\n\n📹 클립 출처: MBN Entertainment 「연 매출 80억 사장님의 <귤> 보관 꿀팁 방출!! (feat.계란판) MBN 210103 방송」, MBCNEWS 「[와글와글 플러스] \"상자에서 당장 꺼내세요\" 신선한 귤 보관법은? (2026.01.23/뉴스투데이/MBC)」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "부딪힌 자리에 / 생기는 수분 때문에 / 상하기 쉽대",
+      "matched_trigger_words": [
+        "수분"
+      ],
+      "explanation": "상자 탓이 아니라 귤끼리 맞닿은 자리가 원인"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "그래서 과일 가게 / 사장님은 / 달걀판을 써",
+      "matched_trigger_words": [
+        "과일 가게",
+        "MBC"
+      ],
+      "explanation": "과일 가게 사장님(방송) + MBC 뉴스 두 출처"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "귤 상자째 / 그냥 두지 마",
+      "matched_trigger_words": [
+        "상자째"
+      ],
+      "explanation": "귤을 상자로 사는 집이면 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "곰팡이 핀 데만 / 떼고 먹는 것도 / 조심해",
+      "matched_trigger_words": [
+        "곰팡이"
+      ],
+      "explanation": "곰팡이 부분만 떼고 먹어 본 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "귤도 거리두기가 / 필요한 거야",
+      "matched_trigger_words": [
+        "거리두기"
+      ],
+      "explanation": "집에 있는 달걀판으로 바로 해 볼 수 있음"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "귤 보관법",
+      "귤 달걀판",
+      "귤 곰팡이"
+    ],
+    "en": [
+      "store tangerines egg carton",
+      "keep mandarins from going moldy"
+    ],
+    "zh": [
+      "橘子 鸡蛋托 保存",
+      "橘子 发霉 保存"
+    ]
+  },
+  "hashtags": [
+    "귤",
+    "귤보관법",
+    "달걀판",
+    "살림꿀팁",
+    "과일보관"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "음식",
+  "angle_diff_note": "A/B 짝(DEC-069), 이 영상은 B. A(20261124_005) = 김대석 셰프TV(6uHwrQ_vCdQ)의 '기간별 보관법' 각도: 세척(베이킹소다·식초 10분)·헹굼·물기·키친타올 상자·서늘한 곳·냉동, 0초 얼렸다 녹인 귤 단면. B = MBN 알토란 과일 가게 사장님(YL9o6CLJqiE) + MBC 뉴스투데이 와글와글(v3QMiMmd9Xo)의 '귤끼리 닿지 않게' 각도: 맞닿은 자리 수분·달걀판 한 칸씩·뒤집어 덮기·곰팡이 귤 통째로 버리기. 원본이 서로 달라 클립 겹침 0, 본문 문장 겹침 0. 레퍼런스 쇼츠(밥은영)는 소재 신호로만 씀.",
+  "fact_sources": [
+    {
+      "claim": "상자째 두면 곰팡이가 빨리 생길 수 있음(상자에서 꺼내라)",
+      "source": "https://www.youtube.com/watch?v=v3QMiMmd9Xo&t=6",
+      "quote": "00:06~00:22 \"보통 상자로 귤을 보관하시는 경우가 … 봉지나 상자로 겨울철에 귤을 보관하면 곰팡이가 빨리 생길 수 있기 때문인데요\" / 제목 \"상자에서 당장 꺼내세요\""
+    },
+    {
+      "claim": "귤끼리 닿으면 무를 가능성 높음",
+      "source": "https://www.youtube.com/watch?v=YL9o6CLJqiE&t=70",
+      "quote": "MBN 01:10~01:18 화면 \"귤끼리 닿으면 무를 가능성 높음\", \"귤이 서로 닿지 않도록 돕는 역할\" / 사장님 \"귤을 서로 닿게 되면 … 닿은 부분이 무르게 되거든요\"(자동 자막 정리)"
+    },
+    {
+      "claim": "부딪혀 생기는 수분 때문에 쉽게 상함",
+      "source": "https://www.youtube.com/watch?v=v3QMiMmd9Xo&t=22",
+      "quote": "00:22~00:27 \"귤들을 함께 두면 귤끼리 부딪혀 생기는 수분 때문에 쉽게 상할 수 있는 겁니다\" / 화면 \"상자째 귤 함께 두면 '수분' 탓 변질\""
+    },
+    {
+      "claim": "과일 가게 사장님이 달걀판을 씀",
+      "source": "https://www.youtube.com/watch?v=YL9o6CLJqiE&t=62",
+      "quote": "화면 \"알토란 연 매출 80억! <과일 가게 노하우> 무르지 않게! 귤 오래 보관하는 법\", 이름표 \"배성기\", 01:02~01:08 \"감귤을 보관하는 두 번째 단계는 … 달걀판(계란판)을 이용하는 거\" / 화면 \"귤 보관의 핵심 도구 달걀판\""
+    },
+    {
+      "claim": "한 칸씩 떼서 귤을 하나씩 올림",
+      "source": "https://www.youtube.com/watch?v=YL9o6CLJqiE&t=110",
+      "quote": "화면 01:54 \"귤 신선 보관법 2단계 달걀판에 서로 닿지 않도록 한 칸씩 떼서 귤을 올린다\", 02:33 \"한 칸씩 떼서 귤 올리기\" / 01:48~01:53 \"조금 큰 사이즈 귤들은 서로 닿게 됩니다 … 한 칸을 건너서\""
+    },
+    {
+      "claim": "층을 쌓을 땐 달걀판을 뒤집어 덮어야 아래층 귤이 안 눌림",
+      "source": "https://www.youtube.com/watch?v=YL9o6CLJqiE&t=136",
+      "quote": "화면 02:18~02:21 \"달걀판을 뒤집어서 올리기\", \"귤 보관법 tip 층을 쌓아 보관 시 달걀판을 뒤집어야 아래층의 귤이 눌리지 않는다\""
+    },
+    {
+      "claim": "달걀판이 없으면 종이로 하나씩 감싸기(표면이 닿지 않게)",
+      "source": "https://www.youtube.com/watch?v=v3QMiMmd9Xo&t=27",
+      "quote": "00:27~00:36 \"따라서 귤들을 일정 간격을 두고 보관하거나 표면이 서로 닿지 않게 일일이 종이나 신문지로 감싸 주는 게 좋고요\" / 화면 \"'알알이' 감싸서 보관 권장\""
+    },
+    {
+      "claim": "곰팡이 부분만 도려내고 먹는 것 주의, 남아 있을 위험 → 버려야",
+      "source": "https://www.youtube.com/watch?v=v3QMiMmd9Xo&t=43",
+      "quote": "00:43~00:58 \"귤의 곰팡이가 피면 해당 부분만 도려내고 드시는 경우가 많은데요 이런 행동도 주의하셔야 합니다 눈에 보이는 곰팡이를 제거했어도 귤의 곰팡이가 남아 있을 위험이 있는 만큼 해당 귤은 버려야\" / 화면 \"'곰팡이' 도려내고 먹는 습관 주의\""
+    },
+    {
+      "claim": "마무리 한 줄 평(거리두기)",
+      "source": "https://www.youtube.com/watch?v=YL9o6CLJqiE&t=118",
+      "quote": "방송 진행자 \"귤의 거리두기\"(01:56~02:00 자동 자막 \"키 우리의 대응 거리두기\") — 평은 우리 말, 사실은 위 달걀판 줄"
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261124_005_GEN_셰프가_알려준_귤_한_박스_보관_비법",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 셰프의 기간별 보관(세척→상자→냉동), B = 다른 원본(MBN 과일 가게 사장님 + MBC)의 귤끼리 닿지 않게(달걀판). 원본·클립·문장 모두 다름. 훅(결과 먼저 vs 금지 명령)·⑦·②·⑧·마무리(④ vs ①)도 다름",
+    "task": "T-118b"
+  }
+}

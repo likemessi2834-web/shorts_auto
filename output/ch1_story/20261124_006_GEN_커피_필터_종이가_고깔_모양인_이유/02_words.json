@@ -1,0 +1,363 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "voice_fallback_from": "typecast_ch1",
+  "total_duration_sec": 27.95,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 이유 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "커피 필터 종이가",
+      "highlight_word": "종이",
+      "start_sec": 0.0,
+      "end_sec": 1.02,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 이유 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "고깔 모양인 이유?",
+      "highlight_word": "고깔",
+      "start_sec": 1.02,
+      "end_sec": 2.22,
+      "duration_sec": 1.2
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "display_text": "멜리타 벤츠가",
+      "highlight_word": "멜리타 벤츠",
+      "start_sec": 2.22,
+      "end_sec": 2.94,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "display_text": "처음 만든 필터는",
+      "highlight_word": "처음",
+      "start_sec": 2.94,
+      "end_sec": 3.69,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "display_text": "동그란 놋쇠 컵이었음",
+      "highlight_word": "동그란",
+      "start_sec": 3.69,
+      "end_sec": 5.25,
+      "duration_sec": 1.56
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "display_text": "1930년대엔",
+      "highlight_word": "1930년대",
+      "start_sec": 5.25,
+      "end_sec": 6.24,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "display_text": "도자기 필터로",
+      "highlight_word": "도자기",
+      "start_sec": 6.24,
+      "end_sec": 6.87,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "display_text": "바꿨는데",
+      "highlight_word": "바꿨는데",
+      "start_sec": 6.87,
+      "end_sec": 7.69,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 8,
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "display_text": "처음엔 납작한 종이를",
+      "highlight_word": "납작한",
+      "start_sec": 7.69,
+      "end_sec": 8.87,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 9,
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "display_text": "알루미늄 누르개로",
+      "highlight_word": "누르개",
+      "start_sec": 8.87,
+      "end_sec": 9.58,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 10,
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "display_text": "꾹 눌러",
+      "highlight_word": "꾹",
+      "start_sec": 9.58,
+      "end_sec": 10.08,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 11,
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "display_text": "모양을 잡았다고",
+      "highlight_word": "모양",
+      "start_sec": 10.08,
+      "end_sec": 11.1,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 1936년",
+      "highlight_word": "1936년",
+      "start_sec": 11.1,
+      "end_sec": 12.28,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 13,
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "display_text": "필터 바닥이",
+      "highlight_word": "바닥",
+      "start_sec": 12.28,
+      "end_sec": 12.84,
+      "duration_sec": 0.56
+    },
+    {
+      "index": 14,
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "display_text": "길쭉한 타원이 되고",
+      "highlight_word": "타원",
+      "start_sec": 12.84,
+      "end_sec": 13.77,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 15,
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "display_text": "아래로 갈수록",
+      "highlight_word": "아래로",
+      "start_sec": 13.77,
+      "end_sec": 14.39,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 16,
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "display_text": "좁아졌음",
+      "highlight_word": "좁아졌음",
+      "start_sec": 14.39,
+      "end_sec": 15.18,
+      "duration_sec": 0.79
+    },
+    {
+      "index": 17,
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "display_text": "여기 꼭 맞는",
+      "highlight_word": "꼭 맞는",
+      "start_sec": 15.18,
+      "end_sec": 16.02,
+      "duration_sec": 0.84
+    },
+    {
+      "index": 18,
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "display_text": "고깔 종이 봉투도",
+      "highlight_word": "고깔",
+      "start_sec": 16.02,
+      "end_sec": 16.87,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 19,
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "display_text": "새로 만들었는데",
+      "highlight_word": "새로",
+      "start_sec": 16.87,
+      "end_sec": 17.9,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 이유 걸기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "이게 왜",
+      "highlight_word": "왜",
+      "start_sec": 17.9,
+      "end_sec": 18.47,
+      "duration_sec": 0.57
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 이유 걸기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "display_text": "더 나았냐면",
+      "highlight_word": "나았냐면",
+      "start_sec": 18.47,
+      "end_sec": 19.49,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "display_text": "필터 안쪽 벽의",
+      "highlight_word": "안쪽 벽",
+      "start_sec": 19.49,
+      "end_sec": 20.27,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "display_text": "볼록한 줄 위에",
+      "highlight_word": "볼록한 줄",
+      "start_sec": 20.27,
+      "end_sec": 20.85,
+      "duration_sec": 0.58
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "display_text": "종이가 얹혀서",
+      "highlight_word": "얹혀서",
+      "start_sec": 20.85,
+      "end_sec": 21.46,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "display_text": "컵 모양에",
+      "highlight_word": "컵 모양",
+      "start_sec": 21.46,
+      "end_sec": 22.08,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "display_text": "더 잘 맞았다고",
+      "highlight_word": "잘 맞았다고",
+      "start_sec": 22.08,
+      "end_sec": 23.13,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "display_text": "멜리타는 이 모양을",
+      "highlight_word": "이 모양",
+      "start_sec": 23.13,
+      "end_sec": 24.15,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "display_text": "지금까지",
+      "highlight_word": "지금까지",
+      "start_sec": 24.15,
+      "end_sec": 24.65,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "display_text": "거의 그대로 씀",
+      "highlight_word": "그대로",
+      "start_sec": 24.65,
+      "end_sec": 25.68,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "필터 안 줄무늬가",
+      "highlight_word": "줄무늬",
+      "start_sec": 25.68,
+      "end_sec": 26.6,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "사실 종이",
+      "highlight_word": "종이",
+      "start_sec": 26.6,
+      "end_sec": 27.1,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 32,
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "받침이었네",
+      "highlight_word": "받침",
+      "start_sec": 27.1,
+      "end_sec": 27.95,
+      "duration_sec": 0.85
+    }
+  ],
+  "bgm": {
+    "track": "thinking_music",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 1.02,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 11.06,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 1936년') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.898,
+    "bgm_under_db": -18.9
+  }
+}

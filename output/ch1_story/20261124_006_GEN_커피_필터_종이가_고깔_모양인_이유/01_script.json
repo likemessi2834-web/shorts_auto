@@ -1,0 +1,510 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(MDR·DW 방송, LWL 지역 기록 영화, 멜리타 회사 영상). 숏폼·SNS 워터마크 구간 금지(DEC-036). 같은 주제 개인 해설 채널 편집물은 쓰지 않음(L-VIS-026). 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "종이 커피 필터(멜리타, 1908 멜리타 벤츠)",
+  "topic_group": "생활·청소",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "커피 필터 유래",
+      "멜리타 벤츠",
+      "종이 필터 고깔"
+    ],
+    "en": [
+      "Melitta Bentz coffee filter history",
+      "Melitta filter cone 1936",
+      "pour over paper filter demo"
+    ],
+    "zh": [
+      "咖啡滤纸 由来",
+      "锥形滤杯 演示"
+    ]
+  },
+  "upload_short_title": "커피 필터 종이가 고깔 모양인 이유",
+  "selected_banner_title": "커피 필터 종이가\n고깔 모양인 이유",
+  "banner_highlight_word": "고깔",
+  "selected_formula": "F2-4 이유 질문 / F3-썰A 변형(처음 모양 → 납작한 종이 → 꺾기: 1936 바닥이 바뀜 → 이유 걸기 → 피크: 줄 위에 얹힌 종이 → 한 줄 평)",
+  "selection_reason": "같은 종이 필터의 모양 이유를 독일 특허청 자료로 갚음. 둥근 옛 필터와 납작한 종이, 고깔 도자기 필터 안쪽 줄을 화면으로 보여 줄 수 있음",
+  "title_candidates": [
+    {
+      "title": "커피 필터가 종이로 된 진짜 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(A) Studio 리서치 외부 인기 '118년 만에 종이를 버린 커피'(61만)의 거꾸로 각도 — 왜 처음에 종이였나. 영상이 답함(체는 막히거나 가루가 샘 → 공책 종이)"
+    },
+    {
+      "title": "커피 필터 종이가 고깔 모양인 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(B) 같은 필터의 모양 이유: 1936년 바닥이 타원·고깔로 바뀌고 종이가 안쪽 줄 위에 얹혀 더 잘 맞음(DPMA)"
+    },
+    {
+      "title": "아들 공책을 잘라 커피를 내린 엄마",
+      "formula": "F1 ⑦ 인물 호명형",
+      "rationale": "버림: 약속 낱말이 없음(DEC-077). A의 첫 문장 훅으로 씀"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 1936년 고깔 바닥 필터는 독일 특허 DE652010, 필터 봉투는 DE640946으로 특허를 받았대요 (독일 특허청 DPMA)\n· 빨강·초록 필터 상자 색은 1925년 흉내 낸 제품을 막으려고 정한 거래요 (같은 자료)\n· 표백하지 않은 갈색 필터는 1989년에 나왔대요 (멜리타 미국 회사 연혁)\n· 처음 필터는 1908년 멜리타 벤츠가 아들 공책 종이로 만들었어요 (DPMA)\n📹 영상 출처(유튜브): DW Deutsch, LWL Westfalen im Film",
+  "hashtags": [
+    "커피필터",
+    "멜리타",
+    "드립커피",
+    "발명",
+    "생활상식",
+    "커피"
+  ],
+  "upload_description": "커피 필터 종이가 고깔 모양이 된 이유, 1936년에 바뀐 필터 바닥\n#커피필터 #멜리타 #드립커피 #발명 #생활상식 #커피 #쇼츠",
+  "angle_diff_note": "B: 왜 고깔인가 — 둥근 놋쇠 컵·납작한 종이 → 1936 타원·고깔 바닥 → 안쪽 줄 위에 얹힌 종이. A는 왜 종이였나(그 전 커피·체의 한계·공책 종이)",
+  "fact_sources": [
+    {
+      "claim": "#1 그 전엔 뜨거운 물을 가루에 붓고 가루가 가라앉길 기다림 → 그래서 커피 주전자는 찻주전자와 달리 주둥이가 위",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Bis dahin wurde das Getränk meist gebrüht, indem man heißes Wasser auf gemahlene Kaffeebohnen goss und wartete, bis sich das Pulver am Boden der Kanne einigermaßen abgesetzt hatte (deswegen haben Kaffeekannen – im Gegensatz zu Teekannen, in denen die Blätter oben schwimmen – die Tülle oben)."
+    },
+    {
+      "claim": "#2 체로 거르면 구멍이 작아 막히거나 커서 가루가 컵에 들어감, 가루가 불쾌한 뒷맛",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "denn die Löcher im Sieb waren meist entweder zu klein und verstopften oder aber zu groß und der Satz schwamm doch wieder größtenteils in der Tasse. … Und der Kaffeesatz verursachte einen unangenehmen Nachgeschmack."
+    },
+    {
+      "claim": "#3 드레스덴 주부 멜리타 벤츠, 컵 속 가루와 쓴맛이 싫었음",
+      "source": "https://web.archive.org/web/20251212033816/https://www.melitta-group.com/en/unternehmen/unsere-geschichte/1908",
+      "quote": "Dresden-based housewife Melitta Bentz … is bothered by the sentence in the cup and the very bitter taste it triggers."
+    },
+    {
+      "claim": "#4 놋쇠 통 바닥에 망치와 못으로 구멍, 아들 학교 공책의 압지(잉크 닦는 종이)를 잘라 필터로",
+      "source": "https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/14_kaffeefilter.pdf",
+      "quote": "Ein Messingtopf, in dessen Boden sie Löcher mit Hammer und Nagel geschlagen hatte, sowie ein zurechtgeschnittenes Löschblatt aus dem Schulheft ihres Sohnes als Filterpapier"
+    },
+    {
+      "claim": "#5 종이 커피 필터의 시작",
+      "source": "https://web.archive.org/web/20260218023851/https://www.melitta.com/en/About-Us/Our_Passion_through_the_years",
+      "quote": "punched holes in a brass cup and lined it with a sheet of her son's blotting paper. In that moment, the paper coffee filter was born."
+    },
+    {
+      "claim": "#6 1908년 6월 20일 실용신안(Gebrauchsmuster) 출원, 7월 8일 등록",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "meldete sie am 20. Juni 1908 beim Kaiserlichen Patentamt als Gebrauchsmuster an … mit Registrierung vom 8. Juli 1908"
+    },
+    {
+      "claim": "#7 1909 라이프치히 박람회에서 1,200개 넘게 팔림",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "1909 wurden die Filter auf der Leipziger Messe vorgestellt und mit über 1.200 verkauften Exemplaren ein großer Erfolg."
+    },
+    {
+      "claim": "#8 1908년 12월 회사 등록, 시작 자본 72페니히, 집 방 하나(고정댓글)",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Schon am 15. Dezember 1908 folgte die Eintragung der neuen Firma ins Handelsregister … Startkapital von 72 Reichspfennigen war zunächst ein Zimmer in der Dresdner Wohnung"
+    },
+    {
+      "claim": "#9 남편은 가게 진열창에서 시연, 멜리타는 커피 모임에서 시연, 두 아들은 손수레로 배달(고정댓글)",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Dann führte er den Filter in den Schaufenstern der Läden vor … demonstrierte ihren Filter bei privaten Kaffeekränzchen … sie lieferten die Ware per Bollerwagen an die ersten Kunden aus."
+    },
+    {
+      "claim": "#10 1911년 '멜리타' 상표 등록, 지금도 유효(고정댓글)",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Sie ließen 1911 die Wortmarke „Melitta“ für „Kaffeefilter“ … eintragen. Beide sind noch heute gültig."
+    },
+    {
+      "claim": "#11 1932~1937 둥근 금속 필터를 도자기 빠른 필터로 발전, 처음엔 납작한 종이를 알루미늄 누르개로 눌러 모양을 잡음",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Zwischen 1932 und 1937 entwickelte das Unternehmen der Familie Bentz den Metall-Rundfilter zum Schnellfilter aus Porzellan weiter. Dazu wurde anfangs planes Filterpapier benutzt, das durch einen Aluminium-Eindrücker in die richtige Form kam."
+    },
+    {
+      "claim": "#12 1936년 도자기 필터 바닥이 타원이 되고 아래로 좁아짐(특허 DE652010), 맞춘 필터 봉투 개발, 종이가 안쪽 벽 줄 위에 얹혀 모양에 더 잘 맞음, 이 모양을 거의 지금까지 유지",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "1936 erhielt der Porzellan-Filter eine neue Form: Der Boden war fortan oval und lief konisch zu … Dazu entwickelte die Firma passende Filtertüten, die sich der Form des Filtergefäßes besser anpassten, da das Filterpapier auf den Rippen der Innenwandung auflag. Diese Form des Filters und der Filtertüten behielt das Unternehmen praktisch bis heute bei. Die Filtertüte wurde unter der Nummer DE640946 patentiert."
+    },
+    {
+      "claim": "#13 1925년 흉내 낸 제품을 막으려 빨강·초록 포장(고정댓글)",
+      "source": "https://web.archive.org/web/20260113101130/https://dpma.de/dpma/veroeffentlichungen/patentefrauen/melittabentz/index.html",
+      "quote": "Zum Schutz vor Nachahmern führte Melitta 1925 die heute noch übliche rot-grüne Farbkombination für ihre Filterpapierpackungen ein"
+    },
+    {
+      "claim": "#14 1989년 표백하지 않은 갈색 필터(고정댓글)",
+      "source": "https://web.archive.org/web/20260218023851/https://www.melitta.com/en/About-Us/Our_Passion_through_the_years",
+      "quote": "1989 The 1st company to introduce Natural Brown® filters made from unbleached pulp"
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 인물 서사 vs B 이유 질문, 마무리 A 펀치라인(②) vs B 한 줄 평(①)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 이유 질문 훅(①)",
+      "text": "커피 필터 종이가 / 고깔 모양인 이유? /"
+    },
+    {
+      "stage": "1단계: 앞 - 처음 모양",
+      "text": "멜리타 벤츠가 / 처음 만든 필터는 / 동그란 놋쇠 컵이었음 /"
+    },
+    {
+      "stage": "1단계: 앞 - 도자기 필터",
+      "text": "1930년대엔 / 도자기 필터로 / 바꿨는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 납작한 종이",
+      "text": "처음엔 납작한 종이를 / 알루미늄 누르개로 / 꾹 눌러 / 모양을 잡았다고 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "text": "근데 1936년 / 필터 바닥이 / 길쭉한 타원이 되고 / 아래로 갈수록 / 좁아졌음 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "text": "여기 꼭 맞는 / 고깔 종이 봉투도 / 새로 만들었는데 /"
+    },
+    {
+      "stage": "3단계: 본문 - 이유 걸기(⑩)",
+      "text": "이게 왜 / 더 나았냐면 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "text": "필터 안쪽 벽의 / 볼록한 줄 위에 / 종이가 얹혀서 / 컵 모양에 / 더 잘 맞았다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 지금까지",
+      "text": "멜리타는 이 모양을 / 지금까지 / 거의 그대로 씀 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "text": "필터 안 줄무늬가 / 사실 종이 / 받침이었네 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 이유 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "커피 필터 종이가 고깔 모양인 이유?",
+      "display_text": "커피 필터 종이가",
+      "tts_text": "커피 필터 종이가",
+      "highlight_word": "종이",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 이유 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "커피 필터 종이가 고깔 모양인 이유?",
+      "display_text": "고깔 모양인 이유?",
+      "tts_text": "고깔 모양인 이유?",
+      "highlight_word": "고깔",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "멜리타 벤츠가 처음 만든 필터는 동그란 놋쇠 컵이었음",
+      "display_text": "멜리타 벤츠가",
+      "tts_text": "멜리타 벤츠가",
+      "highlight_word": "멜리타 벤츠",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "멜리타 벤츠가 처음 만든 필터는 동그란 놋쇠 컵이었음",
+      "display_text": "처음 만든 필터는",
+      "tts_text": "처음 만든 필터는",
+      "highlight_word": "처음",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 처음 모양",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "멜리타 벤츠가 처음 만든 필터는 동그란 놋쇠 컵이었음",
+      "display_text": "동그란 놋쇠 컵이었음",
+      "tts_text": "동그란 놋쇠 컵이었음",
+      "highlight_word": "동그란",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "천구백삼십 년대엔 도자기 필터로 바꿨는데",
+      "display_text": "1930년대엔",
+      "tts_text": "천구백삼십 년대엔",
+      "highlight_word": "1930년대",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "천구백삼십 년대엔 도자기 필터로 바꿨는데",
+      "display_text": "도자기 필터로",
+      "tts_text": "도자기 필터로",
+      "highlight_word": "도자기",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 도자기 필터",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "천구백삼십 년대엔 도자기 필터로 바꿨는데",
+      "display_text": "바꿨는데",
+      "tts_text": "바꿨는데",
+      "highlight_word": "바꿨는데",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "처음엔 납작한 종이를 알루미늄 누르개로 꾹 눌러 모양을 잡았다고",
+      "display_text": "처음엔 납작한 종이를",
+      "tts_text": "처음엔 납작한 종이를",
+      "highlight_word": "납작한",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "처음엔 납작한 종이를 알루미늄 누르개로 꾹 눌러 모양을 잡았다고",
+      "display_text": "알루미늄 누르개로",
+      "tts_text": "알루미늄 누르개로",
+      "highlight_word": "누르개",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "처음엔 납작한 종이를 알루미늄 누르개로 꾹 눌러 모양을 잡았다고",
+      "display_text": "꾹 눌러",
+      "tts_text": "꾹 눌러",
+      "highlight_word": "꾹",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 납작한 종이",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "처음엔 납작한 종이를 알루미늄 누르개로 꾹 눌러 모양을 잡았다고",
+      "display_text": "모양을 잡았다고",
+      "tts_text": "모양을 잡았다고",
+      "highlight_word": "모양",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음",
+      "display_text": "근데 1936년",
+      "tts_text": "근데 천구백삼십육 년",
+      "highlight_word": "1936년",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음",
+      "display_text": "필터 바닥이",
+      "tts_text": "필터 바닥이",
+      "highlight_word": "바닥",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음",
+      "display_text": "길쭉한 타원이 되고",
+      "tts_text": "길쭉한 타원이 되고",
+      "highlight_word": "타원",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음",
+      "display_text": "아래로 갈수록",
+      "tts_text": "아래로 갈수록",
+      "highlight_word": "아래로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바닥이 바뀜",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음",
+      "display_text": "좁아졌음",
+      "tts_text": "좁아졌음",
+      "highlight_word": "좁아졌음",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "여기 꼭 맞는 고깔 종이 봉투도 새로 만들었는데",
+      "display_text": "여기 꼭 맞는",
+      "tts_text": "여기 꼭 맞는",
+      "highlight_word": "꼭 맞는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "여기 꼭 맞는 고깔 종이 봉투도 새로 만들었는데",
+      "display_text": "고깔 종이 봉투도",
+      "tts_text": "고깔 종이 봉투도",
+      "highlight_word": "고깔",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 고깔 봉투",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "여기 꼭 맞는 고깔 종이 봉투도 새로 만들었는데",
+      "display_text": "새로 만들었는데",
+      "tts_text": "새로 만들었는데",
+      "highlight_word": "새로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유 걸기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 왜 더 나았냐면",
+      "display_text": "이게 왜",
+      "tts_text": "이게 왜",
+      "highlight_word": "왜",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 이유 걸기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이게 왜 더 나았냐면",
+      "display_text": "더 나았냐면",
+      "tts_text": "더 나았냐면",
+      "highlight_word": "나았냐면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고",
+      "display_text": "필터 안쪽 벽의",
+      "tts_text": "필터 안쪽 벽의",
+      "highlight_word": "안쪽 벽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고",
+      "display_text": "볼록한 줄 위에",
+      "tts_text": "볼록한 줄 위에",
+      "highlight_word": "볼록한 줄",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고",
+      "display_text": "종이가 얹혀서",
+      "tts_text": "종이가 얹혀서",
+      "highlight_word": "얹혀서",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고",
+      "display_text": "컵 모양에",
+      "tts_text": "컵 모양에",
+      "highlight_word": "컵 모양",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 줄 위에 얹힌 종이",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고",
+      "display_text": "더 잘 맞았다고",
+      "tts_text": "더 잘 맞았다고",
+      "highlight_word": "잘 맞았다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "멜리타는 이 모양을 지금까지 거의 그대로 씀",
+      "display_text": "멜리타는 이 모양을",
+      "tts_text": "멜리타는 이 모양을",
+      "highlight_word": "이 모양",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "멜리타는 이 모양을 지금까지 거의 그대로 씀",
+      "display_text": "지금까지",
+      "tts_text": "지금까지",
+      "highlight_word": "지금까지",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 지금까지",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "멜리타는 이 모양을 지금까지 거의 그대로 씀",
+      "display_text": "거의 그대로 씀",
+      "tts_text": "거의 그대로 씀",
+      "highlight_word": "그대로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "필터 안 줄무늬가 사실 종이 받침이었네",
+      "display_text": "필터 안 줄무늬가",
+      "tts_text": "필터 안 줄무늬가",
+      "highlight_word": "줄무늬",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "필터 안 줄무늬가 사실 종이 받침이었네",
+      "display_text": "사실 종이",
+      "tts_text": "사실 종이",
+      "highlight_word": "종이",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "필터 안 줄무늬가 사실 종이 받침이었네",
+      "display_text": "받침이었네",
+      "tts_text": "받침이었네",
+      "highlight_word": "받침",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "커피 필터 종이가 고깔 모양인 이유?. 멜리타 벤츠가 처음 만든 필터는 동그란 놋쇠 컵이었음. 천구백삼십 년대엔 도자기 필터로 바꿨는데. 처음엔 납작한 종이를 알루미늄 누르개로 꾹 눌러 모양을 잡았다고. 근데 천구백삼십육 년 필터 바닥이 길쭉한 타원이 되고 아래로 갈수록 좁아졌음. 여기 꼭 맞는 고깔 종이 봉투도 새로 만들었는데. 이게 왜 더 나았냐면. 필터 안쪽 벽의 볼록한 줄 위에 종이가 얹혀서 컵 모양에 더 잘 맞았다고. 멜리타는 이 모양을 지금까지 거의 그대로 씀. 필터 안 줄무늬가 사실 종이 받침이었네"
+}

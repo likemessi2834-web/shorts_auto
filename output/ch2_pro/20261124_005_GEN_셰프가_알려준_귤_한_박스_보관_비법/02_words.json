@@ -1,0 +1,353 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 30.63,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_0",
+      "display_text": "이 귤",
+      "highlight_word": "귤",
+      "start_sec": 0.0,
+      "end_sec": 0.5,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_0",
+      "display_text": "얼렸다 녹인 거야",
+      "highlight_word": "얼렸다",
+      "start_sec": 0.5,
+      "end_sec": 1.52,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_1",
+      "display_text": "방금 깐 귤이랑",
+      "highlight_word": "방금",
+      "start_sec": 1.52,
+      "end_sec": 2.4,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 결과 먼저 훅(얼렸다 녹인 귤 단면) + 비교",
+      "sentence_group_id": "1단계_1",
+      "display_text": "거의 비슷하지?",
+      "highlight_word": "비슷하지?",
+      "start_sec": 2.4,
+      "end_sec": 3.42,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "display_text": "김대석 셰프는",
+      "highlight_word": "셰프는",
+      "start_sec": 3.42,
+      "end_sec": 4.15,
+      "duration_sec": 0.73
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "display_text": "먹을 기간 따라",
+      "highlight_word": "기간",
+      "start_sec": 4.15,
+      "end_sec": 4.87,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 셰프는 먹을 기간 따라 보관법을 나눔",
+      "sentence_group_id": "1단계_2",
+      "display_text": "보관법을 나눠",
+      "highlight_word": "나눠",
+      "start_sec": 4.87,
+      "end_sec": 5.92,
+      "duration_sec": 1.05
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 금방 먹을 귤도 씻는 게 먼저",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 금방 먹을 귤도",
+      "highlight_word": "금방",
+      "start_sec": 5.92,
+      "end_sec": 6.94,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 금방 먹을 귤도 씻는 게 먼저",
+      "sentence_group_id": "2단계_0",
+      "display_text": "씻는 게 먼저래",
+      "highlight_word": "씻는",
+      "start_sec": 6.94,
+      "end_sec": 8.03,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "display_text": "미지근한 물에",
+      "highlight_word": "미지근한",
+      "start_sec": 8.03,
+      "end_sec": 8.73,
+      "duration_sec": 0.7
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "display_text": "베이킹소다 두 스푼",
+      "highlight_word": "베이킹소다",
+      "start_sec": 8.73,
+      "end_sec": 9.72,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_0",
+      "display_text": "식초 두 스푼 풀어",
+      "highlight_word": "식초",
+      "start_sec": 9.72,
+      "end_sec": 11.01,
+      "duration_sec": 1.29
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_1",
+      "display_text": "상한 건 빼고",
+      "highlight_word": "상한",
+      "start_sec": 11.01,
+      "end_sec": 11.72,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_1",
+      "display_text": "10분 담가 둬",
+      "highlight_word": "10분",
+      "start_sec": 11.72,
+      "end_sec": 12.78,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_2",
+      "display_text": "그래야 잔류 농약이랑",
+      "highlight_word": "잔류 농약",
+      "start_sec": 12.78,
+      "end_sec": 13.76,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_2",
+      "display_text": "미생물이 빠진대",
+      "highlight_word": "미생물",
+      "start_sec": 13.76,
+      "end_sec": 14.91,
+      "duration_sec": 1.15
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_3",
+      "display_text": "한 번 더 헹구고",
+      "highlight_word": "헹구고",
+      "start_sec": 14.91,
+      "end_sec": 15.72,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_3",
+      "display_text": "물기는 하나씩 닦아",
+      "highlight_word": "하나씩",
+      "start_sec": 15.72,
+      "end_sec": 17.05,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_4",
+      "display_text": "상자엔 키친타올 깔고",
+      "highlight_word": "키친타올",
+      "start_sec": 17.05,
+      "end_sec": 18.23,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_4",
+      "display_text": "틈 있게 쌓는 거야",
+      "highlight_word": "틈",
+      "start_sec": 18.23,
+      "end_sec": 19.46,
+      "duration_sec": 1.23
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_5",
+      "display_text": "위에도 한 장 덮고",
+      "highlight_word": "덮고",
+      "start_sec": 19.46,
+      "end_sec": 20.37,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_5",
+      "display_text": "뚜껑은 살짝만 닫아",
+      "highlight_word": "살짝만",
+      "start_sec": 20.37,
+      "end_sec": 21.71,
+      "duration_sec": 1.34
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "display_text": "햇빛 안 드는",
+      "highlight_word": "햇빛",
+      "start_sec": 21.71,
+      "end_sec": 22.33,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "display_text": "베란다나 다용도실이",
+      "highlight_word": "베란다",
+      "start_sec": 22.33,
+      "end_sec": 23.47,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_6",
+      "display_text": "딱 좋대",
+      "highlight_word": "딱",
+      "start_sec": 23.47,
+      "end_sec": 24.28,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_7",
+      "display_text": "실온은 따뜻해서",
+      "highlight_word": "실온은",
+      "start_sec": 24.28,
+      "end_sec": 25.19,
+      "duration_sec": 0.91
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_7",
+      "display_text": "빨리 상하거든",
+      "highlight_word": "상하거든",
+      "start_sec": 25.19,
+      "end_sec": 26.28,
+      "duration_sec": 1.09
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "display_text": "오래 먹을 거면",
+      "highlight_word": "오래",
+      "start_sec": 26.28,
+      "end_sec": 27.03,
+      "duration_sec": 0.75
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "display_text": "밀폐용기에 담아",
+      "highlight_word": "밀폐용기",
+      "start_sec": 27.03,
+      "end_sec": 27.79,
+      "duration_sec": 0.76
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 세척(베이킹소다·식초 10분) → 이유(농약·미생물) → 헹굼·물기 → 키친타올 상자 → 서늘한 곳 → 냉동",
+      "sentence_group_id": "3단계_8",
+      "display_text": "얼려 두면 돼",
+      "highlight_word": "얼려",
+      "start_sec": 27.79,
+      "end_sec": 28.71,
+      "duration_sec": 0.92
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "저장해 놨다가",
+      "highlight_word": "저장",
+      "start_sec": 28.71,
+      "end_sec": 29.45,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - CTA(④ 저장)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "귤 박스 오면 해 봐",
+      "highlight_word": "귤 박스",
+      "start_sec": 29.45,
+      "end_sec": 30.63,
+      "duration_sec": 1.18
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.5,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 5.88,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 금방 먹을 귤') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.993,
+    "bgm_under_db": -15.3
+  }
+}
