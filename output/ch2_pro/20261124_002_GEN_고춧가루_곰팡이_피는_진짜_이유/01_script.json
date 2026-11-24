@@ -1,0 +1,506 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "고춧가루 보관 — 소탐대실(Sotam) 취재: 농촌진흥청 저장 실험 + 순천대 김중범 교수 인터뷰 (제휴 링크 없음)",
+  "upload_short_title": "고춧가루에 곰팡이 피는 진짜 이유",
+  "selected_banner_title": "냉동실 고춧가루\n큰일 난다고?",
+  "banner_highlight_word": "큰일",
+  "selected_formula": "① 상식 파괴/역설",
+  "selection_reason": "T-116b B: A와 같은 소재(고춧가루 보관), 다른 원본(소탐대실 취재 영상)으로 '곰팡이 원인' 각도. 훅은 A(셰프 질문)와 다른 소문 확인 질문(들어 봤어?), 꺾기는 원인 반전(R-42: 추워서가 아니라 원래 있던 곰팡이가 얼어 버팀), 마무리는 A(③)와 다른 ⑧ 권유 + 훅 회수.",
+  "title_candidates": [
+    {
+      "title": "고춧가루에 곰팡이 피는 진짜 이유",
+      "formula": "F1-④",
+      "rationale": "09:51 화면 \"그러니까 고춧가루에 곰팡이가 생기는 가장 큰 원인은 공기와 습도다\" / 07:04 교수 \"곰팡이 균은 절대 호기성 균입니다\""
+    },
+    {
+      "title": "고춧가루 냉동실 보관하면 큰일? 교수의 답",
+      "formula": "F1-①",
+      "rationale": "00:04 \"고춧가루 냉동실에 보관하면 큰일납니다\" / 09:06 교수 \"세 가지 온도 조건 어디에 보관하셔도 좋다\""
+    },
+    {
+      "title": "냉동실 고춧가루 곰팡이의 비밀",
+      "formula": "F1-②",
+      "rationale": "03:47~04:19 연구원 답 \"이미 곰팡이가 포자나 균사 형태로 고춧가루에 먼저 있었기 때문\""
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "text": "고춧가루 냉동실에 / 넣으면 큰일 난다는 / 말 들어 봤어? / "
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "text": "근거는 / 농촌진흥청 실험이야 / 곰팡이가 더 나온 게 / 10도가 아니라 / 영하 20도랑 0도였거든 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "text": "근데 추워서 / 생긴 게 아니래 / 원래 가루에 있던 / 곰팡이가 얼어서 / 안 죽고 남은 거야 / "
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "text": "순천대 김중범 교수는 / 곰팡이가 자라려면 / 세 가지가 필요하대 / 온도 그리고 / 공기랑 습도 / 특히 곰팡이는 / 공기가 없으면 / 자라질 못하거든 / 그래서 공기랑 / 습기만 막으면 / 새 곰팡이는 안 생겨 / 온도랑 상관없이 / 곰팡이 없는 가루면 / 맛은 냉동이 낫다는데 / 하얗거나 까맣게 / 곰팡이 핀 게 보이면 / 통째로 버리기 / "
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧) + 훅 회수",
+      "text": "냉동실 탓 말고 / 공기부터 막아 봐 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고춧가루 냉동실에 넣으면 큰일 난다는 말 들어 봤어?",
+      "tts_text": "고춧가루 냉동실에",
+      "display_text": "고춧가루 냉동실에",
+      "highlight_word": "냉동실에",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "search result chili powder freezer"
+    },
+    {
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고춧가루 냉동실에 넣으면 큰일 난다는 말 들어 봤어?",
+      "tts_text": "넣으면 큰일 난다는",
+      "display_text": "넣으면 큰일 난다는",
+      "highlight_word": "큰일",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "woman surprised"
+    },
+    {
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "고춧가루 냉동실에 넣으면 큰일 난다는 말 들어 봤어?",
+      "tts_text": "말 들어 봤어?",
+      "display_text": "말 들어 봤어?",
+      "highlight_word": "들어",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "woman surprised"
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "근거는 농촌진흥청 실험이야",
+      "tts_text": "근거는",
+      "display_text": "근거는",
+      "highlight_word": "근거는",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "RDA building"
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "근거는 농촌진흥청 실험이야",
+      "tts_text": "농촌진흥청 실험이야",
+      "display_text": "농촌진흥청 실험이야",
+      "highlight_word": "농촌진흥청",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "press release on screen"
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "곰팡이가 더 나온 게 십 도가 아니라 영하 이십 도랑 영 도였거든",
+      "tts_text": "곰팡이가 더 나온 게",
+      "display_text": "곰팡이가 더 나온 게",
+      "highlight_word": "더",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "graph four temperatures"
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "곰팡이가 더 나온 게 십 도가 아니라 영하 이십 도랑 영 도였거든",
+      "tts_text": "십 도가 아니라",
+      "display_text": "10도가 아니라",
+      "highlight_word": "10도가",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "graph four temperatures"
+    },
+    {
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "곰팡이가 더 나온 게 십 도가 아니라 영하 이십 도랑 영 도였거든",
+      "tts_text": "영하 이십 도랑 영 도였거든",
+      "display_text": "영하 20도랑 0도였거든",
+      "highlight_word": "영하 20도랑",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "graph -20 0"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 추워서 생긴 게 아니래",
+      "tts_text": "근데 추워서",
+      "display_text": "근데 추워서",
+      "highlight_word": "추워서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "freezer opening"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 추워서 생긴 게 아니래",
+      "tts_text": "생긴 게 아니래",
+      "display_text": "생긴 게 아니래",
+      "highlight_word": "아니래",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "chili bag in freezer"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "원래 가루에 있던 곰팡이가 얼어서 안 죽고 남은 거야",
+      "tts_text": "원래 가루에 있던",
+      "display_text": "원래 가루에 있던",
+      "highlight_word": "원래",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "spores animation on bag"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "원래 가루에 있던 곰팡이가 얼어서 안 죽고 남은 거야",
+      "tts_text": "곰팡이가 얼어서",
+      "display_text": "곰팡이가 얼어서",
+      "highlight_word": "얼어서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "spores animation on bag"
+    },
+    {
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "원래 가루에 있던 곰팡이가 얼어서 안 죽고 남은 거야",
+      "tts_text": "안 죽고 남은 거야",
+      "display_text": "안 죽고 남은 거야",
+      "highlight_word": "안 죽고",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "bag in freezer"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "순천대 김중범 교수는 곰팡이가 자라려면 세 가지가 필요하대",
+      "tts_text": "순천대 김중범 교수는",
+      "display_text": "순천대 김중범 교수는",
+      "highlight_word": "김중범",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "순천대 김중범 교수는 곰팡이가 자라려면 세 가지가 필요하대",
+      "tts_text": "곰팡이가 자라려면",
+      "display_text": "곰팡이가 자라려면",
+      "highlight_word": "자라려면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "순천대 김중범 교수는 곰팡이가 자라려면 세 가지가 필요하대",
+      "tts_text": "세 가지가 필요하대",
+      "display_text": "세 가지가 필요하대",
+      "highlight_word": "세 가지가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "온도 그리고 공기랑 습도",
+      "tts_text": "온도 그리고",
+      "display_text": "온도 그리고",
+      "highlight_word": "온도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "온도 그리고 공기랑 습도",
+      "tts_text": "공기랑 습도",
+      "display_text": "공기랑 습도",
+      "highlight_word": "공기랑",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "특히 곰팡이는 공기가 없으면 자라질 못하거든",
+      "tts_text": "특히 곰팡이는",
+      "display_text": "특히 곰팡이는",
+      "highlight_word": "특히",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "특히 곰팡이는 공기가 없으면 자라질 못하거든",
+      "tts_text": "공기가 없으면",
+      "display_text": "공기가 없으면",
+      "highlight_word": "없으면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "특히 곰팡이는 공기가 없으면 자라질 못하거든",
+      "tts_text": "자라질 못하거든",
+      "display_text": "자라질 못하거든",
+      "highlight_word": "못하거든",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 공기랑 습기만 막으면 새 곰팡이는 안 생겨 온도랑 상관없이",
+      "tts_text": "그래서 공기랑",
+      "display_text": "그래서 공기랑",
+      "highlight_word": "공기랑",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "zipper bag pressing air"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 공기랑 습기만 막으면 새 곰팡이는 안 생겨 온도랑 상관없이",
+      "tts_text": "습기만 막으면",
+      "display_text": "습기만 막으면",
+      "highlight_word": "막으면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "zipper bag pressing air"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 공기랑 습기만 막으면 새 곰팡이는 안 생겨 온도랑 상관없이",
+      "tts_text": "새 곰팡이는 안 생겨",
+      "display_text": "새 곰팡이는 안 생겨",
+      "highlight_word": "새 곰팡이는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "chili powder on plate"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그래서 공기랑 습기만 막으면 새 곰팡이는 안 생겨 온도랑 상관없이",
+      "tts_text": "온도랑 상관없이",
+      "display_text": "온도랑 상관없이",
+      "highlight_word": "상관없이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "chili powder on plate"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "곰팡이 없는 가루면 맛은 냉동이 낫다는데",
+      "tts_text": "곰팡이 없는 가루면",
+      "display_text": "곰팡이 없는 가루면",
+      "highlight_word": "없는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "곰팡이 없는 가루면 맛은 냉동이 낫다는데",
+      "tts_text": "맛은 냉동이 낫다는데",
+      "display_text": "맛은 냉동이 낫다는데",
+      "highlight_word": "냉동이",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "하얗거나 까맣게 곰팡이 핀 게 보이면 통째로 버리기",
+      "tts_text": "하얗거나 까맣게",
+      "display_text": "하얗거나 까맣게",
+      "highlight_word": "하얗거나",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "하얗거나 까맣게 곰팡이 핀 게 보이면 통째로 버리기",
+      "tts_text": "곰팡이 핀 게 보이면",
+      "display_text": "곰팡이 핀 게 보이면",
+      "highlight_word": "핀 게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "하얗거나 까맣게 곰팡이 핀 게 보이면 통째로 버리기",
+      "tts_text": "통째로 버리기",
+      "display_text": "통째로 버리기",
+      "highlight_word": "통째로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "professor interview"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "냉동실 탓 말고 공기부터 막아 봐",
+      "tts_text": "냉동실 탓 말고",
+      "display_text": "냉동실 탓 말고",
+      "highlight_word": "탓",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "container into freezer"
+    },
+    {
+      "stage": "4단계: 끝 - 권유(⑧) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "냉동실 탓 말고 공기부터 막아 봐",
+      "tts_text": "공기부터 막아 봐",
+      "display_text": "공기부터 막아 봐",
+      "highlight_word": "공기부터",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "container into freezer"
+    }
+  ],
+  "clean_tts_text": "고춧가루 냉동실에 넣으면 큰일 난다는 말 들어 봤어?. 근거는 농촌진흥청 실험이야. 곰팡이가 더 나온 게 십 도가 아니라 영하 이십 도랑 영 도였거든. 근데 추워서 생긴 게 아니래. 원래 가루에 있던 곰팡이가 얼어서 안 죽고 남은 거야. 순천대 김중범 교수는 곰팡이가 자라려면 세 가지가 필요하대. 온도 그리고 공기랑 습도. 특히 곰팡이는 공기가 없으면 자라질 못하거든. 그래서 공기랑 습기만 막으면 새 곰팡이는 안 생겨 온도랑 상관없이. 곰팡이 없는 가루면 맛은 냉동이 낫다는데. 하얗거나 까맣게 곰팡이 핀 게 보이면 통째로 버리기. 냉동실 탓 말고 공기부터 막아 봐.",
+  "pinned_comment_tmi": "📌 영상 속 내용 (소탐대실 취재, 순천대 김중범 교수)\n· '고춧가루 냉동실에 넣으면 큰일 난다'는 말의 근거는 농촌진흥청 실험(2019 보도자료) — 영하 20도·0도에 둔 고춧가루에서 10도보다 곰팡이가 많이 나온 구간이 있었음\n· 연구원 답변: 낮은 온도에서 곰팡이가 새로 생긴 게 아니라, 고춧가루에 이미 있던 곰팡이 포자·균사가 얼어서 죽지 않고 보존된 것\n· 김중범 교수: 곰팡이가 자라는 데 중요한 조건은 온도·공기·습도 세 가지. 곰팡이는 공기가 있어야 자라는 균이라 공기를 막으면 자라지 못함\n· 공기와 습도만 막으면 온도와 상관없이 곰팡이가 새로 생기지 않음. 곰팡이에 오염되지 않은 고춧가루라면, 품질(매운맛·색깔)을 생각할 때 빛이 차단되는 냉동 보관이 더 낫다고 함. 오염됐다고 가정하면 공기·습기를 막고 상온에 두는 쪽이 곰팡이로부터 조금 더 안전하다고 함\n· 하얗게 또는 까맣게 곰팡이가 핀 식품은 먹지 말고 전부 버리기 — 포자가 전체에 퍼져 있을 수 있음\n\n🎬 영상에 못 담은 비하인드\n· 연구원에게 다시 물어보니 25도·30도에서도 곰팡이 양은 10도와 비슷했다고 함\n· 교수 설명: 곰팡이를 일부러 묻히고 공기·습기를 막은 실험에서는 냉동한 곳에서 곰팡이가 죽지 않고 남았고, 상온에서는 사라짐\n· 취재진은 지퍼백에 나눠 담아 밀폐 용기에 넣고 냉동실에 두기로 함\n\n📹 클립 출처: 소탐대실 「[ENG] This Video Ends the Chili Powder Storage Debate」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 추워서 / 생긴 게 아니래",
+      "matched_trigger_words": [
+        "근데",
+        "아니래"
+      ],
+      "explanation": "냉동실이 곰팡이를 만든다는 소문을 원인 반전으로 뒤집음"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "순천대 김중범 교수는 / 곰팡이가 자라려면 / 세 가지가 필요하대",
+      "matched_trigger_words": [
+        "농촌진흥청",
+        "교수"
+      ],
+      "explanation": "농진청 실험 그래프·교수 인터뷰 화면을 같은 슬롯에"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "고춧가루 냉동실에 / 넣으면 큰일 난다는 / 말 들어 봤어?",
+      "matched_trigger_words": [
+        "냉동실"
+      ],
+      "explanation": "고춧가루를 냉동실에 둔 집 대상"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "하얗거나 까맣게 / 곰팡이 핀 게 보이면 / 통째로 버리기",
+      "matched_trigger_words": [
+        "곰팡이"
+      ],
+      "explanation": "아까워서 덜어 쓰는 습관"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "냉동실 탓 말고 / 공기부터 막아 봐",
+      "matched_trigger_words": [
+        "공기부터"
+      ],
+      "explanation": "바로 해 볼 행동으로 끝"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "고춧가루 냉동실 보관",
+      "고춧가루 곰팡이 원인",
+      "고춧가루 보관 방법"
+    ],
+    "en": [
+      "chili powder freezer storage mold",
+      "red pepper powder mold"
+    ],
+    "zh": [
+      "辣椒粉 冷冻 发霉",
+      "辣椒粉 保存"
+    ]
+  },
+  "hashtags": [
+    "고춧가루",
+    "고춧가루보관",
+    "곰팡이",
+    "김장",
+    "살림꿀팁"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "음식",
+  "angle_diff_note": "A/B 짝(DEC-069), 이 영상은 B. A = 김대석 셰프TV(XO8Y6qxHFrU) 손 시연 '방법' 각도: 페트병 나눠 담기·굵은/고운·비닐 씌우고 뚜껑·검은 봉투·냉동/냉장·2년. B(20261124_002) = 소탐대실(YAjrXx325w4) 취재 '곰팡이 원인' 각도: 냉동실 큰일 소문·농진청 실험·원래 있던 곰팡이가 얼어 버팀·교수의 세 조건·공기 차단·맛은 냉동·핀 건 통째 버리기. 원본이 서로 달라 클립 겹침 0, 문장 겹침 0. 레퍼런스(꿀타래 등 쇼츠)는 소재 신호로만 보고 클립으로 쓰지 않음.",
+  "fact_sources": [
+    {
+      "claim": "'고춧가루 냉동실에 보관하면 큰일 난다'는 말이 퍼져 있음",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=0",
+      "quote": "00:00~00:05 음성 \"유튜브에 고춧가루만 쳐도 자동 완성되는 문장이 있습니다 고춧가루 냉동실에 보관하면 큰일납니다\""
+    },
+    {
+      "claim": "근거는 농촌진흥청 실험",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=39",
+      "quote": "00:39~00:56 음성 \"주장하는 이들의 영상에 하나같이 등장하는 이름이 있었는데요 ... 농촌진흥청 연구 내용을 살펴봤습니다 ... 사람들이 참고한 농촌진흥청의 연구가 들어간 보도 자료예요\""
+    },
+    {
+      "claim": "10도보다 영하 20도·0도에서 곰팡이가 더 나옴",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=62",
+      "quote": "01:02~01:29 음성 \"-20도 0도 4도 10도에서 ... 10도에서 곰팡이 발생량이 제일 낮았고 -20도에서 비교적 높게 나타났다\" \"몇몇 구간에서는 -20도에 보관한 것보다 0도에 보관한 고춧가루에서 곰팡이가 더 많이 발견된 거죠\""
+    },
+    {
+      "claim": "추워서 생긴 게 아니라 원래 있던 곰팡이가 얼어서 살아남음",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=227",
+      "quote": "03:47~03:58 연구원 답(PD 전달) \"영하 20도 보관 시료에서 곰팡이가 발생한 거는 이미 곰팡이가 포자나 균사 형태로 고춧가루에 먼저 있었기 때문\" / 04:11~04:19 \"곰팡이 균이 발생한 것이 아니라 이미 고춧가루에 있던 균이 죽지 않고 보존되어 발견됐다\""
+    },
+    {
+      "claim": "곰팡이가 자라는 데 중요한 조건 세 가지: 온도·공기·습도 (김중범 교수)",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=369",
+      "quote": "06:09~06:18 교수 \"곰팡이가 생육하는 데는 가장 중요한 조건이 세 가지가 있습니다 첫째 이제 말씀하신 온도가 있고요 두 번째는 공기가 있습니다 그리고 세 번째로 습도가 있습니다\" / 06:16 화면 이름표 \"김중범 순천대학교 식품공학과 교수\""
+    },
+    {
+      "claim": "곰팡이는 공기가 있어야 자라서 공기를 막으면 못 자람",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=424",
+      "quote": "07:04~07:14 교수 \"곰팡이 균은 절대 호기성 균입니다 그래서 공기가 있어야지만 생육이 가능하거든요 ... 공기를 통제하게 되면 생육 자체가 불가능하게 됩니다\""
+    },
+    {
+      "claim": "공기와 습도만 막으면 온도와 상관없이 새 곰팡이가 안 생김",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=591",
+      "quote": "09:51~10:00 내레이션 \"고춧가루에 곰팡이가 생기는 가장 큰 원인은 공기와 습도 공기와 습도만 차단된다면 온도의 높낮이와 관계없이 곰팡이는 새로 발생하지 않는다\" / 09:06~09:21 교수 \"세 가지 온도 조건 어디에 보관하셔도 좋다고 생각합니다 단 습도와 공기를 어떻게 통제했느냐\""
+    },
+    {
+      "claim": "곰팡이가 없는 고춧가루면 맛(품질)은 냉동이 더 나음",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=562",
+      "quote": "09:22~09:37 화면 \"고춧가루의 품질을 생각한다면\" \"만약에 곰팡이가 하나도 없다면 오염되지 않았다면\" \"냉동에 보관하는 게 더 좋을 겁니다\" \"왜냐하면 냉동에 보관하면 빛이 차단되기 때문에\" \"매운맛이라든지 색깔이라든지 분명히 훨씬 더 좋을 것이고요\""
+    },
+    {
+      "claim": "하얗거나 까맣게 핀 곰팡이가 보이면 전부 버리기",
+      "source": "https://www.youtube.com/watch?v=YAjrXx325w4&t=520",
+      "quote": "08:43~08:58 교수 \"곰팡이가 하얗게 피거나 까맣게 핀 부분이 있는 식품은 절대로 드시면 안 되고요 ... 포자가 식품 전체에 퍼져 있을 확률이 있기 때문에 전부 폐기하고 드시지 않는 게 좋겠습니다\""
+    }
+  ],
+  "ab_variant": {
+    "variant": "B",
+    "pair_folder": "20261124_001_GEN_고춧가루_페트병에_비닐_씌우는_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 셰프 손 시연 '방법'(페트병·비닐·검은 봉투), B = 다른 원본(소탐대실 취재)의 '곰팡이 원인'(농진청 실험·교수 인터뷰). 원본·클립·문장 모두 다름. 훅·⑦·②·⑧·마무리 유형도 다름",
+    "task": "T-116b"
+  }
+}

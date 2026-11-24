@@ -1,0 +1,353 @@
+{
+  "voice_preset": "sunhi_bright",
+  "voice_fallback_from": "typecast_ch2",
+  "total_duration_sec": 30.75,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "고춧가루 냉동실에",
+      "highlight_word": "냉동실에",
+      "start_sec": 0.0,
+      "end_sec": 0.89,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "넣으면 큰일 난다는",
+      "highlight_word": "큰일",
+      "start_sec": 0.89,
+      "end_sec": 1.87,
+      "duration_sec": 0.98
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 들어 봤어? 소문 훅(냉동실 보관하면 큰일)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "말 들어 봤어?",
+      "highlight_word": "들어",
+      "start_sec": 1.87,
+      "end_sec": 2.82,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "근거는",
+      "highlight_word": "근거는",
+      "start_sec": 2.82,
+      "end_sec": 3.32,
+      "duration_sec": 0.5
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_1",
+      "display_text": "농촌진흥청 실험이야",
+      "highlight_word": "농촌진흥청",
+      "start_sec": 3.32,
+      "end_sec": 4.67,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "display_text": "곰팡이가 더 나온 게",
+      "highlight_word": "더",
+      "start_sec": 4.67,
+      "end_sec": 5.62,
+      "duration_sec": 0.95
+    },
+    {
+      "index": 6,
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "display_text": "10도가 아니라",
+      "highlight_word": "10도가",
+      "start_sec": 5.62,
+      "end_sec": 6.29,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 7,
+      "stage": "1단계: 앞 - 소문의 근거(농진청 실험 결과)",
+      "sentence_group_id": "1단계_2",
+      "display_text": "영하 20도랑 0도였거든",
+      "highlight_word": "영하 20도랑",
+      "start_sec": 6.29,
+      "end_sec": 7.86,
+      "duration_sec": 1.57
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "근데 추워서",
+      "highlight_word": "추워서",
+      "start_sec": 7.86,
+      "end_sec": 8.47,
+      "duration_sec": 0.61
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_0",
+      "display_text": "생긴 게 아니래",
+      "highlight_word": "아니래",
+      "start_sec": 8.47,
+      "end_sec": 9.48,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 10,
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "원래 가루에 있던",
+      "highlight_word": "원래",
+      "start_sec": 9.48,
+      "end_sec": 10.29,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 11,
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "곰팡이가 얼어서",
+      "highlight_word": "얼어서",
+      "start_sec": 10.29,
+      "end_sec": 10.97,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 12,
+      "stage": "2단계: 꺾기 - 원인 반전(추워서 생긴 게 아니라 원래 있던 곰팡이가 버팀)",
+      "sentence_group_id": "2단계_1",
+      "display_text": "안 죽고 남은 거야",
+      "highlight_word": "안 죽고",
+      "start_sec": 10.97,
+      "end_sec": 12.08,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "display_text": "순천대 김중범 교수는",
+      "highlight_word": "김중범",
+      "start_sec": 12.08,
+      "end_sec": 13.25,
+      "duration_sec": 1.17
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "display_text": "곰팡이가 자라려면",
+      "highlight_word": "자라려면",
+      "start_sec": 13.25,
+      "end_sec": 14.27,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_0",
+      "display_text": "세 가지가 필요하대",
+      "highlight_word": "세 가지가",
+      "start_sec": 14.27,
+      "end_sec": 15.55,
+      "duration_sec": 1.28
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_1",
+      "display_text": "온도 그리고",
+      "highlight_word": "온도",
+      "start_sec": 15.55,
+      "end_sec": 16.17,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_1",
+      "display_text": "공기랑 습도",
+      "highlight_word": "공기랑",
+      "start_sec": 16.17,
+      "end_sec": 17.24,
+      "duration_sec": 1.07
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "특히 곰팡이는",
+      "highlight_word": "특히",
+      "start_sec": 17.24,
+      "end_sec": 17.98,
+      "duration_sec": 0.74
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "공기가 없으면",
+      "highlight_word": "없으면",
+      "start_sec": 17.98,
+      "end_sec": 18.67,
+      "duration_sec": 0.69
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_2",
+      "display_text": "자라질 못하거든",
+      "highlight_word": "못하거든",
+      "start_sec": 18.67,
+      "end_sec": 19.81,
+      "duration_sec": 1.14
+    },
+    {
+      "index": 21,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그래서 공기랑",
+      "highlight_word": "공기랑",
+      "start_sec": 19.81,
+      "end_sec": 20.48,
+      "duration_sec": 0.67
+    },
+    {
+      "index": 22,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "습기만 막으면",
+      "highlight_word": "막으면",
+      "start_sec": 20.48,
+      "end_sec": 21.13,
+      "duration_sec": 0.65
+    },
+    {
+      "index": 23,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "새 곰팡이는 안 생겨",
+      "highlight_word": "새 곰팡이는",
+      "start_sec": 21.13,
+      "end_sec": 22.24,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 24,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_3",
+      "display_text": "온도랑 상관없이",
+      "highlight_word": "상관없이",
+      "start_sec": 22.24,
+      "end_sec": 23.42,
+      "duration_sec": 1.18
+    },
+    {
+      "index": 25,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_4",
+      "display_text": "곰팡이 없는 가루면",
+      "highlight_word": "없는",
+      "start_sec": 23.42,
+      "end_sec": 24.35,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 26,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_4",
+      "display_text": "맛은 냉동이 낫다는데",
+      "highlight_word": "냉동이",
+      "start_sec": 24.35,
+      "end_sec": 25.83,
+      "duration_sec": 1.48
+    },
+    {
+      "index": 27,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "display_text": "하얗거나 까맣게",
+      "highlight_word": "하얗거나",
+      "start_sec": 25.83,
+      "end_sec": 26.64,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 28,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "display_text": "곰팡이 핀 게 보이면",
+      "highlight_word": "핀 게",
+      "start_sec": 26.64,
+      "end_sec": 27.54,
+      "duration_sec": 0.9
+    },
+    {
+      "index": 29,
+      "stage": "3단계: 본문 - 교수 설명(세 조건 → 공기) → 공기·습기 차단 → 맛은 냉동 → 핀 건 버리기",
+      "sentence_group_id": "3단계_5",
+      "display_text": "통째로 버리기",
+      "highlight_word": "통째로",
+      "start_sec": 27.54,
+      "end_sec": 28.6,
+      "duration_sec": 1.06
+    },
+    {
+      "index": 30,
+      "stage": "4단계: 끝 - 권유(⑧) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "냉동실 탓 말고",
+      "highlight_word": "탓",
+      "start_sec": 28.6,
+      "end_sec": 29.53,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 31,
+      "stage": "4단계: 끝 - 권유(⑧) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "display_text": "공기부터 막아 봐",
+      "highlight_word": "공기부터",
+      "start_sec": 29.53,
+      "end_sec": 30.75,
+      "duration_sec": 1.22
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.89,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 7.82,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('근데 추워서') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 0.991,
+    "bgm_under_db": -14.8
+  }
+}

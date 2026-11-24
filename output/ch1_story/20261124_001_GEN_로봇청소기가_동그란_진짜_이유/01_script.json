@@ -1,0 +1,464 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(방송 CNBC·NBC 뉴스, 리뷰 채널 실험, 아이로봇·비셀 공식 광고, 일반 사용자 촬영 가정 영상). 숏폼·SNS 워터마크 구간 금지(DEC-036). AI 생성으로 보이는 영상(RauA3SLKUxA)은 쓰지 않음. 원본 아래 20%는 렌더러가 잘라 냄(DEC-078)",
+  "product_name": "아이로봇 룸바(로봇청소기)",
+  "topic_group": "테크",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "로봇청소기 동그란 이유",
+      "룸바 역사",
+      "로봇청소기 원리"
+    ],
+    "en": [
+      "why are robot vacuums round",
+      "Roomba history Joe Jones",
+      "robot vacuum demo"
+    ],
+    "zh": [
+      "扫地机器人 为什么是圆的",
+      "扫地机器人 演示"
+    ]
+  },
+  "upload_short_title": "로봇청소기가 동그란 진짜 이유",
+  "selected_banner_title": "로봇청소기가 동그란 진짜 이유",
+  "banner_highlight_word": "동그란",
+  "selected_formula": "F2-4 이유 질문 / F3-썰A-a 통념 깨기(의심 대변 → 꺾기 → 원리)",
+  "selection_reason": "누구나 본 모양의 이유를 묻고, '구석엔 네모가 낫지 않나'는 의심을 먼저 말한 뒤 갇힘·탈출로 뒤집음. 제자리 회전을 화면으로 보여 줄 수 있음",
+  "title_candidates": [
+    {
+      "title": "로봇청소기가 동그란 진짜 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(A) Studio 리서치 외부 인기 주제(92배) 그대로의 약속, 영상이 답함"
+    },
+    {
+      "title": "첫 로봇청소기가 흡입구를 단 이유",
+      "formula": "F1 ④ 이유형 + ⑤ 결과 먼저",
+      "rationale": "(B) 같은 룸바의 다른 각도: 전기·소비자 조사"
+    },
+    {
+      "title": "네모 로봇청소기가 자꾸 갇히는 이유",
+      "formula": "F1 ① 상식 파괴",
+      "rationale": "버림: 특정 모양을 깎아내리는 인상, A 본문에 포함"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 룸바 발명가 조 존스는 바퀴를 '지름 위에' 달아 언제든 제자리에서 돌 수 있게 했다고 직접 썼어요 (Nautilus, Joe Jones 글)\n· 아이로봇 제품 담당자도 '동그란 로봇은 180도 돌아 들어온 길로 나올 수 있다'고 설명했어요 (America's Test Kitchen)\n· 반대로 D자 모양을 만드는 회사는 구석을 더 잘 닦는다고 내세워요 (같은 기사)\n· 첫 룸바는 2002년 9월에 나왔어요 (IEEE Spectrum)\n📹 영상 출처(유튜브): Poolarity - Life Hacks, BT Build Things - Home Edition, Olive Bowman, John Jarvis, Innovation Studio, Vacuum Wars, ImportantProductInfo",
+  "hashtags": [
+    "로봇청소기",
+    "룸바",
+    "아이로봇",
+    "생활과학",
+    "발명",
+    "과학상식"
+  ],
+  "upload_description": "로봇청소기가 동그란 건 갇히지 않으려고였다\n#로봇청소기 #룸바 #아이로봇 #생활과학 #발명 #과학상식 #쇼츠",
+  "angle_diff_note": "모양의 이유: 구석 의심 → D자는 잘 갇힘 → 제자리 회전 탈출 → 발명가 설계. B는 전기 한계·소비자 조사·흡입구 이야기",
+  "fact_sources": [
+    {
+      "claim": "#A1 D자 모양 로봇을 만드는 회사(Neato)는 구석을 동그란 로봇보다 잘 닦는다고 주장",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "Neato claim[s] that their D-shaped robots do a better job getting into corners than a round robot."
+    },
+    {
+      "claim": "#A2 그 모양은 어떤 곳에서 빠져나오기 어렵다(아이로봇 제품 담당 Brent Hild)",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "The geometry of the form factor makes it difficult to get out of certain environments."
+    },
+    {
+      "claim": "#A3 America's Test Kitchen 시험에서 D자 로봇이 자주 끼어 계속 꺼내 줘야 했음",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "a D-shaped robot routinely got stuck, pretty much negating any of its vacuuming prowess. ... We had to rescue it on the regular."
+    },
+    {
+      "claim": "#A4 동그란 로봇은 180도 돌아 들어온 길로 나올 수 있음",
+      "source": "https://www.americastestkitchen.com/articles/5579-why-are-robot-vacuums-round",
+      "quote": "a round robot can rotate 180 degrees and come out the way it went in."
+    },
+    {
+      "claim": "#A5 조 존스: 룸바를 둥글게, 구동 바퀴를 지름 위에 — 언제든 제자리에서 돌아 물체에서 빠져나옴, 다른 모양은 이렇게 단순하고 확실한 방법이 안 됨",
+      "source": "https://nautil.us/dont-fear-the-robot-237802/",
+      "quote": "The first imperative we satisfied in part by making Roomba round with its drive wheels on the diameter. The huge advantage of this shape is that Roomba can always spin in place to escape from an object. No other shape enables such a simple, reliable strategy."
+    },
+    {
+      "claim": "#A6 첫 룸바 2002년 9월 출시(고정댓글)",
+      "source": "https://spectrum.ieee.org/irobot-roomba-history",
+      "quote": "iRobot released its first production version of the Roomba in September 2002."
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 이유 질문(F2-4) vs B 결과 먼저(F2-8), 마무리 A 한 줄 평 vs B 정보로 끝냄",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "text": "로봇청소기가 / 동그란 진짜 이유? /"
+    },
+    {
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "text": "구석 청소는 / 네모가 더 / 잘할 것 같은데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 실제 D자",
+      "text": "실제로 한 회사는 / D자 모양으로 만들어서 / 구석 청소를 내세움 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "text": "근데 이 모양은 / 좁은 데 들어가면 / 빠져나오기가 어려움 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험",
+      "text": "미국의 한 요리 매체가 / 직접 시험해 봤는데 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험 결과",
+      "text": "D자 로봇이 자꾸 끼어서 / 계속 꺼내 줘야 했다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 제자리 회전",
+      "text": "동그라면 / 그 자리에서 빙글 돌아 / 들어온 길 그대로 / 나올 수 있으니까 /"
+    },
+    {
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "text": "룸바 발명가 / 조 존스도 / 바퀴를 몸통 / 한가운데 줄에 달았음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "text": "어디 부딪혀도 / 제자리에서 돌아 / 빠져나오라고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 발명가 말",
+      "text": "다른 모양으론 / 이렇게 단순하고 확실하게 / 안 된다고 했음 /"
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "text": "동그란 건 / 구석보다 탈출을 / 먼저 고른 설계 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "로봇청소기가 동그란 진짜 이유?",
+      "display_text": "로봇청소기가",
+      "tts_text": "로봇청소기가",
+      "highlight_word": "로봇청소기",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 훅 이유 질문(F2-4)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "로봇청소기가 동그란 진짜 이유?",
+      "display_text": "동그란 진짜 이유?",
+      "tts_text": "동그란 진짜 이유?",
+      "highlight_word": "동그란",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "구석 청소는 네모가 더 잘할 것 같은데",
+      "display_text": "구석 청소는",
+      "tts_text": "구석 청소는",
+      "highlight_word": "구석",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "구석 청소는 네모가 더 잘할 것 같은데",
+      "display_text": "네모가 더",
+      "tts_text": "네모가 더",
+      "highlight_word": "네모",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 의심 대변(F4-4)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "구석 청소는 네모가 더 잘할 것 같은데",
+      "display_text": "잘할 것 같은데",
+      "tts_text": "잘할 것 같은데",
+      "highlight_word": "잘할",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실제로 한 회사는 디자 모양으로 만들어서 구석 청소를 내세움",
+      "display_text": "실제로 한 회사는",
+      "tts_text": "실제로 한 회사는",
+      "highlight_word": "한 회사",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실제로 한 회사는 디자 모양으로 만들어서 구석 청소를 내세움",
+      "display_text": "D자 모양으로 만들어서",
+      "tts_text": "디자 모양으로 만들어서",
+      "highlight_word": "D자",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 실제 D자",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "실제로 한 회사는 디자 모양으로 만들어서 구석 청소를 내세움",
+      "display_text": "구석 청소를 내세움",
+      "tts_text": "구석 청소를 내세움",
+      "highlight_word": "구석 청소",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 모양은 좁은 데 들어가면 빠져나오기가 어려움",
+      "display_text": "근데 이 모양은",
+      "tts_text": "근데 이 모양은",
+      "highlight_word": "근데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 모양은 좁은 데 들어가면 빠져나오기가 어려움",
+      "display_text": "좁은 데 들어가면",
+      "tts_text": "좁은 데 들어가면",
+      "highlight_word": "좁은 데",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 갇히는 문제",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 이 모양은 좁은 데 들어가면 빠져나오기가 어려움",
+      "display_text": "빠져나오기가 어려움",
+      "tts_text": "빠져나오기가 어려움",
+      "highlight_word": "어려움",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "미국의 한 요리 매체가 직접 시험해 봤는데",
+      "display_text": "미국의 한 요리 매체가",
+      "tts_text": "미국의 한 요리 매체가",
+      "highlight_word": "요리 매체",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "미국의 한 요리 매체가 직접 시험해 봤는데",
+      "display_text": "직접 시험해 봤는데",
+      "tts_text": "직접 시험해 봤는데",
+      "highlight_word": "시험",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험 결과",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "디자 로봇이 자꾸 끼어서 계속 꺼내 줘야 했다고",
+      "display_text": "D자 로봇이 자꾸 끼어서",
+      "tts_text": "디자 로봇이 자꾸 끼어서",
+      "highlight_word": "끼어서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 시험 결과",
+      "sentence_group_id": "2단계_2",
+      "full_sentence_tts": "디자 로봇이 자꾸 끼어서 계속 꺼내 줘야 했다고",
+      "display_text": "계속 꺼내 줘야 했다고",
+      "tts_text": "계속 꺼내 줘야 했다고",
+      "highlight_word": "꺼내",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "동그라면 그 자리에서 빙글 돌아 들어온 길 그대로 나올 수 있으니까",
+      "display_text": "동그라면",
+      "tts_text": "동그라면",
+      "highlight_word": "동그라면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "동그라면 그 자리에서 빙글 돌아 들어온 길 그대로 나올 수 있으니까",
+      "display_text": "그 자리에서 빙글 돌아",
+      "tts_text": "그 자리에서 빙글 돌아",
+      "highlight_word": "빙글",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "동그라면 그 자리에서 빙글 돌아 들어온 길 그대로 나올 수 있으니까",
+      "display_text": "들어온 길 그대로",
+      "tts_text": "들어온 길 그대로",
+      "highlight_word": "들어온 길",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 제자리 회전",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "동그라면 그 자리에서 빙글 돌아 들어온 길 그대로 나올 수 있으니까",
+      "display_text": "나올 수 있으니까",
+      "tts_text": "나올 수 있으니까",
+      "highlight_word": "나올 수",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "룸바 발명가 조 존스도 바퀴를 몸통 한가운데 줄에 달았음",
+      "display_text": "룸바 발명가",
+      "tts_text": "룸바 발명가",
+      "highlight_word": "룸바",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "룸바 발명가 조 존스도 바퀴를 몸통 한가운데 줄에 달았음",
+      "display_text": "조 존스도",
+      "tts_text": "조 존스도",
+      "highlight_word": "조 존스",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "룸바 발명가 조 존스도 바퀴를 몸통 한가운데 줄에 달았음",
+      "display_text": "바퀴를 몸통",
+      "tts_text": "바퀴를 몸통",
+      "highlight_word": "바퀴",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 바퀴 자리",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "룸바 발명가 조 존스도 바퀴를 몸통 한가운데 줄에 달았음",
+      "display_text": "한가운데 줄에 달았음",
+      "tts_text": "한가운데 줄에 달았음",
+      "highlight_word": "한가운데",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "어디 부딪혀도 제자리에서 돌아 빠져나오라고",
+      "display_text": "어디 부딪혀도",
+      "tts_text": "어디 부딪혀도",
+      "highlight_word": "부딪혀도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "어디 부딪혀도 제자리에서 돌아 빠져나오라고",
+      "display_text": "제자리에서 돌아",
+      "tts_text": "제자리에서 돌아",
+      "highlight_word": "제자리",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 탈출",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "어디 부딪혀도 제자리에서 돌아 빠져나오라고",
+      "display_text": "빠져나오라고",
+      "tts_text": "빠져나오라고",
+      "highlight_word": "빠져나오라고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다른 모양으론 이렇게 단순하고 확실하게 안 된다고 했음",
+      "display_text": "다른 모양으론",
+      "tts_text": "다른 모양으론",
+      "highlight_word": "다른 모양",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다른 모양으론 이렇게 단순하고 확실하게 안 된다고 했음",
+      "display_text": "이렇게 단순하고 확실하게",
+      "tts_text": "이렇게 단순하고 확실하게",
+      "highlight_word": "단순하고 확실하게",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 발명가 말",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "다른 모양으론 이렇게 단순하고 확실하게 안 된다고 했음",
+      "display_text": "안 된다고 했음",
+      "tts_text": "안 된다고 했음",
+      "highlight_word": "안 된다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "동그란 건 구석보다 탈출을 먼저 고른 설계",
+      "display_text": "동그란 건",
+      "tts_text": "동그란 건",
+      "highlight_word": "동그란",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "동그란 건 구석보다 탈출을 먼저 고른 설계",
+      "display_text": "구석보다 탈출을",
+      "tts_text": "구석보다 탈출을",
+      "highlight_word": "탈출",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 한 줄 평(①) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "동그란 건 구석보다 탈출을 먼저 고른 설계",
+      "display_text": "먼저 고른 설계",
+      "tts_text": "먼저 고른 설계",
+      "highlight_word": "먼저 고른",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "로봇청소기가 동그란 진짜 이유?. 구석 청소는 네모가 더 잘할 것 같은데. 실제로 한 회사는 디자 모양으로 만들어서 구석 청소를 내세움. 근데 이 모양은 좁은 데 들어가면 빠져나오기가 어려움. 미국의 한 요리 매체가 직접 시험해 봤는데. 디자 로봇이 자꾸 끼어서 계속 꺼내 줘야 했다고. 동그라면 그 자리에서 빙글 돌아 들어온 길 그대로 나올 수 있으니까. 룸바 발명가 조 존스도 바퀴를 몸통 한가운데 줄에 달았음. 어디 부딪혀도 제자리에서 돌아 빠져나오라고. 다른 모양으론 이렇게 단순하고 확실하게 안 된다고 했음. 동그란 건 구석보다 탈출을 먼저 고른 설계"
+}

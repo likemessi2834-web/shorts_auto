@@ -1,0 +1,467 @@
+{
+  "account_code": "ch2_pro",
+  "category_type": "GENERAL",
+  "product_name": "고춧가루 보관 — 김대석 셰프(채널 '김대석 셰프TV')의 페트병 + 비닐 + 검은 봉투 보관법 (제휴 링크 없음)",
+  "upload_short_title": "고춧가루 페트병에 비닐 씌우는 이유",
+  "selected_banner_title": "뚜껑 닫기 전에\n비닐 한 장",
+  "banner_highlight_word": "비닐",
+  "selected_formula": "④ 이유형",
+  "selection_reason": "T-116b: Studio Research 아웃라이어 '고춧가루 오래 보관하는 법'(꿀타래 108만 등) 소재. ch2 최근 소재가 생활·청소 쪽이라 음식으로 돌림(topic_rotation 추천). 김장철(R-07). A는 셰프 손 시연(페트병·비닐·검은 봉투, FD-0037 손 시연) 중심의 '방법' 각도, B는 다른 원본(소탐대실 취재·교수 인터뷰)의 '곰팡이 원인' 각도. 훅은 009(실패의 대가)와 다른 ① 명사구 질문, 마무리는 009(① 한 줄 평)와 다른 ③ 정보·이득.",
+  "title_candidates": [
+    {
+      "title": "고춧가루 페트병에 비닐 씌우는 이유",
+      "formula": "F1-④",
+      "rationale": "02:32 음성 \"공기가 아예 안 들어가거든요\" / 02:36 화면 \"[공기가 들어가면] 냉장 보관을 하시더라도 곰팡이가 생깁니다\""
+    },
+    {
+      "title": "셰프가 고춧가루 2년 보관하는 방법",
+      "formula": "F1-⑩",
+      "rationale": "03:32 화면 \"정말 2년이 지나도 곰팡이가 생기지 않고 아주 좋습니다\""
+    },
+    {
+      "title": "고춧가루 뚜껑 닫기 전 셰프의 비밀",
+      "formula": "F1-②",
+      "rationale": "01:50 화면 \"오늘의 포인트\" / 02:26 \"이 과정이 정말로 중요합니다!\""
+    }
+  ],
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 질문 훅(셰프가 뚜껑 닫기 전에 하는 것)",
+      "text": "셰프가 고춧가루 / 뚜껑 닫기 전에 / 꼭 하는 거? / "
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "text": "김대석 셰프는 / 고춧가루를 / 페트병에 나눠 담아 / 굵은 건 큰 병에 / 믹서로 곱게 간 건 / 작은 병에 / "
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "text": "근데 진짜 포인트는 / 따로 있어 / 비닐봉지를 / 작게 잘라서 / 병 입구에 덮고 / 그 위로 뚜껑을 / 꽉 닫는 거 / "
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "text": "이러면 공기가 / 아예 안 들어가거든 / 공기가 들어가면 / 냉장고에 넣어도 / 곰팡이가 생긴대 / 그다음엔 / 검은 봉투에 담아서 / 햇빛을 막아 줘 / 오래 둘 건 냉동실 / 바로 쓸 건 냉장실로 / "
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득으로 끝냄(③, 2년 곰팡이 없음 전언)",
+      "text": "이렇게 두면 / 2년이 지나도 / 곰팡이가 안 생긴다고 / "
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 질문 훅(셰프가 뚜껑 닫기 전에 하는 것)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "셰프가 고춧가루 뚜껑 닫기 전에 꼭 하는 거?",
+      "tts_text": "셰프가 고춧가루",
+      "display_text": "셰프가 고춧가루",
+      "highlight_word": "셰프가",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": "chili powder in big bag"
+    },
+    {
+      "stage": "1단계: 앞 - 질문 훅(셰프가 뚜껑 닫기 전에 하는 것)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "셰프가 고춧가루 뚜껑 닫기 전에 꼭 하는 거?",
+      "tts_text": "뚜껑 닫기 전에",
+      "display_text": "뚜껑 닫기 전에",
+      "highlight_word": "뚜껑",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef cap on bottle"
+    },
+    {
+      "stage": "1단계: 앞 - 질문 훅(셰프가 뚜껑 닫기 전에 하는 것)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "셰프가 고춧가루 뚜껑 닫기 전에 꼭 하는 거?",
+      "tts_text": "꼭 하는 거?",
+      "display_text": "꼭 하는 거?",
+      "highlight_word": "꼭",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef cap on bottle"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "김대석 셰프는 고춧가루를 페트병에 나눠 담아",
+      "tts_text": "김대석 셰프는",
+      "display_text": "김대석 셰프는",
+      "highlight_word": "김대석",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "chef with pet bottles"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "김대석 셰프는 고춧가루를 페트병에 나눠 담아",
+      "tts_text": "고춧가루를",
+      "display_text": "고춧가루를",
+      "highlight_word": "고춧가루를",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "pouring chili powder funnel"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "김대석 셰프는 고춧가루를 페트병에 나눠 담아",
+      "tts_text": "페트병에 나눠 담아",
+      "display_text": "페트병에 나눠 담아",
+      "highlight_word": "페트병에",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "pouring chili powder funnel"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "굵은 건 큰 병에 믹서로 곱게 간 건 작은 병에",
+      "tts_text": "굵은 건 큰 병에",
+      "display_text": "굵은 건 큰 병에",
+      "highlight_word": "큰 병에",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "coarse powder big bottle"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "굵은 건 큰 병에 믹서로 곱게 간 건 작은 병에",
+      "tts_text": "믹서로 곱게 간 건",
+      "display_text": "믹서로 곱게 간 건",
+      "highlight_word": "곱게",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "blender fine powder"
+    },
+    {
+      "stage": "1단계: 앞 - 담는 법(페트병, 굵은·고운)",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "굵은 건 큰 병에 믹서로 곱게 간 건 작은 병에",
+      "tts_text": "작은 병에",
+      "display_text": "작은 병에",
+      "highlight_word": "작은",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "small bottles fine powder"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 진짜 포인트는 따로 있어",
+      "tts_text": "근데 진짜 포인트는",
+      "display_text": "근데 진짜 포인트는",
+      "highlight_word": "포인트는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "plastic bag on board"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 진짜 포인트는 따로 있어",
+      "tts_text": "따로 있어",
+      "display_text": "따로 있어",
+      "highlight_word": "따로",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "plastic bag on board"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거",
+      "tts_text": "비닐봉지를",
+      "display_text": "비닐봉지를",
+      "highlight_word": "비닐봉지를",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "cutting plastic bag"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거",
+      "tts_text": "작게 잘라서",
+      "display_text": "작게 잘라서",
+      "highlight_word": "잘라서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "cutting plastic bag"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거",
+      "tts_text": "병 입구에 덮고",
+      "display_text": "병 입구에 덮고",
+      "highlight_word": "입구에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "plastic over bottle mouth"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거",
+      "tts_text": "그 위로 뚜껑을",
+      "display_text": "그 위로 뚜껑을",
+      "highlight_word": "뚜껑을",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "screw cap over plastic"
+    },
+    {
+      "stage": "2단계: 꺾기 - 진짜 포인트 예고 → 비닐 씌우기 공개",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거",
+      "tts_text": "꽉 닫는 거",
+      "display_text": "꽉 닫는 거",
+      "highlight_word": "꽉",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": "screw cap over plastic"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이러면 공기가 아예 안 들어가거든",
+      "tts_text": "이러면 공기가",
+      "display_text": "이러면 공기가",
+      "highlight_word": "공기가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "sealed bottle closeup"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "이러면 공기가 아예 안 들어가거든",
+      "tts_text": "아예 안 들어가거든",
+      "display_text": "아예 안 들어가거든",
+      "highlight_word": "아예",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "sealed bottle closeup"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "공기가 들어가면 냉장고에 넣어도 곰팡이가 생긴대",
+      "tts_text": "공기가 들어가면",
+      "display_text": "공기가 들어가면",
+      "highlight_word": "들어가면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "bottle tilted sealed"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "공기가 들어가면 냉장고에 넣어도 곰팡이가 생긴대",
+      "tts_text": "냉장고에 넣어도",
+      "display_text": "냉장고에 넣어도",
+      "highlight_word": "냉장고에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "bottle tilted sealed"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "공기가 들어가면 냉장고에 넣어도 곰팡이가 생긴대",
+      "tts_text": "곰팡이가 생긴대",
+      "display_text": "곰팡이가 생긴대",
+      "highlight_word": "곰팡이가",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "bottle tilted sealed"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그다음엔 검은 봉투에 담아서 햇빛을 막아 줘",
+      "tts_text": "그다음엔",
+      "display_text": "그다음엔",
+      "highlight_word": "그다음엔",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "black bag"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그다음엔 검은 봉투에 담아서 햇빛을 막아 줘",
+      "tts_text": "검은 봉투에 담아서",
+      "display_text": "검은 봉투에 담아서",
+      "highlight_word": "검은 봉투에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "bottle into black bag"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "그다음엔 검은 봉투에 담아서 햇빛을 막아 줘",
+      "tts_text": "햇빛을 막아 줘",
+      "display_text": "햇빛을 막아 줘",
+      "highlight_word": "햇빛을",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tying black bag"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "오래 둘 건 냉동실 바로 쓸 건 냉장실로",
+      "tts_text": "오래 둘 건 냉동실",
+      "display_text": "오래 둘 건 냉동실",
+      "highlight_word": "냉동실",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "tied black bag"
+    },
+    {
+      "stage": "3단계: 본문 - 이유(공기 차단) → 검은 봉투 → 냉동·냉장",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "오래 둘 건 냉동실 바로 쓸 건 냉장실로",
+      "tts_text": "바로 쓸 건 냉장실로",
+      "display_text": "바로 쓸 건 냉장실로",
+      "highlight_word": "냉장실로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "big bottle capped"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득으로 끝냄(③, 2년 곰팡이 없음 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이렇게 두면 이 년이 지나도 곰팡이가 안 생긴다고",
+      "tts_text": "이렇게 두면",
+      "display_text": "이렇게 두면",
+      "highlight_word": "이렇게",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "many sealed bottles"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득으로 끝냄(③, 2년 곰팡이 없음 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이렇게 두면 이 년이 지나도 곰팡이가 안 생긴다고",
+      "tts_text": "이 년이 지나도",
+      "display_text": "2년이 지나도",
+      "highlight_word": "2년이",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "many sealed bottles"
+    },
+    {
+      "stage": "4단계: 끝 - 정보·이득으로 끝냄(③, 2년 곰팡이 없음 전언)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "이렇게 두면 이 년이 지나도 곰팡이가 안 생긴다고",
+      "tts_text": "곰팡이가 안 생긴다고",
+      "display_text": "곰팡이가 안 생긴다고",
+      "highlight_word": "안 생긴다고",
+      "visual_stage_tag": "landing_use",
+      "visual_query": "many sealed bottles"
+    }
+  ],
+  "clean_tts_text": "셰프가 고춧가루 뚜껑 닫기 전에 꼭 하는 거?. 김대석 셰프는 고춧가루를 페트병에 나눠 담아. 굵은 건 큰 병에 믹서로 곱게 간 건 작은 병에. 근데 진짜 포인트는 따로 있어. 비닐봉지를 작게 잘라서 병 입구에 덮고 그 위로 뚜껑을 꽉 닫는 거. 이러면 공기가 아예 안 들어가거든. 공기가 들어가면 냉장고에 넣어도 곰팡이가 생긴대. 그다음엔 검은 봉투에 담아서 햇빛을 막아 줘. 오래 둘 건 냉동실 바로 쓸 건 냉장실로. 이렇게 두면 이 년이 지나도 곰팡이가 안 생긴다고.",
+  "pinned_comment_tmi": "📌 영상 속 고춧가루 보관법 (김대석 셰프)\n· 고춧가루는 페트병에 나눠 담기. 굵은 고춧가루는 큰 페트병, 믹서로 곱게 간 고춧가루는 작은 페트병\n· 가장 중요한 과정: 비닐봉지를 잘라 병 입구에 덮고 그 위로 뚜껑을 꽉 잠그기 — 공기가 들어가면 냉장 보관을 해도 곰팡이가 생긴다고 함\n· 햇빛을 막으려고 검은 봉투에 넣어 보관\n· 오래 쓸 것은 냉동실, 바로 쓸 것은 냉장실\n· 셰프 말로는 이렇게 하면 2년이 지나도 곰팡이가 생기지 않는다고 함\n\n🎬 영상에 못 담은 비하인드\n· 영상에서 담은 양은 고춧가루 10근(6kg). 큰 페트병 5개 반, 작은 페트병 3개가 나옴\n· 페트병은 물기 없이 바싹 말린 것을 쓰세요(원본에서 따로 설명하지 않음 — 일반 주의)\n\n📹 클립 출처: 김대석 셰프TV 「Try storing your chili powder this way to keep it fresh even after 2 years」",
+  "viral_checklist": {
+    "S_Surprise": {
+      "label": "Surprise",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "근데 진짜 포인트는 / 따로 있어",
+      "matched_trigger_words": [
+        "근데",
+        "따로"
+      ],
+      "explanation": "페트병에 담기까지는 흔한 방법, 진짜 포인트(뚜껑 전에 비닐)로 꺾음"
+    },
+    "T_Trust": {
+      "label": "Trust",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "김대석 셰프는 / 고춧가루를 / 페트병에 나눠 담아",
+      "matched_trigger_words": [
+        "셰프"
+      ],
+      "explanation": "셰프 본인 채널의 손 시연 원본, 화면 자막과 같은 문장"
+    },
+    "O_Ownership": {
+      "label": "Ownership",
+      "passed": true,
+      "status_badge": "⚠️",
+      "quoted_evidence": "오래 둘 건 냉동실 / 바로 쓸 건 냉장실로",
+      "matched_trigger_words": [
+        "냉동실",
+        "냉장실"
+      ],
+      "explanation": "김장철에 고춧가루를 사 둔 집이면 누구나 해당"
+    },
+    "R_Relatability": {
+      "label": "Relatability",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "공기가 들어가면 / 냉장고에 넣어도 / 곰팡이가 생긴대",
+      "matched_trigger_words": [
+        "냉장고",
+        "곰팡이"
+      ],
+      "explanation": "냉장고에 넣었는데 곰팡이 핀 경험"
+    },
+    "Y_Yearning": {
+      "label": "Yearning",
+      "passed": true,
+      "status_badge": "✅",
+      "quoted_evidence": "이렇게 두면 / 2년이 지나도 / 곰팡이가 안 생긴다고",
+      "matched_trigger_words": [
+        "2년"
+      ],
+      "explanation": "따라 하면 얻는 이득으로 끝"
+    }
+  },
+  "search_keywords": {
+    "ko": [
+      "고춧가루 보관법",
+      "고춧가루 페트병 보관",
+      "고춧가루 곰팡이"
+    ],
+    "en": [
+      "how to store chili powder",
+      "red pepper powder storage bottle"
+    ],
+    "zh": [
+      "辣椒粉 保存 方法",
+      "辣椒粉 防霉"
+    ]
+  },
+  "hashtags": [
+    "고춧가루",
+    "고춧가루보관",
+    "김장",
+    "살림꿀팁",
+    "셰프"
+  ],
+  "has_affiliate": false,
+  "bgm_mood": "light_bright",
+  "topic_group": "음식",
+  "angle_diff_note": "A/B 짝(DEC-069). A = 김대석 셰프TV(XO8Y6qxHFrU) 손 시연 '방법' 각도: 페트병 나눠 담기·굵은/고운·비닐 씌우고 뚜껑·검은 봉투·냉동/냉장·2년. B(20261124_002) = 소탐대실(YAjrXx325w4) 취재 '곰팡이 원인' 각도: 냉동실 큰일 소문·농진청 실험·원래 있던 곰팡이가 얼어 버팀·교수의 세 조건·공기 차단·맛은 냉동·핀 건 통째 버리기. 원본이 서로 달라 클립 겹침 0, 문장 겹침 0. 레퍼런스(꿀타래 등 쇼츠)는 소재 신호로만 보고 클립으로 쓰지 않음.",
+  "fact_sources": [
+    {
+      "claim": "고춧가루를 페트병에 나눠 담음(큰 병 굵은, 작은 병 고운)",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=26",
+      "quote": "00:26~00:39 음성 \"고춧가루를 이 페트병에다 담고요 이 작은 페트병에는 고운 고춧가루를 담을 겁니다\" / 01:38~01:46 화면 \"굵은 고춧가루는 큰 페트병에 다섯개 반을 담았습니다\" \"그리고 작은 페트병에는 고운 고춧가루 3병을 담았습니다\""
+    },
+    {
+      "claim": "믹서로 곱게 갈아 작은 병에",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=33",
+      "quote": "00:33~00:47 음성 \"이 믹서기에 고춧가루를 갈아서 이 페트병에 담아서 보관할 겁니다\" / 화면 \"하나 반 정도 갈아서 고운 고춧가루를 담을 겁니다\" \"입자가 가늘게 갈아줘야 합니다\""
+    },
+    {
+      "claim": "가장 중요한 것: 비닐을 잘라 씌우고 뚜껑을 닫음",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=108",
+      "quote": "01:48~01:51 음성 \"그리고 가장 중요한 것은 마지막에 비닐을 씌워 갖고 뚜껑을 닫는 겁니다\" / 01:54 \"이렇게 잘라 줘야 됩니다\" / 02:26 화면 \"이 과정이 정말로 중요합니다!\" 02:34 \"공기가 들어가지 않도록 꽉 잠궈주세요\""
+    },
+    {
+      "claim": "공기가 아예 안 들어감 / 들어가면 냉장고에 넣어도 곰팡이",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=152",
+      "quote": "02:32~02:38 음성 \"공기가 아예 안 들어가거든요 여기 이제 산소가 들어가 보면은 냉장고에 넣더라도 곰팡이가 (생깁)니다\" / 화면 \"[공기가 들어가면] 냉장 보관을 하시더라도 곰팡이가 생깁니다\""
+    },
+    {
+      "claim": "검은 봉투에 담아 햇빛 차단",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=162",
+      "quote": "02:42~02:50 음성 \"검정 봉투에 이렇게 담습니다 ... 햇빛 보면 안 되거든요\" / 화면 \"검정 봉투에 담아서 보관하셔야 합니다\" \"햇빛 차단을 위해서 검정봉투에 넣어서 보관해주세요\""
+    },
+    {
+      "claim": "오래 쓸 건 냉동실, 바로 쓸 건 냉장실",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=174",
+      "quote": "02:54~02:57 음성 \"오래 사용하려면 냉동실, 바로 사용하려면 냉장실로 하면 됩니다\" / 화면 \"오래 사용하실려면 냉동실 바로 사용하실려면 냉장실\""
+    },
+    {
+      "claim": "2년이 지나도 곰팡이가 안 생김(셰프 말)",
+      "source": "https://www.youtube.com/watch?v=XO8Y6qxHFrU&t=208",
+      "quote": "03:28~03:34 화면 \"고춧가루 보관은 이렇게 하면은\" \"정말 2년이 지나도 곰팡이가 생기지 않고 아주 좋습니다\" / 음성 \"곰팡이도 안 쓸고 아주 좋습니다\"(자동 자막)"
+    }
+  ],
+  "ab_variant": {
+    "variant": "A",
+    "pair_folder": "20261124_002_GEN_고춧가루_곰팡이_피는_진짜_이유",
+    "compare_variable": "각도·본문·클립(DEC-069): A = 셰프 손 시연 '방법'(페트병·비닐·검은 봉투), B = 다른 원본(소탐대실 취재)의 '곰팡이 원인'(농진청 실험·교수 인터뷰). 원본·클립·문장 모두 다름. 훅·⑦·②·⑧·마무리 유형도 다름",
+    "task": "T-116b"
+  }
+}
