@@ -3,7 +3,7 @@
   "account_code": "ch1_story",
   "ref_video_id": "",
   "category_type": "GENERAL",
-  "status": "ready_for_review",
+  "status": "uploaded",
   "created_at": "2026-11-24T13:27:02.698922",
   "osmu_captions": {
     "youtube_shorts": {
@@ -322,5 +322,11 @@
       "url": "https://www.youtube.com/watch?v=3ahfBQJlBIk",
       "channel": "ImportantProductInfo"
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "25nDcq0BlsA",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-11-28T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/25nDcq0BlsA"
+  }
 }

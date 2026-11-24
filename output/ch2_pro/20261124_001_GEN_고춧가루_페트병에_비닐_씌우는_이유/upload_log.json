@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T13:34:15+09:00",
+   "steps": [
+    {
+     "t": "13:34:43",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "13:34:43",
+     "msg": "plan",
+     "day": "2026-11-27",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "13:35:11",
+     "msg": "uploaded",
+     "video_id": "W2XuDE6qQHY",
+     "is_short": true
+    },
+    {
+     "t": "13:36:04",
+     "msg": "scheduled",
+     "dir": "20261124_001_GEN_고춧가루_페트병에_비닐_씌우는_이유",
+     "video_id": "W2XuDE6qQHY",
+     "schedule": "2026. 11. 27. 오전 11:00"
+    },
+    {
+     "t": "13:36:28",
+     "msg": "uploaded",
+     "video_id": "JmH_nXFmkWw",
+     "is_short": true
+    },
+    {
+     "t": "13:37:20",
+     "msg": "scheduled",
+     "dir": "20261124_002_GEN_고춧가루_곰팡이_피는_진짜_이유",
+     "video_id": "JmH_nXFmkWw",
+     "schedule": "2026. 11. 27. 오후 6:00"
+    },
+    {
+     "t": "13:37:20",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

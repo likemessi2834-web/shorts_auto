@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T13:37:21+09:00",
+   "steps": [
+    {
+     "t": "13:37:48",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "13:37:48",
+     "msg": "plan",
+     "day": "2026-11-28",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "13:38:12",
+     "msg": "uploaded",
+     "video_id": "25nDcq0BlsA",
+     "is_short": true
+    },
+    {
+     "t": "13:39:03",
+     "msg": "scheduled",
+     "dir": "20261124_001_GEN_로봇청소기가_동그란_진짜_이유",
+     "video_id": "25nDcq0BlsA",
+     "schedule": "2026. 11. 28. 오전 11:00"
+    },
+    {
+     "t": "13:39:26",
+     "msg": "uploaded",
+     "video_id": "IFcmcUQNHDg",
+     "is_short": true
+    },
+    {
+     "t": "13:40:17",
+     "msg": "scheduled",
+     "dir": "20261124_002_GEN_첫_로봇청소기가_흡입구를_단_이유",
+     "video_id": "IFcmcUQNHDg",
+     "schedule": "2026. 11. 28. 오후 6:00"
+    },
+    {
+     "t": "13:40:17",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
