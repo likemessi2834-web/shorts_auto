@@ -1,0 +1,420 @@
+{
+ "account_code": "ch2_pro",
+ "category_type": "GENERAL",
+ "product_name": "전기장판 보관법 — 의령119안전센터 소방관(KBS 경남 열화상 실험) + MBC 열선 꼬임 실험 (제휴 링크 없음)",
+ "upload_short_title": "소방관이 전기장판 접지 말라는 이유",
+ "selected_banner_title": "전기장판은\n접지 말고 말아",
+ "banner_highlight_word": "말아",
+ "selected_formula": "④ 이유형",
+ "selection_reason": "T-123: T-122 소재 풀 ch2 3위(안전·소방, 11월 꺼내 쓰는 철 R-07). ch2 최근 6편이 생활·청소 4·음식 2라 집 밖 직업 세계(소방관)·'모르면 잃는 것'(화재)으로 돌림. 화면으로 증명되는 소재: 열화상 카메라 숫자(MBC 펴진 데 25도 vs 접힌 데 60도), 꼬인 열선, 말아 세운 장판. 훅은 결과 먼저(바로 앞 008 의외 물건 질문·007 실패의 대가와 다름), 마무리 ① 한 줄 평(008 ③과 다름).",
+ "title_candidates": [
+  {
+   "title": "소방관이 전기장판 접지 말라는 이유",
+   "formula": "F1-④",
+   "rationale": "약속 = 이유(DEC-077). 영상이 답함: 접힌 자리 60도·꼬인 열선 2배·피복 벗겨져 불 → 소방관 '말아서 세워서'. 프로(소방관)를 앞에 세움(RULE-CH2-001)"
+  },
+  {
+   "title": "전기장판 접어서 보관하면 안 되는 이유",
+   "formula": "F1-④",
+   "rationale": "소재 이름 그대로라 검색엔 맞지만 프로가 없고 답이 짐작됨(T-122 진단 4)"
+  },
+  {
+   "title": "열화상 카메라로 본 접힌 전기장판의 비밀",
+   "formula": "F1-비밀",
+   "rationale": "화면 증거는 세지만 '비밀'이 60도 숫자 하나라 몸통(보관법)과 약속이 어긋남"
+  }
+ ],
+ "story_stages": [
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "text": "전기장판 접힌 데만 / 60도까지 올랐어 / 펴진 데보다 / 세 배쯤 뜨거웠어 / 접은 채로 켜 두고 / 30분 뒤에 잰 거래 / "
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "text": "근데 접어서 / 보관만 해도 문제야 / 오래 접어 두면 / 안쪽 열선이 / 상할 수 있거든 / "
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "text": "접었다 폈다 하다가 / 열선이 꼬이면 / 그 자리는 온도가 / 두 배 더 뛰었어 / 심하면 열선 겉이 / 벗겨져서 / 불이 날 수도 있대 / 그래서 119 소방관은 / 둥글게 말아서 / 세워 두라고 해 / "
+  },
+  {
+   "stage": "4단계: 끝 - 한 줄 평(①, 이불처럼 개면 안 됨)",
+   "text": "전기장판은 / 이불처럼 개면 / 안 되는 거였어 / "
+  }
+ ],
+ "caption_chunks": [
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "전기장판 접힌 데만 60도까지 올랐어",
+   "tts_text": "전기장판 접힌 데만",
+   "display_text": "전기장판 접힌 데만",
+   "highlight_word": "접힌",
+   "visual_stage_tag": "hook_impact",
+   "visual_query": "thermal camera 25 vs 60"
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_0",
+   "full_sentence_tts": "전기장판 접힌 데만 60도까지 올랐어",
+   "tts_text": "60도까지 올랐어",
+   "display_text": "60도까지 올랐어",
+   "highlight_word": "60도까지",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": "thermal camera 25 vs 60"
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "펴진 데보다 세 배쯤 뜨거웠어",
+   "tts_text": "펴진 데보다",
+   "display_text": "펴진 데보다",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": "thermal camera 25 vs 60"
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_1",
+   "full_sentence_tts": "펴진 데보다 세 배쯤 뜨거웠어",
+   "tts_text": "세 배쯤 뜨거웠어",
+   "display_text": "세 배쯤 뜨거웠어",
+   "highlight_word": "세 배쯤",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": "thermal camera 25 vs 60"
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_2",
+   "full_sentence_tts": "접은 채로 켜 두고 30분 뒤에 잰 거래",
+   "tts_text": "접은 채로 켜 두고",
+   "display_text": "접은 채로 켜 두고",
+   "highlight_word": "",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": "folding mat with blanket"
+  },
+  {
+   "stage": "1단계: 앞 - 결과 먼저 훅(열화상: 접힌 자리만 60도, 펴진 데의 약 3배) + 어떻게 쟀나",
+   "sentence_group_id": "1단계_2",
+   "full_sentence_tts": "접은 채로 켜 두고 30분 뒤에 잰 거래",
+   "tts_text": "30분 뒤에 잰 거래",
+   "display_text": "30분 뒤에 잰 거래",
+   "highlight_word": "30분",
+   "visual_stage_tag": "hook_problem",
+   "visual_query": "folding mat experiment"
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "근데 접어서 보관만 해도 문제야",
+   "tts_text": "근데 접어서",
+   "display_text": "근데 접어서",
+   "highlight_word": "접어서",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": "folded electric mat"
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "sentence_group_id": "2단계_0",
+   "full_sentence_tts": "근데 접어서 보관만 해도 문제야",
+   "tts_text": "보관만 해도 문제야",
+   "display_text": "보관만 해도 문제야",
+   "highlight_word": "보관만",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": "folded mat stored"
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "오래 접어 두면 안쪽 열선이 상할 수 있거든",
+   "tts_text": "오래 접어 두면",
+   "display_text": "오래 접어 두면",
+   "highlight_word": "",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": "folded mat edge"
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "오래 접어 두면 안쪽 열선이 상할 수 있거든",
+   "tts_text": "안쪽 열선이",
+   "display_text": "안쪽 열선이",
+   "highlight_word": "열선이",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": "heating wire inside mat"
+  },
+  {
+   "stage": "2단계: 꺾기 - 쓸 때만이 아니라 접어서 보관만 해도",
+   "sentence_group_id": "2단계_1",
+   "full_sentence_tts": "오래 접어 두면 안쪽 열선이 상할 수 있거든",
+   "tts_text": "상할 수 있거든",
+   "display_text": "상할 수 있거든",
+   "highlight_word": "",
+   "visual_stage_tag": "pivot_reveal",
+   "visual_query": "damaged wire"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "접었다 폈다 하다가 열선이 꼬이면 그 자리는 온도가 두 배 더 뛰었어",
+   "tts_text": "접었다 폈다 하다가",
+   "display_text": "접었다 폈다 하다가",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "folding unfolding mat"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "접었다 폈다 하다가 열선이 꼬이면 그 자리는 온도가 두 배 더 뛰었어",
+   "tts_text": "열선이 꼬이면",
+   "display_text": "열선이 꼬이면",
+   "highlight_word": "꼬이면",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "twisted heating wire"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "접었다 폈다 하다가 열선이 꼬이면 그 자리는 온도가 두 배 더 뛰었어",
+   "tts_text": "그 자리는 온도가",
+   "display_text": "그 자리는 온도가",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "thermal camera display"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_0",
+   "full_sentence_tts": "접었다 폈다 하다가 열선이 꼬이면 그 자리는 온도가 두 배 더 뛰었어",
+   "tts_text": "두 배 더 뛰었어",
+   "display_text": "두 배 더 뛰었어",
+   "highlight_word": "두 배",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "thermal camera 60 degrees"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "심하면 열선 겉이 벗겨져서 불이 날 수도 있대",
+   "tts_text": "심하면 열선 겉이",
+   "display_text": "심하면 열선 겉이",
+   "highlight_word": "",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "exposed heating wire"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "심하면 열선 겉이 벗겨져서 불이 날 수도 있대",
+   "tts_text": "벗겨져서",
+   "display_text": "벗겨져서",
+   "highlight_word": "벗겨져서",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "peeled wire coating"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_1",
+   "full_sentence_tts": "심하면 열선 겉이 벗겨져서 불이 날 수도 있대",
+   "tts_text": "불이 날 수도 있대",
+   "display_text": "불이 날 수도 있대",
+   "highlight_word": "불이",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "burnt electric mat"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 일일구 소방관은 둥글게 말아서 세워 두라고 해",
+   "tts_text": "그래서 일일구 소방관은",
+   "display_text": "그래서 119 소방관은",
+   "highlight_word": "소방관은",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "119 firefighter interview"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 일일구 소방관은 둥글게 말아서 세워 두라고 해",
+   "tts_text": "둥글게 말아서",
+   "display_text": "둥글게 말아서",
+   "highlight_word": "말아서",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "rolled electric mat"
+  },
+  {
+   "stage": "3단계: 본문 - 꼬인 열선 두 배 더 → 피복 벗겨져 불 → 소방관 보관법",
+   "sentence_group_id": "3단계_2",
+   "full_sentence_tts": "그래서 일일구 소방관은 둥글게 말아서 세워 두라고 해",
+   "tts_text": "세워 두라고 해",
+   "display_text": "세워 두라고 해",
+   "highlight_word": "세워",
+   "visual_stage_tag": "proof_closeup",
+   "visual_query": "rolled mat standing"
+  },
+  {
+   "stage": "4단계: 끝 - 한 줄 평(①, 이불처럼 개면 안 됨)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "전기장판은 이불처럼 개면 안 되는 거였어",
+   "tts_text": "전기장판은",
+   "display_text": "전기장판은",
+   "highlight_word": "",
+   "visual_stage_tag": "landing_use",
+   "visual_query": "rolled mat on bed"
+  },
+  {
+   "stage": "4단계: 끝 - 한 줄 평(①, 이불처럼 개면 안 됨)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "전기장판은 이불처럼 개면 안 되는 거였어",
+   "tts_text": "이불처럼 개면",
+   "display_text": "이불처럼 개면",
+   "highlight_word": "개면",
+   "visual_stage_tag": "landing_use",
+   "visual_query": "folded blanket"
+  },
+  {
+   "stage": "4단계: 끝 - 한 줄 평(①, 이불처럼 개면 안 됨)",
+   "sentence_group_id": "4단계_0",
+   "full_sentence_tts": "전기장판은 이불처럼 개면 안 되는 거였어",
+   "tts_text": "안 되는 거였어",
+   "display_text": "안 되는 거였어",
+   "highlight_word": "",
+   "visual_stage_tag": "landing_use",
+   "visual_query": "rolled mat"
+  }
+ ],
+ "clean_tts_text": "전기장판 접힌 데만 60도까지 올랐어. 펴진 데보다 세 배쯤 뜨거웠어. 접은 채로 켜 두고 30분 뒤에 잰 거래. 근데 접어서 보관만 해도 문제야. 오래 접어 두면 안쪽 열선이 상할 수 있거든. 접었다 폈다 하다가 열선이 꼬이면 그 자리는 온도가 두 배 더 뛰었어. 심하면 열선 겉이 벗겨져서 불이 날 수도 있대. 그래서 일일구 소방관은 둥글게 말아서 세워 두라고 해. 전기장판은 이불처럼 개면 안 되는 거였어.",
+ "pinned_comment_tmi": "📌 영상 속 내용 정리\n· MBC 실험: 접은 채로 켜고 30분 뒤 접힌 부분이 펴진 부분보다 약 3배 높은 60도\n· KBS 경남·의령소방서 실험에서도 안 접힌 곳 30도 안팎, 접힌 곳 60도 넘음 (두 배 가까이)\n· 장기간 접어서 보관하면 안쪽 열선이 상할 수 있음 (국가기술표준원·한국소비자원 2023년 주의보도 같은 내용)\n· MBC 실험: 접었다 폈다 해서 열선이 꼬이면 그 부분 온도가 2배 더 오름, 심하면 열선이 벗겨지거나 끊어져 불이 날 수 있음\n· 의령119안전센터 소방관: 보관할 땐 둥글게 말아서, 그리고 세워서\n\n🎬 영상에 못 담은 비하인드\n· 행정안전부(2026.11.18): 바닥면이 접히거나 무거운 물체에 눌리지 않게, 이불을 과하게 덮어 열이 쌓이지 않게\n· 라텍스처럼 열이 빠지지 않는 침구와 같이 쓰지 말고, 외출할 땐 전원선을 뽑기\n· 전기장판에 불이 나면 물은 누전 위험 → 집에 있는 소화기로\n\n📹 클립 출처: KBS News 「조만간 꺼내 쓸 전기장판…이렇게 보관하면 화재 확률 높아진다」(2023.11.23), MBCNEWS 「전기장판 접어 쓰자 순식간에 온도 치솟아」(2022.12.19)",
+ "viral_checklist": {
+  "S_Surprise": {
+   "label": "Surprise",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "전기장판 접힌 데만 / 60도까지 올랐어",
+   "matched_trigger_words": [
+    "60도"
+   ],
+   "explanation": "0초 열화상 숫자 25℃ vs 60℃"
+  },
+  "T_Trust": {
+   "label": "Trust",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "그래서 119 소방관은 / 둥글게 말아서 / 세워 두라고 해",
+   "matched_trigger_words": [
+    "소방관"
+   ],
+   "explanation": "소방서 실험 + 소방관 본인 인터뷰 클립"
+  },
+  "O_Ownership": {
+   "label": "Ownership",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "근데 접어서 / 보관만 해도 문제야",
+   "matched_trigger_words": [
+    "접어서"
+   ],
+   "explanation": "전기장판 쓰는 집이면 해당"
+  },
+  "R_Relatability": {
+   "label": "Relatability",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "전기장판은 / 이불처럼 개면 / 안 되는 거였어",
+   "matched_trigger_words": [
+    "이불처럼"
+   ],
+   "explanation": "봄에 이불처럼 개어 넣는 습관"
+  },
+  "Y_Yearning": {
+   "label": "Yearning",
+   "passed": true,
+   "status_badge": "✅",
+   "quoted_evidence": "둥글게 말아서 / 세워 두라고 해",
+   "matched_trigger_words": [
+    "말아서"
+   ],
+   "explanation": "바로 따라 할 한 동작"
+  }
+ },
+ "search_keywords": {
+  "ko": [
+   "전기장판 보관",
+   "전기장판 접으면",
+   "전기장판 화재"
+  ],
+  "en": [
+   "electric blanket folded storage fire",
+   "electric mat thermal camera folded"
+  ],
+  "zh": [
+   "电热毯 折叠 收纳",
+   "电热毯 起火"
+  ]
+ },
+ "hashtags": [
+  "전기장판",
+  "전기장판보관",
+  "화재예방",
+  "겨울꿀팁",
+  "소방관"
+ ],
+ "has_affiliate": false,
+ "bgm_mood": "light_bright",
+ "topic_group": "기타(안전·소방)",
+ "angle_diff_note": "A/B 짝(DEC-069). A = KBS 경남(Hxq84A1tE64, 의령소방서 열화상 실험·119 소방관 인터뷰) + MBC(bLLfrREfYPE, 열선 꼬임 실험·말아 둔 장판)의 '접어 두면 왜 위험한가 → 말아서 세워' 각도, 0초 MBC 열화상 숫자(25도 vs 60도). B(20261124_010) = KBS 2025(STqtVKOw5iM) + KBS 2024(wbMVY9COHuw)의 '꺼낸 뒤 10분 저온으로 틀어 확인 → 타는 냄새·한쪽만 뜨거움 → 무거운 물건·라텍스 → 7~10년 교체' 각도. 원본 4편이 서로 달라 클립 겹침 0(KBS 공용 화면 중 A가 쓴 장면은 B에서 뺌), 문장 겹침 0.",
+ "fact_sources": [
+  {
+   "claim": "접은 채로 켜고 30분 뒤 접힌 부분이 펴진 부분보다 약 3배 높은 60도",
+   "source": "https://www.youtube.com/watch?v=bLLfrREfYPE&t=58",
+   "quote": "00:58~01:08 \"전기장판을 접은 채로 전원을 켜고 30분이 지나자 접힌 부분의 온도가 펴진 부분에 비해 약 3배 높은 60도까지 급상승했습니다\" / 화면 열화상 '25℃' · '60℃', 자막 '접힌 부분 온도가 3배로 상승'"
+  },
+  {
+   "claim": "(⑧) KBS 경남·의령소방서 실험: 접히지 않은 부분 30도 안팎·접힌 부분 60도 넘음, 두 배 가까이",
+   "source": "https://www.youtube.com/watch?v=Hxq84A1tE64&t=28",
+   "quote": "00:28~01:17 \"KBS 의령소방서와 열화상 카메라를 활용해 직접 실험을 해봤습니다 … 접히지 않은 전기장판의 온도는 30도 안팎, 접힌 부분의 전기장판의 온도는 60도를 넘습니다. 온도 차이가 두 배 가까이 났습니다\" / 화면 '접히지 않은 부분 35℃ · 접힌 부분 63℃'"
+  },
+  {
+   "claim": "장기간 접혀서 보관되면 내부 열선이 손상될 수 있음",
+   "source": "https://www.youtube.com/watch?v=Hxq84A1tE64&t=76",
+   "quote": "01:16~01:23 \"전기장판이 장기간 접혀서 보관될 경우 내부 열선에 손상이 생길 수 있습니다\""
+  },
+  {
+   "claim": "(같은 내용, 정부 주의보) 장기간 접어서 보관해 열선 접힘 부위 손상으로 화재",
+   "source": "https://www.metroseoul.co.kr/article/20231107500162",
+   "quote": "메트로신문 2023-11-07, 국가기술표준원·한국소비자원 소비자 안전주의보: \"미사용 시 전기매트를 장기간 접어서 보관해 열선의 접힘 부위 손상으로 발생하는 경우가 많아\" (국표원 보도자료 원문 PDF motir.go.kr는 글자를 읽지 못함)"
+  },
+  {
+   "claim": "접었다 폈다 반복해 열선이 꼬이면 그 부분 온도가 2배 더, 심하면 열선이 벗겨져 불",
+   "source": "https://www.youtube.com/watch?v=bLLfrREfYPE&t=70",
+   "quote": "01:10~01:20 \"접었다 폈다를 반복해 열선이 꼬이면 이 부분은 온도가 2배나 더 뛰었는데 심한 경우 열선이 벗겨지거나 끊어져 불이 날 수도 있습니다\""
+  },
+  {
+   "claim": "119 소방관: 보관할 때 둥글게 말아서 세워서",
+   "source": "https://www.youtube.com/watch?v=Hxq84A1tE64&t=90",
+   "quote": "01:30~01:40 최민기 의령119안전센터 소방사(화면 자막) \"전기장판을 보관할 때는 둥글게 말아서 그리고 세워서 보관해야 합니다\""
+  },
+  {
+   "claim": "(⑧) 무거운 물체에 눌리거나 바닥면이 접히지 않게 — 정부 안내",
+   "source": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789749",
+   "quote": "행정안전부 2026-11-18 \"전기장판은 바닥면이 접히거나 무거운 물체에 눌려 열선이 손상되지 않도록 주의하고, 이불 등을 과하게 덮어 열이 축적되지 않도록\""
+  },
+  {
+   "claim": "(⑧) 라텍스와 함께 쓰지 않기, 외출 땐 전원선 뽑기",
+   "source": "https://www.youtube.com/watch?v=Hxq84A1tE64&t=100",
+   "quote": "01:40~01:55 \"높은 온도로 장시간 사용하거나 열이 방출되지 않는 라텍스 등과 함께 사용하는 것은 피해야 … 외출하거나 장시간 사용하지 않을 땐 전원선을 뽑아\""
+  },
+  {
+   "claim": "(⑧) 불이 나면 물 대신 소화기",
+   "source": "https://www.youtube.com/watch?v=bLLfrREfYPE&t=114",
+   "quote": "01:54~02:01 백동현 가천대 설비·소방공학과 명예교수 \"전기장판에서는 물을 사용하면 누전될 염려가 있기 때문에 가정에 있는 소화기를 사용하는 것이 좋겠습니다\""
+  }
+ ],
+ "ab_variant": {
+  "variant": "A",
+  "pair_folder": "20261124_010_GEN_전기장판_꺼내면_10분_먼저_틀어_보는_이유",
+  "compare_variable": "각도·본문·클립(DEC-069): A = 접어 두면 열선이 상하는 이유(열화상·꼬인 열선)와 보관법(말아서 세워), B = 꺼낸 뒤 10분 저온 확인법과 그만 써야 할 신호·교체 시기. 원본·클립·문장·훅(결과 먼저 vs 지시)·⑦·②·⑧·마무리(① vs ③) 모두 다름",
+  "task": "T-123"
+ }
+}

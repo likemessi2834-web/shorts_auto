@@ -1,0 +1,189 @@
+{
+  "prod_id": "20261124_009_GEN_볼펜_뚜껑에_구멍이_뚫린_진짜_이유",
+  "account_code": "ch1_story",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-24T22:15:47.547135",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유",
+      "description": "볼펜 뚜껑 끝에 뚫린 작은 구멍, 그냥 장식이 아니었다\n#볼펜 #볼펜뚜껑 #생활상식 #안전 #육아 #신기한사실 #쇼츠\n\n🎵 \"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "🎬 영상에 못 담은 비하인드\n· 삼키기 힘들 만큼 큰 뚜껑은 이 구멍이 없어도 된대요 (BIC 자주 묻는 질문, 국제 기준 ISO 11540)\n· 영국 의회 기록의 10건 가운데 2건은 학교, 8건은 집에서 일어났대요 (영국 하원 의사록, 1988)\n· 구멍은 숨길이 '완전히' 막히는 걸 막는 장치일 뿐이에요. 아이 손 닿는 곳에선 뚜껑을 입에 물지 않게 해 주세요\n· 교실 장면은 2023년 12월 중국 쭌이 학교 CCTV를 담은 CGTN 보도예요\n📹 영상 출처(유튜브): Inside Edition, CGTN, BIC Group Official"
+    },
+    "instagram_reels": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유\n#볼펜 #볼펜뚜껑 #생활상식 #안전 #육아 #신기한사실 #릴스",
+    "tiktok": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유\n#볼펜 #볼펜뚜껑 #생활상식 #안전 #육아 #신기한사실",
+    "threads": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유",
+    "naver_clip": "볼펜 뚜껑에 구멍이 뚫린 진짜 이유\n#볼펜 #볼펜뚜껑 #생활상식 #안전 #육아 #신기한사실"
+  },
+  "applied_rules": [
+    "RULE-CH1_STORY-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 25.85,
+      "end_sec": 26.67
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 26.67,
+      "end_sec": 27.17
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 27.17,
+      "end_sec": 28.02
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 10.9,
+      "end_sec": 12.17
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 12.17,
+      "end_sec": 12.94
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 12.94,
+      "end_sec": 14.28
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 18.6,
+      "end_sec": 19.73
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 19.73,
+      "end_sec": 20.39
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=89s4Tf59I-g",
+      "start_sec": 20.39,
+      "end_sec": 21.5
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 130.75,
+      "end_sec": 131.93
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 131.93,
+      "end_sec": 132.85
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 133.0,
+      "end_sec": 134.35
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 134.9,
+      "end_sec": 135.52
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 135.52,
+      "end_sec": 136.25
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 29.45,
+      "end_sec": 30.28
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 30.28,
+      "end_sec": 31.55
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hucRA1vpAzY",
+      "start_sec": 5.8,
+      "end_sec": 6.35
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 174.95,
+      "end_sec": 175.85
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 175.85,
+      "end_sec": 176.7
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 154.3,
+      "end_sec": 155.32
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 155.32,
+      "end_sec": 156.74
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 173.2,
+      "end_sec": 173.9
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=-OxsoPxc8SY",
+      "start_sec": 177.3,
+      "end_sec": 177.95
+    }
+  ]
+}
