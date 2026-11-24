@@ -1,0 +1,498 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(박물관·기관 채널: 스미스소니언 NMAH, Edison Tech Center / 메트 오페라, 헨리 포드 박물관, 에디슨 국립역사공원 NPS). 숏폼·SNS 워터마크 구간 금지(DEC-036). 같은 주제 개인 해설 채널 편집물은 쓰지 않음(L-VIS-026). 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "에디슨 원통 축음기(1877 은박지 축음기, 밀랍 원통)",
+  "topic_group": "역사",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "에디슨 축음기",
+      "원통 축음기 원리",
+      "밀랍 원통 녹음"
+    ],
+    "en": [
+      "Edison tinfoil phonograph demo",
+      "wax cylinder recording session",
+      "how cylinder phonograph works"
+    ],
+    "zh": [
+      "爱迪生 留声机 演示",
+      "蜡筒 录音 原理"
+    ]
+  },
+  "upload_short_title": "옛날 가수가 같은 노래를 하루 종일 부른 이유",
+  "selected_banner_title": "옛날 가수가 같은 노래를\n하루 종일 부른 이유",
+  "banner_highlight_word": "하루",
+  "selected_formula": "F2 결과·반응 먼저 / F3-썰 원인 반전형(그 시절 결과 → 나팔 앞 녹음 + 원음 → 원인: 복사 불가·2분 → 꺾기: 베끼는 기술·쇠 틀 → 피크: 하루 120~150개 → 펀치라인)",
+  "selection_reason": "같은 원통 축음기의 다른 면(음반 산업). '가수가 하루 종일 같은 노래'라는 결과를 먼저 걸고 복사 기술로 갚음. 가수가 나팔에 대고 부르는 재연(메트 오페라)·옛 녹음 사진(에디슨 국립역사공원)으로 보여 줌",
+  "title_candidates": [
+    {
+      "title": "전기 없이 소리를 저장한 방법",
+      "formula": "F1 ④ 이유형(방법 약속)",
+      "rationale": "(A) Studio 리서치 외부 인기 '전기 없던 시절 음악 저장하는 방법 — 원통 축음기'(459만)의 각도. 영상이 답함: 목소리에 떨린 바늘이 은박지에 홈을 팜(NPS·스미스소니언). '전기 없던 시절'은 사실과 달라(1895년 전 축음기엔 전기 모터도 있었음, LOC) '전기 없이'로 좁힘"
+    },
+    {
+      "title": "옛날 가수가 같은 노래를 하루 종일 부른 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(B) 같은 원통의 다른 면: 복사할 방법이 없어 인기 곡은 나팔 앞에서 몇 시간이고 다시 부름(LOC·UCSB) → 쇠 틀로 찍어 냄"
+    },
+    {
+      "title": "은박지에 목소리를 새긴 에디슨",
+      "formula": "F1 ⑦ 인물 호명형",
+      "rationale": "버림: 약속 낱말이 없음(DEC-077)"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 2분짜리 원통이 최대 4분짜리 원판에 밀리자, 에디슨은 1908년 4분짜리 원통을 내놨대요 (미국 의회도서관)\n· 쇠 틀 원통을 '골드 몰디드'라고 부른 건 틀을 만들 때 금을 아주 조금 썼기 때문이래요 (UC 산타바버라 원통 기록관)\n· 원통 맨 앞엔 곡 이름과 가수를 말로 알려 주는 안내가 녹음돼 있었대요 (같은 기록관)\n· 경쟁사 콜롬비아는 1912년 원통을 접었대요 (미국 의회도서관)\n📹 영상 출처(유튜브): Metropolitan Opera, The Henry Ford, Thomas Edison NHP",
+  "hashtags": [
+    "축음기",
+    "에디슨",
+    "레코드",
+    "가수",
+    "역사",
+    "음반"
+  ],
+  "upload_description": "복사가 안 되던 시절, 가수가 같은 노래를 몇 시간이고 다시 부른 이유\n#축음기 #에디슨 #레코드 #가수 #역사 #음반 #쇼츠",
+  "angle_diff_note": "B: 왜 같은 노래를 하루 종일 불렀나 — 나팔 몇 개 앞 녹음 → 한 번에 몇 개씩 → 복사 불가·2분 → 베끼는 기술 → 쇠 틀·데우기 → 하루 120~150개. A는 어떻게 소리를 저장했나(바늘·은박지 원리)",
+  "fact_sources": [
+    {
+      "claim": "#1 갈색 밀랍 원통 시절 녹음은 반복: 가수·연주자가 나팔 몇 개 앞에서 몇 시간이고 노래, 한 번에 원통 몇 개씩",
+      "source": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "quote": "At that time, the standard procedure for recording brown wax cylinders was mass repetition. A performer would typically sing or play in front of a small number of horns hour after hour, with each performance yielding a small batch of cylinders."
+    },
+    {
+      "claim": "#2 원통을 대량 복사할 방법이 없어 공연자가 공연을 되풀이",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "The second problem was that no mass method of duplicating cylinders existed. Most often, performers had to repeat their performances when recording in order to amass a quantity of cylinders."
+    },
+    {
+      "claim": "#3 인기 곡 공연자는 하루 종일 불러야 했음 → 복사 기술(음향 더빙·팬터그래프)이 그 부담을 덜어 줌",
+      "source": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "quote": "the acoustic dubbing method and its technologically advanced successor, the pantographic method, mitigated the necessity of the all-day performances required by those instrumentalists or singers whose tunes were in high demand."
+    },
+    {
+      "claim": "#4 원통 길이는 2분뿐",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "The first was the short length of the cylinders, only 2 minutes."
+    },
+    {
+      "claim": "#5 1900년대 초 틀로 찍어 내는 방법(LOC 1901 시행, UCSB 1902 개발 → 대본은 '1900년대 초')",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "A process for mass-producing duplicate wax cylinders was put into effect in 1901. The cylinders were molded, rather than engraved by a stylus"
+    },
+    {
+      "claim": "#6 녹음 원통(밀랍 마스터)으로 쇠 틀을 만들고 빈 원통을 넣어 데우면 부풀며 홈이 찍힘",
+      "source": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "quote": "The process involved creating a metal mold from a wax master; a brown wax blank could then be put inside the resulting mold and subjected to a preestablished and precisely calibrated level of heat. As the blank expanded, the grooves would be pressed into the blank"
+    },
+    {
+      "claim": "#7 틀 하나로 하루 120~150개",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "From a single mold, 120 to 150 cylinders could be produced every day."
+    },
+    {
+      "claim": "#8 (고정댓글) 2분 원통이 최대 4분 원판에 밀려 1908년 4분짜리 앰버롤 원통",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "the 2-minute wax cylinder could not compete well against competitors' discs, which could offer up to four minutes. In response, the Amberol Record was presented in November 1908"
+    },
+    {
+      "claim": "#9 (고정댓글) '골드 몰디드'라는 이름은 틀을 만들 때 쓴 금에서",
+      "source": "https://cylinders.library.ucsb.edu/history-goldmoulded.php",
+      "quote": "The \"gold\" from its namesake is derived from the trace levels of the metal that were applied as a conductive agent in creating the initial mold from the wax master."
+    },
+    {
+      "claim": "#10 (고정댓글) 콜롬비아는 1912년 원통 시장을 떠남",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "Columbia, one of Edison's chief competitors, abandoned the cylinder market in 1912."
+    },
+    {
+      "claim": "#11 (고정댓글) 원통 앞부분엔 곡 이름·가수를 말로 알려 주는 안내가 녹음됨",
+      "source": "https://cylinders.library.ucsb.edu/history-brownwax.php",
+      "quote": "virtually all of the commercial brown wax cylinders contained spoken introductions identifying at least the song title and performer."
+    }
+  ],
+  "ab_variant": "B",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(겹치는 출처 영상 없음). 훅 A 정체 숨긴 질문 vs B 결과 먼저 진술, 마무리 A 정보로 끝(③) vs B 펀치라인(②)",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "text": "백 년도 더 전 / 인기 가수들은 / 같은 노래를 / 하루 종일 불렀어 /"
+    },
+    {
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "text": "녹음할 땐 / 나팔 몇 개 앞에 서서 / 노래했는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 원음: 나팔 앞 녹음 재연",
+      "text": "(나팔 앞 녹음 재연) /"
+    },
+    {
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "text": "한 번 부를 때마다 / 원통은 몇 개씩만 / 나왔거든 /"
+    },
+    {
+      "stage": "1단계: 앞 - 복사 불가",
+      "text": "원통을 복사할 / 방법이 없었으니까 /"
+    },
+    {
+      "stage": "1단계: 앞 - 2분",
+      "text": "게다가 원통 하나엔 / 고작 2분 안팎 /"
+    },
+    {
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "text": "주문이 밀린 노래는 / 몇 시간이고 / 다시 불러야 했던 거 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 베끼는 기술",
+      "text": "근데 원통을 베끼는 / 기술이 하나둘 나오더니 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "text": "1900년대 초엔 / 아예 쇠 틀로 / 찍어 내기 시작함 /"
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 틀 뜨기",
+      "text": "방법은 녹음한 원통으로 / 쇠 틀을 뜨는 것 /"
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 데우기",
+      "text": "빈 원통을 넣고 데우면 / 홈이 그대로 찍혔어 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "text": "틀 하나로 하루에 / 120~150개씩 / 나왔다고 /"
+    },
+    {
+      "stage": "4단계: 끝 - 펀치라인(②) + 훅 회수",
+      "text": "그제야 가수 목도 / 좀 쉴 수 있었네 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "백 년도 더 전 인기 가수들은 같은 노래를 하루 종일 불렀어",
+      "display_text": "백 년도 더 전",
+      "tts_text": "백 년도 더 전",
+      "highlight_word": "백 년",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "백 년도 더 전 인기 가수들은 같은 노래를 하루 종일 불렀어",
+      "display_text": "인기 가수들은",
+      "tts_text": "인기 가수들은",
+      "highlight_word": "가수",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "백 년도 더 전 인기 가수들은 같은 노래를 하루 종일 불렀어",
+      "display_text": "같은 노래를",
+      "tts_text": "같은 노래를",
+      "highlight_word": "같은",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 결과 먼저 훅",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "백 년도 더 전 인기 가수들은 같은 노래를 하루 종일 불렀어",
+      "display_text": "하루 종일 불렀어",
+      "tts_text": "하루 종일 불렀어",
+      "highlight_word": "하루 종일",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "녹음할 땐 나팔 몇 개 앞에 서서 노래했는데",
+      "display_text": "녹음할 땐",
+      "tts_text": "녹음할 땐",
+      "highlight_word": "녹음",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "녹음할 땐 나팔 몇 개 앞에 서서 노래했는데",
+      "display_text": "나팔 몇 개 앞에 서서",
+      "tts_text": "나팔 몇 개 앞에 서서",
+      "highlight_word": "나팔",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 나팔 앞 녹음",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "녹음할 땐 나팔 몇 개 앞에 서서 노래했는데",
+      "display_text": "노래했는데",
+      "tts_text": "노래했는데",
+      "highlight_word": "노래했는데",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 원음: 나팔 앞 녹음 재연",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "나팔 앞 녹음 재연",
+      "display_text": "(나팔 앞 녹음 재연)",
+      "tts_text": "나팔 앞 녹음 재연",
+      "highlight_word": "재연",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": "",
+      "original_audio_sec": 3.2
+    },
+    {
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "한 번 부를 때마다 원통은 몇 개씩만 나왔거든",
+      "display_text": "한 번 부를 때마다",
+      "tts_text": "한 번 부를 때마다",
+      "highlight_word": "한 번",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "한 번 부를 때마다 원통은 몇 개씩만 나왔거든",
+      "display_text": "원통은 몇 개씩만",
+      "tts_text": "원통은 몇 개씩만",
+      "highlight_word": "몇 개씩만",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 몇 개씩만",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "한 번 부를 때마다 원통은 몇 개씩만 나왔거든",
+      "display_text": "나왔거든",
+      "tts_text": "나왔거든",
+      "highlight_word": "나왔거든",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 복사 불가",
+      "sentence_group_id": "1단계_4",
+      "full_sentence_tts": "원통을 복사할 방법이 없었으니까",
+      "display_text": "원통을 복사할",
+      "tts_text": "원통을 복사할",
+      "highlight_word": "복사",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 복사 불가",
+      "sentence_group_id": "1단계_4",
+      "full_sentence_tts": "원통을 복사할 방법이 없었으니까",
+      "display_text": "방법이 없었으니까",
+      "tts_text": "방법이 없었으니까",
+      "highlight_word": "없었으니까",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 2분",
+      "sentence_group_id": "1단계_5",
+      "full_sentence_tts": "게다가 원통 하나엔 고작 이 분 안팎",
+      "display_text": "게다가 원통 하나엔",
+      "tts_text": "게다가 원통 하나엔",
+      "highlight_word": "하나엔",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 2분",
+      "sentence_group_id": "1단계_5",
+      "full_sentence_tts": "게다가 원통 하나엔 고작 이 분 안팎",
+      "display_text": "고작 2분 안팎",
+      "tts_text": "고작 이 분 안팎",
+      "highlight_word": "2분",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "full_sentence_tts": "주문이 밀린 노래는 몇 시간이고 다시 불러야 했던 거",
+      "display_text": "주문이 밀린 노래는",
+      "tts_text": "주문이 밀린 노래는",
+      "highlight_word": "주문",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "full_sentence_tts": "주문이 밀린 노래는 몇 시간이고 다시 불러야 했던 거",
+      "display_text": "몇 시간이고",
+      "tts_text": "몇 시간이고",
+      "highlight_word": "몇 시간",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 몇 시간이고",
+      "sentence_group_id": "1단계_6",
+      "full_sentence_tts": "주문이 밀린 노래는 몇 시간이고 다시 불러야 했던 거",
+      "display_text": "다시 불러야 했던 거",
+      "tts_text": "다시 불러야 했던 거",
+      "highlight_word": "다시",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 베끼는 기술",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 원통을 베끼는 기술이 하나둘 나오더니",
+      "display_text": "근데 원통을 베끼는",
+      "tts_text": "근데 원통을 베끼는",
+      "highlight_word": "베끼는",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 베끼는 기술",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 원통을 베끼는 기술이 하나둘 나오더니",
+      "display_text": "기술이 하나둘 나오더니",
+      "tts_text": "기술이 하나둘 나오더니",
+      "highlight_word": "기술",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "천구백 년대 초엔 아예 쇠 틀로 찍어 내기 시작함",
+      "display_text": "1900년대 초엔",
+      "tts_text": "천구백 년대 초엔",
+      "highlight_word": "1900년대",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "천구백 년대 초엔 아예 쇠 틀로 찍어 내기 시작함",
+      "display_text": "아예 쇠 틀로",
+      "tts_text": "아예 쇠 틀로",
+      "highlight_word": "쇠 틀",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 쇠 틀",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "천구백 년대 초엔 아예 쇠 틀로 찍어 내기 시작함",
+      "display_text": "찍어 내기 시작함",
+      "tts_text": "찍어 내기 시작함",
+      "highlight_word": "찍어",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 틀 뜨기",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "방법은 녹음한 원통으로 쇠 틀을 뜨는 것",
+      "display_text": "방법은 녹음한 원통으로",
+      "tts_text": "방법은 녹음한 원통으로",
+      "highlight_word": "방법",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 틀 뜨기",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "방법은 녹음한 원통으로 쇠 틀을 뜨는 것",
+      "display_text": "쇠 틀을 뜨는 것",
+      "tts_text": "쇠 틀을 뜨는 것",
+      "highlight_word": "쇠 틀",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 데우기",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "빈 원통을 넣고 데우면 홈이 그대로 찍혔어",
+      "display_text": "빈 원통을 넣고 데우면",
+      "tts_text": "빈 원통을 넣고 데우면",
+      "highlight_word": "데우면",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 찍는 법: 데우기",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "빈 원통을 넣고 데우면 홈이 그대로 찍혔어",
+      "display_text": "홈이 그대로 찍혔어",
+      "tts_text": "홈이 그대로 찍혔어",
+      "highlight_word": "그대로",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "틀 하나로 하루에 백이십에서 백오십 개씩 나왔다고",
+      "display_text": "틀 하나로 하루에",
+      "tts_text": "틀 하나로 하루에",
+      "highlight_word": "하루에",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "틀 하나로 하루에 백이십에서 백오십 개씩 나왔다고",
+      "display_text": "120~150개씩",
+      "tts_text": "백이십에서 백오십 개씩",
+      "highlight_word": "120~150개씩",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 하루 150개",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "틀 하나로 하루에 백이십에서 백오십 개씩 나왔다고",
+      "display_text": "나왔다고",
+      "tts_text": "나왔다고",
+      "highlight_word": "나왔다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그제야 가수 목도 좀 쉴 수 있었네",
+      "display_text": "그제야 가수 목도",
+      "tts_text": "그제야 가수 목도",
+      "highlight_word": "목도",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 펀치라인(②) + 훅 회수",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "그제야 가수 목도 좀 쉴 수 있었네",
+      "display_text": "좀 쉴 수 있었네",
+      "tts_text": "좀 쉴 수 있었네",
+      "highlight_word": "쉴 수",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "백 년도 더 전 인기 가수들은 같은 노래를 하루 종일 불렀어. 녹음할 땐 나팔 몇 개 앞에 서서 노래했는데. 한 번 부를 때마다 원통은 몇 개씩만 나왔거든. 원통을 복사할 방법이 없었으니까. 게다가 원통 하나엔 고작 이 분 안팎. 주문이 밀린 노래는 몇 시간이고 다시 불러야 했던 거. 근데 원통을 베끼는 기술이 하나둘 나오더니. 천구백 년대 초엔 아예 쇠 틀로 찍어 내기 시작함. 방법은 녹음한 원통으로 쇠 틀을 뜨는 것. 빈 원통을 넣고 데우면 홈이 그대로 찍혔어. 틀 하나로 하루에 백이십에서 백오십 개씩 나왔다고. 그제야 가수 목도 좀 쉴 수 있었네"
+}

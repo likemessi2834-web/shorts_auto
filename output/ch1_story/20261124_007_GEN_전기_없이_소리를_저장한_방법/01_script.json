@@ -1,0 +1,548 @@
+{
+  "account_code": "ch1_story",
+  "category_type": "GENERAL",
+  "has_affiliate": false,
+  "planned_layout_id": "LayoutA_GiftShopWhite",
+  "visual_source_policy": "유튜브 롱폼만(박물관·기관 채널: 스미스소니언 NMAH, Edison Tech Center / 메트 오페라, 헨리 포드 박물관, 에디슨 국립역사공원 NPS). 숏폼·SNS 워터마크 구간 금지(DEC-036). 같은 주제 개인 해설 채널 편집물은 쓰지 않음(L-VIS-026). 클립마다 내용 칸만 잘라 아래 검은 띠를 붙여 렌더러의 아래 20% 자르기가 띠만 자름(DEC-078, L-VIS-040)",
+  "product_name": "에디슨 원통 축음기(1877 은박지 축음기, 밀랍 원통)",
+  "topic_group": "역사",
+  "viral_checklist": {},
+  "all_checklist_passed": true,
+  "failed_reasons": [],
+  "search_keywords": {
+    "ko": [
+      "에디슨 축음기",
+      "원통 축음기 원리",
+      "밀랍 원통 녹음"
+    ],
+    "en": [
+      "Edison tinfoil phonograph demo",
+      "wax cylinder recording session",
+      "how cylinder phonograph works"
+    ],
+    "zh": [
+      "爱迪生 留声机 演示",
+      "蜡筒 录音 原理"
+    ]
+  },
+  "upload_short_title": "전기 없이 소리를 저장한 방법",
+  "selected_banner_title": "전기 없이\n소리를 저장한 방법",
+  "banner_highlight_word": "소리를",
+  "selected_formula": "F2 정체 숨긴 질문(①) / F3-썰 원리형(그 전 모습 → 쓰는 법 → 꺾기: 구멍 안 바늘 → 원리 → 한계 → 피크: 태엽 + 원음 → 정보로 끝)",
+  "selection_reason": "Studio 리서치 외부 인기 '전기 없던 시절 음악 저장하는 방법'(459만) 소재. 원리(목소리 → 바늘 떨림 → 은박지 홈)가 박물관 실물·손 시연으로 보이고, 원통이 실제로 소리 내는 원음 구간을 피크 옆에 둘 수 있음",
+  "title_candidates": [
+    {
+      "title": "전기 없이 소리를 저장한 방법",
+      "formula": "F1 ④ 이유형(방법 약속)",
+      "rationale": "(A) Studio 리서치 외부 인기 '전기 없던 시절 음악 저장하는 방법 — 원통 축음기'(459만)의 각도. 영상이 답함: 목소리에 떨린 바늘이 은박지에 홈을 팜(NPS·스미스소니언). '전기 없던 시절'은 사실과 달라(1895년 전 축음기엔 전기 모터도 있었음, LOC) '전기 없이'로 좁힘"
+    },
+    {
+      "title": "옛날 가수가 같은 노래를 하루 종일 부른 이유",
+      "formula": "F1 ④ 이유형",
+      "rationale": "(B) 같은 원통의 다른 면: 복사할 방법이 없어 인기 곡은 나팔 앞에서 몇 시간이고 다시 부름(LOC·UCSB) → 쇠 틀로 찍어 냄"
+    },
+    {
+      "title": "은박지에 목소리를 새긴 에디슨",
+      "formula": "F1 ⑦ 인물 호명형",
+      "rationale": "버림: 약속 낱말이 없음(DEC-077)"
+    }
+  ],
+  "pinned_comment_tmi": "🎬 영상에 못 담은 비하인드\n· 에디슨이 처음 녹음한 말은 동요 '메리에겐 작은 양이 있었네'였대요 (미국 의회도서관)\n· 1877년 과학 잡지 사무실 책상에서 손잡이를 돌리자, 기계가 안부를 묻고 잘 자라고 인사했대요 (Scientific American 기사, 미국 의회도서관 인용)\n· 은박지 축음기 뒤로도 에디슨은 50년 동안 축음기를 계속 고쳤대요 (미국 국립공원청)\n· 1895년 전 일부 축음기엔 전기 모터가 달려 있었고, 그 뒤 태엽으로 바뀌었대요 (미국 의회도서관)\n📹 영상 출처(유튜브): Smithsonian NMAH, Edison Tech Center",
+  "hashtags": [
+    "축음기",
+    "에디슨",
+    "발명",
+    "레코드",
+    "역사",
+    "신기한과학"
+  ],
+  "upload_description": "전기 하나 없이 목소리를 저장한 기계, 은박지와 바늘 하나의 비밀\n#축음기 #에디슨 #발명 #레코드 #역사 #신기한과학 #쇼츠",
+  "angle_diff_note": "A: 어떻게 저장했나 — 손잡이 원통·은박지 → 바늘 떨림이 홈을 팜 → 다시 돌리면 들림 → 은박지 한계 → 밀랍·태엽 + 원통 원음. B: 왜 같은 노래를 하루 종일 불렀나 — 복사 불가 → 나팔 앞 반복 녹음 → 쇠 틀로 찍어 냄",
+  "fact_sources": [
+    {
+      "claim": "#1 첫 축음기는 1877년 메뉴파크 연구소에서 발명",
+      "source": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm",
+      "quote": "The first phonograph was invented in 1877 at the Menlo Park lab."
+    },
+    {
+      "claim": "#2 원통(드럼)에 은박지를 감고, 입 대는 곳에 소리를 지르며 손잡이(바퀴)를 손으로 돌림",
+      "source": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "quote": "the tin foil would be wrapped around this drum a skilled operator would shout into the mouthpiece ... as the operator rotated the entire drum with this wheel by hand (스미스소니언 미국사박물관 큐레이터 Carlene Stevens, 1:02~1:30)"
+    },
+    {
+      "claim": "#2b 같은 내용(국립공원청)",
+      "source": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm",
+      "quote": "A piece of tin-foil was wrapped around the cylinder in the middle. You shouted a short message into the piece on one side of the cylinder while you turned the handle."
+    },
+    {
+      "claim": "#2c 원통은 쇠(금속) 원통",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "Edison later changed the paper to a metal cylinder with tin foil wrapped around it."
+    },
+    {
+      "claim": "#3 입 대는 곳 안에 바늘, 목소리에 바늘이 떨려 은박지에 홈(선)이 생김",
+      "source": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm",
+      "quote": "Inside this piece was a needle. Your voice would make the needle shake, or vibrate. The sound vibrations would go through the needle and make a line, or groove, into the tin-foil."
+    },
+    {
+      "claim": "#3b 떨리는 막에 바늘이 붙어 있고 소리가 은박지를 눌러 자국을 냄",
+      "source": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "quote": "the mouthpiece consists of a vibrating diaphragm attached to a needle and the sound waves from the shouting would make indentations in the tin foil"
+    },
+    {
+      "claim": "#4 처음 자리로 돌린 뒤 돌리면 소리를 들을 수 있음",
+      "source": "https://www.youtube.com/watch?v=KRnTFiXkNFw",
+      "quote": "a turn of the wheel back to the starting point would permit listeners to hear the sound"
+    },
+    {
+      "claim": "#5 은박지는 몇 번 틀면 찢어짐",
+      "source": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm",
+      "quote": "After just a few plays, the tin-foil would tear up and the message could no longer be played."
+    },
+    {
+      "claim": "#6 은박지 대신 밀랍(벨·테인터 개량, 뒤에 에디슨도 밀랍 원통)",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "chiefly by using wax in the place of tin foil ... His initial work, though, closely followed the improvements made by Bell and Tainter, especially in its use of wax cylinders"
+    },
+    {
+      "claim": "#7 태엽(스프링 모터) 축음기, 가정용 오락으로",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "The Edison Spring Motor Phonograph appeared in 1895 ... In January 1896, he started the National Phonograph Company which would manufacture phonographs for home entertainment use."
+    },
+    {
+      "claim": "#7b 화면 속 기계는 손으로 감는 태엽식",
+      "source": "https://www.youtube.com/watch?v=fWLlbk_bI7E",
+      "quote": "this is a hand crank spring-driven phonograph (Edison Tech Center, 1:58~2:02)"
+    },
+    {
+      "claim": "#8 원음 구간: Edison Tech Center가 원통 축음기로 튼 휘파람 연주 원통",
+      "source": "https://www.youtube.com/watch?v=fWLlbk_bI7E",
+      "quote": "I'd like to introduce you to Thomas Edison's cylinder phonograph ... whistling solo over the waves [Music] (0:12~0:36)"
+    },
+    {
+      "claim": "#9 에디슨은 밀랍 빈 원통을 옛 홈을 깎아 내고 100번까지 다시 쓸 수 있다고 함",
+      "source": "https://cylinders.library.ucsb.edu/history-brownwax.php",
+      "quote": "These cylinders were made from wax \"blanks,\" which Edison claimed could be reused up to 100 times by literally shaving off the old grooves."
+    },
+    {
+      "claim": "#10 (고정댓글) 처음 녹음한 말은 동요 Mary had a little lamb",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "Edison immediately tested the machine by speaking the nursery rhyme into the mouthpiece, \"Mary had a little lamb.\" To his amazement, the machine played his words back to him."
+    },
+    {
+      "claim": "#11 (고정댓글) 1877년 12월 22일자 Scientific American: 기계가 안부를 묻고 잘 자라고 인사",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "placed a little machine on our desk, turned a crank, and the machine inquired as to our health, asked how we liked the phonograph, informed us that it was very well, and bid us a cordial good night."
+    },
+    {
+      "claim": "#12 (고정댓글) 에디슨은 그 뒤 50년 동안 계속 고침",
+      "source": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm",
+      "quote": "He improved it over and over for the next fifty years."
+    },
+    {
+      "claim": "#13 (고정댓글) 1895년 전 일부 에디슨 축음기엔 전기 모터가 있었고 태엽으로 바뀜 — '전기 없던 시절'이라 쓰지 않은 이유",
+      "source": "https://web.archive.org/web/2024/https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/",
+      "quote": "(Some Edison phonographs made before 1895 also had electric motors, until they were replaced by spring motors.)"
+    }
+  ],
+  "ab_variant": "A",
+  "ab_condition": "DEC-069: A·B 본문·클립 다름(A는 스미스소니언 NMAH·Edison Tech Center, B는 메트 오페라·헨리 포드·에디슨 국립역사공원 — 겹치는 출처 영상 없음). 훅 A 정체 숨긴 질문 vs B 결과 먼저 진술, 마무리 A 정보로 끝(③) vs B 펀치라인(②), 원음 A 원통 연주 vs B 가수 녹음 재연",
+  "story_stages": [
+    {
+      "stage": "1단계: 앞 - 정체 숨긴 질문 훅(①)",
+      "text": "전기 하나 없이 / 목소리를 저장한 기계? /"
+    },
+    {
+      "stage": "1단계: 앞 - 시대",
+      "text": "때는 1877년 /"
+    },
+    {
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "text": "에디슨의 첫 축음기는 / 쇠 원통에 / 손잡이를 단 기계였는데 /"
+    },
+    {
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "text": "원통에 은박지를 감고 / 입 대는 구멍에 / 소리를 지르면서 / 손잡이를 돌렸음 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "text": "근데 비밀은 / 그 구멍 안에 든 / 바늘 하나 /"
+    },
+    {
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "text": "목소리에 바늘이 떨리면서 / 은박지에 홈이 / 꾹꾹 파였거든 /"
+    },
+    {
+      "stage": "3단계: 본문 - 다시 듣기(⑩)",
+      "text": "처음 자리로 되감아 / 다시 돌리면? /"
+    },
+    {
+      "stage": "3단계: 본문 - 다시 들림",
+      "text": "방금 지른 소리가 / 들렸다고 /"
+    },
+    {
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "text": "문제는 은박지가 / 몇 번만 틀어도 / 찢어졌다는 거 /"
+    },
+    {
+      "stage": "3단계: 본문 - 밀랍 원통",
+      "text": "그 뒤엔 은박지 대신 / 밀랍 원통을 썼음 /"
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "text": "태엽만 감아 두면 / 집에서도 / 노래를 틀 수 있었어 /"
+    },
+    {
+      "stage": "3단계: 본문 - 원음: 원통에서 나오는 연주",
+      "text": "(진짜 원통 소리) /"
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "text": "에디슨 말로는 / 밀랍 원통은 / 겉을 깎아 내면 / 100번까지 / 다시 녹음할 수 있었다고 /"
+    }
+  ],
+  "caption_chunks": [
+    {
+      "stage": "1단계: 앞 - 정체 숨긴 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "전기 하나 없이 목소리를 저장한 기계?",
+      "display_text": "전기 하나 없이",
+      "tts_text": "전기 하나 없이",
+      "highlight_word": "전기",
+      "visual_stage_tag": "hook_impact",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 정체 숨긴 질문 훅(①)",
+      "sentence_group_id": "1단계_0",
+      "full_sentence_tts": "전기 하나 없이 목소리를 저장한 기계?",
+      "display_text": "목소리를 저장한 기계?",
+      "tts_text": "목소리를 저장한 기계?",
+      "highlight_word": "기계",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 시대",
+      "sentence_group_id": "1단계_1",
+      "full_sentence_tts": "때는 천팔백칠십칠 년",
+      "display_text": "때는 1877년",
+      "tts_text": "때는 천팔백칠십칠 년",
+      "highlight_word": "1877년",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "에디슨의 첫 축음기는 쇠 원통에 손잡이를 단 기계였는데",
+      "display_text": "에디슨의 첫 축음기는",
+      "tts_text": "에디슨의 첫 축음기는",
+      "highlight_word": "축음기",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "에디슨의 첫 축음기는 쇠 원통에 손잡이를 단 기계였는데",
+      "display_text": "쇠 원통에",
+      "tts_text": "쇠 원통에",
+      "highlight_word": "원통",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 손잡이 원통",
+      "sentence_group_id": "1단계_2",
+      "full_sentence_tts": "에디슨의 첫 축음기는 쇠 원통에 손잡이를 단 기계였는데",
+      "display_text": "손잡이를 단 기계였는데",
+      "tts_text": "손잡이를 단 기계였는데",
+      "highlight_word": "손잡이",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "원통에 은박지를 감고 입 대는 구멍에 소리를 지르면서 손잡이를 돌렸음",
+      "display_text": "원통에 은박지를 감고",
+      "tts_text": "원통에 은박지를 감고",
+      "highlight_word": "은박지",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "원통에 은박지를 감고 입 대는 구멍에 소리를 지르면서 손잡이를 돌렸음",
+      "display_text": "입 대는 구멍에",
+      "tts_text": "입 대는 구멍에",
+      "highlight_word": "구멍",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "원통에 은박지를 감고 입 대는 구멍에 소리를 지르면서 손잡이를 돌렸음",
+      "display_text": "소리를 지르면서",
+      "tts_text": "소리를 지르면서",
+      "highlight_word": "지르면서",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "1단계: 앞 - 녹음하는 법",
+      "sentence_group_id": "1단계_3",
+      "full_sentence_tts": "원통에 은박지를 감고 입 대는 구멍에 소리를 지르면서 손잡이를 돌렸음",
+      "display_text": "손잡이를 돌렸음",
+      "tts_text": "손잡이를 돌렸음",
+      "highlight_word": "돌렸음",
+      "visual_stage_tag": "hook_problem",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 비밀은 그 구멍 안에 든 바늘 하나",
+      "display_text": "근데 비밀은",
+      "tts_text": "근데 비밀은",
+      "highlight_word": "비밀",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 비밀은 그 구멍 안에 든 바늘 하나",
+      "display_text": "그 구멍 안에 든",
+      "tts_text": "그 구멍 안에 든",
+      "highlight_word": "안에",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 바늘 공개",
+      "sentence_group_id": "2단계_0",
+      "full_sentence_tts": "근데 비밀은 그 구멍 안에 든 바늘 하나",
+      "display_text": "바늘 하나",
+      "tts_text": "바늘 하나",
+      "highlight_word": "바늘",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "목소리에 바늘이 떨리면서 은박지에 홈이 꾹꾹 파였거든",
+      "display_text": "목소리에 바늘이 떨리면서",
+      "tts_text": "목소리에 바늘이 떨리면서",
+      "highlight_word": "떨리면서",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "목소리에 바늘이 떨리면서 은박지에 홈이 꾹꾹 파였거든",
+      "display_text": "은박지에 홈이",
+      "tts_text": "은박지에 홈이",
+      "highlight_word": "홈",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "2단계: 꺾기 - 홈이 파임",
+      "sentence_group_id": "2단계_1",
+      "full_sentence_tts": "목소리에 바늘이 떨리면서 은박지에 홈이 꾹꾹 파였거든",
+      "display_text": "꾹꾹 파였거든",
+      "tts_text": "꾹꾹 파였거든",
+      "highlight_word": "꾹꾹",
+      "visual_stage_tag": "pivot_reveal",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 다시 듣기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "처음 자리로 되감아 다시 돌리면?",
+      "display_text": "처음 자리로 되감아",
+      "tts_text": "처음 자리로 되감아",
+      "highlight_word": "되감아",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 다시 듣기(⑩)",
+      "sentence_group_id": "3단계_0",
+      "full_sentence_tts": "처음 자리로 되감아 다시 돌리면?",
+      "display_text": "다시 돌리면?",
+      "tts_text": "다시 돌리면?",
+      "highlight_word": "돌리면?",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 다시 들림",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "방금 지른 소리가 들렸다고",
+      "display_text": "방금 지른 소리가",
+      "tts_text": "방금 지른 소리가",
+      "highlight_word": "소리",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 다시 들림",
+      "sentence_group_id": "3단계_1",
+      "full_sentence_tts": "방금 지른 소리가 들렸다고",
+      "display_text": "들렸다고",
+      "tts_text": "들렸다고",
+      "highlight_word": "들렸다고",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "문제는 은박지가 몇 번만 틀어도 찢어졌다는 거",
+      "display_text": "문제는 은박지가",
+      "tts_text": "문제는 은박지가",
+      "highlight_word": "문제",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "문제는 은박지가 몇 번만 틀어도 찢어졌다는 거",
+      "display_text": "몇 번만 틀어도",
+      "tts_text": "몇 번만 틀어도",
+      "highlight_word": "몇 번만",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 은박지의 한계",
+      "sentence_group_id": "3단계_2",
+      "full_sentence_tts": "문제는 은박지가 몇 번만 틀어도 찢어졌다는 거",
+      "display_text": "찢어졌다는 거",
+      "tts_text": "찢어졌다는 거",
+      "highlight_word": "찢어졌다는",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 밀랍 원통",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그 뒤엔 은박지 대신 밀랍 원통을 썼음",
+      "display_text": "그 뒤엔 은박지 대신",
+      "tts_text": "그 뒤엔 은박지 대신",
+      "highlight_word": "대신",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 밀랍 원통",
+      "sentence_group_id": "3단계_3",
+      "full_sentence_tts": "그 뒤엔 은박지 대신 밀랍 원통을 썼음",
+      "display_text": "밀랍 원통을 썼음",
+      "tts_text": "밀랍 원통을 썼음",
+      "highlight_word": "밀랍",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "태엽만 감아 두면 집에서도 노래를 틀 수 있었어",
+      "display_text": "태엽만 감아 두면",
+      "tts_text": "태엽만 감아 두면",
+      "highlight_word": "태엽",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "태엽만 감아 두면 집에서도 노래를 틀 수 있었어",
+      "display_text": "집에서도",
+      "tts_text": "집에서도",
+      "highlight_word": "집에서도",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 피크: 태엽으로 노래",
+      "sentence_group_id": "3단계_4",
+      "full_sentence_tts": "태엽만 감아 두면 집에서도 노래를 틀 수 있었어",
+      "display_text": "노래를 틀 수 있었어",
+      "tts_text": "노래를 틀 수 있었어",
+      "highlight_word": "노래",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": ""
+    },
+    {
+      "stage": "3단계: 본문 - 원음: 원통에서 나오는 연주",
+      "sentence_group_id": "3단계_5",
+      "full_sentence_tts": "진짜 원통 소리",
+      "display_text": "(진짜 원통 소리)",
+      "tts_text": "진짜 원통 소리",
+      "highlight_word": "원통",
+      "visual_stage_tag": "proof_closeup",
+      "visual_query": "",
+      "original_audio_sec": 3.4
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고",
+      "display_text": "에디슨 말로는",
+      "tts_text": "에디슨 말로는",
+      "highlight_word": "에디슨",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고",
+      "display_text": "밀랍 원통은",
+      "tts_text": "밀랍 원통은",
+      "highlight_word": "밀랍",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고",
+      "display_text": "겉을 깎아 내면",
+      "tts_text": "겉을 깎아 내면",
+      "highlight_word": "깎아",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고",
+      "display_text": "100번까지",
+      "tts_text": "백 번까지",
+      "highlight_word": "100번",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    },
+    {
+      "stage": "4단계: 끝 - 정보로 끝냄(③)",
+      "sentence_group_id": "4단계_0",
+      "full_sentence_tts": "에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고",
+      "display_text": "다시 녹음할 수 있었다고",
+      "tts_text": "다시 녹음할 수 있었다고",
+      "highlight_word": "녹음",
+      "visual_stage_tag": "landing_use",
+      "visual_query": ""
+    }
+  ],
+  "clean_tts_text": "전기 하나 없이 목소리를 저장한 기계?. 때는 천팔백칠십칠 년. 에디슨의 첫 축음기는 쇠 원통에 손잡이를 단 기계였는데. 원통에 은박지를 감고 입 대는 구멍에 소리를 지르면서 손잡이를 돌렸음. 근데 비밀은 그 구멍 안에 든 바늘 하나. 목소리에 바늘이 떨리면서 은박지에 홈이 꾹꾹 파였거든. 처음 자리로 되감아 다시 돌리면?. 방금 지른 소리가 들렸다고. 문제는 은박지가 몇 번만 틀어도 찢어졌다는 거. 그 뒤엔 은박지 대신 밀랍 원통을 썼음. 태엽만 감아 두면 집에서도 노래를 틀 수 있었어. 에디슨 말로는 밀랍 원통은 겉을 깎아 내면 백 번까지 다시 녹음할 수 있었다고"
+}
