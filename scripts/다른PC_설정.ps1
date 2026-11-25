@@ -11,6 +11,13 @@ Set-Location $root
 git pull --ff-only
 
 # 2) 원래 PC에서 가져온 파일 붙이기(bin, .env, 미업로드 final.mp4) — 같은 상대 경로로
+#    -From 에 GitHub 릴리스(move-20261125)에서 받은 .tar 파일을 줘도 된다(.env는 들어 있지 않음)
+if ($From -and $From.ToLower().EndsWith(".tar")) {
+    if (-not (Test-Path $From)) { throw "파일 없음: $From" }
+    tar -xf $From -C $root
+    Write-Host "릴리스 파일 풀기 완료 (.env는 따로 만들어야 함)"
+    $From = ""
+}
 if ($From) {
     if (-not (Test-Path $From)) { throw "폴더 없음: $From" }
     Copy-Item (Join-Path $From "*") $root -Recurse -Force

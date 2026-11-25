@@ -6,6 +6,8 @@
 - 원래 PC: `powershell -ExecutionPolicy Bypass -File scripts\이PC_내보내기.ps1` → 바탕화면 `shorts_이동` 폴더(bin·.env·미업로드 final.mp4)
 - 새 PC: **바탕화면\shorts_auto**에 `git clone`(업로드 Chrome 프로필 경로가 `~/Desktop/shorts_auto/.browser`) → `powershell -ExecutionPolicy Bypass -File scripts\다른PC_설정.ps1 -From "<shorts_이동 경로>"`
 
+- **GitHub로 옮기기(11/25)**: bin과 미업로드 final.mp4 21편을 비공개 저장소 릴리스 `move-20261125`(`shorts_move_20261125.tar`, 755MB)에 올렸다. 브라우저로 받거나 `gh release download move-20261125`로 받은 뒤 `-From "<tar 경로>"`로 실행한다. **`.env`(API 키)는 올리지 않았다.** 새 PC에서 사용자가 직접 만든다. 옮기기가 끝나면 릴리스를 지운다.
+
 ## 1. 새 PC에서 시작할 때
 1. `git pull --ff-only` (CLAUDE.md 0절). 대장·대본·타임라인·메타·학습 기록은 모두 git에 있다.
 2. **git에 없는 것**(PC마다 따로 필요):
