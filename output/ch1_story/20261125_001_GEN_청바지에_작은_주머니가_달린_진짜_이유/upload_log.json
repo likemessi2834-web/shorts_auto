@@ -1,0 +1,81 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-25T12:54:50+09:00",
+   "steps": [
+    {
+     "t": "12:55:17",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "12:55:17",
+     "msg": "plan",
+     "day": "2026-12-04",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "12:55:41",
+     "msg": "uploaded",
+     "video_id": "29l2SivdZos",
+     "is_short": true
+    },
+    {
+     "t": "12:56:28",
+     "msg": "WARNING: visibility is not 'scheduled' -> stopping (human check needed)",
+     "dir": "20261125_001_GEN_청바지에_작은_주머니가_달린_진짜_이유",
+     "video_id": "29l2SivdZos",
+     "got": "NOT_SCHEDULED: 공개 상태 대기 중",
+     "want": "2026. 12. 4. 오전 11:00"
+    }
+   ]
+  },
+  {
+   "started": "2026-11-25T12:57:17+09:00",
+   "steps": [
+    {
+     "t": "12:57:45",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "12:57:45",
+     "msg": "plan",
+     "day": "2026-12-04",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "12:57:45",
+     "msg": "skip (already uploaded)",
+     "dir": "20261125_001_GEN_청바지에_작은_주머니가_달린_진짜_이유",
+     "video_id": "29l2SivdZos"
+    },
+    {
+     "t": "12:58:17",
+     "msg": "uploaded",
+     "video_id": "hfzfsiBLsfk",
+     "is_short": true
+    },
+    {
+     "t": "12:59:09",
+     "msg": "scheduled",
+     "dir": "20261125_002_GEN_청바지_주머니에_쇠단추를_박은_이유",
+     "video_id": "hfzfsiBLsfk",
+     "schedule": "2026. 12. 4. 오후 6:00"
+    },
+    {
+     "t": "12:59:09",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

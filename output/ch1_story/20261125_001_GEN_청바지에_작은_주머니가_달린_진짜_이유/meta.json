@@ -164,5 +164,12 @@
       "start_sec": 299.4,
       "end_sec": 300.93
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "29l2SivdZos",
+    "channel_id": "UCMteD7-LnoWVBgCFKiYer1Q",
+    "publish_at": "2026-12-04T11:00:00+09:00",
+    "url": "https://youtube.com/shorts/29l2SivdZos",
+    "schedule_readback": "2026. 12. 4. 오전 11:00 (재확인 11/25)"
+  }
 }
