@@ -1,0 +1,288 @@
+{
+  "voice_preset": "hyunsu_ml",
+  "total_duration_sec": 24.63,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "비닐봉지를 원래",
+      "highlight_word": "",
+      "start_sec": 0.0,
+      "end_sec": 0.99,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "나무를 지키려고",
+      "highlight_word": "나무를",
+      "start_sec": 0.99,
+      "end_sec": 1.59,
+      "duration_sec": 0.6
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 놀란 되묻기(F2-8g)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "만든 거라고?",
+      "highlight_word": "",
+      "start_sec": 1.59,
+      "end_sec": 2.47,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 3,
+      "stage": "1단계: 앞 - 언제 누가",
+      "sentence_group_id": "1단계_1",
+      "display_text": "스텐 툴린이라는",
+      "highlight_word": "",
+      "start_sec": 2.47,
+      "end_sec": 3.32,
+      "duration_sec": 0.85
+    },
+    {
+      "index": 4,
+      "stage": "1단계: 앞 - 언제 누가",
+      "sentence_group_id": "1단계_1",
+      "display_text": "스웨덴 기술자가",
+      "highlight_word": "",
+      "start_sec": 3.32,
+      "end_sec": 4.12,
+      "duration_sec": 0.8
+    },
+    {
+      "index": 5,
+      "stage": "1단계: 앞 - 언제 누가",
+      "sentence_group_id": "1단계_1",
+      "display_text": "1959년에 만든 건데",
+      "highlight_word": "",
+      "start_sec": 4.12,
+      "end_sec": 5.84,
+      "duration_sec": 1.72
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 그때는 종이봉투",
+      "sentence_group_id": "2단계_0",
+      "display_text": "그땐 다들",
+      "highlight_word": "",
+      "start_sec": 5.84,
+      "end_sec": 6.55,
+      "duration_sec": 0.71
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 그때는 종이봉투",
+      "sentence_group_id": "2단계_0",
+      "display_text": "종이봉투를 썼거든",
+      "highlight_word": "",
+      "start_sec": 6.55,
+      "end_sec": 7.79,
+      "duration_sec": 1.24
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 종이봉투 = 나무",
+      "sentence_group_id": "2단계_1",
+      "display_text": "종이봉투를 만들려면",
+      "highlight_word": "",
+      "start_sec": 7.79,
+      "end_sec": 8.81,
+      "duration_sec": 1.02
+    },
+    {
+      "index": 9,
+      "stage": "2단계: 꺾기 - 종이봉투 = 나무",
+      "sentence_group_id": "2단계_1",
+      "display_text": "나무를 많이 베야 했어",
+      "highlight_word": "",
+      "start_sec": 8.81,
+      "end_sec": 10.19,
+      "duration_sec": 1.38
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 그래서 생각한 봉지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "그래서 생각한 게",
+      "highlight_word": "",
+      "start_sec": 10.19,
+      "end_sec": 11.01,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 그래서 생각한 봉지",
+      "sentence_group_id": "3단계_0",
+      "display_text": "질기고 가벼운 봉지",
+      "highlight_word": "",
+      "start_sec": 11.01,
+      "end_sec": 12.48,
+      "duration_sec": 1.47
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 왜",
+      "sentence_group_id": "3단계_1",
+      "display_text": "오래 버텨서",
+      "highlight_word": "",
+      "start_sec": 12.48,
+      "end_sec": 13.1,
+      "duration_sec": 0.62
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 왜",
+      "sentence_group_id": "3단계_1",
+      "display_text": "몇 번이고 다시 쓰면",
+      "highlight_word": "",
+      "start_sec": 13.1,
+      "end_sec": 14.04,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 왜",
+      "sentence_group_id": "3단계_1",
+      "display_text": "나무를 덜 베도 되니까",
+      "highlight_word": "",
+      "start_sec": 14.04,
+      "end_sec": 15.37,
+      "duration_sec": 1.33
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 재꺾기: 아들 증언",
+      "sentence_group_id": "3단계_2",
+      "display_text": "근데 아들 말로는",
+      "highlight_word": "",
+      "start_sec": 15.37,
+      "end_sec": 16.36,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 재꺾기: 아들 증언",
+      "sentence_group_id": "3단계_2",
+      "display_text": "아빠 주머니엔",
+      "highlight_word": "",
+      "start_sec": 16.36,
+      "end_sec": 17.08,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 재꺾기: 아들 증언",
+      "sentence_group_id": "3단계_2",
+      "display_text": "늘 봉지가 접혀 있었대",
+      "highlight_word": "접혀",
+      "start_sec": 17.08,
+      "end_sec": 18.43,
+      "duration_sec": 1.35
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 장바구니를 먼저",
+      "sentence_group_id": "3단계_3",
+      "display_text": "장바구니 챙기기를",
+      "highlight_word": "",
+      "start_sec": 18.43,
+      "end_sec": 19.36,
+      "duration_sec": 0.93
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 장바구니를 먼저",
+      "sentence_group_id": "3단계_3",
+      "display_text": "70~80년대에",
+      "highlight_word": "",
+      "start_sec": 19.36,
+      "end_sec": 19.99,
+      "duration_sec": 0.63
+    },
+    {
+      "index": 20,
+      "stage": "3단계: 본문 - 장바구니를 먼저",
+      "sentence_group_id": "3단계_3",
+      "display_text": "벌써 하던 거",
+      "highlight_word": "",
+      "start_sec": 19.99,
+      "end_sec": 20.93,
+      "duration_sec": 0.94
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 끝 - 원본 인물 발언(⑤ 아들 육성)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "우리 아빠한텐",
+      "highlight_word": "",
+      "start_sec": 20.93,
+      "end_sec": 22.23,
+      "duration_sec": 1.3,
+      "original_audio": true
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 끝 - 원본 인물 발언(⑤ 아들 육성)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "사람들이 이걸",
+      "highlight_word": "",
+      "start_sec": 22.23,
+      "end_sec": 22.88,
+      "duration_sec": 0.65,
+      "original_audio": true
+    },
+    {
+      "index": 23,
+      "stage": "4단계: 끝 - 원본 인물 발언(⑤ 아들 육성)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "그냥 버린다는 게",
+      "highlight_word": "",
+      "start_sec": 22.88,
+      "end_sec": 23.43,
+      "duration_sec": 0.55,
+      "original_audio": true
+    },
+    {
+      "index": 24,
+      "stage": "4단계: 끝 - 원본 인물 발언(⑤ 아들 육성)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "황당한 일일 거예요",
+      "highlight_word": "",
+      "start_sec": 23.43,
+      "end_sec": 24.63,
+      "duration_sec": 1.2,
+      "original_audio": true
+    }
+  ],
+  "bgm": {
+    "track": "dreamy_flashback",
+    "under_db": -18.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.99,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 5.8,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('그땐 다들') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [
+    20.93
+  ],
+  "mix_stats": {
+    "bgm_on_speech": 1.0,
+    "bgm_under_db": -14.7
+  }
+}
