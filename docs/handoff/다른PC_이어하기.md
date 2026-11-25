@@ -2,6 +2,10 @@
 
 사용자 지시: "이 작업들을 다른 pc터미널에서 이어서 하고 싶어". 사용자 지시(11/25): **새 영상은 만들지 말고 진행 중인 것만 끝낸다.**
 
+## 0. 스크립트
+- 원래 PC: `powershell -ExecutionPolicy Bypass -File scripts\이PC_내보내기.ps1` → 바탕화면 `shorts_이동` 폴더(bin·.env·미업로드 final.mp4)
+- 새 PC: **바탕화면\shorts_auto**에 `git clone`(업로드 Chrome 프로필 경로가 `~/Desktop/shorts_auto/.browser`) → `powershell -ExecutionPolicy Bypass -File scripts\다른PC_설정.ps1 -From "<shorts_이동 경로>"`
+
 ## 1. 새 PC에서 시작할 때
 1. `git pull --ff-only` (CLAUDE.md 0절). 대장·대본·타임라인·메타·학습 기록은 모두 git에 있다.
 2. **git에 없는 것**(PC마다 따로 필요):
