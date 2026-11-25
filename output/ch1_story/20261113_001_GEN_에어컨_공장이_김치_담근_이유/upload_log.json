@@ -75,6 +75,25 @@
      "reason": "댓글 고정에는 YouTube Studio '고급 기능' 일회성 인증(휴대폰)이 필요합니다. Studio > 설정 > 채널 > 기능 사용 자격 요건에서 인증한 뒤 comment를 다시 실행하세요."
     }
    ]
+  },
+  {
+   "started": "2026-11-25T12:10:06+09:00",
+   "steps": [
+    {
+     "t": "12:10:31",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "12:10:56",
+     "msg": "comment pinned",
+     "video_id": "OR-t4nNjPO4"
+    },
+    {
+     "t": "12:10:56",
+     "msg": "done"
+    }
+   ]
   }
  ]
 }

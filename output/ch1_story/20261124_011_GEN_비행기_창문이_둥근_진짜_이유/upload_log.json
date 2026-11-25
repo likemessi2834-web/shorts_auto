@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-25T00:23:11+09:00",
+   "steps": [
+    {
+     "t": "00:23:39",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "00:23:39",
+     "msg": "plan",
+     "day": "2026-12-03",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "00:23:58",
+     "msg": "uploaded",
+     "video_id": "j6d1gbIkZPM",
+     "is_short": true
+    },
+    {
+     "t": "00:24:50",
+     "msg": "scheduled",
+     "dir": "20261124_011_GEN_비행기_창문이_둥근_진짜_이유",
+     "video_id": "j6d1gbIkZPM",
+     "schedule": "2026. 12. 3. 오전 11:00"
+    },
+    {
+     "t": "00:25:15",
+     "msg": "uploaded",
+     "video_id": "QGUJnR7qtKM",
+     "is_short": true
+    },
+    {
+     "t": "00:26:06",
+     "msg": "scheduled",
+     "dir": "20261124_012_GEN_여객기를_통째로_물탱크에_넣은_이유",
+     "video_id": "QGUJnR7qtKM",
+     "schedule": "2026. 12. 3. 오후 6:00"
+    },
+    {
+     "t": "00:26:06",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

@@ -44,6 +44,30 @@
      "msg": "done"
     }
    ]
+  },
+  {
+   "started": "2026-11-25T12:08:01+09:00",
+   "steps": [
+    {
+     "t": "12:08:35",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "12:09:03",
+     "msg": "comment posted",
+     "video_id": "TCp7cqqNUF8"
+    },
+    {
+     "t": "12:09:11",
+     "msg": "comment pinned",
+     "video_id": "TCp7cqqNUF8"
+    },
+    {
+     "t": "12:09:11",
+     "msg": "done"
+    }
+   ]
   }
  ]
 }

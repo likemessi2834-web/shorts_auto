@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T22:46:40+09:00",
+   "steps": [
+    {
+     "t": "22:47:08",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "22:47:08",
+     "msg": "plan",
+     "day": "2026-12-02",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "22:47:29",
+     "msg": "uploaded",
+     "video_id": "Eslk4L6DGnE",
+     "is_short": true
+    },
+    {
+     "t": "22:48:21",
+     "msg": "scheduled",
+     "dir": "20261124_009_GEN_볼펜_뚜껑에_구멍이_뚫린_진짜_이유",
+     "video_id": "Eslk4L6DGnE",
+     "schedule": "2026. 12. 2. 오전 11:00"
+    },
+    {
+     "t": "22:48:41",
+     "msg": "uploaded",
+     "video_id": "Fp0MqtD_KhU",
+     "is_short": true
+    },
+    {
+     "t": "22:49:32",
+     "msg": "scheduled",
+     "dir": "20261124_010_GEN_볼펜_몸통에_작은_구멍이_뚫린_이유",
+     "video_id": "Fp0MqtD_KhU",
+     "schedule": "2026. 12. 2. 오후 6:00"
+    },
+    {
+     "t": "22:49:32",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

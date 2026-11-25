@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-24T21:21:53+09:00",
+   "steps": [
+    {
+     "t": "21:22:33",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "21:22:33",
+     "msg": "plan",
+     "day": "2026-12-01",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "21:23:05",
+     "msg": "uploaded",
+     "video_id": "6eaNR1810Dk",
+     "is_short": true
+    },
+    {
+     "t": "21:23:57",
+     "msg": "scheduled",
+     "dir": "20261124_007_GEN_전기_없이_소리를_저장한_방법",
+     "video_id": "6eaNR1810Dk",
+     "schedule": "2026. 12. 1. 오전 11:00"
+    },
+    {
+     "t": "21:24:25",
+     "msg": "uploaded",
+     "video_id": "T9Xb5rIZjpY",
+     "is_short": true
+    },
+    {
+     "t": "21:25:16",
+     "msg": "scheduled",
+     "dir": "20261124_008_GEN_옛날_가수가_같은_노래를_하루_종일_부른_이유",
+     "video_id": "T9Xb5rIZjpY",
+     "schedule": "2026. 12. 1. 오후 6:00"
+    },
+    {
+     "t": "21:25:16",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}

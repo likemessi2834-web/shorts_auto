@@ -1,0 +1,28 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-25T12:21:10+09:00",
+   "steps": [
+    {
+     "t": "12:21:36",
+     "msg": "channel selected",
+     "handle": "@발견상점-h7j5m"
+    },
+    {
+     "t": "12:22:01",
+     "msg": "comment posted",
+     "video_id": "ECBIUKbIUo8"
+    },
+    {
+     "t": "12:22:09",
+     "msg": "comment pinned",
+     "video_id": "ECBIUKbIUo8"
+    },
+    {
+     "t": "12:22:09",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
