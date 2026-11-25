@@ -37,6 +37,81 @@
      "reason": "일일 업로드 한도 도달(24시간 뒤 재시도 또는 일회성 인증)"
     }
    ]
+  },
+  {
+   "started": "2026-11-25T15:23:08+09:00",
+   "steps": [
+    {
+     "t": "15:23:53",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "15:23:53",
+     "msg": "plan",
+     "day": "2026-11-28",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "15:23:53",
+     "msg": "skip (already uploaded)",
+     "dir": "20261124_003_GEN_수건_빨_때_섬유유연제_빼는_이유",
+     "video_id": "gKBKWXOebp4"
+    },
+    {
+     "t": "15:28:33",
+     "msg": "FAILED",
+     "error": "Locator.set_input_files: Timeout 240000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type=file]\").first\n",
+     "shot": null
+    }
+   ]
+  },
+  {
+   "started": "2026-11-25T15:29:35+09:00",
+   "steps": [
+    {
+     "t": "15:30:12",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "15:30:12",
+     "msg": "plan",
+     "day": "2026-11-28",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "15:30:12",
+     "msg": "skip (already uploaded)",
+     "dir": "20261124_003_GEN_수건_빨_때_섬유유연제_빼는_이유",
+     "video_id": "gKBKWXOebp4"
+    },
+    {
+     "t": "15:31:56",
+     "msg": "uploaded",
+     "video_id": "-PvmQmKJiXQ",
+     "is_short": true
+    },
+    {
+     "t": "15:32:58",
+     "msg": "scheduled",
+     "dir": "20261124_004_GEN_수건_접어서_널면_냄새_나는_이유",
+     "video_id": "-PvmQmKJiXQ",
+     "schedule": "2026. 11. 28. 오후 6:00"
+    },
+    {
+     "t": "15:32:58",
+     "msg": "done"
+    }
+   ]
   }
  ]
 }

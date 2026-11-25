@@ -1,0 +1,54 @@
+{
+ "runs": [
+  {
+   "started": "2026-11-25T15:41:09+09:00",
+   "steps": [
+    {
+     "t": "15:41:42",
+     "msg": "channel selected",
+     "handle": "@프로의비밀템"
+    },
+    {
+     "t": "15:41:42",
+     "msg": "plan",
+     "day": "2026-11-29",
+     "first": "A",
+     "times": {
+      "A": "11:00",
+      "B": "18:00"
+     }
+    },
+    {
+     "t": "15:42:33",
+     "msg": "uploaded",
+     "video_id": "rcn2vWL3x50",
+     "is_short": true
+    },
+    {
+     "t": "15:43:52",
+     "msg": "scheduled",
+     "dir": "20261124_005_GEN_셰프가_알려준_귤_한_박스_보관_비법",
+     "video_id": "rcn2vWL3x50",
+     "schedule": "2026. 11. 29. 오전 11:00"
+    },
+    {
+     "t": "15:44:37",
+     "msg": "uploaded",
+     "video_id": "YWRb-A9L1fU",
+     "is_short": true
+    },
+    {
+     "t": "15:45:55",
+     "msg": "scheduled",
+     "dir": "20261124_006_GEN_귤_보관할_때_달걀판_쓰는_이유",
+     "video_id": "YWRb-A9L1fU",
+     "schedule": "2026. 11. 29. 오후 6:00"
+    },
+    {
+     "t": "15:45:55",
+     "msg": "done"
+    }
+   ]
+  }
+ ]
+}
