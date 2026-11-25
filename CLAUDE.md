@@ -4,7 +4,11 @@
 
 ## 0. 운영 문서 (세션 시작 시 먼저 읽기)
 
-- **세션 시작 시 최신 학습 받기(T-102, 모든 기기)**: 작업 전에 `git pull --ff-only`로 클라우드 `main`을 받는다(학습·비교 결과·규칙·도구가 이 저장소로 공유됨). 실패하면(로컬 변경 등) 사용자에게 알리고, 받지 못한 채로 제작하지 않는다. 새 영상 제작 때 자동으로 반영되는 것: 대본 스킬(`.claude/skills/shorts-scriptwriter/` — 소재 순환·보여 주기·원음·훅 변형), 학습 정본 `learning/findings.tsv`, 자가 개선 루프 `docs/rsi_loop.md`, 소리 기본값(`config/layouts.json` audio·`assets/bgm/` 무료 곡), 렌더·검수·갭 점수표(`src/renderer.py`·`qa_check.py`·`gap_score.py`). 새 영상은 렌더 뒤 `python src/gap_score.py <폴더>`와 `qa_check`를 돌리고, 대본 전 `python src/topic_rotation.py <계정>`으로 소재군을 고르고, 대본 뒤 `python src/script_lint.py <폴더>`로 읽기 쉬움(R-44, DEC-080)을 점검한다. 갭 점수표에는 요소 사이 관계(RX)도 자동으로 들어가고, 학습 때 새 레퍼런스는 `python src/relation_check.py ref …` 뒤 `compare`로 관계 근거를 쌓는다(`docs/rsi_loop.md` '요소 사이 관계 자동 반영'). **세션 시작 훅이 '[RX 대기열]'을 알리면, 사용자 요청을 먼저 처리하면서 대기열 항목 1개를 하위 에이전트로 백그라운드 처리한다**(`docs/rsi_loop.md` '못 잰 관계 자동 처리', `python src/rx_next.py`).
+- **세션 시작 시 최신 정본 받기(모든 기기)**: 작업 전에 `git pull --ff-only`로 클라우드 `main`을 받는다. 실패하면 사용자에게 알리고, 받지 못한 채로 제작하지 않는다.
+- **제작·학습 파이프라인 = RSI v1 (2026-11-26 전면 교체, `patch_log.md` v1.0.0)**. 옛 대본 스킬·학습 스크립트(scriptwriter·script_lint·topic_rotation·gap_score·relation_check·rx_next·analyzer·daily_learn)는 `_legacy_backup_20261126/`에 보관만 한다(쓰지 않음). 6개 스킬(`.claude/skills/`)은 **Claude API로** 돈다(키: 맥의 `.env` `ANTHROPIC_API_KEY`, 출력 금지).
+  - Loop A 제작: `python src/rsi_loop_a.py --seed "<소재>" --account <계정>` → shorts-scout(`00_topic_brief.json`) → shorts-director(`01_script.json` 4열 AV) → `scripts/gate1_rule_check.py`(FAIL이면 LLM 없이 반려) → shorts-qa-critic(독립 호출, 85점·과락·Kill-Switch, `02_qa_report.json`, retry 2회 넘으면 소재 폐기) → shorts-producer(PASS만 기존 렌더 규격으로 변환). 업로드 직전에서 멈추고, 렌더는 `python src/pipeline.py --script <폴더>/01_script.json`.
+  - Loop B 개선: 성과 분석 `python src/rsi_optimizer.py [--draft-patch]`(DB `age_h>=48`, 같은 원인 3편 이상만 패치 제안, `patch_log.md` 기록), 레퍼런스 학습 `python src/rsi_ref_learner.py --video-id <ID> [--apply]`(Merge 프로토콜: verified_count +1, 전문 예시 최대 3편, 덮어쓰기 금지).
+  - B버전(`_B`) 중복 업로드는 영구 비활성(`yt_publisher.py publish`는 `--a` 한 편만).
 - **다른 사용자도 쓴다(FB-032)**: 주로 새 영상 피드백·업로드 지시. 용어를 섞어 쓸 수 있으니 애매하면 ①~⑨ 번호와 쉬운 말로 되묻고, 쉽고 자세히 설명한다. 안내문 `docs/사용_안내.md`.
 
 - `docs/decisions.md` (DEC-): 확정된 결정. **이 문서가 아래 본문이나 스킬 문서와 충돌하면 DEC가 우선한다.**

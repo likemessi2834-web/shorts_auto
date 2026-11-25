@@ -1,0 +1,135 @@
+"""RSI v1 레퍼런스 학습(Loop B) — shorts-ref-learner (API).
+
+사용:
+  .venv/bin/python src/rsi_ref_learner.py --video-id eVrAfWRMrlo     # learning/evidence/T-106/ana50.json 또는 DB 제목·설명에서 대본을 찾음
+  .venv/bin/python src/rsi_ref_learner.py --text-file 대본.txt --title "제목" --views 1234567
+  [--apply]  붙이면 Merge 결과를 문서에 반영(없으면 제안만 patch_log.md에 기록)
+
+Merge 프로토콜(references/02_merge_protocol.md)을 코드로 지킨다:
+ 1) Append 금지·Merge 우선: 이미 있는 훅 공식이면 02_hook_bank_50.md의 그 공식 verified_count만 +1.
+ 2) 기존 규칙과 반대면 지우지 않고 patch_log에 '[예외 조건]' 분기 제안으로 남긴다.
+ 3) structures/*.md 전문 예시는 최대 3편 — 자동 교체하지 않고 제안만 남긴다.
+ 새 공식(NEW)도 바로 추가하지 않고 제안으로 남긴다(같은 꼴이 쌓이면 사람이 승인).
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sqlite3
+import sys
+from pathlib import Path
+from typing import Any, Dict
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import rsi_llm as L  # noqa: E402
+
+ROOT = L.ROOT
+HOOK_BANK = ROOT / ".claude/skills/shorts-director/common/02_hook_bank_50.md"
+PATCH_LOG = ROOT / "patch_log.md"
+STRUCTURES = ["01_product_demo_vs", "02_curation_listicle", "03_tutorial_howto", "04_secret_hack", "05_story_twist"]
+S = {"type": "string"}
+
+SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "required": ["applicable", "structure", "hook", "proof_and_rehook", "tone_and_ending", "wildcard_cheatkey",
+                 "matched_hook_formula", "conflicts_with_rule", "full_example_candidate"],
+    "properties": {
+        "applicable": {"type": "string", "enum": ["APPLICABLE", "SCRIPT_NOT_APPLICABLE"]},
+        "structure": {"type": "string", "enum": STRUCTURES + ["NONE"]},
+        "hook": {"type": "object", "additionalProperties": False, "required": ["first_sentence", "first_screen", "trigger"],
+                 "properties": {"first_sentence": S, "first_screen": S, "trigger": S}},
+        "proof_and_rehook": {"type": "object", "additionalProperties": False, "required": ["proof", "rehook_points"],
+                             "properties": {"proof": S, "rehook_points": {"type": "array", "items": S}}},
+        "tone_and_ending": {"type": "object", "additionalProperties": False, "required": ["tone", "ending_cta"],
+                            "properties": {"tone": S, "ending_cta": S}},
+        "wildcard_cheatkey": S,
+        "matched_hook_formula": {"type": "string", "description": "02_hook_bank의 '공식 N' 중 맞는 것, 없으면 NEW"},
+        "conflicts_with_rule": S,
+        "full_example_candidate": {"type": "boolean"},
+    },
+}
+
+
+def find_text(video_id: str) -> Dict[str, Any]:
+    ana = ROOT / "learning/evidence/T-106/ana50.json"
+    if ana.is_file():
+        for v in json.loads(ana.read_text(encoding="utf-8")):
+            if v["id"] == video_id:
+                return {"title": v["title"], "views": v["views"], "outlier": v.get("out"), "text": v["text"]}
+    con = sqlite3.connect(f"file:{ROOT / 'data/shorts_db.sqlite'}?mode=ro", uri=True)
+    r = con.execute("SELECT title, view_count, outlier_ratio, description FROM reference_shorts WHERE video_id=?",
+                    (video_id,)).fetchone()
+    if not r:
+        raise SystemExit(f"대본을 찾지 못함: {video_id} (--text-file로 넣어 주세요)")
+    return {"title": r[0], "views": r[1], "outlier": r[2], "text": r[3] or ""}
+
+
+def bump(formula: str) -> bool:
+    m = re.search(r"\d+", formula or "")
+    if not m:
+        return False
+    text = HOOK_BANK.read_text(encoding="utf-8")
+    pat = re.compile(r"(`\[공식 " + m.group() + r"\]`.*?\(`verified_count: )(\d+)(`\))")
+    if not pat.search(text):
+        return False
+    text = pat.sub(lambda x: f"{x.group(1)}{int(x.group(2)) + 1}{x.group(3)}", text, count=1)
+    tmp = HOOK_BANK.with_suffix(".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    tmp.replace(HOOK_BANK)
+    return True
+
+
+def log(lines):
+    text = PATCH_LOG.read_text(encoding="utf-8")
+    tmp = PATCH_LOG.with_suffix(".tmp")
+    tmp.write_text(text.rstrip() + "\n\n---\n\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    tmp.replace(PATCH_LOG)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--video-id")
+    ap.add_argument("--text-file")
+    ap.add_argument("--title", default="")
+    ap.add_argument("--views", type=int, default=0)
+    ap.add_argument("--apply", action="store_true")
+    a = ap.parse_args()
+    if a.video_id:
+        ref = find_text(a.video_id)
+    elif a.text_file:
+        ref = {"title": a.title, "views": a.views, "outlier": None, "text": Path(a.text_file).read_text(encoding="utf-8")}
+    else:
+        raise SystemExit("--video-id 또는 --text-file 필요")
+    sys_p = L.skill_text("shorts-ref-learner", "references/01_extraction_schema_70_30.md", "references/02_merge_protocol.md")
+    sys_p += "\n\n===== 현재 훅 뱅크(02_hook_bank_50.md) =====\n" + HOOK_BANK.read_text(encoding="utf-8")
+    user = (f"레퍼런스: {a.video_id or a.text_file} | 제목: {ref['title']} | 조회수: {ref['views']} | 이상치 점수: {ref['outlier']}\n"
+            f"대본(자동 자막):\n{ref['text']}\n\n화면은 볼 수 없으니 화면 항목은 대본에서 드러나는 것만 적고, 모르면 '확인 안 됨'.")
+    res = L.call_json(sys_p, user, SCHEMA)
+    day = dt.date.today().isoformat()
+    lines = [f"## ref-learner {day} — {a.video_id or a.text_file} ({ref['title']})",
+             f"- 판정: {res['applicable']} · 구조: {res['structure']} · 훅 공식: {res['matched_hook_formula']}"]
+    if res["applicable"] == "APPLICABLE":
+        if res["matched_hook_formula"] != "NEW" and a.apply:
+            ok = bump(res["matched_hook_formula"])
+            lines.append(f"- Merge: {res['matched_hook_formula']} verified_count +1 " + ("반영" if ok else "실패(공식 못 찾음)"))
+        elif res["matched_hook_formula"] != "NEW":
+            lines.append(f"- Merge 제안: {res['matched_hook_formula']} verified_count +1 (--apply 시 반영)")
+        else:
+            lines.append(f"- 새 훅 제안(바로 추가 안 함): \"{res['hook']['first_sentence']}\" — 트리거 {res['hook']['trigger']}")
+        if res["conflicts_with_rule"].strip() and res["conflicts_with_rule"].strip().upper() != "NONE":
+            lines.append(f"- [예외 조건 분기 제안] {res['conflicts_with_rule']}")
+        if res["full_example_candidate"]:
+            lines.append(f"- 전문 예시 후보({res['structure']}): 이상치 점수 {ref['outlier']} — 최대 3편 규칙, 교체는 사람 승인")
+        lines.append(f"- 와일드카드: {res['wildcard_cheatkey']}")
+    out = ROOT / "temp" / "rsi_ref" / f"{a.video_id or Path(a.text_file).stem}.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
+    lines.append(f"- 분석 리포트 JSON: `{out.relative_to(ROOT)}`")
+    log(lines)
+    print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()
