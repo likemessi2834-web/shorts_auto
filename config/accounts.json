@@ -145,8 +145,8 @@
       "rules_file": "config/rules_ch3_fomo.md",
       "youtube": {
         "_doc": "T-072(DEC-053). ch1~3은 같은 구글 계정의 브랜드 채널, Windows PC 업로드용 Chrome 프로필 공유.",
-        "channel_id": null,
-        "handle": null,
+        "channel_id": "UCeBmECPYJ8Lrsi2Qj5kyLqA",
+        "handle": "@품절대란템",
         "chrome_profile_dir": "~/Desktop/shorts_auto/.browser",
         "cdp_port": 9222,
         "publish_times": [

@@ -172,7 +172,7 @@ def cmd_setup(acc: dict, page, log: Log):
             done = page.get_by_role("button", name="완료")
             done.last.wait_for(state="visible", timeout=30000)
             page.wait_for_timeout(1500)
-            done.last.click()
+            done.last.evaluate("e => e.click()")  # T-072: on a new channel a backdrop intercepts a normal click
             page.wait_for_timeout(3000)
             changed = True
             log(f"{k} set")
@@ -676,6 +676,8 @@ def main():
     try:
         p, page = open_browser(acc["youtube"])
         if args.command == "setup":
+            if acc["youtube"].get("handle"):  # shared Google account: edit the owner channel
+                ensure_channel(page, acc["youtube"]["handle"], log)
             cmd_setup(acc, page, log)
         elif args.command == "publish":
             if acc["youtube"].get("handle"):  # shared Google account: upload must go to the owner channel
