@@ -12,3 +12,8 @@
   - `shorts-qa-critic`: 독립 컨텍스트 편집장 + 5대 Kill-Switch + 100점 채점표(85점 합격) 도입
   - `shorts-scout`: 저각성 잡학 소재 입구 컷 + 1차 증거(Proof) 필수 게이트 도입
   - B버전 중복 재업로드 영구 비활성화
+
+### v1.0.0 드라이런 (2026-11-26, 맥, Claude API)
+- 소재 씨앗 "다이소 극세사 방충망 청소 장갑" / ch2_pro → `temp/rsi/dryrun_20261126/` (git 제외)
+- scout PASS(03_tutorial_howto, 1차 증거 3개, 출처 URL 8개) → gate1 3회 모두 PASS → qa-critic 78 FAIL → 76 FAIL → 86 PASS(retry 2) → producer 청크 31개·최대 14자
+- 하위 호환: 새 01_script.json이 `pipeline.load_and_validate_script` 통과, 옛 01_script.json도 그대로 통과(렌더 가능). 옛 형식은 gate1에서 EMPTY_BEATS(beats 없음)로 걸림 — 새 루프로 만든 대본만 gate1 대상.
