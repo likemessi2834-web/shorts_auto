@@ -197,9 +197,15 @@ QA_SCHEMA = {
 
 
 # ---------------------------------------------------------------- stages
-def scout(seed: str, source: str, account: str, dropped: List[str], work: Path, route: str = "demo") -> Dict[str, Any]:
-    sys_p = L.skill_text("shorts-scout", "references/01_source_parsers.md", "references/02_proof_and_arousal_gate.md")
+def scout(seed: str, source: str, account: str, dropped: List[str], work: Path, route: str = "demo",
+          target: str = "") -> Dict[str, Any]:
+    refs = ["references/01_source_parsers.md", "references/02_proof_and_arousal_gate.md"]
+    if target:
+        refs.append("references/03_target_persona_matrix.md")
+    sys_p = L.skill_text("shorts-scout", *refs)
     ask = (f"{now_context()}\n입력 소스 유형: {source}\n소재 씨앗: {seed}\n올릴 계정: {account}\n"
+           + (f"타겟 고객층(사용자 선택, v1.2.1): {target}\n03_target_persona_matrix.md의 이 타겟 분기대로 검색 쿼리·레퍼런스·훅 각도를 정하라. "
+              "셀럽 클립은 '동일 제품'으로 확인되지 않으면 '~ 스타일/핏 느낌의 유사템'으로만 적어라.\n" if target else "")
            + (f"이미 폐기된 소재(같은 각도 금지, 다른 소재·각도로): {dropped}\n" if dropped else "")
            + "웹 검색으로 이 소재의 각도와 1차 증거(수치·비포애프터·권위·반전)를 찾아라. "
              "확인한 사실마다 출처 URL과 원문 한 줄을 남겨라. 지어내지 마라. 확인 못 한 것은 '확인 안 됨'으로 적어라. "
@@ -213,6 +219,8 @@ def scout(seed: str, source: str, account: str, dropped: List[str], work: Path, 
            "raw_facts·proof_evidence의 각 항목은 fact_sources에 URL·원문으로 뒷받침돼야 한다. "
            "PASS면 drop_reason은 빈 문자열.\n\n" + notes)
     brief = L.call_json(sys_p, fmt, BRIEF_SCHEMA)
+    if target:
+        brief["target_audience"] = target
     return finish_scout(brief, notes, work)
 
 
@@ -353,10 +361,11 @@ def rejudge_with_verification(brief: Dict[str, Any], checks: List[Dict[str, Any]
     return L.call_json(sys_p, ask, BRIEF_SCHEMA)
 
 
-def next_seed(excluded: List[Dict[str, str]], account: str, source: str) -> Dict[str, Any]:
+def next_seed(excluded: List[Dict[str, str]], account: str, source: str, target: str = "") -> Dict[str, Any]:
     """v1.1.5 패치 2: 탈락 소재를 피해 실사 증거(CLIP·PHOTO) 확보가 쉬운 고각성 소재로 씨앗을 자동 교체."""
     ask = (f"{now_context()}\n계정: {account}\n이전 입력 소스 유형: {source}\n"
-           "탈락한 소재와 사유(같은 소재·같은 각도 금지):\n" + json.dumps(excluded, ensure_ascii=False, indent=2)
+           + (f"타겟 고객층(사용자 선택, 유지할 것): {target}\n" if target else "")
+           + "탈락한 소재와 사유(같은 소재·같은 각도 금지):\n" + json.dumps(excluded, ensure_ascii=False, indent=2)
            + "\n\n다음에 조사할 쇼츠 소재 씨앗 1개를 골라라. 조건: 유튜브 시연 영상(타임스탬프로 제품이 화면에 또렷이 나옴)이나 "
              "후기 실사 사진을 쉽게 찾을 수 있는 소재(예: 다이소·쿠팡 리뷰 많은 생활 꿀템, 지금 계절의 결로·세탁·보관 꿀팁), "
              "고각성(손실회피·정보격차·반전), 탈락 사유를 되풀이하지 않을 것. seed는 검색 가능한 구체 상품·주제 한 줄.")
@@ -409,6 +418,45 @@ def critic(brief: Dict[str, Any], script: Dict[str, Any], prev_fixes: Optional[L
 
 
 # ---------------------------------------------------------------- loop
+# ---------------------------------------------------------------- v1.2.1: 타겟 고객층 선선택 게이트(Route 2·3)
+TARGET_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["options"],
+                 "properties": {"options": {"type": "array", "items": {
+                     "type": "object", "additionalProperties": False, "required": ["label", "focus"],
+                     "properties": {"label": STR, "focus": STR}}}}}
+EXIT_NEED_TARGET = 5
+
+
+def target_options(keyword: str) -> List[Dict[str, str]]:
+    sys_p = L.skill_text("shorts-scout", "references/03_target_persona_matrix.md")
+    ask = (f"{now_context()}\n입력 상품/키워드: {keyword}\n이 상품에 맞는 타겟 고객층 후보를 정확히 3개 골라라. "
+           "label은 '연령대 성별 (핵심 각도)' 한 줄(예: '20~40대 여성 (셀럽 스타일/핏 중심)'), focus는 그 타겟으로 갈 때 "
+           "소싱·훅 방향 한 줄. 매트릭스를 따르되 상품에 안 맞는 타겟은 빼라(예: 키즈 상품이면 시니어는 손주 선물 각도로).")
+    opts = L.call_json(sys_p, ask, TARGET_SCHEMA, effort="medium", max_tokens=3000)["options"][:3]
+    return opts + [{"label": "직접 입력", "focus": "사용자가 적은 타겟을 그대로 쓴다"}]
+
+
+def target_gate(keyword: str, out: Path, answer: str) -> Optional[str]:
+    """답(번호 또는 직접 입력)이 있으면 target_audience 문자열을 돌려주고, 없으면 질문을 출력·저장하고 None."""
+    qf = out / "00_target_question.json"
+    if answer:
+        if answer.strip().isdigit() and qf.exists():
+            opts = json.loads(qf.read_text(encoding="utf-8"))["options"]
+            n = int(answer.strip())
+            if 1 <= n <= len(opts) and opts[n - 1]["label"] != "직접 입력":
+                o = opts[n - 1]
+                return f"{o['label']} — {o['focus']}"
+            raise SystemExit(f"--target {answer}: 번호가 없거나 '직접 입력'입니다. 타겟을 글로 적어 --target \"...\"로 주세요.")
+        return answer.strip()
+    out.mkdir(parents=True, exist_ok=True)
+    opts = target_options(keyword)
+    _write(qf, {"keyword": keyword, "options": opts})
+    print(f"\n[타겟 선택 필요] '{keyword}' — 어떤 고객층을 노릴까요?")
+    for i, o in enumerate(opts, 1):
+        print(f"  {i}) {o['label']}" + ("" if o["label"] == "직접 입력" else f"  — {o['focus']}"))
+    print(f"답을 받은 뒤: 같은 명령에 --out {out} --target <번호 또는 직접 적은 타겟>을 붙여 다시 실행")
+    return None
+
+
 DATALAB_DIR = ROOT / "inputs" / "datalab"
 KW_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["keywords"],
              "properties": {"keywords": {"type": "array", "items": {
@@ -444,7 +492,7 @@ def _exclude_video(video_id: str, reason: str) -> None:
 
 def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = None,
         reuse_brief: Optional[Path] = None, route: str = "demo",
-        candidates: Optional[List[Dict[str, Any]]] = None) -> int:
+        candidates: Optional[List[Dict[str, Any]]] = None, target: str = "") -> int:
     out.mkdir(parents=True, exist_ok=True)
     log = Log(out / "run_log.jsonl")
     g1 = _gate1()
@@ -461,13 +509,13 @@ def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = N
             log("candidate", attempt=t + 1, video_id=cur_vid, outlier=c.get("outlier_score"), title=c["title"])
         elif t > 0:  # v1.1.5: 사용자에게 묻지 않고 씨앗 자동 교체
             cur_vid = None
-            ns = next_seed(excluded_topics, account, source)
+            ns = next_seed(excluded_topics, account, source, target)
             seed, source = ns["seed"], ns["source"]
             log("auto_pivot", attempt=t + 1, seed=seed, source=source, why=ns["why"])
         if t == 0 and reuse_brief is not None:
             brief = finish_scout(json.loads(reuse_brief.read_text(encoding="utf-8")), "", work)
         else:
-            brief = scout(seed, source, account, dropped, work, route if cur_vid or t == 0 else "demo")
+            brief = scout(seed, source, account, dropped, work, route if cur_vid or t == 0 else "demo", target)
         _write(out / f"00_topic_brief_try{t + 1}.json", brief)
         _write(out / "00_topic_brief.json", brief)
         log("scout", attempt=t + 1, seed=seed, decision=brief["decision"], topic=brief["topic"],
@@ -527,13 +575,24 @@ def main():
     ap.add_argument("--tone", choices=["haeyo", "eumseum", "banmal"], help="gate1 말투 강제(없으면 대본의 expected_tone)")
     ap.add_argument("--out")
     ap.add_argument("--reuse-brief", help="1차 시도에 기존 00_topic_brief.json을 다시 써서 시각 검증부터(v1.1.5)")
+    ap.add_argument("--target", default="", help="v1.2.1 타겟 고객층: 질문에서 고른 번호 또는 직접 적은 타겟(Route 2·3)")
     a = ap.parse_args()
     out = Path(a.out) if a.out else ROOT / "temp" / "rsi" / dt.datetime.now().strftime("%Y%m%d_%H%M%S")
     cands = json.loads(Path(a.candidates).read_text(encoding="utf-8"))["candidates"] if a.candidates else None
     route = a.route
+    target = ""
     if route == "route2" and not cands:  # 데이터랩 캡처 → 키워드 → demo는 keyword 모드 영상 후보, story는 웹 탐색 씨앗
-        kws = datalab_keywords()
+        kf = out / "00_datalab_keywords.json"  # 타겟 질문 뒤 재실행 때 같은 키워드를 쓰도록 저장
+        if kf.exists():
+            kws = json.loads(kf.read_text(encoding="utf-8"))
+        else:
+            kws = datalab_keywords()
+            out.mkdir(parents=True, exist_ok=True)
+            _write(kf, kws)
         print("[datalab] " + json.dumps(kws, ensure_ascii=False))
+        target = target_gate(", ".join(k["keyword"] for k in kws), out, a.target) if kws else ""
+        if kws and target is None:
+            sys.exit(EXIT_NEED_TARGET)
         demo = [k["keyword"] for k in kws if k["kind"] == "demo"]
         story = [k["keyword"] for k in kws if k["kind"] == "story"]
         if demo:
@@ -550,8 +609,12 @@ def main():
             ap.error("inputs/datalab/에 캡처가 없거나 키워드를 못 뽑음")
     if not a.seed and not cands:
         ap.error("--seed 또는 --candidates 필요")
+    if route in ("demo", "story") and not a.candidates and not target:  # Route 3 수동 소재: 타겟 먼저(Route 1은 무인 유지)
+        target = target_gate(a.seed, out, a.target)
+        if target is None:
+            sys.exit(EXIT_NEED_TARGET)
     sys.exit(run(a.seed, a.account, a.source, out, a.tone, Path(a.reuse_brief) if a.reuse_brief else None,
-                 route, cands))
+                 route, cands, target or ""))
 
 
 if __name__ == "__main__":

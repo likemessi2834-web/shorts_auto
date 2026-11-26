@@ -141,3 +141,21 @@
 - **작업 2 전문 용어 앵커링:**
   - `shorts-director/common/01_readability_audio.md` 2-1절: 용어 단독 금지, [정의 → 일반 비교군 수치 → 대상 수치 + 리액션] 3단. 비교군 수치도 brief 사실만 쓴다.
   - `shorts-qa-critic/references/02_scoring_rubric.md` 3번 항목: 설명·비교군 없이 용어·수치만 나열하면 감점.
+
+
+---
+
+## v1.2.1 (2026-11-26) — 타겟 고객층 선선택(Interactive Targeting) + 타겟별 소싱 분기
+- **근거:** 사용자 Patch Spec v1.2.1(수동 지시).
+- **패치 1 타겟 게이트:** `shorts-scout/SKILL.md` 규칙과 코드 `rsi_loop_a.target_gate`.
+  - Route 2(`--route route2`: 데이터랩 키워드를 뽑은 직후)와 Route 3(`demo`·`story`, `--candidates` 없이 `--seed`)에서 검색 전에 타겟 후보 3개 + '직접 입력'을 번호로 출력한다. 질문은 `00_target_question.json`에 저장하고 종료 코드 5(답 대기)로 끝난다.
+  - 답은 `--target <번호|직접 입력>`으로 다시 실행해서 받는다. Claude Code에서는 사람이 앞에 없는 실행이라 '묻고 기다리기'를 질문 출력 → 재실행으로 구현했다.
+  - 고른 타겟은 brief의 `target_audience`에 기록하고, 자동 소재 전환(`next_seed`) 때도 유지한다. 데이터랩 키워드는 `00_datalab_keywords.json`에 저장해 재실행 때 다시 뽑지 않는다.
+  - Route 1은 무인 그대로다.
+- **패치 2 매트릭스:** `shorts-scout/references/03_target_persona_matrix.md` 신설. 타겟이 있으면 scout 시스템 프롬프트에 넣는다.
+  - 20~40대 여성: 셀럽 동일 제품이나 유사 스타일 착용 클립 우선, 셀럽 스타일·유사템 비교 훅.
+  - 50~60대 시니어: 보온·가벼움·가성비 실사용 리뷰. 키즈 상품이면 '손주 선물' 각도로 자동 전환.
+  - 20~30대 남성: 충전재·내구성·가격 대비 스펙 비교.
+- **패치 3 정직 프레이밍:**
+  - `shorts-director/SKILL.md`: 유사템은 "~ 스타일/핏 느낌의 가성비 대안"으로만 쓴다. 근거 없이 "바로 그 제품"이라고 단정하지 않는다.
+  - `shorts-qa-critic/references/01_hard_kill_switches.md`: 유사템이라고 밝혔으면 제품 불일치로 탈락시키지 않는다. 근거 없는 동일 제품 단정은 KS-05로 FAIL.
