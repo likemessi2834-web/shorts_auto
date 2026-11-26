@@ -1,0 +1,189 @@
+{
+  "prod_id": "20261125_003_GEN_아이폰_충전_80퍼센트에서_멈추게_하는_이유",
+  "account_code": "ch2_pro",
+  "ref_video_id": "",
+  "category_type": "GENERAL",
+  "status": "ready_for_review",
+  "created_at": "2026-11-25T14:02:05.102708",
+  "osmu_captions": {
+    "youtube_shorts": {
+      "title": "아이폰 충전 80%에서 멈추게 하는 이유",
+      "description": "아이폰 충전 80%에서 멈추게 하는 이유\n#아이폰 #아이폰꿀팁 #배터리 #충전한도 #아이폰설정 #쇼츠\n\n🎵 \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/",
+      "pinned_comment": "📌 영상 속 내용 정리 (Apple 지원 문서 「iPhone의 충전 한도 및 최적화된 배터리 충전에 관하여」 기준, 2026년 11월 확인)\n· iPhone 15 및 이후 모델: 설정 > 배터리 > 충전에서 충전 한도를 80%~100% 사이 5% 단위로 고를 수 있음\n· 한도를 100% 미만으로 해도 배터리 잔량 추정치를 정확히 유지하려고 가끔 100%까지 충전될 수 있음(정상)\n· 전원에 연결된 채 5% 넘게 떨어지면 다시 충전됨\n\n🎬 영상에 못 담은 비하인드\n· Apple 설명: 리튬 이온 배터리는 화학적으로 노화되며, 노화에는 온도 이력과 충전 패턴이 함께 작용함. 완전히 충전된 채로 있는 시간을 줄이면 배터리 마모를 줄이는 데 도움이 됨\n· 기본으로 켜져 있는 '최적화된 배터리 충전'은 충전기에 오래 꽂아 둘 것으로 예상될 때만 80%에서 충전을 늦춤(충전 한도가 100%일 때 사용 가능)\n· iPhone 14 및 이전 모델은 설정 > 배터리 > 배터리 성능 상태 및 충전에서 최적화된 배터리 충전만 켜고 끌 수 있음\n· 메뉴 이름은 iOS 버전에 따라 조금 다를 수 있음\n\n📹 클립 출처: 아정당 「아이폰18 배터리 오래 쓰는 필수 설정! 받자마자 무조건 끄세요!」(2026.09.23), MBCNEWS 「[와글와글 플러스] \"충전 중 휴대전화, 베개 밑에 두지 마요\"」(2025.07.04)"
+    },
+    "instagram_reels": "아이폰 충전 80%에서 멈추게 하는 이유\n#아이폰 #아이폰꿀팁 #배터리 #충전한도 #아이폰설정 #릴스",
+    "tiktok": "아이폰 충전 80%에서 멈추게 하는 이유\n#아이폰 #아이폰꿀팁 #배터리 #충전한도 #아이폰설정",
+    "threads": "아이폰 충전 80%에서 멈추게 하는 이유",
+    "naver_clip": "아이폰 충전 80%에서 멈추게 하는 이유\n#아이폰 #아이폰꿀팁 #배터리 #충전한도 #아이폰설정"
+  },
+  "applied_rules": [
+    "RULE-CH2_PRO-001",
+    "DISC-01",
+    "DISC-02",
+    "DISC-03",
+    "ATOMIC-80"
+  ],
+  "scene_lineage": [
+    {
+      "slot": 0,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 0.0,
+      "end_sec": 1.45
+    },
+    {
+      "slot": 1,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 0.0,
+      "end_sec": 1.45
+    },
+    {
+      "slot": 2,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 4.1,
+      "end_sec": 5.6
+    },
+    {
+      "slot": 3,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nzAC93DOySA",
+      "start_sec": 27.7,
+      "end_sec": 29.43
+    },
+    {
+      "slot": 4,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nzAC93DOySA",
+      "start_sec": 27.7,
+      "end_sec": 29.43
+    },
+    {
+      "slot": 5,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 36.0,
+      "end_sec": 37.03
+    },
+    {
+      "slot": 6,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 18.6,
+      "end_sec": 20.99
+    },
+    {
+      "slot": 7,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 18.6,
+      "end_sec": 20.99
+    },
+    {
+      "slot": 8,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 18.6,
+      "end_sec": 20.99
+    },
+    {
+      "slot": 9,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 24.15,
+      "end_sec": 25.03
+    },
+    {
+      "slot": 10,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 121.6,
+      "end_sec": 123.87
+    },
+    {
+      "slot": 11,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 121.6,
+      "end_sec": 123.87
+    },
+    {
+      "slot": 12,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 134.4,
+      "end_sec": 139.9
+    },
+    {
+      "slot": 13,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 134.4,
+      "end_sec": 139.9
+    },
+    {
+      "slot": 14,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 134.4,
+      "end_sec": 139.9
+    },
+    {
+      "slot": 15,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 134.4,
+      "end_sec": 139.9
+    },
+    {
+      "slot": 16,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 143.2,
+      "end_sec": 144.83
+    },
+    {
+      "slot": 17,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 143.2,
+      "end_sec": 144.83
+    },
+    {
+      "slot": 18,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 132.0,
+      "end_sec": 133.15
+    },
+    {
+      "slot": 19,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 132.0,
+      "end_sec": 133.15
+    },
+    {
+      "slot": 20,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=nzAC93DOySA",
+      "start_sec": 26.0,
+      "end_sec": 27.1
+    },
+    {
+      "slot": 21,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 224.6,
+      "end_sec": 226.6
+    },
+    {
+      "slot": 22,
+      "source_badge": "🎥 신규클립",
+      "source_url": "https://www.youtube.com/watch?v=hPihhneDQ6Q",
+      "start_sec": 224.6,
+      "end_sec": 226.6
+    }
+  ]
+}

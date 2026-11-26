@@ -663,8 +663,8 @@ def main():
     ap.add_argument("--wait-comment", action="store_true")
     args = ap.parse_args()
     acc = load_account(args.account)
-    if args.command == "publish" and not (args.a and args.b):
-        sys.exit("publish에는 --a와 --b(A/B 두 output 폴더)가 필요합니다.")
+    if args.command == "publish" and not args.a:
+        sys.exit("publish에는 --a(올릴 영상 폴더)가 필요합니다(RSI v1: 한 편씩).")
     if args.command == "comment" and not args.dir:
         sys.exit("comment에는 --dir가 필요합니다.")
     log_path = (Path(args.dir or args.a) / "upload_log.json") if (args.dir or args.a) else \
