@@ -1,0 +1,91 @@
+{
+  "_note": "v1.2.0 Route 1 시드. reference = DB 레퍼런스 시드 채널, longform = 살림/요리/리뷰 롱폼(--bootstrap-longform로 추가, 손으로 추가 가능)",
+  "reference": [
+    {
+      "channel_id": "UCuZYSb8Dk_sRMh2EAd3ZWrw",
+      "title": "선물가게",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 896104
+    },
+    {
+      "channel_id": "UCCvsIHwTtWogctVfgcvia8w",
+      "title": "다이어트 레시피 택배",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 112063
+    },
+    {
+      "channel_id": "UCfC-n8MTdpoD1a193sxCYOQ",
+      "title": "셀러박스",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 54526
+    },
+    {
+      "channel_id": "UCVzy_TWqXdzyU0OOThjcY2A",
+      "title": "01년생 코인러",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 218828
+    },
+    {
+      "channel_id": "UCs2yuJwlg2TsOtUeDSZF3_g",
+      "title": "원정상",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 733668
+    },
+    {
+      "channel_id": "UCvCyR2EyzQacuAODrG_HcSA",
+      "title": "따봉햄찌",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 944880
+    },
+    {
+      "channel_id": "UChmVE-MBoZBGbiM5Q1w02Og",
+      "title": "A안경I",
+      "group": "reference(shorts, DB is_seed)",
+      "avg_views_db": 555909
+    }
+  ],
+  "longform": [
+    {
+      "channel_id": "UC-xbN0DAcrbMItADARCgvEg",
+      "title": "진짜꿀팁 Realtips",
+      "group": "longform:살림 꿀팁",
+      "subscribers": 446000,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    },
+    {
+      "channel_id": "UCwTJemhWaGNrxXHu1uz_uIg",
+      "title": "꿀팁주부 백살림",
+      "group": "longform:살림 꿀팁",
+      "subscribers": 184000,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    },
+    {
+      "channel_id": "UCE0dAqkLiGDGRzpcLZpp0jQ",
+      "title": "축복언니살림꿀팁 ",
+      "group": "longform:살림 꿀팁",
+      "subscribers": 85600,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    },
+    {
+      "channel_id": "UC0htUSwcxfSGNfK_5Q28JkA",
+      "title": "1분요리 뚝딱이형",
+      "group": "longform:자취 요리",
+      "subscribers": 3050000,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    },
+    {
+      "channel_id": "UCC9pQY_uaBSa0WOpMNJHbEQ",
+      "title": "자취요리신 simple cooking",
+      "group": "longform:자취 요리",
+      "subscribers": 2290000,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    },
+    {
+      "channel_id": "UCCDrNXHwdlv62zyzxy2Ab_Q",
+      "title": "자취요리 cooking alone",
+      "group": "longform:자취 요리",
+      "subscribers": 142000,
+      "added_by": "bootstrap search(type=channel) 2026-11-26"
+    }
+  ]
+}

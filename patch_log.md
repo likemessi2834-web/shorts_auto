@@ -84,3 +84,39 @@
 - **director:** `SKILL.md` 100% 자동화 규칙 5·6항 — 한 비트 visual에 소스 태그 1개만(유형이 바뀌면 비트를 나눔), 핵심 증거(Proof) 비트는 `available_assets`의 CLIP·PHOTO 사용.
 - **코드 `rsi_loop_a.automation_check`:** visual에 `[(CLIP|PHOTO|AI_IMG):` 2개 이상이면 `MULTI_TAG` FAIL, beat_name에 Proof가 있는데 `AI_IMG`면 `PROOF_NOT_REAL` FAIL. 샘플 대본으로 두 규칙 모두 걸리는 것 확인.
 - **scout:** 프롬프트·`SKILL.md`에 "증거 비트용 ref 있는 CLIP·PHOTO 최소 1개" 추가. `scout()` 끝 검사를 구조와 상관없이 ref 있는 CLIP·PHOTO 0개면 DROP으로 바꿈(v1.1.3은 01·03 구조만).
+
+
+---
+
+## v1.1.5 (2026-11-26) — scout 자율 반복 탐색(Auto-Pivot)
+- **근거:** 사용자 Patch Spec v1.1.5(수동 지시). v1.1.4 폴딩 스펀지 드라이런이 scout DROP(유력 클립의 제품 일치 미확인)으로 멈춘 뒤.
+- **패치 1 유력 클립 시각 검증(1회):** scout가 DROP이고 타임스탬프 있는 유튜브 CLIP이 있으면 앞 2개를 `verify_clip`으로 확인 — `yt-dlp -g`로 스트림 주소만 받고 ffmpeg로 시작+1·4·8초 3컷 캡처(영상 파일 저장 없음) → Claude가 이미지로 MATCH/MISMATCH/UNCERTAIN 판정 → 캡처 폴더 즉시 삭제 → 검증 결과로 brief 재판정(`clip_verification` 기록). `SKILL.md`에 규칙 추가.
+- **패치 2 서킷 브레이커 자동 전환:** `MAX_SCOUT_ATTEMPTS = 5`, `excluded_topics`. DROP(또는 qa-critic retry 한도 도달)이면 묻지 않고 `next_seed`가 탈락 소재·사유를 피해 실사 증거 확보가 쉬운 고각성 소재로 씨앗 교체. PASS면 director → gate1 → automation_check → qa-critic → producer. 5회 연속 실패면 중단하고 `circuit_breaker.json`에 5건 사유 기록. 시도별 brief는 `00_topic_brief_try<N>.json`. 기존 `MAX_TOPICS`(2)는 이 루프로 대체.
+- **CLI:** `--reuse-brief <00_topic_brief.json>` — 1차 시도에 기존 brief를 다시 써서 시각 검증부터.
+
+
+---
+
+## v1.2.0 (2026-11-26) — 4대 경로 다각화(YouTube API + 데이터랩 + 멀티소스 웹 탐색)
+- **근거:** 사용자 최종 통합 Patch Spec v1.2.0(수동 지시).
+- **패치 1 `scripts/yt_outlier_scout.py` 신설:** `.env` `YOUTUBE_API_KEY`와 collector의 하루 쿼터·사용량 기록을 같이 쓴다.
+  - `--mode channel`(Route 1 상시): `data/seed_channels.json`의 업로드 목록(playlistItems 1유닛) + videos 50개 일괄(1유닛). 최근 30일·게시 24시간 이상 영상의 `outlier_score = view_count / 채널 최근 업로드 평균`, `views_per_hour`.
+  - `--mode trending`(보조): 최근 14일 `order=viewCount`, search 최대 3회(300유닛).
+  - `--mode keyword --keywords`(Route 2·3-A): 키워드당 search 1회·최대 5개, 최근 30일, 롱폼 3~20분 또는 쇼츠.
+  - 공통 제외: DB `production_history.ref_video_id`, `output/*/*/meta.json`의 유튜브 ID, `data/scout_excluded.json`(DROP된 ID).
+  - 상위 5개를 `00_scout_candidates.json`으로 낸다.
+  - `--bootstrap-longform`: 롱폼 시드를 채널 검색으로 등록한다.
+- **시드:** `data/seed_channels.json`
+  - reference: DB 레퍼런스 시드 7개.
+  - longform: 부트스트랩 6개(진짜꿀팁 Realtips·꿀팁주부 백살림·축복언니살림꿀팁·1분요리 뚝딱이형·자취요리신·자취요리 cooking alone, 구독 5만+). 사람이 고르지 않은 검색 결과라 바꿔도 된다.
+- **패치 2:** `inputs/datalab/` 폴더. `shorts-scout/SKILL.md`·`references/01_source_parsers.md`에 4대 경로 분기 규칙 추가.
+  - 코드: `rsi_loop_a.py --route route1|route2|demo|story`, `--candidates <00_scout_candidates.json>`. Route 2는 `datalab_keywords()`(캡처 이미지 → 키워드 3~5개, demo/story 분기)를 거쳐 keyword 모드나 웹 탐색으로 간다.
+  - 경로별 지시문(`ROUTE_RULES`)을 scout 프롬프트에 넣는다.
+- **패치 3 구조별 에셋 규칙(`asset_rule_check`):**
+  - 01~03: ref 있는 CLIP·PHOTO 필수.
+  - 04~05: PHOTO+AI_IMG 허용(PROOF_NOT_REAL·시각 검증 제외). 대신 `fact_sources` 서로 다른 도메인 2개 미만이면 DROP. KS-06 허위 지시어는 그대로.
+  - DROP이나 qa 한도 도달이면 `excluded_topics`와 `excluded_video_ids`(scout_excluded.json)에 기록하고 다음 후보로 넘어간다. 후보가 다 떨어지면 `next_seed`로 간다. 최대 5회.
+- **같이 고친 것(v1.1.5 보완):**
+  - 프레임 캡처 포맷을 `bv*[height<=720]/bv*/b`로 바꿨다(기존 progressive 포맷 요청이 유튜브에서 실패).
+  - 실사 PHOTO가 없으면 PASS 판정도 시각 검증을 거친다(조건부 PASS 누수 방지).
+  - 검증 임시 폴더를 실행 폴더마다 따로 쓴다.
