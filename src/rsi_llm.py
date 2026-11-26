@@ -69,7 +69,8 @@ def _check(resp) -> None:
 def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "high",
               max_tokens: int = 16000) -> Dict[str, Any]:
     """구조화 출력(JSON 스키마 강제)으로 한 번 부른다. 거절 시 서버 측 대체 모델로 넘김(fallbacks=default)."""
-    resp = client().beta.messages.create(
+    # 긴 출력(스토리보드 대본 4종 등)은 SDK가 스트리밍을 요구하므로 항상 스트리밍으로 받는다(결과는 같음).
+    with client().beta.messages.stream(
         model=MODEL,
         max_tokens=max_tokens,
         betas=["server-side-fallback-2026-07-01"],
@@ -77,7 +78,8 @@ def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "hig
         system=system,
         messages=[{"role": "user", "content": user}],
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
-    )
+    ) as st:
+        resp = st.get_final_message()
     _check(resp)
     return json.loads(_texts(resp))
 

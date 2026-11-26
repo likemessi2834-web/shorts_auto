@@ -29,6 +29,7 @@ def main():
     ap.add_argument("--effort", default="high", choices=["low", "medium", "high", "xhigh", "max"])
     ap.add_argument("--web", action="store_true")
     ap.add_argument("--out")
+    ap.add_argument("--max-tokens", type=int, default=16000, help="긴 문서 작성 시 늘린다(스트리밍으로 받음)")
     a = ap.parse_args()
     parts = [a.prompt]
     for f in a.file:
@@ -39,9 +40,10 @@ def main():
     if a.web:
         text = L.call_research(SYSTEM, user, effort=a.effort)
     else:
-        resp = L.client().beta.messages.create(
-            model=L.MODEL, max_tokens=16000, betas=["server-side-fallback-2026-07-01"], fallbacks="default",
-            system=SYSTEM, messages=[{"role": "user", "content": user}], output_config={"effort": a.effort})
+        with L.client().beta.messages.stream(
+                model=L.MODEL, max_tokens=a.max_tokens, betas=["server-side-fallback-2026-07-01"], fallbacks="default",
+                system=SYSTEM, messages=[{"role": "user", "content": user}], output_config={"effort": a.effort}) as st:
+            resp = st.get_final_message()
         L._check(resp)
         text = L._texts(resp)
     if a.out:
