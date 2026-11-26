@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -86,7 +87,7 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
                 k += 1
         a, z = _sec_range(b.get("sec", ""))
         dur = z - a
-        cuts = 1 if dur <= 5 else max(2, round(dur / 2.5))
+        cuts = max(1, math.ceil(dur / 2.5))  # v1.1.0: 최대 2.5초 단위 서브 컷
         scenes.append({"beat_index": i, "beat_name": b.get("beat_name"), "sec": b.get("sec"),
                        "narration": b["narration"], "visual": b.get("visual"),
                        "subtitle": _wrap_subtitle(b.get("subtitle", "")),
@@ -103,7 +104,9 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
         "selected_banner_title": av["banner_title"],
         "banner_highlight_word": meta.get("banner_highlight_word", ""),
         "selected_formula": av.get("structure", ""),
-        "pinned_comment_tmi": meta.get("pinned_comment_tmi") or "💡 영상에 못 담은 비하인드는 댓글로 이어갈게요.",
+        "pinned_comment_tmi": (av.get("packaging") or {}).get("shorts_pinned_comment") or meta.get("pinned_comment_tmi")
+                              or "💡 영상에 못 담은 비하인드는 댓글로 이어갈게요.",
+        "platform_captions": {"instagram_reels": (av.get("packaging") or {}).get("reels_caption", "")},
         "search_keywords": {"ko": kw.get("ko") or [av["title"]], "en": kw.get("en") or [], "zh": kw.get("zh") or []},
         "hashtags": meta.get("hashtags", []),
         "story_stages": stages,
@@ -113,9 +116,51 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
         "scenes": scenes,
         "tts_speed_hint": TTS_SPEED.get(av.get("structure", ""), 1.0),
         "has_affiliate": False,
-        "producer_version": "rsi-v1",
+        "render_hints": RENDER_HINTS,
+        "producer_version": "rsi-v1.1",
     })
     return out
+
+
+RENDER_HINTS = {  # v1.1.0 어댑터 규칙 5~8 — 렌더러는 아직 읽지 않음(정본 좌표는 config/layouts.json)
+    "max_subcut_sec": 2.5,
+    "loop_tail_silence_ms_max": 200,
+    "caption_safezone": {"y_pct": [60, 75], "avoid_bottom_pct": 25, "avoid_right_pct": 15, "applied_by_renderer": False},
+    "external_clip_max_single_cut_sec": 3,
+    "external_clip_required_processing": ["crop", "subtitle", "banner"],
+}
+
+
+def apply_prosody(out: Dict[str, Any]) -> None:
+    """ending_tone별 tts_text 문장부호(02_tts_direction 5) + 비트 단위 TTS 계획(6). 자막(display_text)은 그대로."""
+    chunks = out["caption_chunks"]
+    plan = []
+    for i, b in enumerate(out["beats"]):
+        tone = b.get("ending_tone", "FLAT_FAST")
+        mine = [c for c in chunks if c.get("beat_index") == i]
+        if mine:
+            last = mine[-1]
+            t = last["tts_text"].rstrip()
+            if tone == "RISE_SUSPENSE" and t.endswith("."):
+                t = t[:-1] + ","
+            elif tone == "DROP_PUNCH" and not t.endswith((".", "!", "?")):
+                t = t + "."
+            last["tts_text"] = t
+        pause = int(b.get("transition_pause_ms", 50))
+        if tone == "DROP_PUNCH":
+            pause = min(250, max(200, pause))
+        plan.append({"beat_index": i, "tts_text": " ".join(c["tts_text"] for c in mine), "ending_tone": tone,
+                     "pause_after_ms": pause, "tail_trim_ms": 50 if tone == "FLAT_FAST" else None,
+                     "speed": min(out.get("tts_speed_hint", 1.0), 1.05) if tone == "WARM_INVITE" else out.get("tts_speed_hint", 1.0)})
+    if plan:
+        plan[-1]["pause_after_ms"] = 0
+        plan[-1]["tail_silence_ms_max"] = 200  # 무한 루프: 끝 무음 0.2초 이하
+    groups: Dict[str, List[str]] = {}
+    for c in chunks:
+        groups.setdefault(c["sentence_group_id"], []).append(c["tts_text"])
+    for c in chunks:
+        c["full_sentence_tts"] = " ".join(groups[c["sentence_group_id"]])
+    out["tts_beat_plan"] = plan
 
 
 TTS_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["tts_texts"],
@@ -158,6 +203,7 @@ def run(folder: Path, use_api: bool = True) -> Dict[str, Any]:
     out = build_legacy(av)
     if use_api:
         out["tts_direction_changed"] = tts_direct(out)
+    apply_prosody(out)  # 숫자 발음 보정 뒤에 끝맺음 부호를 맞춘다
     tmp = folder / "01_script.json.tmp"
     tmp.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     tmp.replace(folder / "01_script.json")

@@ -16,6 +16,11 @@ description: 00_topic_brief.json을 받아 5대 구조 중 딱 1개만 선택 �
 4. 선택된 구조의 고정 말투(`expected_tone`)와 비트 시트에 맞춰 **4열 AV 스크립트(`01_script.json`)**를 작성한다.
 5. `shorts-qa-critic`에서 반려(`FAIL`)되어 돌아온 경우, `actionable_fixes`의 지시만 정확히 반영해 `retry_count`를 +1 증가시켜 재작성한다.
 
+# 필수 필드 (v1.1.0)
+- `packaging`(최상단, 필수): 쇼츠 고정 댓글·릴스 본문·릴스 커버 2줄·DM 키워드(없으면 null). GENERAL 유형 고정 댓글에 구매 유도 금지.
+- 각 `beats` 항목: `ending_tone`(`RISE_SUSPENSE` | `FLAT_FAST` | `DROP_PUNCH` | `WARM_INVITE`), `transition_pause_ms`(`50` 직진·나열 | `100` 반전 직전 | `220` 훅·펀치라인 각인).
+- 갈등·반전 직전 비트는 `DROP_PUNCH` 금지 → `RISE_SUSPENSE` 또는 `FLAT_FAST` (`common/01_readability_audio.md`).
+
 # 절대 금지 사항 (요약)
 - 첫 문장에 `~한 이유?`, `~한 진짜 이유?`, `아니 ~라고?`, `~하는 사람?` 사용 금지.
 - 본문에 `~라고 함`, `~했대` 같은 3인칭 중계체 2회 이상 사용 금지.
@@ -25,6 +30,12 @@ description: 00_topic_brief.json을 받아 5대 구조 중 딱 1개만 선택 �
 # Output Format (`01_script.json`)
 ```json
 {
+  "packaging": {
+    "shorts_pinned_comment": "고정 댓글 문구 (SHOP 유형은 구매/확인 유도 포함)",
+    "reels_caption": "릴스 본문 요약 + 핵심 해시태그 5개",
+    "reels_cover_text": "피드 썸네일용 2줄 임팩트 문구",
+    "reels_dm_keyword": "댓글 자동화용 키워드 1단어 (해당 없으면 null)"
+  },
   "title": "유튜브 업로드 제목",
   "banner_title": "상단 2줄 배너 제목",
   "structure": "03_tutorial_howto",
@@ -36,7 +47,9 @@ description: 00_topic_brief.json을 받아 5대 구조 중 딱 1개만 선택 �
       "sec": "0-3s",
       "narration": "첫 문장 대사",
       "visual": "구체적인 첫 화면 연출 지시 (비포/충격 장면)",
-      "subtitle": "화면 중앙 핵심 강조 자막 (6~10자)"
+      "subtitle": "화면 중앙 핵심 강조 자막 (6~10자)",
+      "ending_tone": "RISE_SUSPENSE | FLAT_FAST | DROP_PUNCH | WARM_INVITE",
+      "transition_pause_ms": 50
     }
   ]
 }

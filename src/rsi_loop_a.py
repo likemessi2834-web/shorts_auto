@@ -28,7 +28,10 @@ import rsi_llm as L  # noqa: E402
 import rsi_producer  # noqa: E402
 
 ROOT = L.ROOT
-STRUCTURES = ["01_product_demo_vs", "02_curation_listicle", "03_tutorial_howto", "04_secret_hack", "05_story_twist"]
+# 구조 목록은 파일에서 읽는다: 01~05 + 인큐베이터에서 승격된 06_ 이후(v1.1.0). 00_incubator는 선택 대상 아님.
+STRUCTURES = sorted(p.stem for p in (L.SKILLS / "shorts-director" / "structures").glob("[0-9][0-9]_*.md")
+                    if not p.stem.startswith("00_"))
+TONES = ["RISE_SUSPENSE", "FLAT_FAST", "DROP_PUNCH", "WARM_INVITE"]
 MAX_RETRY = 2      # qa-critic: retry_count >= 2 에서 FAIL이면 소재 폐기
 MAX_TOPICS = 2     # 폐기 뒤 scout가 새 소재를 내는 최대 횟수(무한 반복 방지)
 PASS_LINE = 85
@@ -85,23 +88,29 @@ BRIEF_SCHEMA = {
 
 SCRIPT_SCHEMA = {
     "type": "object", "additionalProperties": False,
-    "required": ["title", "banner_title", "structure", "expected_tone", "retry_count", "beats", "legacy_meta"],
+    "required": ["packaging", "title", "banner_title", "structure", "expected_tone", "retry_count", "beats", "legacy_meta"],
     "properties": {
+        "packaging": {
+            "type": "object", "additionalProperties": False,
+            "required": ["shorts_pinned_comment", "reels_caption", "reels_cover_text", "reels_dm_keyword"],
+            "properties": {"shorts_pinned_comment": STR, "reels_caption": STR, "reels_cover_text": STR,
+                           "reels_dm_keyword": {"type": ["string", "null"]}}},
         "title": STR, "banner_title": STR,
         "structure": {"type": "string", "enum": STRUCTURES},
         "expected_tone": {"type": "string", "enum": ["haeyo", "eumseum", "banmal"]},
         "retry_count": {"type": "integer"},
         "beats": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
-            "required": ["beat_name", "sec", "narration", "visual", "subtitle"],
-            "properties": {"beat_name": STR, "sec": STR, "narration": STR, "visual": STR, "subtitle": STR}}},
+            "required": ["beat_name", "sec", "narration", "visual", "subtitle", "ending_tone", "transition_pause_ms"],
+            "properties": {"beat_name": STR, "sec": STR, "narration": STR, "visual": STR, "subtitle": STR,
+                           "ending_tone": {"type": "string", "enum": TONES},
+                           "transition_pause_ms": {"type": "integer", "enum": [50, 100, 220]}}}},
         "legacy_meta": {
             "type": "object", "additionalProperties": False,
-            "required": ["category_type", "product_name", "banner_highlight_word", "pinned_comment_tmi",
-                         "search_keywords", "hashtags"],
+            "required": ["category_type", "product_name", "banner_highlight_word", "search_keywords", "hashtags"],
             "properties": {
                 "category_type": {"type": "string", "enum": ["SHOP", "GENERAL"]},
-                "product_name": STR, "banner_highlight_word": STR, "pinned_comment_tmi": STR,
+                "product_name": STR, "banner_highlight_word": STR,
                 "search_keywords": {"type": "object", "additionalProperties": False, "required": ["ko", "en", "zh"],
                                     "properties": {"ko": STRS, "en": STRS, "zh": STRS}},
                 "hashtags": STRS,
@@ -147,7 +156,7 @@ def director(brief: Dict[str, Any], account: str, prev: Optional[Dict[str, Any]]
                          f"structures/{st}.md")
     sys_p += ("\n\n===== 출력 추가 규칙(로컬 렌더러 연동) =====\n"
               "- legacy_meta: 렌더러가 읽는 메타. product_name(정식 이름), category_type, banner_highlight_word(banner_title 안 한 어절), "
-              "pinned_comment_tmi(영상에 못 담은 비하인드 3~5줄, brief의 확인된 사실만, 구매 안내 금지), "
+              "(고정 댓글은 packaging.shorts_pinned_comment에 쓴다 — brief의 확인된 사실만, GENERAL이면 구매 유도 금지) "
               "search_keywords(ko 필수·en·zh: B-roll 검색어), hashtags.\n"
               "- 대본의 모든 사실은 00_topic_brief의 raw_facts·proof_evidence 안에서만 쓴다. 가격·수치를 지어내지 않는다.\n"
               f"- retry_count는 {retry}로 적는다.")
@@ -157,7 +166,7 @@ def director(brief: Dict[str, Any], account: str, prev: Optional[Dict[str, Any]]
                  + "\n\n수정 지시(actionable_fixes) — 이 지시만 정확히 반영해 다시 써라:\n- " + "\n- ".join(fixes))
     out = L.call_json(sys_p, user, SCRIPT_SCHEMA)
     out["retry_count"] = retry
-    return out
+    return {"packaging": out.pop("packaging"), **out}  # packaging을 최상단에(v1.1.0)
 
 
 def critic(brief: Dict[str, Any], script: Dict[str, Any]) -> Dict[str, Any]:

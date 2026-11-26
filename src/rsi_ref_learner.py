@@ -28,15 +28,18 @@ import rsi_llm as L  # noqa: E402
 ROOT = L.ROOT
 HOOK_BANK = ROOT / ".claude/skills/shorts-director/common/02_hook_bank_50.md"
 PATCH_LOG = ROOT / "patch_log.md"
-STRUCTURES = ["01_product_demo_vs", "02_curation_listicle", "03_tutorial_howto", "04_secret_hack", "05_story_twist"]
+STRUCT_DIR = ROOT / ".claude/skills/shorts-director/structures"
+INCUBATOR = STRUCT_DIR / "00_incubator.md"
+PROMOTE_AT = 3
+STRUCTURES = sorted(p.stem for p in STRUCT_DIR.glob("[0-9][0-9]_*.md") if not p.stem.startswith("00_"))
 S = {"type": "string"}
 
 SCHEMA = {
     "type": "object", "additionalProperties": False,
     "required": ["applicable", "structure", "hook", "proof_and_rehook", "tone_and_ending", "wildcard_cheatkey",
-                 "matched_hook_formula", "conflicts_with_rule", "full_example_candidate"],
+                 "matched_hook_formula", "conflicts_with_rule", "full_example_candidate", "incubate"],
     "properties": {
-        "applicable": {"type": "string", "enum": ["APPLICABLE", "SCRIPT_NOT_APPLICABLE"]},
+        "applicable": {"type": "string", "enum": ["APPLICABLE", "INCUBATE", "SCRIPT_NOT_APPLICABLE"]},
         "structure": {"type": "string", "enum": STRUCTURES + ["NONE"]},
         "hook": {"type": "object", "additionalProperties": False, "required": ["first_sentence", "first_screen", "trigger"],
                  "properties": {"first_sentence": S, "first_screen": S, "trigger": S}},
@@ -48,6 +51,11 @@ SCHEMA = {
         "matched_hook_formula": {"type": "string", "enum": [f"공식 {i}" for i in range(1, 21)] + ["NEW"]},
         "conflicts_with_rule": S,
         "full_example_candidate": {"type": "boolean"},
+        "incubate": {"type": "object", "additionalProperties": False,
+                     "required": ["pattern_name", "core_flow_3", "matches_existing"],
+                     "description": "applicable=INCUBATE일 때만 채움(아니면 빈 값). matches_existing: 인큐베이터 표의 같은 패턴명, 없으면 NEW",
+                     "properties": {"pattern_name": S, "core_flow_3": {"type": "array", "items": S},
+                                    "matches_existing": S}},
     },
 }
 
@@ -81,6 +89,65 @@ def bump(formula: str) -> bool:
     return True
 
 
+def _rows():
+    text = INCUBATOR.read_text(encoding="utf-8")
+    head, _, body = text.partition("<!-- incubator-rows -->")
+    rows = []
+    for line in body.splitlines():
+        if line.startswith("| ") and not line.startswith("| 패턴명"):
+            c = [x.strip() for x in line.strip().strip("|").split("|")]
+            if len(c) >= 4:
+                rows.append({"name": c[0], "flow": c[1], "count": int(c[2]) if c[2].isdigit() else 0, "urls": c[3]})
+    return head, rows
+
+
+def _save_rows(head, rows):
+    lines = ["| 패턴명 | 핵심 전개 3줄 | verified_count | 예시 URL |", "|---|---|---|---|"]
+    lines += [f"| {r['name']} | {r['flow']} | {r['count']} | {r['urls']} |" for r in rows]
+    tmp = INCUBATOR.with_suffix(".tmp")
+    tmp.write_text(head + "<!-- incubator-rows -->\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    tmp.replace(INCUBATOR)
+
+
+def incubate(inc: Dict[str, Any], url: str) -> Dict[str, Any]:
+    """00_incubator.md에 기록(같은 패턴이면 verified_count +1, 같은 URL은 한 번만). 승격 대상이면 그 줄을 돌려준다."""
+    head, rows = _rows()
+    name = (inc["matches_existing"] if inc["matches_existing"] not in ("", "NEW") else inc["pattern_name"]).strip()
+    row = next((r for r in rows if r["name"] == name), None)
+    if row is None:
+        row = {"name": name, "flow": " / ".join(inc["core_flow_3"][:3]), "count": 0, "urls": ""}
+        rows.append(row)
+    urls = [u for u in row["urls"].split(", ") if u]
+    if url not in urls and not row["flow"].startswith("승격됨"):
+        row["count"] += 1
+        if len(urls) < 3:
+            urls.append(url)
+    row["urls"] = ", ".join(urls)
+    _save_rows(head, rows)
+    return row
+
+
+def promote(row: Dict[str, Any]) -> str:
+    """verified_count >= 3: structures/06_<이름>.md(다음 빈 번호)를 API로 다른 구조와 같은 틀로 만든다."""
+    used = {int(p.name[:2]) for p in STRUCT_DIR.glob("[0-9][0-9]_*.md")}
+    n = next(i for i in range(6, 100) if i not in used)
+    slug = re.sub(r"[^0-9A-Za-z가-힣]+", "_", row["name"]).strip("_")[:40]
+    path = STRUCT_DIR / f"{n:02d}_{slug}.md"
+    tmpl = (STRUCT_DIR / "03_tutorial_howto.md").read_text(encoding="utf-8")
+    sys_p = L.skill_text("shorts-ref-learner", "references/02_merge_protocol.md")
+    md = L.call_json(sys_p, f"인큐베이터 패턴을 정식 구조 문서로 승격한다. 아래 '틀 예시'와 같은 절 구성(목표 지표·핵심 심리 트리거·고정 말투·비트 시트·적용 레퍼런스 가이드)으로, "
+                     f"패턴 정보에 있는 것만 써라(지어내지 말 것, 모르면 '검증 필요').\n패턴: {json.dumps(row, ensure_ascii=False)}\n\n틀 예시:\n{tmpl}",
+                     {"type": "object", "additionalProperties": False, "required": ["markdown"],
+                      "properties": {"markdown": {"type": "string"}}})["markdown"]
+    path.write_text(f"# 구조 {n:02d}: {row['name']} (인큐베이터 승격, verified_count {row['count']})\n\n" + md.split("\n", 1)[-1], encoding="utf-8")
+    head, rows = _rows()
+    for r in rows:
+        if r["name"] == row["name"]:
+            r["flow"] = f"승격됨 → {path.name}"
+    _save_rows(head, rows)
+    return path.name
+
+
 def already_merged(key: str) -> bool:
     return PATCH_LOG.is_file() and f"[merged:{key}]" in PATCH_LOG.read_text(encoding="utf-8")
 
@@ -108,12 +175,24 @@ def main():
         raise SystemExit("--video-id 또는 --text-file 필요")
     sys_p = L.skill_text("shorts-ref-learner", "references/01_extraction_schema_70_30.md", "references/02_merge_protocol.md")
     sys_p += "\n\n===== 현재 훅 뱅크(02_hook_bank_50.md) =====\n" + HOOK_BANK.read_text(encoding="utf-8")
+    sys_p += "\n\n===== 현재 인큐베이터(00_incubator.md) =====\n" + INCUBATOR.read_text(encoding="utf-8")
+    sys_p += f"\n\n현재 정식 구조: {STRUCTURES}"
     user = (f"레퍼런스: {a.video_id or a.text_file} | 제목: {ref['title']} | 조회수: {ref['views']} | 이상치 점수: {ref['outlier']}\n"
             f"대본(자동 자막):\n{ref['text']}\n\n화면은 볼 수 없으니 화면 항목은 대본에서 드러나는 것만 적고, 모르면 '확인 안 됨'.")
     res = L.call_json(sys_p, user, SCHEMA)
     day = dt.date.today().isoformat()
     lines = [f"## ref-learner {day} — {a.video_id or a.text_file} ({ref['title']})",
              f"- 판정: {res['applicable']} · 구조: {res['structure']} · 훅 공식: {res['matched_hook_formula']}"]
+    url = f"https://www.youtube.com/shorts/{a.video_id}" if a.video_id else str(a.text_file)
+    if res["applicable"] == "INCUBATE":
+        inc = res["incubate"]
+        if a.apply:
+            row = incubate(inc, url)
+            lines.append(f"- 인큐베이터 기록: {row['name']} verified_count {row['count']} ({row['urls']})")
+            if row["count"] >= PROMOTE_AT and not row["flow"].startswith("승격됨"):
+                lines.append(f"- 정식 승격: structures/{promote(row)} (verified_count {row['count']} ≥ {PROMOTE_AT})")
+        else:
+            lines.append(f"- 인큐베이터 제안(--apply 시 기록): {inc['pattern_name']} — {' / '.join(inc['core_flow_3'])}")
     if res["applicable"] == "APPLICABLE":
         key = a.video_id or Path(a.text_file).stem
         if res["matched_hook_formula"] != "NEW" and a.apply and already_merged(key):
