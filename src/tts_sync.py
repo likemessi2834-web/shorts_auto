@@ -5,14 +5,16 @@ Generates `02_audio.wav`, `02_words.json`, and `script.srt`.
 
 import asyncio
 import json
+import os
 import subprocess
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 BIN_DIR = ROOT_DIR / "bin"
-FFMPEG_EXE = BIN_DIR / "ffmpeg.exe"
-FFPROBE_EXE = BIN_DIR / "ffprobe.exe"
+# 기본은 Windows bin/ 정본. 다른 PC는 환경변수 FFMPEG / FFPROBE로 바이너리 경로를 넘긴다(v1.1.2).
+FFMPEG_EXE = Path(os.environ.get("FFMPEG") or BIN_DIR / "ffmpeg.exe")
+FFPROBE_EXE = Path(os.environ.get("FFPROBE") or BIN_DIR / "ffprobe.exe")
 
 # High-conversion Korean male/female voices for Edge-TTS (with speed & pitch tuning)
 VOICE_PRESETS = {
@@ -314,7 +316,7 @@ def _edge_sentence_wav(raw_mp3: Path, words: List[Dict[str, Any]], chunk_texts: 
         return t - sum(L for c0, L in cuts if t >= c0 + L) - sum(t - c0 for c0, L in cuts if c0 <= t < c0 + L)
 
     seg_len = len(seg) / sr
-    g = EDGE_SENT_GAP if gap is not None else max(0.05, min(EDGE_SENT_GAP, EDGE_FIRST_SENT_MAX - seg_len))
+    g = float(gap) if gap is not None else max(0.05, min(EDGE_SENT_GAP, EDGE_FIRST_SENT_MAX - seg_len))
     full = np.concatenate([seg, np.zeros(int(g * sr), np.float32)])
     with wave.open(str(out_wav), "wb") as wf:
         wf.setnchannels(1)
@@ -373,6 +375,132 @@ def generate_tts_and_align_chunks(
         raise
 
 
+# ---------------------------------------------------------------- RSI v1.1.2: beat-by-beat TTS (tts_beat_plan)
+LOOP_TAIL_MAX = 0.20      # 마지막 비트 뒤 잔여 무음 상한(무한 루프 유도)
+BEAT_TAIL_KEEP = 0.08     # 비트 끝에 남길 자연 꼬리(FLAT_FAST는 plan의 tail_trim_ms=50ms)
+SR = 44100
+
+
+def _wav_dur(path: Path) -> float:
+    import wave
+    with wave.open(str(path), "rb") as w:
+        return w.getnframes() / float(w.getframerate())
+
+
+def _scale_rate(rate: str, speed: float) -> str:
+    """edge-tts rate('+65%')에 비트 배속(1.05 등)을 곱한다. speed=1.0이면 그대로."""
+    base = 1 + float(str(rate).strip().rstrip("%") or 0) / 100
+    return f"{round((base * speed - 1) * 100):+d}%"
+
+
+def _silence_wav(sec: float, out: Path) -> None:
+    subprocess.run([str(FFMPEG_EXE), "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=mono",
+                    "-t", f"{max(sec, 0):.3f}", "-c:a", "pcm_s16le", str(out)], capture_output=True, check=True)
+
+
+def _trim_beat(src: Path, out: Path, tail_keep: float) -> Tuple[float, float]:
+    """FFmpeg silenceremove로 비트 앞뒤 자동 무음 트리밍. 앞 → 뒤를 따로 깎아 앞에서 깎인 길이를 돌려준다
+    (자막 시작 시각을 그만큼 당기려고). 반환 (lead_cut_sec, tail_cut_sec)."""
+    lead = out.with_suffix(".lead.wav")
+    common = ["-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le"]
+    subprocess.run([str(FFMPEG_EXE), "-y", "-loglevel", "error", "-i", str(src), "-af",
+                    "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.02", *common, str(lead)],
+                   capture_output=True, check=True)
+    subprocess.run([str(FFMPEG_EXE), "-y", "-loglevel", "error", "-i", str(lead), "-af",
+                    f"areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence={tail_keep:.3f},areverse",
+                    *common, str(out)], capture_output=True, check=True)
+    d0, d1, d2 = _wav_dur(src), _wav_dur(lead), _wav_dur(out)
+    lead.unlink(missing_ok=True)
+    return round(d0 - d1, 3), round(d1 - d2, 3)
+
+
+def _generate_beats_impl(script_data: Dict[str, Any], work_dir: Path, preset_key: str, preset: Dict[str, Any],
+                         plan: List[Dict[str, Any]], fallback_from: str = "") -> Dict[str, Any]:
+    """tts_beat_plan이 있을 때: ① 비트별 tts_text·배속으로 TTS ② silenceremove로 앞뒤 무음 트리밍
+    ③ 비트 사이에 pause_after_ms(transition_pause_ms)만큼 정확한 무음 ④ 마지막 잔여 무음 ≤ 0.2초. FFmpeg concat 병합."""
+    tmp = work_dir / "tts_beats"
+    tmp.mkdir(parents=True, exist_ok=True)
+    chunks = script_data.get("caption_chunks", [])
+    use_typecast = preset.get("engine") == "typecast"
+    texts = [(p.get("tts_text") or "").strip() for p in plan]
+    aligned, concat, beats_log = [], [], []
+    t = 0.0
+    idx = 0
+    for k, p in enumerate(plan):
+        bi = p.get("beat_index", k)
+        bch = [c for c in chunks if c.get("beat_index") == bi]
+        text = texts[k] or " ".join(c.get("tts_text", "") for c in bch).strip()
+        if not bch or not text:
+            continue
+        speed = float(p.get("speed") or 1.0)
+        last = k == len(plan) - 1
+        tail_keep = min(LOOP_TAIL_MAX, BEAT_TAIL_KEEP) if last else (
+            (p["tail_trim_ms"] / 1000) if p.get("tail_trim_ms") else BEAT_TAIL_KEEP)
+        raw_wav, beat_wav = tmp / f"beat_{k:02d}_raw.wav", tmp / f"beat_{k:02d}.wav"
+        ctexts = [c.get("tts_text", "") or c.get("display_text", "") for c in bch]
+        if use_typecast:
+            pr = dict(preset, tempo=round(preset.get("tempo", 1.0) * speed, 3))
+            prev_t = next((x for x in reversed(texts[:k]) if x), "")
+            next_t = next((x for x in texts[k + 1:] if x), "")
+            chars, offset = _typecast_sentence_wav(text, prev_t, next_t, pr, tmp / f"beat_{k:02d}_tc.wav", raw_wav)
+            spans = align_chunks_to_characters(ctexts, chars, _wav_dur(raw_wav), offset)
+            starts = [s0 for s0, _ in spans]
+        else:
+            raw_mp3 = tmp / f"beat_{k:02d}_raw.mp3"
+            asyncio.run(_synthesize_chunk(text, preset["voice"], _scale_rate(preset["rate"], speed), preset["pitch"], raw_mp3))
+            wj = raw_mp3.with_suffix(".words.json")
+            words = json.loads(wj.read_text(encoding="utf-8")) if wj.is_file() else []
+            _, starts = _edge_sentence_wav(raw_mp3, words, ctexts, raw_wav, 0.0)
+        lead_cut, tail_cut = _trim_beat(raw_wav, beat_wav, tail_keep)
+        dur = _wav_dur(beat_wav)
+        if dur <= 0.15:
+            raise RuntimeError(f"비트 {bi} 오디오가 비었습니다: {text[:30]}")
+        if starts is None:  # 단어 경계가 청크와 안 맞으면 글자 수 비례
+            w = [max(len(x.replace(" ", "")), 1) for x in ctexts]
+            acc, starts = 0, []
+            for x in w:
+                starts.append(dur * acc / sum(w)); acc += x
+        starts = [max(0.0, s0 - lead_cut) for s0 in starts]
+        starts[0] = 0.0
+        pause = 0.0 if last else max(0.0, float(p.get("pause_after_ms", 50)) / 1000)
+        seg_end = dur + pause  # 마지막 청크는 다음 비트 전 휴지까지 덮는다(자막 끊김 없음)
+        for i, c in enumerate(bch):
+            st = round(t + starts[i], 2)
+            en = round(t + (starts[i + 1] if i + 1 < len(bch) else seg_end), 2)
+            aligned.append({"index": idx, "stage": c.get("stage", ""),
+                            "sentence_group_id": c.get("sentence_group_id", f"beat_{bi}"),
+                            "display_text": c.get("display_text", ""), "highlight_word": c.get("highlight_word", ""),
+                            "start_sec": st, "end_sec": en, "duration_sec": round(en - st, 2), "beat_index": bi})
+            idx += 1
+        concat.append(f"file '{str(beat_wav.resolve())}'")
+        if pause > 0:
+            sw = tmp / f"pause_{k:02d}.wav"
+            _silence_wav(pause, sw)
+            concat.append(f"file '{str(sw.resolve())}'")
+        beats_log.append({"beat_index": bi, "ending_tone": p.get("ending_tone"), "speed": speed,
+                          "speech_sec": round(dur, 3), "pause_after_ms": round(pause * 1000),
+                          "lead_trim_sec": lead_cut, "tail_trim_sec": tail_cut})
+        t = round(t + seg_end, 3)
+    lst = tmp / "concat.txt"
+    lst.write_text("\n".join(concat), encoding="utf-8")
+    final_wav = work_dir / "02_audio.wav"
+    subprocess.run([str(FFMPEG_EXE), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-c", "copy", str(final_wav)], capture_output=True, check=True)
+    total = _wav_dur(final_wav)
+    for f in tmp.glob("*"):
+        f.unlink(missing_ok=True)
+    tmp.rmdir()
+    payload = {"voice_preset": preset_key, **({"voice_fallback_from": fallback_from} if fallback_from else {}),
+               "tts_mode": "beats", "total_duration_sec": round(total, 2), "beat_audio": beats_log,
+               "aligned_captions": aligned}
+    (work_dir / "02_words.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    srt = []
+    for i, c in enumerate(aligned, 1):
+        srt += [str(i), f"{format_srt_time(c['start_sec'])} --> {format_srt_time(c['end_sec'])}", c["display_text"], ""]
+    (work_dir / "script.srt").write_text("\n".join(srt), encoding="utf-8")
+    return payload
+
+
 def _generate_tts_impl(
     script_data: Dict[str, Any],
     work_dir: Path,
@@ -391,6 +519,13 @@ def _generate_tts_impl(
 
     preset = VOICE_PRESETS.get(preset_key, VOICE_PRESETS["jihoon_energetic"])
     chunks = script_data.get("caption_chunks", [])
+
+    # v1.1.2: RSI 대본(tts_beat_plan 있음)은 비트별 생성·병합. 원음 구간이 섞인 대본·옛 대본은 아래 통짜 경로(폴백).
+    plan = script_data.get("tts_beat_plan")
+    if plan and chunks and all("beat_index" in c for c in chunks) and not any(c.get("original_audio_sec") for c in chunks):
+        if preset.get("engine") == "typecast" and not preset.get("voice_id"):
+            raise RuntimeError(f"Typecast 프리셋 '{preset_key}'의 voice_id가 비어 있습니다. 보이스를 고른 뒤 채우세요.")
+        return _generate_beats_impl(script_data, work_dir, preset_key, preset, plan, fallback_from)
 
     # Group chunks by sentence_group_id so each full sentence is synthesized in one natural breath
     groups: List[List[Dict[str, Any]]] = []

@@ -10,4 +10,4 @@
    - `FLAT_FAST`: 짧은 호흡 유지, 문장 끝 무음 트리밍(50ms 이하).
    - `DROP_PUNCH`: 마침표(.) 고정 + 직후 200~250ms 휴지 삽입으로 타격감 강조.
    - `WARM_INVITE`: 1.0~1.05배속 유지, 부드러운 종결.
-6. **비트 단위 분할 생성 (v1.1.0):** 전체 통짜 TTS 대신 가능하면 `beats` 단위로 나눠 생성한 뒤, FFmpeg로 각 비트 뒤에 `transition_pause_ms`만큼 무음을 넣어 정밀 병합한다. 어댑터는 이를 위한 `tts_beat_plan`(비트별 문장·끝맺음·휴지·배속)을 `01_script.json`에 넣는다. 실제 생성·병합 엔진(`src/tts_sync.py`)은 기존 실행 코드를 유지하며, 분할 병합 연결은 별도 작업으로 한다.
+6. **비트 단위 분할 생성 (v1.1.0):** 전체 통짜 TTS 대신 가능하면 `beats` 단위로 나눠 생성한 뒤, FFmpeg로 각 비트 뒤에 `transition_pause_ms`만큼 무음을 넣어 정밀 병합한다. 어댑터는 이를 위한 `tts_beat_plan`(비트별 문장·끝맺음·휴지·배속)을 `01_script.json`에 넣는다. `src/tts_sync.py`가 `tts_beat_plan`이 있으면 비트별 생성 → silenceremove 앞뒤 트리밍 → 비트 사이 `pause_after_ms` 무음 → 끝 잔여 무음 ≤ 0.2초로 병합한다(v1.1.2). 없거나 원음 구간이 섞인 대본은 기존 문장 단위 통짜 경로로 폴백한다.

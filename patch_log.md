@@ -57,3 +57,11 @@
 - **패치 4 packaging:** `01_script.json` 최상단 필수 `packaging`(shorts_pinned_comment·reels_caption·reels_cover_text·reels_dm_keyword). producer가 고정댓글·릴스 캡션으로 연결.
 - **패치 5 Prosody:** beats에 `ending_tone`·`transition_pause_ms` 필수. 반전 직전 `DROP_PUNCH` 금지(`common/01_readability_audio.md` 3절). `02_tts_direction.md` 5·6항, producer `apply_prosody`(tts_text 부호 변환) + `tts_beat_plan`(비트별 휴지·배속). `01_extraction_schema_70_30.md` 자유 슬롯 관측 항목 명시. ※ 비트 단위 TTS 분할 생성·FFmpeg 병합은 계획(`tts_beat_plan`)까지만, `tts_sync.py` 연결은 별도 작업.
 - **v1.1.0 드라이런 (맥, Claude API):** 같은 소재·ch2_pro → `temp/rsi/dryrun_v110/`(git 제외). scout PASS(03_tutorial_howto) → gate1 PASS ×3 → qa-critic 78 → 81 → 86 PASS(retry 2) → producer 청크 30. `packaging` 최상단·beats `ending_tone`/`transition_pause_ms` 생성, 반전 직전 비트 RISE_SUSPENSE(DROP_PUNCH 없음), `tts_beat_plan` 5비트, 서브 컷 2/3/4/5/2. qa-critic이 '극세사' 장갑 실물 근거가 후기 1건뿐이라 매장 확인 전 송출 금지를 지시함.
+
+---
+
+## v1.1.2 (2026-11-26) — 자막 좌표 동기화 + tts_sync 비트별 TTS 연동
+- **근거:** 사용자 Patch Spec v1.1.2(수동 지시).
+- **작업 1 세이프존 동기화:** 렌더러 확정 자막 좌표(Y 516~594, 상단 배너 하단 세로 27~31%)는 유지. `shorts-producer/references/01_av_to_local_adapter.md` 7항과 `rsi_producer.py` `render_hints.caption_safezone`을 같은 값으로 고침(v1.1.0의 '세로 60~75%' 폐기).
+- **작업 2 `src/tts_sync.py`:** `tts_beat_plan`이 있으면 `_generate_beats_impl` — ① 비트별 `tts_text`·배속(edge rate × speed / Typecast tempo × speed) ② FFmpeg `silenceremove`로 앞·뒤 따로 트리밍(앞에서 깎은 만큼 자막 시작을 당김) ③ 비트 사이 `pause_after_ms` 무음(anullsrc) ④ 마지막 비트 꼬리 ≤ 0.2초, FFmpeg concat 병합. `02_words.json`에 `tts_mode: beats`·`beat_audio` 기록. plan이 없거나 원음 구간이 섞인 대본은 기존 통짜 경로로 폴백. `FFMPEG`/`FFPROBE` 환경변수로 바이너리 경로 지정 가능(기본 bin/ 그대로). `_edge_sentence_wav`의 gap 인자를 실제 값으로 쓰게 함(기존 호출은 같은 0.18초라 결과 동일).
+- **검증(맥, edge-tts hyunsu_ml, ffmpeg = imageio-ffmpeg):** `temp/rsi/dryrun_v110/01_script.json` → 비트 5개, 총 28.12초(말 27.53 + 휴지 220/50/100/220ms), 끝 잔여 무음 0.07초, 자막 30개 틈·겹침 0, 첫 비트 2.79초(오프닝 딤 카드 3초 안). 옛 대본(beat_index 없음) → 기존 문장 경로로 정상 생성.

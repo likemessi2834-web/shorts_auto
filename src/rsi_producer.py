@@ -122,10 +122,11 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
     return out
 
 
-RENDER_HINTS = {  # v1.1.0 어댑터 규칙 5~8 — 렌더러는 아직 읽지 않음(정본 좌표는 config/layouts.json)
+RENDER_HINTS = {  # 어댑터 규칙 5~8. 자막 좌표는 렌더러 정본과 같은 값(v1.1.2). tts_beat_plan은 tts_sync.py가 읽음
     "max_subcut_sec": 2.5,
     "loop_tail_silence_ms_max": 200,
-    "caption_safezone": {"y_pct": [60, 75], "avoid_bottom_pct": 25, "avoid_right_pct": 15, "applied_by_renderer": False},
+    "caption_safezone": {"y_px": [516, 594], "y_pct": [27, 31], "avoid_bottom_pct": 25, "avoid_right_pct": 15,
+                         "source": "config/layouts.json (렌더러 확정 좌표, v1.1.2)"},
     "external_clip_max_single_cut_sec": 3,
     "external_clip_required_processing": ["crop", "subtitle", "banner"],
 }
