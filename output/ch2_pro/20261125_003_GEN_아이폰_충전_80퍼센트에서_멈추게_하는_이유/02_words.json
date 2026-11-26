@@ -1,0 +1,262 @@
+{
+  "voice_preset": "sunhi_bright",
+  "total_duration_sec": 23.64,
+  "aligned_captions": [
+    {
+      "index": 0,
+      "stage": "1단계: 앞 - 상식 반대 훅(H-4 보류 패턴 사용: 100% 꽉 채워 두는 게 손해일 수 있음)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "폰은 100%로",
+      "highlight_word": "100%로",
+      "start_sec": 0.0,
+      "end_sec": 0.81,
+      "duration_sec": 0.81
+    },
+    {
+      "index": 1,
+      "stage": "1단계: 앞 - 상식 반대 훅(H-4 보류 패턴 사용: 100% 꽉 채워 두는 게 손해일 수 있음)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "꽉 채워 두면",
+      "highlight_word": "꽉",
+      "start_sec": 0.81,
+      "end_sec": 1.45,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 2,
+      "stage": "1단계: 앞 - 상식 반대 훅(H-4 보류 패턴 사용: 100% 꽉 채워 두는 게 손해일 수 있음)",
+      "sentence_group_id": "1단계_0",
+      "display_text": "배터리엔 손해일 수 있어",
+      "highlight_word": "손해일",
+      "start_sec": 1.45,
+      "end_sec": 2.95,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 3,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "배터리는 꽉 찬 채로",
+      "highlight_word": "",
+      "start_sec": 2.95,
+      "end_sec": 3.96,
+      "duration_sec": 1.01
+    },
+    {
+      "index": 4,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "오래 있을수록",
+      "highlight_word": "오래",
+      "start_sec": 3.96,
+      "end_sec": 4.68,
+      "duration_sec": 0.72
+    },
+    {
+      "index": 5,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_0",
+      "display_text": "수명이 줄거든",
+      "highlight_word": "수명이",
+      "start_sec": 4.68,
+      "end_sec": 5.71,
+      "duration_sec": 1.03
+    },
+    {
+      "index": 6,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_1",
+      "display_text": "그래서 애플이",
+      "highlight_word": "애플이",
+      "start_sec": 5.71,
+      "end_sec": 6.39,
+      "duration_sec": 0.68
+    },
+    {
+      "index": 7,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_1",
+      "display_text": "아이폰에 충전 한도를",
+      "highlight_word": "한도를",
+      "start_sec": 6.39,
+      "end_sec": 7.28,
+      "duration_sec": 0.89
+    },
+    {
+      "index": 8,
+      "stage": "2단계: 꺾기 - 꽉 찬 채로 오래 있으면 수명이 줆 → 그래서 애플이 충전 한도를 넣음",
+      "sentence_group_id": "2단계_1",
+      "display_text": "넣어 뒀어",
+      "highlight_word": "",
+      "start_sec": 7.28,
+      "end_sec": 8.1,
+      "duration_sec": 0.82
+    },
+    {
+      "index": 9,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_0",
+      "display_text": "아이폰 15부터는",
+      "highlight_word": "15부터는",
+      "start_sec": 8.1,
+      "end_sec": 8.98,
+      "duration_sec": 0.88
+    },
+    {
+      "index": 10,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_0",
+      "display_text": "설정, 배터리, 충전에",
+      "highlight_word": "충전에",
+      "start_sec": 8.98,
+      "end_sec": 10.48,
+      "duration_sec": 1.5
+    },
+    {
+      "index": 11,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_0",
+      "display_text": "들어가 봐",
+      "highlight_word": "",
+      "start_sec": 10.48,
+      "end_sec": 11.25,
+      "duration_sec": 0.77
+    },
+    {
+      "index": 12,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_1",
+      "display_text": "80%부터 100%까지",
+      "highlight_word": "80%부터",
+      "start_sec": 11.25,
+      "end_sec": 12.91,
+      "duration_sec": 1.66
+    },
+    {
+      "index": 13,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_1",
+      "display_text": "5%씩 정할 수 있어",
+      "highlight_word": "5%씩",
+      "start_sec": 12.91,
+      "end_sec": 14.6,
+      "duration_sec": 1.69
+    },
+    {
+      "index": 14,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_2",
+      "display_text": "80%로 해 두면",
+      "highlight_word": "80%로",
+      "start_sec": 14.6,
+      "end_sec": 15.64,
+      "duration_sec": 1.04
+    },
+    {
+      "index": 15,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_2",
+      "display_text": "딱 거기서 멈춰",
+      "highlight_word": "멈춰",
+      "start_sec": 15.64,
+      "end_sec": 16.75,
+      "duration_sec": 1.11
+    },
+    {
+      "index": 16,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_3",
+      "display_text": "그래도 가끔",
+      "highlight_word": "가끔",
+      "start_sec": 16.75,
+      "end_sec": 17.39,
+      "duration_sec": 0.64
+    },
+    {
+      "index": 17,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_3",
+      "display_text": "100%까지 차는 건",
+      "highlight_word": "",
+      "start_sec": 17.39,
+      "end_sec": 18.38,
+      "duration_sec": 0.99
+    },
+    {
+      "index": 18,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_3",
+      "display_text": "남은 양 표시를",
+      "highlight_word": "표시를",
+      "start_sec": 18.38,
+      "end_sec": 19.16,
+      "duration_sec": 0.78
+    },
+    {
+      "index": 19,
+      "stage": "3단계: 본문 - 아이폰 15부터 설정 경로 → 80~100% 5%씩 → 80%면 멈춤 → 가끔 100%는 정상",
+      "sentence_group_id": "3단계_3",
+      "display_text": "정확히 맞추려는 거야",
+      "highlight_word": "정확히",
+      "start_sec": 19.16,
+      "end_sec": 20.43,
+      "duration_sec": 1.27
+    },
+    {
+      "index": 20,
+      "stage": "4단계: 끝 - 권유(⑧, 밤새 꽂아 두는 편이면 오늘은 80%로 맞춰 놓고 자기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "밤새 꽂아 두는 편이면",
+      "highlight_word": "밤새",
+      "start_sec": 20.43,
+      "end_sec": 21.64,
+      "duration_sec": 1.21
+    },
+    {
+      "index": 21,
+      "stage": "4단계: 끝 - 권유(⑧, 밤새 꽂아 두는 편이면 오늘은 80%로 맞춰 놓고 자기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "오늘은 80%로",
+      "highlight_word": "80%로",
+      "start_sec": 21.64,
+      "end_sec": 22.6,
+      "duration_sec": 0.96
+    },
+    {
+      "index": 22,
+      "stage": "4단계: 끝 - 권유(⑧, 밤새 꽂아 두는 편이면 오늘은 80%로 맞춰 놓고 자기)",
+      "sentence_group_id": "4단계_0",
+      "display_text": "맞춰 놓고 자",
+      "highlight_word": "",
+      "start_sec": 22.6,
+      "end_sec": 23.64,
+      "duration_sec": 1.04
+    }
+  ],
+  "bgm": {
+    "track": "monkeys_spinning_monkeys",
+    "under_db": -21.0
+  },
+  "sfx_events": [
+    {
+      "time_sec": 0.02,
+      "sfx_type": "hook_pop",
+      "context_reason": "0.0초 첫 프레임 도파민 스크롤 정지 팝 사운드"
+    },
+    {
+      "time_sec": 0.81,
+      "sfx_type": "light_on_chime",
+      "context_reason": "첫 1.2초 다크 스포트라이트 해제 → 화이트 본문 전환 차임"
+    },
+    {
+      "time_sec": 2.91,
+      "sfx_type": "pivot_whoosh",
+      "context_reason": "2단계 반전 전환 ('배터리는 꽉 찬 채') 모멘텀 전환 후시(Whoosh)"
+    }
+  ],
+  "original_audio_slots": [],
+  "mix_stats": {
+    "bgm_on_speech": 1.0,
+    "bgm_under_db": -17.0
+  }
+}

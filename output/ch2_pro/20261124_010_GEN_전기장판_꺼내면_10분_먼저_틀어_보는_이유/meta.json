@@ -178,5 +178,12 @@
       "start_sec": 22.0,
       "end_sec": 24.4
     }
-  ]
+  ],
+  "youtube": {
+    "video_id": "meTgCMLtFxA",
+    "channel_id": "UC3OJAVAVJkWnO8b4ThJ902w",
+    "publish_at": "2026-12-01T18:00:00+09:00",
+    "url": "https://youtube.com/shorts/meTgCMLtFxA",
+    "note": "다른 곳(다른 PC로 추정)에서 업로드됨, 2026-11-26 Studio에서 ID·예약 시각 확인"
+  }
 }
