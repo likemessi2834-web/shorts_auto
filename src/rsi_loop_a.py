@@ -121,6 +121,11 @@ def automation_check(script: Dict[str, Any]) -> List[str]:
         hit = [w for w in SHOOT_WORDS if w in v]
         if hit:
             errs.append(f"SHOOTING_DIRECTIVE(KS-06): {i}번 비트 visual에 촬영 지시어 {hit}")
+        n_tag = len(re.findall(r"\[(CLIP|PHOTO|AI_IMG)\s*:", v))
+        if n_tag >= 2:
+            errs.append(f"MULTI_TAG(v1.1.4): {i}번 비트 visual에 소스 태그 {n_tag}개 — 1 비트 = 1 태그, 비트를 나눠라")
+        if m and m.group(1) == "AI_IMG" and re.search(r"proof", b.get("beat_name", ""), re.I):
+            errs.append(f"PROOF_NOT_REAL(v1.1.4): {i}번 비트 '{b.get('beat_name')}'는 증거 비트인데 [AI_IMG] — available_assets의 CLIP·PHOTO를 써라")
         if m and m.group(1) == "AI_IMG":
             dh = [w for w in DEICTIC if w in b.get("narration", "")]
             if dh:
@@ -194,16 +199,16 @@ def scout(seed: str, source: str, account: str, dropped: List[str]) -> Dict[str,
            + "웹 검색으로 이 소재의 각도와 1차 증거(수치·비포애프터·권위·반전)를 찾아라. "
              "확인한 사실마다 출처 URL과 원문 한 줄을 남겨라. 지어내지 마라. 확인 못 한 것은 '확인 안 됨'으로 적어라. "
              "제작은 100% 자동화(직접 촬영 없음)다: 화면에 쓸 수 있는 실제 소스를 찾아 CLIP(영상 URL+타임스탬프)·PHOTO(이미지 URL)로 적고, "
-             "실사 소스가 없는 장면은 AI_IMG로 적어라. 01_product_demo_vs·03_tutorial_howto인데 CLIP·PHOTO가 0개면 DROP하거나 AI 이미지로 되는 구조로 바꿔라. "
+             "실사 소스가 없는 장면은 AI_IMG로 적어라. 핵심 증거(Proof) 비트에 쓸 실제 PHOTO(리뷰 실사 이미지 URL) 또는 CLIP(영상 URL+타임스탬프)을 구조와 상관없이 최소 1개 확보하라. 1개도 못 찾으면 DROP이다. "
              "끝에 통과/탈락 판단과 구조 하나를 적어라.")
     notes = L.call_research(sys_p, ask)
     fmt = ("아래 조사 노트를 00_topic_brief.json 형식으로 옮겨라. 노트에 없는 사실은 넣지 마라. "
            "raw_facts·proof_evidence의 각 항목은 fact_sources에 URL·원문으로 뒷받침돼야 한다. "
            "PASS면 drop_reason은 빈 문자열.\n\n" + notes)
     brief = L.call_json(sys_p, fmt, BRIEF_SCHEMA)
-    real = [a for a in brief["available_assets"] if a["type"] in ("CLIP", "PHOTO")]
-    if brief["decision"] == "PASS" and brief["recommended_structure"] in ("01_product_demo_vs", "03_tutorial_howto") and not real:
-        brief["decision"], brief["drop_reason"] = "DROP", "v1.1.3: 비포/애프터 구조인데 CLIP·PHOTO 에셋 0개"
+    real = [a for a in brief["available_assets"] if a["type"] in ("CLIP", "PHOTO") and (a.get("ref") or "").strip()]
+    if brief["decision"] == "PASS" and not real:
+        brief["decision"], brief["drop_reason"] = "DROP", "v1.1.4: 증거 비트에 쓸 ref 있는 CLIP·PHOTO 에셋 0개"
     return brief
 
 

@@ -75,3 +75,12 @@
 - **패치 3 qa-critic:** KS-06(자동화 불가 연출·허위 지시어), KS-07(시점·계절 불일치) 추가. 이전 재시도 `actionable_fixes` 미반영이면 PASS 금지 — `unapplied_previous_fixes`가 비어 있지 않으면 코드가 FAIL로 고정, critic에 이전 지적 목록을 넘김.
 - **코드 추가(LLM 없이 반려):** `rsi_loop_a.automation_check` — gate1 뒤 visual 태그·촬영 지시어·AI_IMG 지시어·계절 표현을 검사해 걸리면 critic 호출 없이 director로 반려. producer는 비트·청크에 `source_type`(CLIP/PHOTO/AI_IMG) 기록.
 - **드라이런(맥, API):** `temp/rsi/dryrun_v113/`. scout PASS(03_tutorial_howto, 에셋 확보) → retry0 automation_check FAIL([AI_IMG] 비트에 '보세요') → retry1 qa-critic Kill-Switch KS-05(증거 CLIP이 다른 제품) FAIL → retry2 80점 FAIL(이전 지적 8건은 모두 반영, 점수 미달) → 소재 폐기 → scout 재조사 DROP('다이소 극세사 장갑' 상품 미확인, 폐기 각도와 원리 같음). 최종 초안: 촬영 지시어 0, 모든 visual 태그 시작, `#봄맞이대청소` 없음(`#겨울환기`), automation_check 통과.
+
+
+---
+
+## v1.1.4 (2026-11-26) — 1 Beat = 1 Asset Tag + 증거 실사 강제
+- **근거:** 사용자 Patch Spec v1.1.4(수동 지시). Windows PC에서 반영.
+- **director:** `SKILL.md` 100% 자동화 규칙 5·6항 — 한 비트 visual에 소스 태그 1개만(유형이 바뀌면 비트를 나눔), 핵심 증거(Proof) 비트는 `available_assets`의 CLIP·PHOTO 사용.
+- **코드 `rsi_loop_a.automation_check`:** visual에 `[(CLIP|PHOTO|AI_IMG):` 2개 이상이면 `MULTI_TAG` FAIL, beat_name에 Proof가 있는데 `AI_IMG`면 `PROOF_NOT_REAL` FAIL. 샘플 대본으로 두 규칙 모두 걸리는 것 확인.
+- **scout:** 프롬프트·`SKILL.md`에 "증거 비트용 ref 있는 CLIP·PHOTO 최소 1개" 추가. `scout()` 끝 검사를 구조와 상관없이 ref 있는 CLIP·PHOTO 0개면 DROP으로 바꿈(v1.1.3은 01·03 구조만).

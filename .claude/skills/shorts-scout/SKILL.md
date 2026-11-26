@@ -45,4 +45,5 @@ description: 쿠팡 상품, 롱폼 유튜브, 트렌드 이슈에서 조회수�
 # 소스 에셋 규칙 (v1.1.3 — 100% 자동화 제작)
 - 이 프로젝트는 직접 촬영을 하지 않는다. 화면은 **기존 클립(CLIP)·사진(PHOTO)·AI 이미지(AI_IMG)**로만 만든다.
 - `available_assets`(필수): 실제로 조달 가능한 소스를 적는다. CLIP은 원본 영상 URL + 타임스탬프, PHOTO는 이미지 URL, AI_IMG는 `ref: null`. 찾지 못한 소스를 지어내지 않는다.
+- **증거 실사 최소 1개(v1.1.4):** 구조와 상관없이 핵심 증거(Proof) 비트에 쓸 `ref` 있는 `PHOTO`(리뷰 실사 이미지 URL) 또는 `CLIP`(URL+타임스탬프)을 최소 1개 확보한다. 0개면 DROP(코드로도 강제).
 - 시각적 비포/애프터가 핵심인 `01_product_demo_vs`, `03_tutorial_howto`인데 CLIP·PHOTO가 **0개**이면 `DROP`하거나, AI 이미지로 대체 가능한 구조(예: `04_secret_hack`, `05_story_twist`)로 바꾼다.
