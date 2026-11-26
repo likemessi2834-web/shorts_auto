@@ -250,13 +250,40 @@ def apply(out: Path, sel_path: Optional[Path]) -> int:
     print("gate1", g["status"], g["errors"], "| automation", auto or "PASS")
     A._write(out / "01_script.json", av)
     if g["status"] != "PASS" or auto:
-        print("확정본이 규칙 점검에 걸림 — 다른 후보를 고르거나 E로 재생성하세요.")
-        return 2
-    qa = A.critic(brief, av)
-    A._write(out / "02_qa_report.json", qa)
+        qa = {"decision": "FAIL", "actionable_fixes": ["[gate1/자동점검] " + e for e in g["errors"] + auto],
+              "kill_switches_triggered": [], "scores": {"total_100": 0}}
+    else:
+        qa = A.critic(brief, av)
+        A._write(out / "02_qa_report.json", qa)
     print("qa-critic", qa["decision"], qa["scores"]["total_100"])
+    # 고른 제목은 고정하고 대본만 지적대로 최대 2번 고쳐 다시 채점(Loop A retry 2회와 같은 규칙)
+    beats_schema = {"type": "object", "additionalProperties": False, "required": ["beats"],
+                    "properties": {"beats": {"type": "array", "items": BEAT}}}
+    for retry in range(1, A.MAX_RETRY + 1):
+        if qa["decision"] == "PASS":
+            break
+        fixes = qa["actionable_fixes"] + [f"[Kill-Switch] {k}" for k in qa["kill_switches_triggered"]]
+        sys_p = _sys() + "\n\n" + L.skill_text("shorts-director", f"structures/{av['structure']}.md")
+        rev = L.call_json(sys_p, _ctx(brief, sb["target"], sb["account"])
+                          + "\n\n사용자가 고른 제목(바꾸지 말 것): " + title["title"]
+                          + "\n반려된 대본 비트:\n" + json.dumps(av["beats"], ensure_ascii=False, indent=2)
+                          + "\n\n수정 지시 — 이 지시만 정확히 반영해 비트를 다시 써라. 제목의 약속 유지, 사실은 brief 안에서만, "
+                            "visual 태그 규칙·어미 통일·전문 용어 3단 유지:\n- " + "\n- ".join(fixes),
+                          beats_schema, max_tokens=16000)
+        av["beats"], av["retry_count"] = rev["beats"], retry
+        g = A._gate1().run_gate1_check(av)
+        auto = A.automation_check(av)
+        A._write(out / "01_script.json", av)
+        print(f"retry {retry}: gate1", g["status"], g["errors"][:2], "| automation", auto or "PASS")
+        if g["status"] != "PASS" or auto:
+            qa = {"decision": "FAIL", "actionable_fixes": ["[gate1/자동점검] " + e for e in g["errors"] + auto],
+                  "kill_switches_triggered": [], "scores": {"total_100": 0}}
+            continue
+        qa = A.critic(brief, av, fixes)
+        A._write(out / "02_qa_report.json", qa)
+        print(f"retry {retry}: qa-critic", qa["decision"], qa["scores"]["total_100"])
     if qa["decision"] != "PASS":
-        print("85점 미만 — 지적:\n- " + "\n- ".join(qa["actionable_fixes"]))
+        print("고쳐 써도 85점 미만 — 지적:\n- " + "\n- ".join(qa["actionable_fixes"]))
         return 3
     import rsi_producer
     rsi_producer.run(out)
