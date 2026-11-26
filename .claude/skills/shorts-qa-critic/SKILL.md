@@ -25,6 +25,7 @@ description: 1차 파이썬 필터(gate1_rule_check.py)를 통과한 AV 스크�
   "decision": "PASS | FAIL",
   "next_action": "PROCEED_TO_PRODUCER | RETRY_DIRECTOR | REJECT_TOPIC_TO_SCOUT",
   "kill_switches_triggered": [],
+  "unapplied_previous_fixes": [],
   "scores": {
     "hook_impact_30": 0,
     "narrative_flow_25": 0,

@@ -65,3 +65,13 @@
 - **작업 1 세이프존 동기화:** 렌더러 확정 자막 좌표(Y 516~594, 상단 배너 하단 세로 27~31%)는 유지. `shorts-producer/references/01_av_to_local_adapter.md` 7항과 `rsi_producer.py` `render_hints.caption_safezone`을 같은 값으로 고침(v1.1.0의 '세로 60~75%' 폐기).
 - **작업 2 `src/tts_sync.py`:** `tts_beat_plan`이 있으면 `_generate_beats_impl` — ① 비트별 `tts_text`·배속(edge rate × speed / Typecast tempo × speed) ② FFmpeg `silenceremove`로 앞·뒤 따로 트리밍(앞에서 깎은 만큼 자막 시작을 당김) ③ 비트 사이 `pause_after_ms` 무음(anullsrc) ④ 마지막 비트 꼬리 ≤ 0.2초, FFmpeg concat 병합. `02_words.json`에 `tts_mode: beats`·`beat_audio` 기록. plan이 없거나 원음 구간이 섞인 대본은 기존 통짜 경로로 폴백. `FFMPEG`/`FFPROBE` 환경변수로 바이너리 경로 지정 가능(기본 bin/ 그대로). `_edge_sentence_wav`의 gap 인자를 실제 값으로 쓰게 함(기존 호출은 같은 0.18초라 결과 동일).
 - **검증(맥, edge-tts hyunsu_ml, ffmpeg = imageio-ffmpeg):** `temp/rsi/dryrun_v110/01_script.json` → 비트 5개, 총 28.12초(말 27.53 + 휴지 220/50/100/220ms), 끝 잔여 무음 0.07초, 자막 30개 틈·겹침 0, 첫 비트 2.79초(오프닝 딤 카드 3초 안). 옛 대본(beat_index 없음) → 기존 문장 경로로 정상 생성.
+
+---
+
+## v1.1.3 (2026-11-26) — 100% 자동화 에셋 바인딩 + 시점 검증
+- **근거:** 사용자 Patch Spec v1.1.3(수동 지시). 제작은 직접 촬영 없이 CLIP·PHOTO·AI_IMG로만 한다.
+- **패치 1 scout:** `00_topic_brief.json`에 `available_assets`([{type: CLIP|PHOTO|AI_IMG, desc, ref}]) 필수. `01_product_demo_vs`·`03_tutorial_howto`인데 CLIP·PHOTO 0개면 DROP(코드로도 강제) 또는 AI 이미지로 되는 구조로 변경.
+- **패치 2 director:** 촬영 지시어 금지, visual은 `[CLIP:]`·`[PHOTO:]`·`[AI_IMG:]`로 시작, `[AI_IMG]` 비트에 직접 지시어("보세요/이렇게") 금지, 현재 날짜·계절 확인(프롬프트에 KST 날짜·계절 주입).
+- **패치 3 qa-critic:** KS-06(자동화 불가 연출·허위 지시어), KS-07(시점·계절 불일치) 추가. 이전 재시도 `actionable_fixes` 미반영이면 PASS 금지 — `unapplied_previous_fixes`가 비어 있지 않으면 코드가 FAIL로 고정, critic에 이전 지적 목록을 넘김.
+- **코드 추가(LLM 없이 반려):** `rsi_loop_a.automation_check` — gate1 뒤 visual 태그·촬영 지시어·AI_IMG 지시어·계절 표현을 검사해 걸리면 critic 호출 없이 director로 반려. producer는 비트·청크에 `source_type`(CLIP/PHOTO/AI_IMG) 기록.
+- **드라이런(맥, API):** `temp/rsi/dryrun_v113/`. scout PASS(03_tutorial_howto, 에셋 확보) → retry0 automation_check FAIL([AI_IMG] 비트에 '보세요') → retry1 qa-critic Kill-Switch KS-05(증거 CLIP이 다른 제품) FAIL → retry2 80점 FAIL(이전 지적 8건은 모두 반영, 점수 미달) → 소재 폐기 → scout 재조사 DROP('다이소 극세사 장갑' 상품 미확인, 폐기 각도와 원리 같음). 최종 초안: 촬영 지시어 0, 모든 visual 태그 시작, `#봄맞이대청소` 없음(`#겨울환기`), automation_check 통과.

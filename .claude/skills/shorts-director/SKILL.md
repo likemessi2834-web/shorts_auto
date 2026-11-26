@@ -21,6 +21,12 @@ description: 00_topic_brief.json을 받아 5대 구조 중 딱 1개만 선택 �
 - 각 `beats` 항목: `ending_tone`(`RISE_SUSPENSE` | `FLAT_FAST` | `DROP_PUNCH` | `WARM_INVITE`), `transition_pause_ms`(`50` 직진·나열 | `100` 반전 직전 | `220` 훅·펀치라인 각인).
 - 갈등·반전 직전 비트는 `DROP_PUNCH` 금지 → `RISE_SUSPENSE` 또는 `FLAT_FAST` (`common/01_readability_audio.md`).
 
+# 100% 자동화 제작 규칙 (v1.1.3, 강제)
+1. `visual`에 "직접 촬영", "실제로 찍어요", "합성 금지" 등 **촬영 지시어 사용 절대 금지**. 이 프로젝트는 촬영하지 않는다.
+2. 모든 비트의 `visual`은 반드시 `[CLIP: ...]`, `[PHOTO: ...]`, `[AI_IMG: ...]` 중 하나로 시작한다(`shorts-producer`가 소스 조달 방식을 분기). CLIP·PHOTO는 `00_topic_brief.json`의 `available_assets`에 있는 소스만 쓴다.
+3. **허위 지시어 금지:** "보세요", "이렇게", "여기 보시면" 같은 직접 지시어는 `visual`이 `[CLIP]` 또는 `[PHOTO]`인 비트에서만 허용한다. `[AI_IMG]` 비트에서는 금지.
+4. **현재 시점 동기화:** 제목·대본·릴스 해시태그를 쓰기 전에 시스템 현재 날짜(계절)를 확인하고, 맞지 않는 계절 표현·해시태그(예: 11월에 `#봄맞이대청소`)를 쓰지 않는다.
+
 # 절대 금지 사항 (요약)
 - 첫 문장에 `~한 이유?`, `~한 진짜 이유?`, `아니 ~라고?`, `~하는 사람?` 사용 금지.
 - 본문에 `~라고 함`, `~했대` 같은 3인칭 중계체 2회 이상 사용 금지.
@@ -46,7 +52,7 @@ description: 00_topic_brief.json을 받아 5대 구조 중 딱 1개만 선택 �
       "beat_name": "Hook",
       "sec": "0-3s",
       "narration": "첫 문장 대사",
-      "visual": "구체적인 첫 화면 연출 지시 (비포/충격 장면)",
+      "visual": "[CLIP: 출처·타임스탬프 + 장면] | [PHOTO: 출처 + 장면] | [AI_IMG: 생성할 장면]",
       "subtitle": "화면 중앙 핵심 강조 자막 (6~10자)",
       "ending_tone": "RISE_SUSPENSE | FLAT_FAST | DROP_PUNCH | WARM_INVITE",
       "transition_pause_ms": 50

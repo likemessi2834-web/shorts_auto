@@ -19,6 +19,7 @@ import argparse
 import datetime as dt
 import importlib.util
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -70,7 +71,7 @@ STRS = {"type": "array", "items": STR}
 BRIEF_SCHEMA = {
     "type": "object", "additionalProperties": False,
     "required": ["decision", "drop_reason", "topic", "recommended_structure", "target_emotion",
-                 "proof_evidence", "raw_facts", "source_url", "fact_sources"],
+                 "proof_evidence", "raw_facts", "source_url", "fact_sources", "available_assets"],
     "properties": {
         "decision": {"type": "string", "enum": ["PASS", "DROP"]},
         "drop_reason": STR,
@@ -83,8 +84,58 @@ BRIEF_SCHEMA = {
         "fact_sources": {"type": "array", "items": {
             "type": "object", "additionalProperties": False, "required": ["claim", "url", "quote"],
             "properties": {"claim": STR, "url": STR, "quote": STR}}},
+        "available_assets": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["type", "desc", "ref"],
+            "properties": {"type": {"type": "string", "enum": ["CLIP", "PHOTO", "AI_IMG"]}, "desc": STR,
+                           "ref": {"type": ["string", "null"]}}}},
     },
 }
+
+# ---------------------------------------------------------------- v1.1.3: 시점·자동화 점검
+KST = dt.timezone(dt.timedelta(hours=9))
+SEASON = {12: "겨울", 1: "겨울", 2: "겨울", 3: "봄", 4: "봄", 5: "봄", 6: "여름", 7: "여름", 8: "여름",
+          9: "가을", 10: "가을", 11: "가을(늦가을~초겨울)"}
+SEASON_WORDS = {"봄": r"봄(맞이|철|날|나들이|대청소|\b|에|엔|이|부터)|벚꽃|꽃샘|황사",
+                "여름": r"여름(맞이|철|날|휴가|\b|에|엔|이|부터)|장마|폭염|열대야|무더위",
+                "가을": r"가을(맞이|철|날|\b|에|엔|이)|단풍",
+                "겨울": r"겨울(맞이|철|날|\b|에|엔|이)|한파|폭설|크리스마스"}
+ALLOWED = {"겨울": {"겨울"}, "봄": {"봄"}, "여름": {"여름"}, "가을": {"가을", "겨울"}}  # 11월은 초겨울 표현 허용
+SHOOT_WORDS = ["직접 촬영", "직접 찍", "실제로 찍", "실촬영", "촬영해", "촬영한", "합성 금지", "연출 금지", "찍어요", "찍어 두"]
+DEICTIC = ["보세요", "이렇게", "여기 보시면", "여기 보면", "보시면", "요거", "이거 보"]
+
+
+def now_context() -> str:
+    d = dt.datetime.now(KST)
+    return f"오늘 날짜(KST): {d:%Y-%m-%d}, 계절: {SEASON[d.month]}"
+
+
+def automation_check(script: Dict[str, Any]) -> List[str]:
+    """v1.1.3 규칙을 LLM 없이 먼저 본다(걸리면 critic 호출 없이 director로 반려)."""
+    errs = []
+    season = SEASON[dt.datetime.now(KST).month].split("(")[0]
+    for i, b in enumerate(script.get("beats", []), 1):
+        v = b.get("visual", "").strip()
+        m = re.match(r"^\[(CLIP|PHOTO|AI_IMG)\s*:", v)
+        if not m:
+            errs.append(f"VISUAL_TAG: {i}번 비트 visual이 [CLIP:]/[PHOTO:]/[AI_IMG:]로 시작하지 않음 -> '{v[:30]}'")
+        hit = [w for w in SHOOT_WORDS if w in v]
+        if hit:
+            errs.append(f"SHOOTING_DIRECTIVE(KS-06): {i}번 비트 visual에 촬영 지시어 {hit}")
+        if m and m.group(1) == "AI_IMG":
+            dh = [w for w in DEICTIC if w in b.get("narration", "")]
+            if dh:
+                errs.append(f"FAKE_DEICTIC(KS-06): {i}번 비트는 [AI_IMG]인데 직접 지시어 {dh}")
+    pk = script.get("packaging", {})
+    blob = " ".join([script.get("title", ""), script.get("banner_title", ""), pk.get("reels_caption", ""),
+                     pk.get("reels_cover_text", ""), pk.get("shorts_pinned_comment", ""),
+                     " ".join(script.get("legacy_meta", {}).get("hashtags", []))]
+                    + [b.get("narration", "") + " " + b.get("subtitle", "") for b in script.get("beats", [])])
+    for name, pat in SEASON_WORDS.items():
+        if name not in ALLOWED[season]:
+            found = sorted({m.group(0) for m in re.finditer(pat, blob)})
+            if found:
+                errs.append(f"SEASON_MISMATCH(KS-07): 지금은 {season}인데 {name} 표현 {found}")
+    return errs
 
 SCRIPT_SCHEMA = {
     "type": "object", "additionalProperties": False,
@@ -121,11 +172,12 @@ SCRIPT_SCHEMA = {
 
 QA_SCHEMA = {
     "type": "object", "additionalProperties": False,
-    "required": ["decision", "next_action", "kill_switches_triggered", "scores", "actionable_fixes"],
+    "required": ["decision", "next_action", "kill_switches_triggered", "unapplied_previous_fixes", "scores", "actionable_fixes"],
     "properties": {
         "decision": {"type": "string", "enum": ["PASS", "FAIL"]},
         "next_action": {"type": "string", "enum": ["PROCEED_TO_PRODUCER", "RETRY_DIRECTOR", "REJECT_TOPIC_TO_SCOUT"]},
         "kill_switches_triggered": STRS,
+        "unapplied_previous_fixes": STRS,
         "scores": {"type": "object", "additionalProperties": False,
                    "required": list(SUB_MAX) + ["total_100"],
                    "properties": {k: {"type": "integer"} for k in list(SUB_MAX) + ["total_100"]}},
@@ -137,16 +189,22 @@ QA_SCHEMA = {
 # ---------------------------------------------------------------- stages
 def scout(seed: str, source: str, account: str, dropped: List[str]) -> Dict[str, Any]:
     sys_p = L.skill_text("shorts-scout", "references/01_source_parsers.md", "references/02_proof_and_arousal_gate.md")
-    ask = (f"입력 소스 유형: {source}\n소재 씨앗: {seed}\n올릴 계정: {account}\n"
+    ask = (f"{now_context()}\n입력 소스 유형: {source}\n소재 씨앗: {seed}\n올릴 계정: {account}\n"
            + (f"이미 폐기된 소재(같은 각도 금지, 다른 소재·각도로): {dropped}\n" if dropped else "")
            + "웹 검색으로 이 소재의 각도와 1차 증거(수치·비포애프터·권위·반전)를 찾아라. "
              "확인한 사실마다 출처 URL과 원문 한 줄을 남겨라. 지어내지 마라. 확인 못 한 것은 '확인 안 됨'으로 적어라. "
-             "끝에 통과/탈락 판단과 5대 구조 중 하나를 적어라.")
+             "제작은 100% 자동화(직접 촬영 없음)다: 화면에 쓸 수 있는 실제 소스를 찾아 CLIP(영상 URL+타임스탬프)·PHOTO(이미지 URL)로 적고, "
+             "실사 소스가 없는 장면은 AI_IMG로 적어라. 01_product_demo_vs·03_tutorial_howto인데 CLIP·PHOTO가 0개면 DROP하거나 AI 이미지로 되는 구조로 바꿔라. "
+             "끝에 통과/탈락 판단과 구조 하나를 적어라.")
     notes = L.call_research(sys_p, ask)
     fmt = ("아래 조사 노트를 00_topic_brief.json 형식으로 옮겨라. 노트에 없는 사실은 넣지 마라. "
            "raw_facts·proof_evidence의 각 항목은 fact_sources에 URL·원문으로 뒷받침돼야 한다. "
            "PASS면 drop_reason은 빈 문자열.\n\n" + notes)
-    return L.call_json(sys_p, fmt, BRIEF_SCHEMA)
+    brief = L.call_json(sys_p, fmt, BRIEF_SCHEMA)
+    real = [a for a in brief["available_assets"] if a["type"] in ("CLIP", "PHOTO")]
+    if brief["decision"] == "PASS" and brief["recommended_structure"] in ("01_product_demo_vs", "03_tutorial_howto") and not real:
+        brief["decision"], brief["drop_reason"] = "DROP", "v1.1.3: 비포/애프터 구조인데 CLIP·PHOTO 에셋 0개"
+    return brief
 
 
 def director(brief: Dict[str, Any], account: str, prev: Optional[Dict[str, Any]], fixes: List[str], retry: int) -> Dict[str, Any]:
@@ -160,7 +218,7 @@ def director(brief: Dict[str, Any], account: str, prev: Optional[Dict[str, Any]]
               "search_keywords(ko 필수·en·zh: B-roll 검색어), hashtags.\n"
               "- 대본의 모든 사실은 00_topic_brief의 raw_facts·proof_evidence 안에서만 쓴다. 가격·수치를 지어내지 않는다.\n"
               f"- retry_count는 {retry}로 적는다.")
-    user = f"계정: {account}\n00_topic_brief.json:\n{json.dumps(brief, ensure_ascii=False, indent=2)}"
+    user = f"{now_context()}\n계정: {account}\n00_topic_brief.json:\n{json.dumps(brief, ensure_ascii=False, indent=2)}"
     if prev is not None:
         user += ("\n\n반려된 이전 01_script.json:\n" + json.dumps(prev, ensure_ascii=False, indent=2)
                  + "\n\n수정 지시(actionable_fixes) — 이 지시만 정확히 반영해 다시 써라:\n- " + "\n- ".join(fixes))
@@ -169,18 +227,21 @@ def director(brief: Dict[str, Any], account: str, prev: Optional[Dict[str, Any]]
     return {"packaging": out.pop("packaging"), **out}  # packaging을 최상단에(v1.1.0)
 
 
-def critic(brief: Dict[str, Any], script: Dict[str, Any]) -> Dict[str, Any]:
+def critic(brief: Dict[str, Any], script: Dict[str, Any], prev_fixes: Optional[List[str]] = None) -> Dict[str, Any]:
     """새 대화(독립 컨텍스트): director의 지시문·대화는 넘기지 않고 brief와 대본만 준다."""
     sys_p = L.skill_text("shorts-qa-critic", "references/01_hard_kill_switches.md", "references/02_scoring_rubric.md")
     user = ("채점할 01_script.json(1차 파이썬 검수 gate1 통과본):\n" + json.dumps(script, ensure_ascii=False, indent=2)
             + "\n\n참고용 00_topic_brief.json(증거 확인용):\n" + json.dumps(brief, ensure_ascii=False, indent=2)
-            + f"\n\n현재 retry_count = {script.get('retry_count', 0)}")
+            + f"\n\n{now_context()}\n현재 retry_count = {script.get('retry_count', 0)}"
+            + ("\n\n이전 재시도에서 네가 지적한 actionable_fixes(이번 초안에 반영됐는지 하나씩 확인, 안 된 것은 unapplied_previous_fixes에):\n- "
+               + "\n- ".join(prev_fixes) if prev_fixes else "\n\n이전 지적 없음(첫 채점) — unapplied_previous_fixes는 빈 배열."))
     qa = L.call_json(sys_p, user, QA_SCHEMA)
     # 판정 규칙을 코드로 한 번 더 고정(채점 숫자와 판정이 어긋나지 않게)
     s = qa["scores"]
     s["total_100"] = sum(s[k] for k in SUB_MAX)
     flunk = [k for k, m in SUB_MAX.items() if s[k] < 0.7 * m]
-    ok = not qa["kill_switches_triggered"] and s["total_100"] >= PASS_LINE and not flunk
+    ok = (not qa["kill_switches_triggered"] and s["total_100"] >= PASS_LINE and not flunk
+          and not qa["unapplied_previous_fixes"])
     qa["decision"] = "PASS" if ok else "FAIL"
     if ok:
         qa["next_action"] = "PROCEED_TO_PRODUCER"
@@ -204,7 +265,7 @@ def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = N
         if brief["decision"] == "DROP" or not brief["proof_evidence"]:
             log("stop", reason="scout DROP 또는 1차 증거 없음 — 대본 단계로 넘기지 않음")
             return 2
-        prev, fixes = None, []
+        prev, fixes, critic_fixes = None, [], []
         for retry in range(MAX_RETRY + 1):
             script = director(brief, account, prev, fixes, retry)
             _write(out / "01_script.json", script)
@@ -213,7 +274,12 @@ def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = N
             if g["status"] != "PASS":
                 prev, fixes = script, ["[gate1] " + e for e in g["errors"]]
                 continue  # LLM 채점 없이 즉시 반려
-            qa = critic(brief, script)
+            auto = automation_check(script)
+            log("automation_check", retry=retry, status="PASS" if not auto else "FAIL", errors=auto)
+            if auto:
+                prev, fixes = script, ["[자동화·시점 점검] " + e for e in auto] + critic_fixes
+                continue  # LLM 채점 없이 반려
+            qa = critic(brief, script, critic_fixes)
             _write(out / "02_qa_report.json", qa)
             log("qa-critic", retry=retry, decision=qa["decision"], scores=qa["scores"],
                 kill=qa["kill_switches_triggered"], next=qa["next_action"])
@@ -223,6 +289,7 @@ def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = N
                     max_chunk=max((len(c["display_text"]) for c in d["caption_chunks"]), default=0))
                 return 0
             prev, fixes = script, qa["actionable_fixes"]
+            critic_fixes = qa["actionable_fixes"]
         dropped.append(brief["topic"])
         log("topic_rejected", topic=brief["topic"], note="retry 한도 도달 → scout로 복귀")
     log("stop", reason=f"소재 {MAX_TOPICS}개 모두 폐기")

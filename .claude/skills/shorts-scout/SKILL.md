@@ -35,6 +35,14 @@ description: 쿠팡 상품, 롱폼 유튜브, 트렌드 이슈에서 조회수�
     "검증된 핵심 팩트 2",
     "검증된 핵심 팩트 3"
   ],
-  "source_url": "원본 링크"
+  "source_url": "원본 링크",
+  "available_assets": [
+    {"type": "CLIP | PHOTO | AI_IMG", "desc": "확보 가능한 장면/이미지 설명", "ref": "타임스탬프 또는 URL (AI_IMG면 null)"}
+  ]
 }
 ```
+
+# 소스 에셋 규칙 (v1.1.3 — 100% 자동화 제작)
+- 이 프로젝트는 직접 촬영을 하지 않는다. 화면은 **기존 클립(CLIP)·사진(PHOTO)·AI 이미지(AI_IMG)**로만 만든다.
+- `available_assets`(필수): 실제로 조달 가능한 소스를 적는다. CLIP은 원본 영상 URL + 타임스탬프, PHOTO는 이미지 URL, AI_IMG는 `ref: null`. 찾지 못한 소스를 지어내지 않는다.
+- 시각적 비포/애프터가 핵심인 `01_product_demo_vs`, `03_tutorial_howto`인데 CLIP·PHOTO가 **0개**이면 `DROP`하거나, AI 이미지로 대체 가능한 구조(예: `04_secret_hack`, `05_story_twist`)로 바꾼다.

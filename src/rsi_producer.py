@@ -88,7 +88,12 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
         a, z = _sec_range(b.get("sec", ""))
         dur = z - a
         cuts = max(1, math.ceil(dur / 2.5))  # v1.1.0: 최대 2.5초 단위 서브 컷
-        scenes.append({"beat_index": i, "beat_name": b.get("beat_name"), "sec": b.get("sec"),
+        mt = re.match(r"^\[(CLIP|PHOTO|AI_IMG)\s*:\s*(.*?)\]?\s*$", (b.get("visual") or "").strip(), re.S)
+        src_type = mt.group(1) if mt else "UNKNOWN"
+        for ch in chunks:
+            if ch["beat_index"] == i:
+                ch["source_type"] = src_type
+        scenes.append({"beat_index": i, "beat_name": b.get("beat_name"), "sec": b.get("sec"), "source_type": src_type,
                        "narration": b["narration"], "visual": b.get("visual"),
                        "subtitle": _wrap_subtitle(b.get("subtitle", "")),
                        "sub_cuts": [f"{b.get('visual')} (컷 {c + 1}/{cuts})" for c in range(cuts)]})
