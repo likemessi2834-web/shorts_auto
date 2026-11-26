@@ -91,6 +91,8 @@ def build_legacy(av: Dict[str, Any]) -> Dict[str, Any]:
                        "narration": b["narration"], "visual": b.get("visual"),
                        "subtitle": _wrap_subtitle(b.get("subtitle", "")),
                        "sub_cuts": [f"{b.get('visual')} (컷 {c + 1}/{cuts})" for c in range(cuts)]})
+    if not chunks:
+        raise ValueError("beats에 대사가 없어 자막 청크를 만들 수 없음")
     narration = " ".join(b["narration"].strip() for b in beats)
     kw = meta.get("search_keywords") or {}
     out = dict(av)  # beats 등 AV 원본 보존

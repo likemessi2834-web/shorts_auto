@@ -45,7 +45,7 @@ SCHEMA = {
         "tone_and_ending": {"type": "object", "additionalProperties": False, "required": ["tone", "ending_cta"],
                             "properties": {"tone": S, "ending_cta": S}},
         "wildcard_cheatkey": S,
-        "matched_hook_formula": {"type": "string", "description": "02_hook_bank의 '공식 N' 중 맞는 것, 없으면 NEW"},
+        "matched_hook_formula": {"type": "string", "enum": [f"공식 {i}" for i in range(1, 21)] + ["NEW"]},
         "conflicts_with_rule": S,
         "full_example_candidate": {"type": "boolean"},
     },
@@ -81,8 +81,12 @@ def bump(formula: str) -> bool:
     return True
 
 
+def already_merged(key: str) -> bool:
+    return PATCH_LOG.is_file() and f"[merged:{key}]" in PATCH_LOG.read_text(encoding="utf-8")
+
+
 def log(lines):
-    text = PATCH_LOG.read_text(encoding="utf-8")
+    text = PATCH_LOG.read_text(encoding="utf-8") if PATCH_LOG.is_file() else "# RSI Patch Log\n"
     tmp = PATCH_LOG.with_suffix(".tmp")
     tmp.write_text(text.rstrip() + "\n\n---\n\n" + "\n".join(lines) + "\n", encoding="utf-8")
     tmp.replace(PATCH_LOG)
@@ -111,9 +115,13 @@ def main():
     lines = [f"## ref-learner {day} — {a.video_id or a.text_file} ({ref['title']})",
              f"- 판정: {res['applicable']} · 구조: {res['structure']} · 훅 공식: {res['matched_hook_formula']}"]
     if res["applicable"] == "APPLICABLE":
-        if res["matched_hook_formula"] != "NEW" and a.apply:
+        key = a.video_id or Path(a.text_file).stem
+        if res["matched_hook_formula"] != "NEW" and a.apply and already_merged(key):
+            lines.append(f"- Merge 건너뜀: {key}는 이미 반영됨(같은 영상 두 번 +1 금지)")
+        elif res["matched_hook_formula"] != "NEW" and a.apply:
             ok = bump(res["matched_hook_formula"])
-            lines.append(f"- Merge: {res['matched_hook_formula']} verified_count +1 " + ("반영" if ok else "실패(공식 못 찾음)"))
+            lines.append(f"- Merge: {res['matched_hook_formula']} verified_count +1 " + ("반영" if ok else "실패(공식 못 찾음)")
+                         + (f" [merged:{key}]" if ok else ""))
         elif res["matched_hook_formula"] != "NEW":
             lines.append(f"- Merge 제안: {res['matched_hook_formula']} verified_count +1 (--apply 시 반영)")
         else:

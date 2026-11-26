@@ -9,6 +9,7 @@
   - Loop A 제작: `python src/rsi_loop_a.py --seed "<소재>" --account <계정>` → shorts-scout(`00_topic_brief.json`) → shorts-director(`01_script.json` 4열 AV) → `scripts/gate1_rule_check.py`(FAIL이면 LLM 없이 반려) → shorts-qa-critic(독립 호출, 85점·과락·Kill-Switch, `02_qa_report.json`, retry 2회 넘으면 소재 폐기) → shorts-producer(PASS만 기존 렌더 규격으로 변환). 업로드 직전에서 멈추고, 렌더는 `python src/pipeline.py --script <폴더>/01_script.json`.
   - Loop B 개선: 성과 분석 `python src/rsi_optimizer.py [--draft-patch]`(DB `age_h>=48`, 같은 원인 3편 이상만 패치 제안, `patch_log.md` 기록), 레퍼런스 학습 `python src/rsi_ref_learner.py --video-id <ID> [--apply]`(Merge 프로토콜: verified_count +1, 전문 예시 최대 3편, 덮어쓰기 금지).
   - B버전(`_B`) 중복 업로드는 영구 비활성(`yt_publisher.py publish`는 `--a` 한 편만).
+  - **일반 작업도 API로(2026-11-26 사용자 지시)**: 코드 검토·자료 조사·문서 정리 같은 일반 작업과 하위 에이전트 일은 `python src/rsi_ask.py "지시" [--file …] [--stdin] [--web]`로 Claude API에 맡기고, 결과를 확인해 반영한다.
 - **다른 사용자도 쓴다(FB-032)**: 주로 새 영상 피드백·업로드 지시. 용어를 섞어 쓸 수 있으니 애매하면 ①~⑨ 번호와 쉬운 말로 되묻고, 쉽고 자세히 설명한다. 안내문 `docs/사용_안내.md`.
 
 - `docs/decisions.md` (DEC-): 확정된 결정. **이 문서가 아래 본문이나 스킬 문서와 충돌하면 DEC가 우선한다.**

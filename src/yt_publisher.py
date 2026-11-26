@@ -386,7 +386,7 @@ def fix_schedule(page, vid: str, when: dt.datetime):
 def cmd_publish(acc: dict, page, args, log: Log):
     yt, ch = acc["youtube"], acc["youtube"]["channel_id"]
     day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(KST).date()
-    t1, t2 = yt.get("publish_times", ["19:00", "21:00"])
+    t1 = (yt.get("publish_times") or ["19:00"])[0]  # RSI v1: 한 편만, 첫 시각
     if args.times:
         parts = [x.strip() for x in args.times.split(",")]
         if len(parts) not in (1, 2):

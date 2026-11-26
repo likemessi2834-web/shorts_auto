@@ -22,8 +22,9 @@ def _load_env() -> None:
     env = ROOT / ".env"
     if env.is_file():
         for line in env.read_text(encoding="utf-8").splitlines():
+            line = line.strip().removeprefix("export ").lstrip("\ufeff")
             if line.startswith("ANTHROPIC_API_KEY="):
-                os.environ["ANTHROPIC_API_KEY"] = line.split("=", 1)[1].strip()
+                os.environ["ANTHROPIC_API_KEY"] = line.split("=", 1)[1].strip().strip("'\"")
 
 
 _client = None

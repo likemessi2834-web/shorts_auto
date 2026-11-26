@@ -211,7 +211,7 @@ def run(seed: str, account: str, source: str, out: Path, tone: Optional[str] = N
             if qa["decision"] == "PASS":
                 d = rsi_producer.run(out)
                 log("producer", chunks=len(d["caption_chunks"]),
-                    max_chunk=max(len(c["display_text"]) for c in d["caption_chunks"]))
+                    max_chunk=max((len(c["display_text"]) for c in d["caption_chunks"]), default=0))
                 return 0
             prev, fixes = script, qa["actionable_fixes"]
         dropped.append(brief["topic"])
