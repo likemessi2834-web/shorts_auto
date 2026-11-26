@@ -2,6 +2,8 @@
 
 사용자 지시: "이 작업들을 다른 pc터미널에서 이어서 하고 싶어". 사용자 지시(11/25): **새 영상은 만들지 말고 진행 중인 것만 끝낸다.**
 
+> **2026-11-26 사용자 지시: 다른 PC는 사양이 낮아서 이 Windows PC(바탕화면shorts_auto)를 메인으로 쓴다.** 제작·업로드·예약 재시도는 이 PC에서만 한다. 아래 내용은 다른 PC로 옮길 때만 참고한다.
+
 ## 0. 스크립트
 - 원래 PC: `powershell -ExecutionPolicy Bypass -File scripts\이PC_내보내기.ps1` → 바탕화면 `shorts_이동` 폴더(bin·.env·미업로드 final.mp4)
 - 새 PC: **바탕화면\shorts_auto**에 `git clone`(업로드 Chrome 프로필 경로가 `~/Desktop/shorts_auto/.browser`) → `powershell -ExecutionPolicy Bypass -File scripts\다른PC_설정.ps1 -From "<shorts_이동 경로>"`
