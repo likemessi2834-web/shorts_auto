@@ -24,6 +24,7 @@ from clip_matcher import (
 )
 from db import get_connection
 from renderer import get_channel_layout, render_final_short
+from image_assets import apply_image_assets
 from tts_sync import generate_tts_and_align_chunks
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -438,6 +439,17 @@ def prepare_preview_for_item(
     return output_dir
 
 
+def _with_image_assets(output_dir: Path, script_data: Dict[str, Any], words_data: Dict[str, Any],
+                       timeline_data: Dict[str, Any]) -> None:
+    """v1.2.0b: [PHOTO:]/[AI_IMG:] beats -> Ken Burns image clips (or [FALLBACK_TO_CLIP]); saves 03_timeline.json."""
+    report = apply_image_assets(script_data, words_data, timeline_data, output_dir)
+    if report:
+        timeline_data["image_assets"] = report
+        tmp = output_dir / "03_timeline.json.tmp"
+        tmp.write_text(json.dumps(timeline_data, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(output_dir / "03_timeline.json")
+
+
 def complete_video_from_preview(
     output_dir: Path,
     voice_preset: Optional[str] = None,
@@ -469,6 +481,7 @@ def complete_video_from_preview(
             words_data = stored
     if words_data is None:
         words_data = generate_tts_and_align_chunks(script_data, output_dir, preset_key=voice_preset or "jihoon_energetic")
+    _with_image_assets(output_dir, script_data, words_data, timeline_data)
     render_final_short(output_dir, script_data, words_data, timeline_data)
 
     account_code = timeline_data.get("account_code", "ch1_story")
@@ -529,6 +542,7 @@ def resume_from_checkpoint_d_rerender(output_dir: Path) -> Path:
     script_data = json.loads((output_dir / "01_script.json").read_text(encoding="utf-8"))
     words_data = json.loads((output_dir / "02_words.json").read_text(encoding="utf-8"))
     timeline_data = json.loads((output_dir / "03_timeline.json").read_text(encoding="utf-8"))
+    _with_image_assets(output_dir, script_data, words_data, timeline_data)
     return render_final_short(output_dir, script_data, words_data, timeline_data)
 
 

@@ -579,7 +579,10 @@ def render_final_short(
             stage_str = cap.get("stage", "")
             disp_str = cap.get("display_text", "")
             # fy = vertical crop anchor (0.5 = centered, <0.5 = look toward the top of the clip)
-            if is_cont:
+            is_img = sc_now.get("source_type") == "image_asset"  # v1.2.0b: Ken Burns image clip, already framed
+            if is_img:
+                zoom_mult, fy = 1.0, 0.5
+            elif is_cont:
                 # continuous shot: no per-slot framing variation (would jump between slots)
                 zoom_mult, fy = 1.03, 0.5
             elif idx == 0:
@@ -597,10 +600,12 @@ def render_final_short(
             spec = get_layout_spec(layout_id)
             # DEC-078: hide subtitles burned into the source (bottom band of the clip) by cutting that band off
             # before fitting, so only our own caption shows. Fraction of source height, per layout.
-            trim = float(spec.get("source_bottom_trim", 0) or 0)
+            trim = 0.0 if is_img else float(spec.get("source_bottom_trim", 0) or 0)  # images have no burned subtitles
             fit_chain = f"crop=iw:trunc(ih*{1 - trim:.3f}/2)*2:0:0," if trim else ""
             vm = spec.get("video_motion") or {}
             push = vm.get("continuous_push_in_per_sec", vm.get("push_in_per_sec", 0)) if is_cont else vm.get("push_in_per_sec", 0)
+            if is_img:
+                push = 0  # the image clip carries its own Ken Burns motion
             if push:
                 # T-024: slow continuous push-in inside each cut (references never hold a static frame)
                 # T-030: in a continuous shot the zoom time starts at cont_off (no reset per slot)

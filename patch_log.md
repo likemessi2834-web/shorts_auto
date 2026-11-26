@@ -120,3 +120,24 @@
   - 프레임 캡처 포맷을 `bv*[height<=720]/bv*/b`로 바꿨다(기존 progressive 포맷 요청이 유튜브에서 실패).
   - 실사 PHOTO가 없으면 PASS 판정도 시각 검증을 거친다(조건부 PASS 누수 방지).
   - 검증 임시 폴더를 실행 폴더마다 따로 쓴다.
+
+
+---
+
+## v1.2.0b (2026-11-26) — 렌더러 PHOTO/AI_IMG 연결 + 전문 용어 앵커링
+- **근거:** 사용자 Patch Spec v1.2.0b(수동 지시).
+- **결정:** ch2 자막은 확정 좌표 Y 1180 유지(데드존 검사 통과), ch1은 Y 516~594 유지.
+- **작업 1 렌더러 연결:** `src/image_assets.py` 신설. `pipeline.py`는 렌더 직전(`complete_video_from_preview`·`resume_from_checkpoint_d_rerender`)에 `_with_image_assets`를 부른다.
+  - 대상: producer `scenes[].source_type`이 PHOTO/AI_IMG인 비트.
+  - 이미지 찾는 순서: 태그 안 `file=<경로>`, 그다음 `<output>/assets/beat<N>.(png|jpg|jpeg|webp)`.
+  - 이미지가 있으면 비디오 칸과 같은 비율의 Ken Burns 클립(흐린 배경 위에 이미지 전체, 8% 줌인 + 비트별 패닝)을 만든다. 그 비트의 모든 슬롯에 같은 클립을 걸어 한 컷으로 이어지게 한다. 하단 출처 줄은 태그의 `출처: ...`를 쓴다.
+  - 이미지가 없으면 유튜브 클립을 그대로 쓰고 `[FALLBACK_TO_CLIP]`을 로그에 남긴다. 결과는 `03_timeline.json`의 `image_assets`에 기록한다.
+  - `renderer.py`: `source_type == "image_asset"` 슬롯은 소스 하단 자르기(DEC-078)·장면별 프레이밍 줌·push-in을 끈다. 이미지 클립이 자체 모션을 가져서다.
+- **테스트(두부 ch2 렌더):** 테스트 이미지 2장(가로 1600×1000을 beat0, 세로 900×1400을 beat2)으로 확인.
+  - beat0·beat2는 `[IMAGE_ASSET]`: 이미지 전체가 보이고 줌·패닝이 나왔다. 출처 줄 '한국식품과학회지 …'·'다음카페 게시글'이 나왔다.
+  - beat1·3·4는 `[FALLBACK_TO_CLIP]`.
+  - qa_check 통과. 첫 시도에서 이미지가 잘렸고(1080 정사각 클립 + 하단 자르기 + 프레이밍 줌), 칸 비율 맞춤으로 고쳤다.
+  - 사용자 지시("68편에 관여하지마")로 기존 승인 영상의 qa_check 재통과는 하지 않았다.
+- **작업 2 전문 용어 앵커링:**
+  - `shorts-director/common/01_readability_audio.md` 2-1절: 용어 단독 금지, [정의 → 일반 비교군 수치 → 대상 수치 + 리액션] 3단. 비교군 수치도 brief 사실만 쓴다.
+  - `shorts-qa-critic/references/02_scoring_rubric.md` 3번 항목: 설명·비교군 없이 용어·수치만 나열하면 감점.
