@@ -1,0 +1,59 @@
+# RSI Patch Log
+
+모든 자동/수동 스킬 패치 이력을 기록합니다. 롤백 시 이 로그의 날짜와 근거 영상 ID를 기준으로 Git 커밋을 되돌립니다.
+
+---
+
+## v1.0.0 (2026-11-26) — Initial Bootstrap
+- **근거 데이터:** 기존 실패작 101편 전수 진단 + 고성과 레퍼런스 50편 구조 분류
+- **주요 변경 사항:**
+  - `gate1_rule_check.py` 도입: 백과사전 질문형 훅(`~한 이유?`), 3인칭 중계체(`~라고 함/~했대`), 어미 혼용, 기계적 질문 결말 원천 차단
+  - `shorts-director`: 5대 구조별 선택적 로딩 + 4열 AV 스크립트 출력 강제
+  - `shorts-qa-critic`: 독립 컨텍스트 편집장 + 5대 Kill-Switch + 100점 채점표(85점 합격) 도입
+  - `shorts-scout`: 저각성 잡학 소재 입구 컷 + 1차 증거(Proof) 필수 게이트 도입
+  - B버전 중복 재업로드 영구 비활성화
+
+### v1.0.0 드라이런 (2026-11-26, 맥, Claude API)
+- 소재 씨앗 "다이소 극세사 방충망 청소 장갑" / ch2_pro → `temp/rsi/dryrun_20261126/` (git 제외)
+- scout PASS(03_tutorial_howto, 1차 증거 3개, 출처 URL 8개) → gate1 3회 모두 PASS → qa-critic 78 FAIL → 76 FAIL → 86 PASS(retry 2) → producer 청크 31개·최대 14자
+- 하위 호환: 새 01_script.json이 `pipeline.load_and_validate_script` 통과, 옛 01_script.json도 그대로 통과(렌더 가능). 옛 형식은 gate1에서 EMPTY_BEATS(beats 없음)로 걸림 — 새 루프로 만든 대본만 gate1 대상.
+
+---
+
+## ref-learner 2026-11-26 — uoWvLVpfhEg ('이 장갑' 하나면 끝! 물 안 튀고 깨끗해지는 역대급 방충망 청소법)
+- 판정: APPLICABLE · 구조: 03_tutorial_howto · 훅 공식: 공식 1 ([흔한 행동]하면 [치명적 손해/실패]합니다). 대본 첫 문장이 기존 공식 1의 예시 문장과 사실상 동일하다. 제목('이 장갑' 하나면 끝!)은 공식 6에 해당한다. Merge 프로토콜에 따라 새 줄은 추가하지 않고 공식 1 verified_count 8→9, 공식 6 verified_count 5→6으로 +1 처리를 제안한다. 단, 기존 예시가 이 영상에서 유래했을 가능성이 높으므로, 중복 카운트 방지를 위해 patch_log.md에서 uoWvLVpfhEg가 이미 반영되었는지 먼저 확인해야 한다.
+- Merge 제안: 공식 1 ([흔한 행동]하면 [치명적 손해/실패]합니다). 대본 첫 문장이 기존 공식 1의 예시 문장과 사실상 동일하다. 제목('이 장갑' 하나면 끝!)은 공식 6에 해당한다. Merge 프로토콜에 따라 새 줄은 추가하지 않고 공식 1 verified_count 8→9, 공식 6 verified_count 5→6으로 +1 처리를 제안한다. 단, 기존 예시가 이 영상에서 유래했을 가능성이 높으므로, 중복 카운트 방지를 위해 patch_log.md에서 uoWvLVpfhEg가 이미 반영되었는지 먼저 확인해야 한다. verified_count +1 (--apply 시 반영)
+- [예외 조건 분기 제안] 없음. 기존 패턴 A(튜토리얼·시연형 추천) 및 공식 1·6과 정합한다. 첫 문장은 공식 1, 제목은 공식 6으로 이중 적용된 사례이다. 예외 조건 분기는 불필요하다.
+- 전문 예시 후보(03_tutorial_howto): 이상치 점수 7.1 — 최대 3편 규칙, 교체는 사람 승인
+- 와일드카드: NONE
+- 분석 리포트 JSON: `temp/rsi_ref/uoWvLVpfhEg.json`
+
+---
+
+<!-- rsi-optimizer 2026-11-26 -->
+## 진단 2026-11-26 — rsi-optimizer (age_h ≥ 48, 표본 26편)
+
+- **HOOK_FAIL** 21편 → `PATCH_PROPOSAL` | 계속 시청함 < 55% → 1~3초 훅 실패 또는 첫 화면 AI 양산형 티 | 대상: scripts/gate1_rule_check.py, .claude/skills/shorts-director/common/02_hook_bank_50.md
+  - 근거 영상 ID: 20261111_002_SHOP_소리를_막지_않는_귀마개, 20261112_001_GEN_브라이언이_포기한_방충망_솔, 20261112_002_GEN_드라이_맡기면_숨_죽는_패딩, 20261112_002_GEN_원래_벽지였던_뽁뽁이, 20261112_003_GEN_청소_명장의_벽지_곰팡이_비율, 20261112_004_GEN_보쌈집_무생채_54321_비율, 20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기, 20261113_001_GEN_에어컨_공장이_김치_담근_이유, 20261113_002_GEN_빵_회사가_몰래_만든_겨울_빵, 20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼 …
+  - Diff 초안(미적용, 회귀 테스트·승인 후 적용): `temp/rsi_patches/2026-11-26_HOOK_FAIL.json`
+- **MIDROLL_DROP** 4편 → `PATCH_PROPOSAL` | 계속 시청함 ≥ 65%인데 조회수 2,000 미만 → 중반 리후킹 실패·호흡 늘어짐 | 대상: .claude/skills/shorts-qa-critic/references/01_hard_kill_switches.md
+  - 근거 영상 ID: 20261113_009_GEN_나올_때마다_품절된_키링, 20261115_001_GEN_청소광이_솔_대신_고른_방충망_청소템, 20261115_002_GEN_패딩_세탁소_맡기기_전에_볼_것, 20261115_003_GEN_택배_상자에_든_망한_벽지
+  - Diff 초안(미적용, 회귀 테스트·승인 후 적용): `temp/rsi_patches/2026-11-26_MIDROLL_DROP.json`
+- **LOW_AROUSAL** 16편 → `PATCH_PROPOSAL` | 조회수 1,000+인데 좋아요 < 0.5%·댓글 0 → 저각성 소재 또는 감정선·CTA 부재 | 대상: .claude/skills/shorts-scout/references/02_proof_and_arousal_gate.md
+  - 근거 영상 ID: 20261112_001_GEN_브라이언이_포기한_방충망_솔, 20261112_002_GEN_드라이_맡기면_숨_죽는_패딩, 20261112_002_GEN_원래_벽지였던_뽁뽁이, 20261112_003_GEN_청소_명장의_벽지_곰팡이_비율, 20261112_004_GEN_보쌈집_무생채_54321_비율, 20261113_001_GEN_미쓰라가_6개월_찾은_신발_건조기, 20261113_001_GEN_에어컨_공장이_김치_담근_이유, 20261113_002_GEN_빵_회사가_몰래_만든_겨울_빵, 20261113_003_GEN_추위_타는_사람이_고마워할_낚시꾼, 20261113_007_GEN_손_베여_본_사람은_다_써_본_물건 …
+  - Diff 초안(미적용, 회귀 테스트·승인 후 적용): `temp/rsi_patches/2026-11-26_LOW_AROUSAL.json`
+- **SUPPRESSED** 5편 → `PATCH_PROPOSAL` | 조회수 50 미만 → 중복 콘텐츠 억제·메타데이터 문제 | 대상: (중복 업로드·원본 소스 재사용 점검)
+  - 근거 영상 ID: 20261113_009_GEN_나올_때마다_품절된_키링, 20261115_001_GEN_청소광이_솔_대신_고른_방충망_청소템, 20261115_001_SHOP_귀_울림_때문에_생긴_귀마개, 20261115_002_GEN_패딩_세탁소_맡기기_전에_볼_것, 20261115_003_GEN_택배_상자에_든_망한_벽지
+- 적용한 패치: 없음(제안만). 적용 시 [날짜 | 근거 영상 ID 3개 | 수정 파일 | 변경 전/후 Diff]를 이 파일에 추가하고 커밋.
+<!-- /rsi-optimizer 2026-11-26 -->
+
+---
+
+## v1.1.0 (2026-11-26) — 최종 통합 Patch Spec
+- **근거:** 사용자 통합 Patch Spec(5개 패치). 성과 데이터 기반 자동 패치 아님(수동 지시).
+- **패치 1 인큐베이터:** `shorts-director/structures/00_incubator.md` 신설(`[패턴명 | 핵심 전개 3줄 | verified_count | 예시 URL]`). `shorts-ref-learner` Step 1을 `SCRIPT_NOT_APPLICABLE` / `INCUBATE`로 2분류, `02_merge_protocol.md` 4항(같은 패턴 +1, verified_count ≥ 3 → `06_<구조명>.md` 승격). 코드: `src/rsi_ref_learner.py` incubate·promote, director·scout 구조 목록을 파일에서 읽어 승격 구조 자동 인식.
+- **패치 2 Micro-Setup:** `01_product_demo_vs`·`02_curation_listicle`·`03_tutorial_howto` 비트 시트에 Beat 1 직후 `Micro-Setup (1~2s, 10~18자)` 선택 비트.
+- **패치 3 어댑터 규칙 5~8:** 2.5초 서브 컷, 끝 무음 ≤ 0.2초, 자막 세이프존(세로 60~75%), 외부 클립 단일 컷 3초 미만·가공 필수. 코드: `rsi_producer.py` 서브 컷 2.5초, `render_hints` 기록. ※ 렌더러 자막 좌표(`config/layouts.json`, CLAUDE.md ④)는 바꾸지 않음 — 세이프존 값과 다름, 사용자 결정 대기.
+- **패치 4 packaging:** `01_script.json` 최상단 필수 `packaging`(shorts_pinned_comment·reels_caption·reels_cover_text·reels_dm_keyword). producer가 고정댓글·릴스 캡션으로 연결.
+- **패치 5 Prosody:** beats에 `ending_tone`·`transition_pause_ms` 필수. 반전 직전 `DROP_PUNCH` 금지(`common/01_readability_audio.md` 3절). `02_tts_direction.md` 5·6항, producer `apply_prosody`(tts_text 부호 변환) + `tts_beat_plan`(비트별 휴지·배속). `01_extraction_schema_70_30.md` 자유 슬롯 관측 항목 명시. ※ 비트 단위 TTS 분할 생성·FFmpeg 병합은 계획(`tts_beat_plan`)까지만, `tts_sync.py` 연결은 별도 작업.
+- **v1.1.0 드라이런 (맥, Claude API):** 같은 소재·ch2_pro → `temp/rsi/dryrun_v110/`(git 제외). scout PASS(03_tutorial_howto) → gate1 PASS ×3 → qa-critic 78 → 81 → 86 PASS(retry 2) → producer 청크 30. `packaging` 최상단·beats `ending_tone`/`transition_pause_ms` 생성, 반전 직전 비트 RISE_SUSPENSE(DROP_PUNCH 없음), `tts_beat_plan` 5비트, 서브 컷 2/3/4/5/2. qa-critic이 '극세사' 장갑 실물 근거가 후기 1건뿐이라 매장 확인 전 송출 금지를 지시함.

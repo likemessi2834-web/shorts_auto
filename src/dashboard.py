@@ -36,7 +36,12 @@ from pipeline import (
     run_full_production_for_item,
 )
 from renderer import load_layouts
-from scriptwriter import record_user_rejected_pattern
+try:  # 2026-11-26 RSI v1: 옛 대본 생성기(scriptwriter.py)는 _legacy_backup_20261126/으로 옮김
+    from scriptwriter import record_user_rejected_pattern
+except ImportError:
+    def record_user_rejected_pattern(*_args, **_kwargs):
+        """옛 반려 문구 기록(trigger_lexicon)은 RSI v1에서 쓰지 않는다 — 반려는 shorts-qa-critic 보고서로 남김."""
+        return None
 from tts_sync import VOICE_PRESETS, generate_tts_and_align_chunks
 
 ROOT_DIR = Path(__file__).resolve().parent.parent

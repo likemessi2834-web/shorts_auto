@@ -5,7 +5,7 @@ config/accounts.json -> accounts[].youtube (no channel ids or paths in code, AG-
 One Chrome window, one tab, reused for every step; each command runs start to finish without asking.
 
   python src/yt_publisher.py setup   --account ch4_mix
-  python src/yt_publisher.py publish --account ch4_mix --a <output dir A> --b <output dir B> [--date 2026-11-14] [--times 14:00,16:00] [--file-a x.mp4 --file-b y.mp4] [--wait-comment]
+  python src/yt_publisher.py publish --account ch4_mix --a <output dir> [--date 2026-11-14] [--times 14:00] [--file-a x.mp4]  (B버전 --b/--file-b는 비활성, patch_log v1.0.0) [--wait-comment]
   python src/yt_publisher.py comment --account ch4_mix --dir <output dir>
   python src/yt_publisher.py collect --account ch4_mix [--dir <output dir>]
 
@@ -386,28 +386,27 @@ def fix_schedule(page, vid: str, when: dt.datetime):
 def cmd_publish(acc: dict, page, args, log: Log):
     yt, ch = acc["youtube"], acc["youtube"]["channel_id"]
     day = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(KST).date()
-    t1, t2 = yt.get("publish_times", ["19:00", "21:00"])
+    t1 = (yt.get("publish_times") or ["19:00"])[0]  # RSI v1: 한 편만, 첫 시각
     if args.times:
         parts = [x.strip() for x in args.times.split(",")]
-        if len(parts) != 2:
-            raise SystemExit("--times는 HH:MM,HH:MM 두 개여야 합니다.")
+        if len(parts) not in (1, 2):
+            raise SystemExit("--times는 HH:MM 하나(또는 예전 형식 HH:MM,HH:MM — 첫 값만 씀)여야 합니다.")
         for x in parts:
             hh, mm = map(int, x.split(":"))  # validates format
             if not (0 <= hh < 24 and 0 <= mm < 60):
                 raise SystemExit(f"--times 값이 잘못됨: {x}")
-        t1, t2 = parts
-    dirs = [Path(args.a), Path(args.b)]
-    files = [Path(args.file_a) if args.file_a else dirs[0] / "final.mp4",
-             Path(args.file_b) if args.file_b else dirs[1] / "final.mp4"]
-    # alternate which variant goes first, unless the account fixes A=first time, B=second (user 2026-11-15 for ch1~3)
-    order = [0, 1] if (yt.get("fixed_ab_order") or day.toordinal() % 2 == 0) else [1, 0]
-    slots = {order[0]: t1, order[1]: t2}
-    plan = []
-    for i in (0, 1):
-        hh, mm = map(int, slots[i].split(":"))
-        when = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=KST)
-        plan.append((i, when))
-    log("plan", day=str(day), first=("A", "B")[order[0]], times={("A", "B")[i]: w.strftime("%H:%M") for i, w in plan})
+        t1 = parts[0]
+    # 2026-11-26 RSI v1 (patch_log v1.0.0): B버전 중복 업로드 영구 비활성화.
+    # 같은 본문에 제목·첫 줄만 바꾼 _B 복제본을 두 번째 시각에 올리던 A/B 루프를 없앴다. 한 번에 한 편만 올린다.
+    if args.b or args.file_b:
+        raise SystemExit("B버전 중복 업로드는 비활성화됨(patch_log.md v1.0.0). --a 한 편만 지정하세요.")
+    if not args.a:
+        raise SystemExit("--a(올릴 영상 폴더)가 필요합니다.")
+    dirs = [Path(args.a)]
+    files = [Path(args.file_a) if args.file_a else dirs[0] / "final.mp4"]
+    hh, mm = map(int, t1.split(":"))
+    plan = [(0, dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=KST))]
+    log("plan", day=str(day), time=t1, dir=dirs[0].name)
     for i, when in plan:
         d, f = dirs[i], files[i]
         if not f.is_file():
