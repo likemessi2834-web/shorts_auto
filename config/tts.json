@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "id": "tts",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "config",
+    "note": "render/ 보이스 등록·로컬 TTS 기본값(T-12, #47). 우선순위: CLI 옵션 > 환경변수(TTS_ENGINE·TTS_VOICES_DIR·TTS_COSYVOICE_DIR·TTS_COSYVOICE_MODEL·TTS_GPT_SOVITS_URL) > 이 파일. 경로가 상대경로면 저장소 루트 기준(cosyvoice2.model_dir은 repo_dir 기준). 엔진 설치·라이선스는 docs/tools.md."
+  },
+  "default_engine": "cosyvoice2",
+  "language": "ko",
+  "speed": {"min": 0.95, "max": 1.18, "default": 1.0},
+  "pause": {"split_chars": ",，", "default_sec": 0.0},
+  "output": {"sample_rate": 48000},
+  "dual": {"gap_sec": 0.25, "roles": {"A": "main", "B": "narration"}},
+  "reference": {
+    "min_sec": 5.0,
+    "max_sec": 15.0,
+    "target_sec": 9.0,
+    "min_level_db": -35.0,
+    "max_silence_ratio": 0.25,
+    "silence_db": -40.0,
+    "silence_min_sec": 0.25,
+    "break_silence_sec": 0.8,
+    "envelope_win_sec": 0.05,
+    "hq_sample_rate": 44100
+  },
+  "engines": {
+    "cosyvoice2": {
+      "license": "Apache-2.0",
+      "repo_dir": null,
+      "model_dir": "pretrained_models/CosyVoice2-0.5B",
+      "model_id": "FunAudioLLM/CosyVoice2-0.5B",
+      "ref_sample_rate": 16000,
+      "load_options": {"load_jit": false, "load_trt": false, "fp16": false},
+      "infer_options": {"text_frontend": true}
+    },
+    "gpt_sovits": {
+      "license": "코드 MIT / 사전학습 가중치 라이선스는 사용자가 확인",
+      "base_url": "http://127.0.0.1:9880",
+      "ref_sample_rate": 32000,
+      "min_ref_sec": 3.0,
+      "max_ref_sec": 10.0,
+      "text_lang": "ko",
+      "prompt_lang": "ko",
+      "timeout_sec": 300,
+      "request": {"text_split_method": "cut5", "batch_size": 1, "top_k": 5, "top_p": 1.0,
+                  "temperature": 1.0, "media_type": "wav", "streaming_mode": false}
+    }
+  },
+  "excluded": {
+    "f5_tts": "가중치 CC-BY-NC (비상업 전용)",
+    "xtts_v2": "CPML (Coqui Public Model License, 비상업 전용)"
+  }
+}
