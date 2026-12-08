@@ -84,6 +84,8 @@ def _q(path):
     s = str(path)
     if "'" in s:
         raise ToolError(f"작은따옴표가 든 경로는 FFmpeg 필터에 쓸 수 없음: {s}")
+    # FFmpeg 필터 옵션은 ':'를 구분자로 쓴다. Windows 드라이브 콜론(C:)과 역슬래시를 이스케이프한다.
+    s = s.replace("\\", "/").replace(":", "\\:")
     return f"'{s}'"
 
 
