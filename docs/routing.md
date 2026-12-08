@@ -1,6 +1,6 @@
 ---
 id: routing
-version: 3
+version: 4
 updated: 2026-12-08
 owner: neon
 ---
@@ -57,6 +57,11 @@ owner: neon
 - 틀려도 다시 시키면 되는 작업
 - 브라우저 조작 비용보다 작업량이 충분히 큰 작업
 
+## gemini 영상 분석 위임
+- 영상 분석을 맡길 때는 명확하고 구체적인 지시서와 MP4로 추출한 영상 파일을 함께 준다. 링크만 주거나 지시서 없이 맡기지 않는다.
+- 지시서 정본은 `prompts/briefs/video-analysis.md`다. 새 분석 항목이 필요하거나 결과가 반복해서 어긋나면 지시서를 고치고, 고칠 내용은 필요하면 사용자와 검토한 뒤 반영한다.
+- MP4는 `download/`(yt-dlp)로 받은 원본을 쓰고, Gemini 결과는 `python -m analyze.pipeline run ... --route gemini_web --draft`로 병합해 로컬 도구 결과와 대조 검수한다.
+
 ## gemini 금지
 - 민감한 데이터나 내부 자료가 포함된 작업
 - 결과를 검수 없이 최종본으로 쓰는 작업
@@ -67,6 +72,7 @@ owner: neon
 - 같은 유형의 작업에 새 브리프를 만들지 않고 기존 브리프를 고친다.
 
 ## changelog
+- v4 (2026-12-08): Gemini 영상 분석 위임 규칙(지시서 + MP4, 지시서는 필요 시 사용자 검토) 추가(#63)
 - v3 (2026-12-08): Claude API 한도 소진 시 Claude Code(구독) 자동 전환 추가(#42)
 - v2 (2026-12-08): Antigravity 폴백 규칙과 config/routing.json 추가(T-01)
 - v1 (2026-12-07): 최초 작성
