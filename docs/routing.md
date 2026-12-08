@@ -1,6 +1,6 @@
 ---
 id: routing
-version: 2
+version: 3
 updated: 2026-12-08
 owner: neon
 ---
@@ -21,6 +21,15 @@ owner: neon
 - `antigravity.status`가 `available`이면 각 역할의 `primary`, `exhausted`이면 `fallback`(Claude 모델군)을 쓴다. 상태는 사용자가 알려 주면 바꾼다.
 - 프로그램은 `scripts/llm.py`의 `model_for(역할)`로 모델을 고른다. Claude API로 부를 수 없는 모델(gemini 웹)은 항상 fallback이 대신한다.
 - 대화형 세션에서는 Claude 세션이 neon을 대신하고, carbon·hydrogen 일은 Opus·Sonnet 하위 에이전트에 브리프로 맡긴다.
+
+## Claude API → Claude Code 전환
+- `scripts/llm.py`의 `call_json`·`call_text`·`call_research`는 API 키가 없거나(패키지 없음 포함) 인증 실패(401),
+  결제·권한 거부(402·403), 한도(429), 크레딧·결제 한도 문구가 든 400이면 같은 요청을 로컬 Claude Code(구독 로그인)로 보낸다.
+  그 밖의 400, 거절, max_tokens 잘림은 전환하지 않는다. 한 번 전환하면 그 프로세스 동안 API를 다시 부르지 않는다.
+- 설정은 `config/routing.json`의 `claude_code_fallback`(enabled·binary·timeout_sec·max_turns), 실행은 `scripts/llm_fallback.py`.
+  모델은 같은 `model_for(역할)`이고, effort·max_tokens는 API에서만 쓴다.
+- Claude Code 하위 프로세스에서는 `ANTHROPIC_API_KEY`·`ANTHROPIC_AUTH_TOKEN`을 지운다(남으면 소진된 키를 쓴다).
+- 사용 PC에서 `claude`가 설치·로그인(`/login`)되어 있어야 한다. 구독 사용량까지 소진되면 한도가 풀릴 때까지 기다린다.
 
 ## 공통 원칙
 - 결과를 검증하는 비용이 직접 하는 비용보다 작을 때만 아래로 넘긴다.
@@ -58,5 +67,6 @@ owner: neon
 - 같은 유형의 작업에 새 브리프를 만들지 않고 기존 브리프를 고친다.
 
 ## changelog
+- v3 (2026-12-08): Claude API 한도 소진 시 Claude Code(구독) 자동 전환 추가(#42)
 - v2 (2026-12-08): Antigravity 폴백 규칙과 config/routing.json 추가(T-01)
 - v1 (2026-12-07): 최초 작성

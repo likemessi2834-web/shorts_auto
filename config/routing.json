@@ -1,6 +1,7 @@
 {
-  "_doc": "모델 라우팅 정본(docs/routing.md). antigravity.status가 available이면 각 역할의 primary, exhausted이면 fallback을 쓴다. Claude API로 부를 수 없는 모델(gemini-web)은 항상 fallback으로 대신한다. 상태는 사용자가 알려 주면 바꾼다.",
+  "_doc": "모델 라우팅 정본(docs/routing.md). antigravity.status가 available이면 각 역할의 primary, exhausted이면 fallback을 쓴다. Claude API로 부를 수 없는 모델(gemini-web)은 항상 fallback으로 대신한다. 상태는 사용자가 알려 주면 바꾼다. claude_code_fallback: Claude API 키가 없거나 크레딧·사용량 한도가 소진되면 같은 요청을 로컬 Claude Code(구독 로그인, binary)로 보낸다(scripts/llm_fallback.py). enabled=false면 API 오류를 그대로 낸다. timeout_sec는 호출 1회 제한, max_turns는 기본 턴 한도(이미지·웹 검색 수에 맞춰 늘린다).",
   "orchestrator": "claude",
+  "claude_code_fallback": {"enabled": true, "binary": "claude", "timeout_sec": 900, "max_turns": 6},
   "antigravity": {
     "status": "exhausted",
     "updated": "2026-12-08"

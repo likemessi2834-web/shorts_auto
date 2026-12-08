@@ -7,6 +7,7 @@
 - 지정한 파일 내용(또는 표준입력)을 붙여 한 번 묻고, 답을 화면(과 --out 파일)에 쓴다.
 - --web: 웹 검색 서버 도구를 켠다(사실 확인·자료 조사).
 - 키는 .env의 ANTHROPIC_API_KEY(출력하지 않음). 모델은 llm.model_for(role)(config/routing.json).
+- API 키가 없거나 한도가 소진되면 로컬 Claude Code(구독 로그인)로 자동 전환한다(llm.py, #42).
 """
 from __future__ import annotations
 
@@ -39,15 +40,13 @@ def main():
     if a.stdin:
         parts.append("===== stdin =====\n" + sys.stdin.read())
     user = "\n\n".join(parts)
-    if a.web:
-        text = L.call_research(SYSTEM, user, effort=a.effort, role=a.role)
-    else:
-        with L.client().beta.messages.stream(
-                model=L.model_for(a.role), max_tokens=a.max_tokens, betas=["server-side-fallback-2026-07-01"], fallbacks="default",
-                system=SYSTEM, messages=[{"role": "user", "content": user}], output_config={"effort": a.effort}) as st:
-            resp = st.get_final_message()
-        L._check(resp)
-        text = L._texts(resp)
+    try:
+        if a.web:
+            text = L.call_research(SYSTEM, user, effort=a.effort, role=a.role)
+        else:
+            text = L.call_text(SYSTEM, user, effort=a.effort, max_tokens=a.max_tokens, role=a.role)
+    except L.LLMError as e:
+        sys.exit(f"오류: {e}")
     if a.out:
         Path(a.out).write_text(text, encoding="utf-8")
     print(text)
