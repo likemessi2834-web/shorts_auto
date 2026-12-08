@@ -25,7 +25,7 @@ owner: neon
 - **FR-03 (전날 미완료 job 우선 보고)**: 새 job 생성 전 `media/index.json`에 미완료 job이 있으면 최상단에 우선 보고한다.
 
 ### 2.2 영상 분석 & 요소별 위자드 후보 생성 (`analyze/`, `script/`)
-- **FR-04 (동적 분석 & 개발 전용 공동 분석)**: `WhisperX`·`PySceneDetect`·`Qwen3-VL`·`Demucs` 출력을 `schemas/analysis.json`으로 저장한다.
+- **FR-04 (동적 분석 & 개발 전용 공동 분석)**: `WhisperX`·`PySceneDetect`·`Qwen3-VL`·`Demucs` 출력을 `schemas/analysis.schema.json` 형식으로 저장한다.
   - **개발 단계 전용 (배포 버전 제외)**: 레퍼런스 1개씩 `에이전트 1차 분석 → 사용자 1차 의견 → 에이전트 검토/반박(이론·성과 기반) → 사용자 최종 결정` 순서로 Knowledge Vault를 축적하는 공동 분석 모드를 제공한다.
 - **FR-05 (요소별 선제안·후보 선택 & `스타일 바꾸기`)**: job id(`[channel_name]-YYYY-MM-DD`) 아래 기획·대본 요소 외 **6대 연출 요소(`자막 스타일`, `자막 효과`, `효과음(SFX)`, `BGM`, `배경 스타일`, `화면 효과[팝인·스케일 바운스 등]`)**에 대해 에이전트가 최적 조합을 **먼저 제안(Pre-select)**하고, 마음에 들지 않는 항목만 사용자가 다른 후보로 교체 선택한다. 수락·교체 이력은 `media/index.json`에 기록되어 RSI(`style_preferences.json`)로 학습한다.
   - 2회 반려 시 **`스타일 바꾸기`**로 전환해 레퍼런스 분석·반려 사유·과거 선택을 재조합한 새 브리프를 작성한다.
@@ -35,7 +35,7 @@ owner: neon
 - **FR-06 (MP4 보이스 추출 & 로컬 TTS)**: 사용자가 등록을 지시한 MP4는 사전 출처·권한 확인을 마친 것으로 간주해 별도 강제 경고 없이 `FFmpeg`+`Demucs`로 클린 음성을 추출해 즉시 등록한다. 단일 보이스를 기본으로 하되 `Voice A(메인)`·`Voice B(해설)` **이중 합성도 지원**한다.
 - **FR-07 (멀티 포맷 렌더링 & AGPL 분리)**: `autoclip`·`OpenMontage`/`MoneyPrinterTurbo`·`FFmpeg`로 9:16 MP4를 렌더링한다. AGPL 도구(`OpenMontage`, `OpenChatCut`)는 독립 프로세스(CLI/MCP)로 분리하며, 추후 외부 판매·배포 시 번들 대신 **에이전트가 사용자 로컬 기기에 자동 설치**하도록 설계한다.
 - **FR-08 (FR-09 Prompt-to-Edit 3지선다 & Rollback/Revoke)**:
-  - `OpenChatCut`(MCP)으로 `schemas/timeline.json`을 패치한 뒤 사용자에게 **`승인` / `수정` / `거부(Revoke·Rollback)`** 3개 선택지를 제공한다.
+  - `OpenChatCut`(MCP)으로 `schemas/timeline.schema.json` 형식의 타임라인을 패치한 뒤 사용자에게 **`승인` / `수정` / `거부(Revoke·Rollback)`** 3개 선택지를 제공한다.
 - **FR-09 (상시 A/B 테스트 추천)**: 영상 생성·최종 **승인** 직후 에이전트가 항상 **"다른 버전(B)을 생성해 성과 테스트를 해볼까요?"**라고 능동 제안한다(랭킹 순서 변주, 전개 구조 변주, 훅 교체 등).
 
 ### 2.4 성과 캡처본 RSI & 스킬화
@@ -51,7 +51,7 @@ owner: neon
 4. **보이스 & RSI 보드 (`/voices`, `/rsi`)**: MP4 원클릭 보이스 등록, Studio **캡처본 드래그앤드롭 분석**, 스킬 생성·업데이트 제안 카드, Knowledge Vault 패치 승인.
 
 ## changelog
-- v5 (2026-12-08): 제품 목표를 기존 채널 4개 기준으로 수정(T-02)
+- v5 (2026-12-08): 제품 목표를 기존 채널 4개 기준으로 수정(T-02), FR-04·FR-08 스키마 파일 이름을 `*.schema.json`으로 수정(T-03)
 - v4 (2026-12-08): FR-05에 6대 연출 요소 선제안→사용자 교체 선택 UX 및 선택 이력 RSI 학습 규칙 추가
 - v3 (2026-12-07): Claude 오케스트레이터·Antigravity 폴백, 멀티 프리셋(2~4종), 네이버 데이터랩·네이버/유튜브 크리에이터 어드바이저·뉴스 제목, 위자드 UI(순차 전환·뒤로 가기·위치 네비게이션), `승인/수정/거부` 3지선다, 상시 A/B 테스트 제안, `스타일 바꾸기`, 보이스 등록 간소화·이중 합성 '도' 지원, 캡처본 RSI·3회 스킬화 및 업데이트 감지, 개발 전용 공동 분석, AGPL 로컬 자동 설치 분리 반영
 - v2 (2026-12-07): `production.md`, `tools.md`, `files.md` 반영
