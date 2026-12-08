@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Google 뉴스 - 대한민국</title>
+    <link>https://news.google.com/?hl=ko&amp;gl=KR&amp;ceid=KR:ko</link>
+    <item>
+      <title>"월 30만원으로 1억 만든다?" 직장인 재테크 열풍 - 한국경제</title>
+      <link>https://news.google.com/rss/articles/CBMi_sample1</link>
+      <pubDate>Tue, 08 Dec 2026 01:20:00 GMT</pubDate>
+      <source url="https://www.hankyung.com">한국경제</source>
+    </item>
+    <item>
+      <title>편의점 신상 간식 5종 직접 먹어봤더니! - 연합뉴스</title>
+      <link>https://news.google.com/rss/articles/CBMi_sample2</link>
+      <pubDate>Tue, 08 Dec 2026 02:05:00 GMT</pubDate>
+      <source url="https://www.yna.co.kr">연합뉴스</source>
+    </item>
+    <item>
+      <title>올겨울 한파 언제까지 이어지나</title>
+      <link>https://news.google.com/rss/articles/CBMi_sample3</link>
+      <pubDate>Tue, 08 Dec 2026 03:40:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
