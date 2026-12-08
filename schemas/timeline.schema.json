@@ -10,7 +10,7 @@
     "job_id": { "$ref": "#/$defs/job_id" },
     "variant": { "enum": ["A", "B"], "description": "A = 원본, B = A/B 테스트 비교본(ab_test.schema.json)" },
     "revision": {
-      "description": "현재 타임라인 리비전. 패치가 반영될 때마다 1씩 올라가며 Rollback 기준이 된다.",
+      "description": "현재 타임라인 리비전(판 번호). 새 패치는 지금까지 가장 큰 번호 + 1을 받고 번호는 다시 쓰지 않는다. 거부(Revoke)·수정·Rollback은 revision을 이전 번호(되돌린 판)로 옮긴다. 판마다 스냅샷은 media/<job id>/timeline/snapshots/<판 번호>.json (docs/production.md §5).",
       "type": "integer",
       "minimum": 0
     },
@@ -28,7 +28,12 @@
     "captions": { "type": "array", "items": { "$ref": "#/$defs/caption" } },
     "audio": { "$ref": "#/$defs/audio" },
     "edits": { "type": "array", "items": { "$ref": "#/$defs/edit" } },
-    "patches": { "type": "array", "items": { "$ref": "#/$defs/patch" } }
+    "patches": { "type": "array", "items": { "$ref": "#/$defs/patch" } },
+    "rollbacks": {
+      "description": "대기 패치 없이 한 Rollback 이력(스냅샷 서랍 등). 대기 패치를 닫는 Rollback은 그 패치의 거부 기록(rollback_to_revision)에 남으므로 여기에 쓰지 않는다. 이력은 되돌리지 않는다.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/rollback" }
+    }
   },
   "allOf": [
     {
@@ -193,6 +198,16 @@
           "type": "object"
         },
         "patch": { "type": "string", "description": "이 편집을 만든 패치 id (pt_xx). 없으면 초기 생성분" }
+      }
+    },
+    "rollback": {
+      "type": "object",
+      "required": ["from_revision", "to_revision", "at"],
+      "additionalProperties": false,
+      "properties": {
+        "from_revision": { "type": "integer", "minimum": 0, "description": "Rollback 직전 revision" },
+        "to_revision": { "type": "integer", "minimum": 0, "description": "되돌린 revision (from_revision의 이전 판)" },
+        "at": { "type": "string", "format": "date-time" }
       }
     },
     "patch": {

@@ -131,11 +131,32 @@ class TestJob(SchemaBase):
 
     def test_replace_requires_chosen(self):
         doc = sample("job")
-        event = self.element(doc, "BGM")["preselection"]["history"][0]
+        event = self.element(doc, "BGM")["preselection"]["history"][-1]
         del event["chosen"]
         self.assertInvalid(doc)
         event["action"] = "보류"
         self.assertInvalid(doc)
+
+    def test_reject_event_has_no_chosen(self):
+        doc = sample("job")
+        event = self.element(doc, "BGM")["preselection"]["history"][0]
+        self.assertEqual(event["action"], "반려")
+        event["chosen"] = {"id": "c2", "label": "x"}
+        self.assertInvalid(doc)
+
+    def test_sample_history_follows_state_machine(self):
+        """수락·교체는 선택 완료로 끝나므로 마지막에만, 그 앞은 반려(라운드 +1)만 올 수 있다."""
+        for job in SAMPLES["job"].values():
+            for name, el in job["elements"].items():
+                hist = el.get("preselection", {}).get("history", [])
+                with self.subTest(element=name):
+                    for k, ev in enumerate(hist):
+                        if k < len(hist) - 1:
+                            self.assertEqual(ev["action"], "반려")
+                            self.assertEqual(hist[k + 1]["round"], ev["round"] + 1)
+                    if hist and hist[-1]["action"] != "반려":
+                        self.assertEqual(el["state"], "선택 완료")
+                        self.assertEqual(el["round"], hist[-1]["round"])
 
 
 class TestTimeline(SchemaBase):
@@ -198,6 +219,27 @@ class TestTimeline(SchemaBase):
         doc["patches"][1]["status"] = "거부"
         self.assertValid(doc)
 
+    def test_sample_revisions_replay(self):
+        """패치 이력을 차례로 재생하면 base_revision·result_revision·revision이 맞아야 한다."""
+        doc = SAMPLES["timeline"]
+        rev, top = 0, 0
+        for p in doc["patches"]:
+            with self.subTest(patch=p["id"]):
+                self.assertEqual(p["base_revision"], rev)
+                self.assertEqual(p["result_revision"], top + 1)  # 번호는 다시 쓰지 않는다
+                top = p["result_revision"]
+                rev = top if p["status"] in ("승인", "대기") else p.get("rollback_to_revision", p["base_revision"])
+        self.assertEqual(doc["revision"], rev)
+
+    def test_rollbacks_log(self):
+        doc = sample("timeline")
+        doc["rollbacks"] = [{"from_revision": 3, "to_revision": 0, "at": "2026-12-08T10:10:00+09:00"}]
+        self.assertValid(doc)
+        del doc["rollbacks"][0]["at"]
+        self.assertInvalid(doc)
+        doc["rollbacks"] = [{"from_revision": 3, "to_revision": -1, "at": "2026-12-08T10:10:00+09:00"}]
+        self.assertInvalid(doc)
+
     def test_aspect_ratio_fixed(self):
         doc = sample("timeline")
         doc["aspect_ratio"] = "16:9"
@@ -225,6 +267,34 @@ class TestAnalysis(SchemaBase):
         del doc["transcript"]
         self.assertInvalid(doc)
         doc["route"] = "gemini_web"
+        self.assertValid(doc)
+
+    def test_visual_notes_optional_on_local(self):
+        doc = sample("analysis")
+        del doc["visual_notes"]
+        self.assertValid(doc)  # Qwen3-VL 없이 돌린 로컬 실행
+        del doc["scenes"]
+        self.assertInvalid(doc)
+
+    def test_subject_area_ratio_null_requires_pending(self):
+        doc = sample("analysis")
+        doc["subject_area_ratio"] = None
+        self.assertInvalid(doc)  # pending 없음
+        doc["pending"] = ["caption_style_hierarchy"]
+        self.assertInvalid(doc)  # pending에 이름 없음
+        doc["pending"].append("subject_area_ratio")
+        self.assertValid(doc)
+        del doc["subject_area_ratio"]
+        self.assertInvalid(doc)  # 키는 늘 있어야 한다
+
+    def test_pending_names_five_fields_only(self):
+        for bad in [["transcript"], ["variations", "variations"], "variations"]:
+            with self.subTest(pending=bad):
+                doc = sample("analysis")
+                doc["pending"] = bad
+                self.assertInvalid(doc)
+        doc = sample("analysis")
+        doc.update(sfx_timeline=[], pending=["sfx_timeline", "bgm_mood"])
         self.assertValid(doc)
 
     def test_unknown_sfx_kind(self):

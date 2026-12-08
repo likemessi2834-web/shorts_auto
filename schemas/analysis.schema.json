@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:shorts-auto:schema:analysis",
   "title": "analysis.json — 영상 분석 결과 (analyze/ 출력)",
-  "description": "도구 출력(WhisperX·PySceneDetect·Qwen3-VL·Demucs, docs/02 FR-04)과 브리프 5대 필수 추출 필드(docs/05 §2)를 담는다. 시간 단위는 초, 비율은 0~1.",
+  "description": "도구 출력(WhisperX·PySceneDetect·Qwen3-VL·Demucs, docs/02 FR-04)과 브리프 5대 필수 추출 필드(docs/05 §2)를 담는다. 5대 필드는 키가 늘 있어야 하며, 아직 측정하지 못한 필드는 pending에 이름을 적는다(빈 값 ≠ 없음). 시간 단위는 초, 비율은 0~1.",
   "type": "object",
   "required": ["source", "route", "subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations"],
   "additionalProperties": false,
@@ -65,9 +65,15 @@
       "properties": { "vocals": { "type": "string" } },
       "additionalProperties": { "type": "string" }
     },
+    "pending": {
+      "description": "아직 측정하지 못했거나 일부만 측정한 5대 필드 이름(에이전트/Gemini 단계에서 채울 것). 여기 있는 필드의 빈 값([]·null)은 '측정 안 됨', 여기 없는 필드의 빈 배열은 '측정했고 없음'이다. 없으면 [].",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations"] }
+    },
     "subject_area_ratio": {
-      "description": "필수 1. 피사체 화면 점유율. 0.7 이상이면 근접 클로즈업.",
-      "type": "object",
+      "description": "필수 1. 피사체 화면 점유율. 0.7 이상이면 근접 클로즈업. 측정 못 했으면 null + pending에 이름 (키는 늘 있다).",
+      "type": ["object", "null"],
       "required": ["overall", "closeup"],
       "additionalProperties": false,
       "properties": {
@@ -170,8 +176,18 @@
     },
     "co_analysis": { "$ref": "#/$defs/co_analysis" }
   },
-  "if": { "properties": { "route": { "const": "local" } } },
-  "then": { "required": ["transcript", "scenes", "visual_notes"] },
+  "allOf": [
+    {
+      "description": "route=local은 로컬 측정값(대사·장면)이 있어야 한다. visual_notes는 Qwen3-VL이 없으면 빠질 수 있다.",
+      "if": { "properties": { "route": { "const": "local" } } },
+      "then": { "required": ["transcript", "scenes"] }
+    },
+    {
+      "description": "subject_area_ratio가 null이면 pending에 이름이 있어야 한다(측정 안 됨을 명시).",
+      "if": { "required": ["subject_area_ratio"], "properties": { "subject_area_ratio": { "type": "null" } } },
+      "then": { "required": ["pending"], "properties": { "pending": { "contains": { "const": "subject_area_ratio" } } } }
+    }
+  ],
   "$defs": {
     "sec": { "type": "number", "minimum": 0 },
     "ratio": { "type": "number", "minimum": 0, "maximum": 1 },

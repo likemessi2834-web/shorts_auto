@@ -155,8 +155,25 @@ class TestJobs(Base):
         self.call(jobs.candidates_ready, JOB, "자막 스타일", agent_pick=C3)
         el = self.call(jobs.select, JOB, "자막 스타일", C4)
         self.assertEqual(el["preselection"]["agent_pick"], C3)
-        (ev,) = el["preselection"]["history"]
+        rejected, ev = el["preselection"]["history"]
+        self.assertEqual((rejected["round"], rejected["agent_pick"], rejected["action"]), (0, C1, "반려"))
+        self.assertNotIn("chosen", rejected)
         self.assertEqual((ev["round"], ev["agent_pick"], ev["action"], ev["chosen"]), (1, C3, "교체", C4))
+        self.assert_valid_index()
+
+    def test_reject_all_records_agent_pick_rejection(self):
+        for n, pick in enumerate([C1, C2, C3]):
+            self.call(jobs.candidates_ready, JOB, "BGM", agent_pick=pick)
+            self.call(jobs.reject_all, JOB, "BGM", f"사유 {n}")
+        self.call(jobs.reject_all, JOB, "BGM", "사유 2")  # 같은 반려 재전송은 이력도 늘리지 않는다
+        el = self.el("BGM")
+        self.assertEqual(el["state"], "스타일 바꾸기")
+        hist = el["preselection"]["history"]
+        self.assertEqual([(e["round"], e["agent_pick"], e["action"]) for e in hist],
+                         [(0, C1, "반려"), (1, C2, "반려"), (2, C3, "반려")])
+        # 1순위가 없는 기본 요소는 선제안 이력을 만들지 않는다
+        self.call(jobs.candidates_ready, JOB, "훅")
+        self.assertNotIn("preselection", self.call(jobs.reject_all, JOB, "훅", "길다"))
         self.assert_valid_index()
 
     def test_new_direction_element_joins_preselect_loop(self):
@@ -323,7 +340,23 @@ class TestTimeline(Base):
         tl = self.call(T.rollback, JOB, 0)
         self.assertEqual(tl["patches"][-1]["status"], "거부")
         self.assertNotIn("rollback_to_revision", tl["patches"][-1])
+        self.assertEqual(len(tl["rollbacks"]), 1)  # 대기 패치를 닫은 Rollback은 패치 기록에만
         self.assert_valid_timeline()
+
+    def test_rollback_without_pending_is_logged_and_kept(self):
+        self.call(T.propose_patch, JOB, "a", patched(self.tl0, "ed_06"))
+        self.call(T.approve, JOB, "pt_01")
+        tl = self.call(T.rollback, JOB, 0)
+        (rb,) = tl["rollbacks"]
+        self.assertEqual((rb["from_revision"], rb["to_revision"]), (1, 0))
+        self.assertIn("at", rb)
+        self.assertEqual(self.call(T.rollback, JOB, 0)["rollbacks"], [rb])  # 같은 리비전이면 기록 없음
+        # 다음 패치·거부를 거쳐도 rollbacks 이력은 이어진다(스냅샷으로 되돌리지 않는다)
+        self.call(T.propose_patch, JOB, "b", patched(self.tl0, "ed_07"))
+        self.assertEqual(self.current()["rollbacks"], [rb])
+        self.call(T.reject, JOB, "pt_02")
+        self.assertEqual(self.assert_valid_timeline()["rollbacks"], [rb])
+        self.assertNotIn("rollbacks", self.call(T.get_snapshot, JOB, 0))
 
     def test_completed_job_timeline_is_frozen(self):
         self.call(jobs.complete, JOB)

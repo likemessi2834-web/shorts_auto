@@ -63,8 +63,9 @@ class KnowledgeTest(unittest.TestCase):
     def test_brief_length_and_header(self):
         text = BRIEF.read_text(encoding="utf-8")
         self.assertLessEqual(len(text.splitlines()), 60)
-        self.assertTrue(text.startswith("---\nid: video-analysis\nversion: 1\nupdated: 2026-12-08\nowner: prompts\n---"))
-        for field in ("subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_layers", "variations"):
+        self.assertRegex(text, r"\A---\nid: video-analysis\nversion: \d+\nupdated: \d{4}-\d{2}-\d{2}\nowner: prompts\n---")
+        # 스키마 필드명 그대로 (예시 JSON의 스키마 검증은 analyze/test_pipeline.py)
+        for field in ("subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations"):
             self.assertIn(field, text)
 
 

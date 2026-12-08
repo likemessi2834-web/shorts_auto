@@ -1,4 +1,4 @@
-"""analyze/ 공통 도구: 원자적 쓰기, 외부 명령 실행, 지연 import 확인, 경로 표기."""
+"""analyze/ 공통 도구: 설정(config/analysis.json), 원자적 쓰기, 외부 명령 실행, 지연 import 확인, 경로 표기."""
 
 import importlib.util
 import json
@@ -9,11 +9,27 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_PATH = ROOT / "schemas" / "analysis.schema.json"
+CONFIG_PATH = ROOT / "config" / "analysis.json"
 INSTALL_HINT = "pip install -r analyze/requirements.txt"
 
 
 class ToolError(RuntimeError):
     """외부 도구 실행 실패. 메시지에 stderr 끝부분을 담는다."""
+
+
+def settings(section=None):
+    """config/analysis.json 기본값 (전체 또는 한 섹션). 값을 고르는 곳은 setting()."""
+    data = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    return data if section is None else data.get(section, {})
+
+
+def setting(section, key, given=None, env=None):
+    """우선순위: 인자(CLI 옵션) > 환경변수 > config/analysis.json. section=None이면 최상위 키."""
+    if given is not None:
+        return given
+    if env and os.environ.get(env):
+        return os.environ[env]
+    return (settings() if section is None else settings(section)).get(key)
 
 
 def has_module(name):
@@ -73,8 +89,8 @@ def rel(path):
 
 
 def resolve_device(device=None):
-    """'cuda'/'cpu' 결정. 지정값 > ANALYZE_DEVICE > torch.cuda 확인 순서."""
-    device = device or os.environ.get("ANALYZE_DEVICE")
+    """'cuda'/'cpu' 결정. 지정값 > ANALYZE_DEVICE > config device > torch.cuda 확인 순서."""
+    device = setting(None, "device", device, "ANALYZE_DEVICE")
     if device:
         return device
     try:

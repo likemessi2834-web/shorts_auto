@@ -34,7 +34,7 @@ from channels_loader import ChannelConfigError, get_channel  # noqa: E402
 GENERATING, READY, SELECTED, REGENERATE, RESTYLE = "생성 중", "후보 준비", "선택 완료", "재생성", "스타일 바꾸기"
 IN_PROGRESS, DONE = "진행", "완료"
 MAX_ROUND = 2
-ACCEPT, REPLACE = "수락", "교체"
+ACCEPT, REPLACE, REJECT = "수락", "교체", "반려"
 
 # 요소 시작 목록은 schemas/job.schema.json에서 읽는다(정본 1개).
 _DEFS = validator("job").schema["$defs"]
@@ -248,7 +248,8 @@ def select(job_id: str, element: str, choice: Dict[str, str],
 
 def reject_all(job_id: str, element: str, reason: str,
                index: Optional[Path] = None) -> Dict[str, Any]:
-    """후보 준비에서 모든 후보 반려 → 재생성(round+1). round 2에서 또 반려하면 스타일 바꾸기."""
+    """후보 준비에서 모든 후보 반려 → 재생성(round+1). round 2에서 또 반려하면 스타일 바꾸기.
+    에이전트 1순위가 있는 연출 요소는 1순위도 함께 반려된 것이라 '반려' 이력(RSI)을 남긴다."""
     if not isinstance(reason, str) or not reason.strip():
         raise JobError("반려 사유가 필요함")
     reason = reason.strip()
@@ -257,6 +258,10 @@ def reject_all(job_id: str, element: str, reason: str,
     if el["state"] in (REGENERATE, RESTYLE) and el["rejections"][-1:] == [reason]:
         return el  # 같은 반려를 다시 보낸 경우: 중복 기록하지 않는다
     _require(el, element, "반려", READY)
+    pre = el.get("preselection")
+    if pre:
+        pre.setdefault("history", []).append(
+            {"round": el["round"], "agent_pick": pre["agent_pick"], "action": REJECT, "at": now()})
     el["rejections"].append(reason)
     if el["round"] < MAX_ROUND:
         el["round"] += 1

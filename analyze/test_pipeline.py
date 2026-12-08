@@ -8,6 +8,8 @@
 import contextlib
 import io
 import json
+import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -16,9 +18,12 @@ from pathlib import Path
 from unittest import mock
 
 from analyze import cues, ffmpeg_tool, pipeline, scenes, separate, transcribe, vision
+from analyze import common
 from analyze.common import ROOT, has_module
 
 SAMPLE = json.loads((ROOT / "schemas" / "samples" / "analysis.sample.json").read_text(encoding="utf-8"))
+BRIEF = ROOT / "prompts" / "briefs" / "video-analysis.md"
+PARTIAL = ["sfx_timeline", "bgm_mood", "variations"]  # 로컬 도구는 일부만 측정 → 늘 pending
 
 # WhisperX align + assign_word_speakers 결과 형태 (숫자 단어는 시각이 빠지는 경우가 있다)
 FAKE_WHISPERX = {"language": "ko", "segments": [
@@ -202,6 +207,33 @@ class TestAdapters(Base):
         self.assertIsNone(vision.summarize([{"at": 1, "start": 0, "end": 2, "note": "x"}], None)["subject_area_ratio"])
 
 
+class TestSettings(unittest.TestCase):
+    def test_config_file(self):
+        cfg = common.settings()
+        self.assertEqual(cfg["_meta"]["id"], "analysis")
+        self.assertEqual((cfg["cues"]["sfx_jump_db"], cfg["cues"]["silent_db"], cfg["cues"]["swell_rise_db"]),
+                         (8.0, -50.0, 6.0))
+        for section, key in [("whisper", "model"), ("vision", "model_id"), ("demucs", "model")]:
+            self.assertTrue(cfg[section][key])
+
+    def test_precedence_cli_env_config(self):
+        cfg = common.settings("whisper")["model"]
+        with mock.patch.dict(os.environ, {"ANALYZE_WHISPER_MODEL": ""}):
+            self.assertEqual(common.setting("whisper", "model", None, "ANALYZE_WHISPER_MODEL"), cfg)
+        with mock.patch.dict(os.environ, {"ANALYZE_WHISPER_MODEL": "small"}):
+            self.assertEqual(common.setting("whisper", "model", None, "ANALYZE_WHISPER_MODEL"), "small")
+            self.assertEqual(common.setting("whisper", "model", "medium", "ANALYZE_WHISPER_MODEL"), "medium")
+        with mock.patch.dict(os.environ, {"ANALYZE_DEVICE": "cpu"}):
+            self.assertEqual(common.resolve_device(), "cpu")
+            self.assertEqual(common.resolve_device("cuda"), "cuda")
+
+    def test_cue_thresholds_come_from_config(self):
+        env = [-30.0] * 40 + [-26.0] * 40  # 4dB 상승: 기본 6dB로는 Swell 아님
+        self.assertEqual(cues.detect_swells(env, 0.05), [])
+        with mock.patch.object(cues, "settings", return_value={"swell_rise_db": 3.0, "silent_db": -50.0}):
+            self.assertEqual(cues.detect_swells(env, 0.05), [2.0])
+
+
 class TestPipeline(Base):
     def read(self, name, file="analysis.json"):
         return json.loads((self.out(name) / file).read_text(encoding="utf-8"))
@@ -221,6 +253,7 @@ class TestPipeline(Base):
         self.assertEqual(a["variations"][0]["element"], "desaturate")
         self.assertEqual(set(report["tools"]), set(pipeline.TOOLS))
         self.assertTrue(all(t["status"] == "ran" for t in report["tools"].values()))
+        self.assertEqual(a["pending"], PARTIAL)
 
     def test_skip_separate_still_valid(self):
         with heavy_mocks():
@@ -231,31 +264,61 @@ class TestPipeline(Base):
         self.assertEqual(a["sfx_timeline"], [])
         self.assertEqual(report["tools"]["separate"]["status"], "skipped")
         self.assertTrue(any(p.startswith("sfx_timeline: 측정 안 됨") for p in report["pending"]))
+        self.assertEqual(a["pending"], PARTIAL)  # sfx_timeline=[]은 '없음'이 아니라 '측정 안 됨'
 
-    def test_missing_vision_writes_no_analysis(self):
+    def test_missing_vision_writes_analysis_with_pending(self):
         with heavy_mocks(vision_ok=False):
             code, report = self.run_pipeline("novision")
-        self.assertEqual(code, 2)
-        self.assertFalse((self.out("novision") / "analysis.json").exists())
-        r = self.read("novision", "analysis.report.json")
-        self.assertEqual(r["status"], "incomplete")
-        self.assertEqual(r["tools"]["vision"]["status"], "missing")
-        self.assertEqual(sorted(m.split(":")[0] for m in r["missing_required"]),
-                         ["subject_area_ratio", "visual_notes"])
-        self.assertNotIn("subject_area_ratio", r["partial"])
+        self.assertEqual(code, 0, report)
+        a = self.read("novision")
+        self.assertEqual(pipeline.validate(a), [])
+        self.assertIsNone(a["subject_area_ratio"])  # 가짜 값 없이 null + pending
+        self.assertEqual(a["caption_style_hierarchy"], [])
+        self.assertNotIn("visual_notes", a)
+        self.assertEqual(a["pending"], ["subject_area_ratio", "sfx_timeline", "bgm_mood",
+                                        "caption_style_hierarchy", "variations"])
+        self.assertEqual(report["tools"]["vision"]["status"], "missing")
+        self.assertTrue(any(p.startswith("subject_area_ratio: 측정 안 됨") for p in report["pending"]))
+
+    def test_draft_pending_fields_are_not_taken_from_draft(self):
+        draft = {k: SAMPLE[k] for k in pipeline.FIVE}
+        draft.update(subject_area_ratio=None, variations=[], pending=["subject_area_ratio", "variations"])
+        with heavy_mocks(vision_ok=False, separate_ok=False):
+            code, _ = self.run_pipeline("draftpend", route="gemini_web", draft=draft, skip=["cues"])
+        self.assertEqual(code, 0)
+        a = self.read("draftpend")
+        self.assertEqual(a["pending"], ["subject_area_ratio", "variations"])
+        self.assertEqual(a["sfx_timeline"], SAMPLE["sfx_timeline"])
+        with heavy_mocks(separate_ok=False):  # 로컬 Qwen3-VL이 측정하면 초안의 pending을 채운다
+            self.run_pipeline("draftfill", route="gemini_web", draft=draft, skip=["cues"])
+        a = self.read("draftfill")
+        self.assertTrue(a["subject_area_ratio"]["closeup"])
+        self.assertEqual(a["pending"], ["variations"])
 
     def test_missing_transcribe_gemini_route_with_draft(self):
         draft = {k: SAMPLE[k] for k in pipeline.FIVE}
         with heavy_mocks(transcribe_ok=False, vision_ok=False, separate_ok=False):
             code_local, _ = self.run_pipeline("nolocal", draft=draft)
             code, report = self.run_pipeline("gemini", route="gemini_web", draft=draft)
-        self.assertEqual(code_local, 2)  # route=local은 transcript·visual_notes 필수
+        self.assertEqual(code_local, 2)  # route=local은 transcript 필수
+        r = self.read("nolocal", "analysis.report.json")
+        self.assertEqual([m.split(":")[0] for m in r["missing_required"]], ["transcript"])
         self.assertEqual(code, 0, report)
         a = self.read("gemini")
         self.assertEqual(a["route"], "gemini_web")
         self.assertEqual(a["bgm_mood"], SAMPLE["bgm_mood"])  # 5대 필드는 초안 우선
         self.assertEqual(len(a["scenes"]), 3)  # 로컬 측정값은 그대로 들어간다
-        self.assertEqual(report["pending"], [])
+        self.assertEqual((report["pending"], a["pending"]), ([], []))
+
+    def test_brief_example_merges_as_draft(self):
+        """브리프의 JSON 예시가 스키마 필드명·형태와 어긋나지 않게 한다(--draft 병합 후 검증)."""
+        block = re.search(r"```json\n(.*?)```", BRIEF.read_text(encoding="utf-8"), re.S).group(1)
+        draft = json.loads(block)
+        self.assertEqual(set(pipeline.FIVE) - set(draft), set())
+        analysis, origin = pipeline.assemble({"duration_sec": 14.5}, "gemini_web", {}, draft)
+        self.assertEqual(pipeline.validate(analysis), [])
+        self.assertTrue(all(origin[k] == "draft" for k in pipeline.FIVE if k not in draft["pending"]))
+        self.assertEqual({k: v for k, v in analysis.items() if k not in ("source", "route")}, draft)
 
     def test_doctor(self):
         buf = io.StringIO()

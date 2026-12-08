@@ -1,15 +1,16 @@
 """WhisperX 어댑터: 단어 단위 타임스탬프 + 화자 분리 → transcript (schemas/analysis.schema.json).
 
-설정(인자 > 환경변수 > 기본값):
+설정(인자 > 환경변수 > config/analysis.json의 whisper·device):
   model        ANALYZE_WHISPER_MODEL   기본 large-v3 (CPU면 small/medium 권장)
-  device       ANALYZE_DEVICE          기본 cuda 가능하면 cuda, 아니면 cpu
-  compute_type ANALYZE_WHISPER_COMPUTE 기본 cuda=float16, cpu=int8
+  device       ANALYZE_DEVICE          null이면 cuda 가능하면 cuda, 아니면 cpu
+  compute_type ANALYZE_WHISPER_COMPUTE null이면 cuda=float16, cpu=int8
+  language     (--language)            null이면 WhisperX 자동 감지
   diarize      HF_TOKEN 있으면 pyannote 화자 분리 (Hugging Face 토큰, 모델 약관 동의 필요)
 """
 
 import os
 
-from .common import INSTALL_HINT, missing_modules, resolve_device, round_s
+from .common import INSTALL_HINT, missing_modules, resolve_device, round_s, setting
 
 
 def available():
@@ -37,8 +38,9 @@ def run(video, workdir, audio=None, model=None, device=None, compute_type=None, 
     import whisperx  # 지연 import (torch 포함, 무거움)
 
     device = resolve_device(device)
-    model = model or os.environ.get("ANALYZE_WHISPER_MODEL", "large-v3")
-    compute_type = compute_type or os.environ.get("ANALYZE_WHISPER_COMPUTE") or (
+    model = setting("whisper", "model", model, "ANALYZE_WHISPER_MODEL")
+    language = setting("whisper", "language", language)
+    compute_type = setting("whisper", "compute_type", compute_type, "ANALYZE_WHISPER_COMPUTE") or (
         "float16" if device == "cuda" else "int8")
     notes = [f"whisperx model={model} device={device} compute={compute_type}"]
 

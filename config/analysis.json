@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "id": "analysis",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "config",
+    "note": "analyze/ 영상 분석 기본값(T-07, #38). 우선순위: CLI 옵션 > 환경변수(ANALYZE_DEVICE·ANALYZE_WHISPER_MODEL·ANALYZE_WHISPER_COMPUTE·ANALYZE_VL_MODEL·ANALYZE_DEMUCS_MODEL) > 이 파일. null = 자동(device: CUDA 가능하면 cuda, language: WhisperX 자동 감지, compute_type: cuda=float16·cpu=int8). CPU·저사양이면 whisper.model small, vision.model_id Qwen/Qwen3-VL-2B-Instruct."
+  },
+  "device": null,
+  "whisper": {"model": "large-v3", "language": null, "compute_type": null},
+  "vision": {"model_id": "Qwen/Qwen3-VL-8B-Instruct"},
+  "demucs": {"model": "htdemucs"},
+  "cues": {
+    "sfx_jump_db": 8.0,
+    "silent_db": -50.0,
+    "swell_rise_db": 6.0
+  }
+}

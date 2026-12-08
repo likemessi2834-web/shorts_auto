@@ -37,7 +37,7 @@
         "preselection": {
           "agent_pick": { "id": "c3", "label": "겨울 설렘 어쿠스틱 96bpm" },
           "history": [
-            { "round": 0, "agent_pick": { "id": "c1", "label": "웅장한 Swell 오케스트라" }, "action": "교체", "chosen": { "id": "c2", "label": "긴박 신스 128bpm" }, "at": "2026-12-08T09:15:00+09:00" },
+            { "round": 0, "agent_pick": { "id": "c1", "label": "웅장한 Swell 오케스트라" }, "action": "반려", "at": "2026-12-08T09:15:00+09:00" },
             { "round": 1, "agent_pick": { "id": "c3", "label": "겨울 설렘 어쿠스틱 96bpm" }, "action": "교체", "chosen": { "id": "c4", "label": "라이트 코믹 리듬 112bpm" }, "at": "2026-12-08T09:21:00+09:00" }
           ]
         }
