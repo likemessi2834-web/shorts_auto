@@ -10,6 +10,6 @@
     "neon":     {"primary": "claude-fable-5-2",  "fallback": "claude-opus-5-5"},
     "carbon":   {"primary": "claude-opus-5-5",   "fallback": "claude-opus-5-5"},
     "hydrogen": {"primary": "claude-sonnet-5-5", "fallback": "claude-sonnet-5-5"},
-    "gemini":   {"primary": "gemini-web",        "fallback": "claude-sonnet-5-5"}
+    "gemini":   {"primary": "gemini-web",        "fallback": "claude-sonnet-5-5", "web": {"mode": "Task mode", "model": "Neon"}}
   }
 }
