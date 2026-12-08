@@ -1,1 +1,0 @@
-{"audio_breaks": [], "caption_changes": {"fps": 4, "static_text": ["모찌는 먹고 싶어서 결국 2천원대"], "events": [{"t": 0.0, "lines": ["POV 월급날은 멀었고 성장된지 오래지만", "야르컹한 모찌를 찾아버린 나."], "y": [0.158, 0.217], "chars": 31}], "count": 1, "intervals": [], "interval_median": null, "chars_median": 31.0, "lines_median": 2.0, "empty_sec": 0}, "video_cuts": [0.03, 1.17, 2.2, 3.13, 4.17, 5.43, 6.47, 7.13]}

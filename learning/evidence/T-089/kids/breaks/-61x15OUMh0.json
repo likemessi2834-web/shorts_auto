@@ -1,1 +1,0 @@
-{"audio_breaks": [{"t": 1.43, "kind": "jump", "delta_db": 16.7, "to_silence": false, "near_cut": false}], "caption_changes": {"fps": 4, "static_text": [], "events": [{"t": 0.0, "lines": [], "y": [], "chars": 0}], "count": 1, "intervals": [], "interval_median": null, "chars_median": null, "lines_median": null, "empty_sec": 0}, "video_cuts": [2.4, 6.0, 7.27, 8.3, 8.93, 9.67]}

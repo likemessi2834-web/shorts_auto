@@ -1,91 +1,21 @@
-# CLAUDE.md — 유튜브 '썰 쇼핑 & 일반 쇼츠' 로컬 자동화 에이전트 헌장
+# CLAUDE.md — 임시 (2026-12-08 전면 초기화)
 
-> **[T-071 우선 작업 — Windows PC 전용, 일회성]** 이 PC에 `docs/handoff/T-071_windows_새배치_재렌더.md`가 있고 `output/ch1_story` 등에 원본 클립(`temp/`)이 있으면, 사용자의 첫 메시지가 무엇이든 **먼저 그 인계 노트대로 새 배치(DEC-051) 재렌더를 끝낸 뒤** 원래 요청을 처리한다. 끝나면 노트와 이 줄을 지운다. (Mac·클라우드에서는 무시)
+프로젝트 규칙을 처음부터 새로 쓰는 중이다. 사용자가 새 규칙 파일을 주면 이 파일을 그 내용으로 바꾼다.
+그 전까지는 아래 '남긴 것'만 있고, 제작 규칙·대본·렌더·TTS 규칙은 없다. 추측해서 만들지 말고 사용자에게 묻는다.
 
-## 0. 운영 문서 (세션 시작 시 먼저 읽기)
+## 남긴 것
 
-- **세션 시작 시 최신 정본 받기(모든 기기)**: 작업 전에 `git pull --ff-only`로 클라우드 `main`을 받는다. 실패하면 사용자에게 알리고, 받지 못한 채로 제작하지 않는다.
-- **제작·학습 파이프라인 = RSI v1 (2026-11-26 전면 교체, `patch_log.md` v1.0.0)**. 옛 대본 스킬·학습 스크립트(scriptwriter·script_lint·topic_rotation·gap_score·relation_check·rx_next·analyzer·daily_learn)는 `_legacy_backup_20261126/`에 보관만 한다(쓰지 않음). 6개 스킬(`.claude/skills/`)은 **Claude API로** 돈다(키: 맥의 `.env` `ANTHROPIC_API_KEY`, 출력 금지).
-  - Loop A 제작: `python src/rsi_loop_a.py --seed "<소재>" --account <계정>` → shorts-scout(`00_topic_brief.json`) → shorts-director(`01_script.json` 4열 AV) → `scripts/gate1_rule_check.py`(FAIL이면 LLM 없이 반려) → shorts-qa-critic(독립 호출, 85점·과락·Kill-Switch, `02_qa_report.json`, retry 2회 넘으면 소재 폐기) → shorts-producer(PASS만 기존 렌더 규격으로 변환). 업로드 직전에서 멈추고, 렌더는 `python src/pipeline.py --script <폴더>/01_script.json`.
-  - Loop B 개선: 성과 분석 `python src/rsi_optimizer.py [--draft-patch]`(DB `age_h>=48`, 같은 원인 3편 이상만 패치 제안, `patch_log.md` 기록), 레퍼런스 학습 `python src/rsi_ref_learner.py --video-id <ID> [--apply]`(Merge 프로토콜: verified_count +1, 전문 예시 최대 3편, 덮어쓰기 금지).
-  - B버전(`_B`) 중복 업로드는 영구 비활성(`yt_publisher.py publish`는 `--a` 한 편만).
-  - **일반 작업도 API로(2026-11-26 사용자 지시)**: 코드 검토·자료 조사·문서 정리 같은 일반 작업과 하위 에이전트 일은 `python src/rsi_ask.py "지시" [--file …] [--stdin] [--web]`로 Claude API에 맡기고, 결과를 확인해 반영한다.
-- **다른 사용자도 쓴다(FB-032)**: 주로 새 영상 피드백·업로드 지시. 용어를 섞어 쓸 수 있으니 애매하면 ①~⑨ 번호와 쉬운 말로 되묻고, 쉽고 자세히 설명한다. 안내문 `docs/사용_안내.md`.
+- **채널 4개**: `config/accounts.json`(계정 코드 + `youtube` 설정), `assets/channels/ch1~ch4/`(프로필·배너)
+- **Claude API**: `src/rsi_llm.py`, `src/rsi_ask.py` — 열쇠 `ANTHROPIC_API_KEY`
+- **유튜브 데이터 API**: `src/collector.py`, `src/db.py`, `scripts/yt_outlier_scout.py` — 열쇠 `YOUTUBE_API_KEY`
+  - 수집 대상: `data/channel_rules.json`, `data/seed_channels.json`, `data/discover_keywords.json`, `data/scout_excluded.json`
+  - 레퍼런스 DB `data/shorts_db.sqlite`, 클라우드 예약 수집(매일 09:07 KST)
+- **업로드 도구**: `src/yt_publisher.py`, `.claude/skills/youtube-publisher/`
+- **WORST_REFERENCE/**: 초기화 전에 업로드한 82편의 기록(`meta.json` 등). 성과가 낮았던 비교용 사례다. 성과 수집(`yt_publisher.py collect`)은 계속 이 폴더도 읽는다.
+- **배경음악·글꼴**: `assets/bgm/`, `assets/fonts/` (새 규칙에서 쓸지 미정)
+- `.claude/settings.json`(권한·시작 시 `git pull`), `.env.example`, `.gitignore`
 
-- `docs/decisions.md` (DEC-): 확정된 결정. **이 문서가 아래 본문이나 스킬 문서와 충돌하면 DEC가 우선한다.**
-- `docs/feedback.md` (FB-): 사용자 피드백과 적용 방법
-- `docs/findings.md` (FND-): 코드와 산출물에서 확인한 사실
-- `docs/tasks.md` (T-): 작업 대장. Claude가 오케스트레이터로 관리한다.
-- `docs/agenda.md` (AG-): 아직 결정하지 않은 논의 안건. 결정되면 DEC로 옮기고 지운다.
-- `docs/shortform-learning-guide.md` + `docs/shortform-taxonomy.md`: **사용자가 작성한 학습 지침의 기본 틀**(2026-11-12). 학습 작업은 이 두 문서를 따른다. 사용자 승인 없이 두 문서를 덮어쓰지 않는다. 수정은 `[틀 수정 제안]`으로 한다.
-- 버전 관리: 로컬 git 저장소(`main`). 비밀값·영상·temp는 `.gitignore`로 제외한다. 레퍼런스 DB는 비공개 원격 저장소에 함께 저장한다(DEC-040). 정본만 커밋하고 이력은 git으로 남긴다.
-- `docs/handoff/`: 하위 에이전트 인계 노트(작업이 끝나면 삭제). `00_인계_클로드앱세션.md`는 원본 기록이다.
-- `.claude/skills/youtube-publisher/`: 유튜브 채널 설정·A/B 예약 게시·고정댓글·성과 수집(DEC-049). 업로드하는 PC에서 실행.
-- `docs/rsi_loop.md`: 자가 개선 루프(DEC-070) — 갭 분석 → 가설 → 반영 → 만들기 전 점검 → 성과 → 되돌아보기. 제작·학습 작업은 이 루프의 한 단계로 한다.
-- `docs/clip_guide.md`: 클립 선택 참고 — 상위 레퍼런스가 소스를 어떤 영상에서 어떻게 썼는지(맥락 안내, 규칙 아님, T-081). 클립·화면 작업 인계에 `docs/lessons/visual.md`와 함께 넣는다.
-- `docs/lessons/` (L-): 사용자가 지적하고 Claude가 인정한 실수, 그리고 **Claude가 검수 중 스스로 발견한 고칠 점**(발견 즉시 기록). **종류별 파일**로 관리하고, 하위 에이전트 인계 노트의 '읽을 것'에 작업 종류에 맞는 파일을 **반드시** 넣는다.
-  - `script.md` (L-SCR): 대본 작성·검수
-  - `visual.md` (L-VIS): 레이아웃·렌더·클립 배치·모션·타이밍
-  - `orchestration.md` (L-ORC): 계획·위임·검수·파일 관리·도구 (오케스트레이터는 항상 읽음)
-  - 새 종류가 생기면 파일을 추가하고 이 목록에 적는다.
+## 지킬 것
 
-본 프로젝트는 `multica-ai/andrej-karpathy-skills`의 4대 원칙과 **레퍼런스 기반 자가 진화(Self-Evolving)** 메커니즘을 따릅니다.
-
-## 1. Andrej Karpathy 4대 코딩 & 실행 원칙
-
-1. **Think Before Coding (무가정 원칙)**
-   - 추측해서 구현하지 않는다. 요구사항이나 영상 편집/기획 기준이 모호하면 즉시 질문하거나 선택지를 제시한다.
-2. **Simplicity First (단순성 최우선)**
-   - 이 프로젝트는 외부 배포용 SaaS가 아닌 **로컬 PC 1인 자동화 시스템**이다.
-   - 과도한 추상화, 불필요한 마이크로서비스/프레임워크, 명확한 목적이 없는 오픈소스 도입을 철저히 배제한다.
-3. **Surgical Changes (외과적 최소 변경)**
-   - 사용자의 피드백을 반영할 때는 요청받은 단계(체크포인트 파일)와 코드 영역만 정확히 수정한다.
-4. **Goal-Driven Execution (목표 기반 검증)**
-   - 각 파이프라인 단계는 명시된 체크포인트(`01_script.json` ~ `meta.json`)의 입출력 무결성으로 검증하며, 최종 품질은 사용자의 **업로드 직전 피드백 루프**로 검증한다.
-
-## 2. 자가 진화(Self-Evolving) 학습 원칙
-
-- `config/default_baseline.json`과 `config/trigger_lexicon.json`은 **초기 기본값(Default v1.0)**일 뿐 고정된 절대 법칙이 아니다.
-- `video-reverse-engineer` 스킬을 통해 상위 60개(쇼핑 30 + 일반 30) 레퍼런스 영상을 분석할 때, **실제 레퍼런스 데이터가 디폴트 가설과 다르면 레퍼런스 데이터를 우선하여 디폴트를 수정(Override)**한다.
-- 기존 분석 항목에 없더라도 조회수를 폭발시킨 **미발견 요소(`discovered_factors`: 새로운 시각 연출, 특이한 호흡, 심리적 장치, 루프 트릭 등)**를 발견하면 즉시 스킬과 설정 파일에 추가 학습한다.
-
-## 3. 추적성(Traceability) 및 디스크 클린업 절대 규칙
-
-- 모든 생성 영상은 `output/{계정코드}/{날짜}_{고유ID}_{SHOP|GEN}_{핵심키워드}/` 하위에 5대 체크포인트 파일과 함께 저장한다.
-- 각 씬의 원본 URL과 타임스탬프는 `03_timeline.json` 및 `meta.json`에 100% 영구 기록한다.
-- 업로드 승인 즉시 `temp/{작업ID}/` 내의 원본 다운로드 클립과 분할 조각은 **즉시 완전 삭제(Purge)**하여 디스크 용량을 보호한다.
-- **정본 하나만 유지한다(DEC-027).** `final_v1.mp4` 같은 버전별 사본, `*_before.py` 백업, 작업별 비교 시트는 남기지 않는다. 재렌더는 정본을 덮어쓴다. 비교가 필요하면 `temp/`에 임시로 만들고 컨펌 후 지운다. 도구 스크립트는 작업마다 새로 만들지 말고 `src/`의 정본 하나를 고쳐 쓴다.
-- **작업 중 생긴 부수 파일은 작업을 닫을 때 검토 후 삭제한다(FB-015).** 하위 에이전트는 자기가 만든 확인 이미지·측정 스크립트·중간 산출물을 보고 직후 정리하고, 남긴 것과 이유를 보고한다. 오케스트레이터는 작업을 닫기 전에 남은 부산물을 확인한다.
-
-## 3-1. 동시 작업 정합성·멱등성 규칙 (2026-11-12 사용자 지시)
-
-여러 에이전트·클라우드 예약·사용자가 같은 파일을 동시에 고쳐 생기는 **정합성 오류**(서로 덮어쓰기, 반쯤 쓴 파일)와 **멱등성 오류**(다시 돌리면 결과가 달라지거나 중복이 생김)를 막는다.
-
-1. **쓰기 소유권**: 병렬 작업을 맡길 때 오케스트레이터는 인계 노트에 **그 에이전트가 쓸 수 있는 파일·키 목록**을 적는다. 목록 밖 파일은 읽기만 한다. 같은 파일을 두 작업에 동시에 주지 않는다. 피할 수 없으면 작업을 순서대로 돌린다.
-2. **공유 파일**(`config/*.json`, `src/*.py`, `data/shorts_db.sqlite`, `docs/` 대장, `learning/` 기록, `.claude/skills/`):
-   - 고치기 직전에 다시 읽고, 통째로 덮어쓰지 말고 **맡은 키·구역만** 바꾼다.
-   - 공유 코드(`renderer.py`·`qa_check.py`·`pipeline.py`)를 고치면 **승인된 모든 정본 영상의 qa_check를 다시 통과**시킨다.
-   - 잠금: 동시에 쓸 가능성이 있는 공유 파일을 고칠 때는 `temp/locks/<파일이름>.lock`(작업 ID·시각 한 줄)을 만들고 끝나면 지운다. 잠금 파일이 있으면 기다리거나 오케스트레이터에 보고한다.
-3. **대장·커밋은 오케스트레이터만**: `docs/tasks.md`·`decisions.md`·`agenda.md`·`feedback.md`·`lessons/`는 오케스트레이터만 쓴다(에이전트는 보고서에 줄 초안). git 커밋·푸시도 오케스트레이터만 하며, 커밋 전 `git diff`로 다른 작업이 남긴 변경을 확인하고, 푸시 전 `git pull --ff-only`.
-   - **예외 — 클라우드 예약 작업**: 예약 작업은 자기 소유 파일만 커밋한다. 푸시 전 `git pull --rebase`로 맞추고, 충돌하면 `claude/<작업>-<날짜>` 브랜치에 올리고 보고한다. 소유 파일: 수집 예약 = `data/shorts_db.sqlite`·`data/channel_rules.json`·`data/discover_keywords.json`, 학습 예약 = 새 학습 카드 `learning/samples/<영상ID>.md`·`learning/samples/_measure/<영상ID>.json`·제안 파일 `learning/inbox/<날짜>.md`. 학습 예약은 `learning/patterns/`·`criteria.md`·`changelog.md` 같은 공유 학습 파일을 직접 고치지 않고 inbox에 제안만 쓴다(오케스트레이터가 반영). 학습 예약은 DB를 읽기만 하며 수집 예약(09:07 KST) 뒤에 돈다.
-4. **DB 단일 쓰기**: 레퍼런스 DB의 정기 수집은 클라우드 예약(매일 09:07 KST)이 맡는다. 로컬에서 DB를 쓰기 전에는 `git pull`, 09:00~09:30에는 로컬 수집을 하지 않는다. DB 쓰기는 트랜잭션 + 덮어쓰기형 삽입(같은 키면 갱신)으로 한다.
-5. **멱등성**: 모든 스크립트는 같은 입력으로 다시 돌려도 같은 결과·중복 없음이어야 한다. 정본은 덮어쓰고(DEC-027), 같은 날 재실행은 그날 행을 갱신한다. 파일은 임시 이름으로 다 쓴 뒤 한 번에 바꿔치기(원자적 쓰기)해서 반쯤 쓴 파일이 남지 않게 한다.
-6. **작업 폴더 분리**: 병렬 에이전트마다 전용 temp·스크래치 하위 폴더를 쓴다(L-ORC-006).
-
-## 4. 공식 용어 사전 (Shared Vocabulary — Vocabulary Mismatch / Semantic & Intent Conflict 방지)
-
-사용자와 에이전트가 수정 지시나 피드백을 주고받을 때 **용어 불일치(Vocabulary Mismatch), 의미 격차(Semantic Gap), 명세 충돌(Specification Conflict), 의도 충돌(Intent Conflict)**이 절대 발생하지 않도록 대시보드의 **`📖 [화면 부위별 공식 용어 사전]` 탭**과 동일한 9대 번호/공식 용어를 기준으로 소통한다.
-
-| 번호 | 공식 용어 (한국어 / 코드명) | 화면 위치 (1080×1920 기준) | 줄바꿈 및 표시 규칙 |
-| :--- | :--- | :--- | :--- |
-| **①** | **상단 채널명 배지** (`channel_badge`) | ch1: `Y: 0 ~ 270px` 연두 띠, 배지 글자 약 165~235(T-047c, 레퍼런스 채널명 잉크 120~252) + 프로필 원형 아이콘 | 1줄 고정 (예: `발견상점`, `프로의비밀템`) |
-| **②** | **상단 배너 제목** (`selected_banner_title`) | ch1: `Y: 300 ~ 400px`(T-047c, 레퍼런스 제목 위끝 중앙값 약 230) | ch1은 1줄(22자 초과 시 2줄). 영상 내내 상단 고정. 오프닝(첫 문장 끝까지)에는 딤 카드 위 대형 2줄 |
-| **③** | **구분선** (`header_divider`) | ch1: `Y: 470px` | 가로 실선 (`3px`) |
-| **④** | **동적 자막** (`dynamic_caption`) | ch1: 구분선 아래 `Y: 516 / 594px`(DEC-051). 검은 배경(ch2·ch3) Y 530, 전 계정 가로 가운데 정렬(X 540, FB-020) | **한 청크(14자 이내) 안에서는 줄바꿈 금지.** ch1은 청크가 최대 2줄까지 쌓임, ch2·ch3은 1줄 교체 |
-| **⑤** | **하이라이트 단어** (`highlight_word`) | ④번 동적 자막 내 강조 어절 | ch1: 노란 마커 박스(`#FFD400`) + 먹색 글자. ch2·ch3: 글자색 강조(`layouts.json`) |
-| **⑥** | **중앙 본문 영상** (`main_video_clip`) | ch1: `X: 0~1080, Y: 680 ~ 1500px` (1080×820), 검은 배경 `Y: 628 ~ 1500px` (1080×872)(DEC-051). 아래끝 Y1500 = 유튜브 하단 채널·제목 표시 위. 클립은 원본 비율로 칸을 꽉 채움(소스 자막·방송사 로고 잘려도 됨). 영상은 우측 아이콘·하단 데드존과 겹쳐도 됨(FB-020) | **유튜브 롱폼 출처는 박힌 자막(한/영)과 방송사·채널 로고·코너 그래픽이 있어도 그대로 두고 사용(자르거나 가리지 않음, DEC-043).** 숏폼·SNS 출처(TikTok 등)는 워터마크·로고·박힌 문구가 있는 구간을 쓰지 않는다(지우거나 가리지 않음). 출처는 모든 소스 가능, 메인 소스는 DEC-036·039·042. 댓글 캡처·모션 그래픽 허용(DEC-023, FB-010) |
-
-> 좌표·색·크기의 정확한 값은 **`config/layouts.json` 단일 정의**를 따른다(DEC-005). 위 표는 ch1(LayoutA) 기준 요약이며 2026-11-11 컨펌본이다.
-| **⑦** | **업로드 제목** (`upload_short_title`) | 유튜브 제목란 (영상 화면 내부 아님) | 약속 낱말(이유·비법·방법·비밀 등)이 든 20자 안팎 제목(DEC-077, FD-0038; 예: `소리는 들리는데 귀가 편한 귀마개 비밀`). 영상이 실제로 답하는 약속만 |
-| **⑧** | **고정댓글 TMI** (`pinned_comment_tmi`) | 유튜브 첫 번째 고정 댓글란 | 여러 줄 문단 허용 (쇼핑 스티커 안내 + 비하인드 요약) |
-| **⑨** | **유튜브 데드존** (`youtube_deadzones`) | 글자 안전 영역 `X 65~1015, Y 288~1248`(단 ① 배지는 Y 150~288 허용, T-047c), 우측 아이콘 줄 `X 880~1080, Y 850~1650`에서는 X 880 전까지(T-060, FND-021: 구글·메타 광고 안전 영역 교집합, 오가닉 공식 수치 없음) | 글자(①②④⑤) 침범 금지. 예외(DEC-051, 레퍼런스 방식): ② 검은 배경 제목은 Y 235부터(Y288 위), 영상 아래 출처 줄(Y≈1522)은 하단 구역 허용. ⑥ 영상은 겹쳐도 됨(FB-020) |
+- API 열쇠 값은 `.env`(git 제외)와 클라우드 환경 변수에만 있다. 화면·로그·커밋에 출력하지 않는다.
+- 지운 옛 규칙·코드·학습 기록은 git 기록에 남아 있다. 되살릴 때는 사용자에게 먼저 묻는다.

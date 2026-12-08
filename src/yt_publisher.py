@@ -615,8 +615,10 @@ def cmd_collect(acc: dict, page, args, log: Log):
     yt = acc["youtube"]
     if yt.get("metrics_source") == "api":
         log("metrics_source=api 는 아직 연결 전 -> Studio 화면으로 수집(T-070)")
-    base = ROOT / "output" / acc["account_code"]
-    dirs = [Path(args.dir)] if args.dir else sorted(p for p in base.iterdir() if (p / "meta.json").is_file())
+    # output/ = new videos, WORST_REFERENCE/ = the 82 videos uploaded before the 2026-12-08 reset (kept for comparison)
+    bases = [ROOT / top / acc["account_code"] for top in ("output", "WORST_REFERENCE")]
+    dirs = [Path(args.dir)] if args.dir else sorted(
+        p for b in bases if b.is_dir() for p in b.iterdir() if (p / "meta.json").is_file())
     con = sqlite3.connect(ROOT / "data/shorts_db.sqlite")
     ensure_metric_columns(con)
     now = dt.datetime.now(KST)

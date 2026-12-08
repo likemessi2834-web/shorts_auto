@@ -51,7 +51,7 @@ def excluded_ids() -> set:
         con.close()
     except sqlite3.Error:
         pass
-    for meta in (ROOT / "output").glob("*/*/meta.json"):
+    for meta in [*(ROOT / "output").glob("*/*/meta.json"), *(ROOT / "WORST_REFERENCE").glob("*/*/meta.json")]:
         txt = meta.read_text(encoding="utf-8", errors="ignore")
         ids |= set(re.findall(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", txt))
     if EXCLUDED_PATH.exists():
