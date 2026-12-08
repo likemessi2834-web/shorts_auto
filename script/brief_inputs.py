@@ -93,7 +93,7 @@ def _analysis_summary(path: Path, data: Dict[str, Any], scope: str, root: Path) 
     src = data.get("source") or {}
     bgm = (data.get("bgm_mood") or {}).get("segments") if isinstance(data.get("bgm_mood"), dict) else None
     out = {
-        "path": str(path.relative_to(root)), "scope": scope, "title": src.get("title", ""),
+        "path": path.relative_to(root).as_posix(), "scope": scope, "title": src.get("title", ""),
         "subject_area_ratio": (data.get("subject_area_ratio") or {}).get("overall"),
         "bgm": [f"{s.get('genre', '')} {'/'.join(s.get('moods') or [])}".strip() for s in (bgm or [])[:MAX_ITEMS]],
         "caption_style": _texts(data.get("caption_style_hierarchy"), "style"),

@@ -269,7 +269,7 @@ def create(job_id: str, kind: str, call: Optional[Caller] = None, index: Optiona
     tl_path = out_dir / "timeline" / "timeline.json"
     record = {"source_job": job_id, "variant": "B",
               "variation": {"type": kind, "description": "; ".join([desc, base, *notes])},
-              "timeline": str(tl_path.relative_to(S.media_root(index).parent)), "status": "진행",
+              "timeline": tl_path.relative_to(S.media_root(index).parent).as_posix(), "status": "진행",
               "created_at": S.jobs.now()}
     S.jobs.validate("ab_test", record)
     S.write_json_atomic(out_dir / "script.json", script_b)
