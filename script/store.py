@@ -19,7 +19,7 @@ for _p in (ROOT / "studio", ROOT / "download"):
         sys.path.insert(0, str(_p))
 import jobs  # noqa: E402
 import timeline as studio_timeline  # noqa: E402  (studio/timeline.py: init_timeline·get_timeline)
-from job_store import JobError, media_root, write_json_atomic  # noqa: E402
+from job_store import CHOICE_ID_RE, JobError, media_root, write_json_atomic  # noqa: E402,F401
 
 PLAN_SCHEMA = Path(__file__).resolve().parent / "plan.schema.json"
 SCRIPT_SCHEMA = Path(__file__).resolve().parent / "script.schema.json"  # 대본 후보·selected.json (T-10)
@@ -119,11 +119,13 @@ def write_plan(plan: Dict[str, Any], index: Optional[Path] = None) -> Path:
     return path
 
 
-def store_candidates(plan: Dict[str, Any], index: Optional[Path] = None) -> List[str]:
-    """stored=True인 요소의 후보 파일을 쓰고 후보 준비(에이전트 1순위 포함)로 넘긴다. 저장한 요소 이름 목록."""
+def store_candidates(plan: Dict[str, Any], index: Optional[Path] = None,
+                     keys: Optional[List[str]] = None) -> List[str]:
+    """stored=True인 요소(keys가 있으면 그 plan 키만)의 후보 파일을 쓰고 후보 준비(에이전트 1순위 포함)로 넘긴다.
+    저장한 요소 이름 목록."""
     job_id, done = plan["job_id"], []
     for key, block in plan["elements"].items():
-        if not block["stored"]:
+        if not block["stored"] or (keys is not None and key not in keys):
             continue
         name = block["element"]
         pick = block["agent_pick"]
