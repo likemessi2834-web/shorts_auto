@@ -52,6 +52,3 @@ def import_file(path) -> Result:
     cands = parse_csv(text) if p.suffix.lower() == ".csv" else parse_text(text)
     return (cands, None) if cands else ([], "가져올 키워드가 없음")
 
-
-def collect(**_) -> Result:
-    return [], "수동 가져오기 전용 (import-advisor FILE 사용)"

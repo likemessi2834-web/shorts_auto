@@ -77,7 +77,7 @@ def load_env(path: Optional[Path] = None) -> Dict[str, str]:
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 env[k.strip()] = v.strip().strip("\"'")
-    env.update({k: v for k, v in os.environ.items() if k.startswith("NAVER_") or k == "NEWS_RSS_URLS"})
+    env.update({k: v for k, v in os.environ.items() if k == "NEWS_RSS_URLS"})
     return env
 
 

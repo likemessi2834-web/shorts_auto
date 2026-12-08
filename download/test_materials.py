@@ -12,7 +12,7 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import inbox  # noqa: E402
 import materials  # noqa: E402
-from sources import common, creator_advisor, manual, naver_datalab, news_rss, ytdlp  # noqa: E402
+from sources import capture, common, creator_advisor, manual, news_rss, ytdlp  # noqa: E402
 
 FIX = Path(__file__).resolve().parent / "fixtures"
 FIELDS = {"id", "source", "title", "url", "keywords", "collected_at", "raw"}
@@ -55,45 +55,49 @@ class NewsRss(unittest.TestCase):
         self.assertIn("실패", skip)
 
 
-class Datalab(unittest.TestCase):
-    def test_missing_key_skips(self):
-        with mock.patch.object(naver_datalab, "load_env", return_value={}):
-            cs, skip = naver_datalab.collect(keywords=["a"], fetch=lambda *a, **k: self.fail("호출되면 안 됨"))
-        self.assertEqual(cs, [])
-        self.assertEqual(skip, "키 없음(사용자 결정: Claude·YouTube API만 사용)")
+class Capture(unittest.TestCase):
+    def _img(self, d: str) -> Path:
+        p = Path(d) / "datalab.png"
+        p.write_bytes(b"\x89PNG\r\n\x1a\n")  # 내용은 쓰지 않음(Claude 호출을 가짜로 바꿈)
+        return p
 
-    def test_parse_and_collect_with_key(self):
+    def test_capture_to_candidates(self):
         seen = {}
 
-        def fetch(url, headers=None, data=None, **_):
-            seen.update(url=url, headers=headers, body=json.loads(data))
-            return fx("naver_datalab.json")
-        env = {"NAVER_CLIENT_ID": "id", "NAVER_CLIENT_SECRET": "sec"}
-        with mock.patch.object(naver_datalab, "load_env", return_value=env):
-            cs, skip = naver_datalab.collect(keywords=["에어프라이어", "손난로"], fetch=fetch)
+        def call(**kw):
+            seen.update(kw)
+            return {"period": "2026-11-08~2026-12-08", "items": [
+                {"keyword": "손난로", "rank": 1, "metric": "+340%", "note": None},
+                {"keyword": "손난로", "rank": 1, "metric": None, "note": None},
+                {"keyword": "  ", "rank": None, "metric": None, "note": None},
+                {"keyword": "에어 프라이어", "rank": 2, "metric": None, "note": "급상승"}]}
+        with tempfile.TemporaryDirectory() as d:
+            img = self._img(d)
+            cs, skip = capture.import_captures([img], "datalab", call=call)
         self.assertIsNone(skip)
-        self.assertEqual([c["title"] for c in cs], ["에어프라이어", "손난로"])  # 변화량 큰 순, 빈 그룹 제외
-        assert_format(self, cs[0])
-        self.assertAlmostEqual(cs[0]["raw"]["change"], 37.2)
-        self.assertEqual(len(seen["body"]["keywordGroups"]), 2)
-        self.assertEqual(seen["headers"]["X-Naver-Client-Id"], "id")
+        self.assertEqual([c["title"] for c in cs], ["손난로", "에어 프라이어"])
+        for c in cs:
+            assert_format(self, c)
+            self.assertEqual((c["source"], c["raw"]["via"]), ("naver_datalab", "capture"))
+        self.assertEqual(cs[0]["raw"]["metric"], "+340%")
+        self.assertEqual(seen["images"], [img])
+        self.assertIn("지어내지", seen["system"])
 
-    def test_no_keywords_and_error_do_not_leak_key(self):
-        env = {"NAVER_CLIENT_ID": "id", "NAVER_CLIENT_SECRET": "TOPSECRET"}
-        with mock.patch.object(naver_datalab, "load_env", return_value=env):
-            self.assertIn("키워드", naver_datalab.collect(keywords=[])[1])
-            def boom(*a, **k):
-                raise OSError("TOPSECRET")
-            _, skip = naver_datalab.collect(keywords=["a"], fetch=boom)
-        self.assertNotIn("TOPSECRET", skip)
+    def test_bad_kind_missing_file_and_empty(self):
+        self.assertIn("kind", capture.import_captures([Path("x.png")], "news")[1])
+        self.assertIn("파일 없음", capture.import_captures([Path("/nope/x.png")], "advisor")[1])
+        with tempfile.TemporaryDirectory() as d:
+            cs, skip = capture.import_captures([self._img(d)], "advisor", call=lambda **k: {"period": None, "items": []})
+        self.assertEqual((cs, "캡처에서 읽은 키워드가 없음"), (cs, skip))
+        self.assertEqual(cs, [])
 
     def test_env_file(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / ".env"
-            p.write_text("NAVER_CLIENT_ID=abc\n# c\nNAVER_CLIENT_SECRET='xyz'\n", encoding="utf-8")
+            p.write_text("NEWS_RSS_URLS=https://a,https://b\n# c\nOTHER='xyz'\n", encoding="utf-8")
             with mock.patch.dict(os.environ, {}, clear=True):
                 env = common.load_env(p)
-        self.assertEqual((env["NAVER_CLIENT_ID"], env["NAVER_CLIENT_SECRET"]), ("abc", "xyz"))
+        self.assertEqual((env["NEWS_RSS_URLS"], env["OTHER"]), ("https://a,https://b", "xyz"))
 
 
 class Advisor(unittest.TestCase):
@@ -187,15 +191,15 @@ class Cli(unittest.TestCase):
             p = Path(d) / "inbox.json"
             boom = mock.Mock(side_effect=RuntimeError("x"))
             ok = mock.Mock(return_value=(news_rss.parse_rss(fx("news_rss.xml")), None))
-            skip = mock.Mock(return_value=([], "키 없음"))
-            with mock.patch.dict(materials.COLLECTORS, {"naver_datalab": skip, "creator_advisor": boom, "news_rss": ok}):
+            skip = mock.Mock(return_value=([], "yt-dlp 미설치"))
+            with mock.patch.dict(materials.COLLECTORS, {"ytdlp": skip, "boom": boom, "news_rss": ok}):
                 buf = io.StringIO()
                 with contextlib.redirect_stdout(buf):
-                    added = materials.run_collect(["naver_datalab", "creator_advisor", "nope", "news_rss"], p, [])
+                    added = materials.run_collect(["ytdlp", "boom", "nope", "news_rss"], p, [])
             self.assertEqual(added, 3)
             out = buf.getvalue()
-            self.assertIn("[건너뜀] naver_datalab", out)
-            self.assertIn("[실패] creator_advisor", out)
+            self.assertIn("[건너뜀] ytdlp", out)
+            self.assertIn("[실패] boom", out)
             self.assertIn("알 수 없는 소스", out)
 
     def test_add_url_import_list(self):

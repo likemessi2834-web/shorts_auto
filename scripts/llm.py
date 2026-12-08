@@ -63,10 +63,6 @@ def skill_text(skill: str, *rel: str) -> str:
     return "\n\n".join(parts)
 
 
-class LLMError(RuntimeError):
-    pass
-
-
 def _texts(resp) -> str:
     return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
 
@@ -79,8 +75,35 @@ def _check(resp) -> None:
         raise LLMError("응답이 max_tokens에서 잘림")
 
 
+class LLMError(RuntimeError):
+    pass
+
+
+_IMAGE_TYPES = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp",
+                ".gif": "image/gif"}
+
+
+def user_content(user: str, images: Optional[List[Path]] = None) -> Any:
+    """사용자 메시지 내용. 이미지(캡처본 등)가 있으면 이미지 블록들 뒤에 글을 붙인다."""
+    if not images:
+        return user
+    import base64
+
+    blocks: List[Dict[str, Any]] = []
+    for img in images:
+        img = Path(img)
+        media = _IMAGE_TYPES.get(img.suffix.lower())
+        if not media:
+            raise LLMError(f"지원하지 않는 이미지 형식: {img.name} (png·jpg·webp·gif)")
+        data = base64.standard_b64encode(img.read_bytes()).decode("ascii")
+        blocks.append({"type": "image", "source": {"type": "base64", "media_type": media, "data": data}})
+    blocks.append({"type": "text", "text": user})
+    return blocks
+
+
 def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "high",
-              max_tokens: int = 16000, role: str = "carbon") -> Dict[str, Any]:
+              max_tokens: int = 16000, role: str = "carbon",
+              images: Optional[List[Path]] = None) -> Dict[str, Any]:
     """구조화 출력(JSON 스키마 강제)으로 한 번 부른다. 거절 시 서버 측 대체 모델로 넘김(fallbacks=default)."""
     # 긴 출력(스토리보드 대본 4종 등)은 SDK가 스트리밍을 요구하므로 항상 스트리밍으로 받는다(결과는 같음).
     with client().beta.messages.stream(
@@ -89,7 +112,7 @@ def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "hig
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
         system=system,
-        messages=[{"role": "user", "content": user}],
+        messages=[{"role": "user", "content": user_content(user, images)}],
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
     ) as st:
         resp = st.get_final_message()
