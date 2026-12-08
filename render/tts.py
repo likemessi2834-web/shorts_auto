@@ -7,6 +7,7 @@
 배속은 config speed 범위(0.95~1.18x, docs/04 §1.D)로 자른다. --pause는 쉼표마다 그 초만큼 휴지를 넣는다.
 --dual 입력: [{"voice": "A", "text": "..."}, {"voice": "B", "text": "...", "speed": 0.98}] 또는
   {"voices": {"A": "id1", "B": "id2"}, "lines": [...]}. A=메인, B=해설(config dual.roles).
+  줄마다 선택 키: "speed", "pause_after"(초, 그 줄 뒤 휴지 — 줄 간격 gap_sec에 더해진다), "id"(manifest에 그대로 남는다).
   보이스 지정 순서: --voice-a/--voice-b > JSON voices > 그 역할(role)로 등록된 첫 보이스.
   출력: dual.wav(전체, 줄 사이 dual.gap_sec), dual_lines/line_01_A.wav ..., dual.json(줄별 시각).
 """
@@ -103,7 +104,7 @@ def say_dual(lines_path, out_wav, engine=None, voice_a=None, voice_b=None, speed
     lines_dir = out_wav.parent / f"{out_wav.stem}_lines"
     gap = float(settings("dual").get("gap_sec", 0.25))
     sr = int(settings("output").get("sample_rate", 48000))
-    items, entries, t = [], [], 0.0
+    items, entries, t, owed = [], [], 0.0, 0.0
     for i, line in enumerate(lines, 1):
         tag = line["voice"]
         path = lines_dir / f"line_{i:02d}_{tag}.wav"
@@ -111,16 +112,25 @@ def say_dual(lines_path, out_wav, engine=None, voice_a=None, voice_b=None, speed
         used = synthesize_line(eng, line["text"], voices[tag], path, line.get("speed", speed),
                                line.get("pause", pause), log=log)
         if items:
-            items.append(gap)
-            t += gap
+            items.append(round(gap + owed, 3))
+            t += gap + owed
         dur = wav_info(path)["duration_sec"]
-        entries.append({"index": i, "voice": tag, "voice_id": voices[tag]["id"], "text": line["text"],
-                        "speed": used, "file": path.name, "start": round(t, 3), "end": round(t + dur, 3)})
+        entry = {"index": i, "voice": tag, "voice_id": voices[tag]["id"], "text": line["text"],
+                 "speed": used, "file": path.name, "start": round(t, 3), "end": round(t + dur, 3)}
+        owed = max(0.0, float(line.get("pause_after") or 0.0))
+        if "id" in line:
+            entry["id"] = line["id"]
+        if owed:
+            entry["pause_after"] = round(owed, 3)
+        entries.append(entry)
         items.append(str(path))
         t += dur
+    if owed:  # 마지막 줄 뒤 휴지도 트랙 길이에 포함
+        items.append(round(owed, 3))
+        t += owed
     concat_wavs(items, out_wav, sr)
     manifest = {"engine": eng.name, "sample_rate": sr, "gap_sec": gap, "output": out_wav.name,
-                "lines_dir": lines_dir.name, "voices": {k: v["id"] for k, v in voices.items()},
+                "lines_dir": lines_dir.name, "duration_sec": round(t, 3), "voices": {k: v["id"] for k, v in voices.items()},
                 "lines": entries}
     atomic_write_json(out_wav.with_suffix(".json"), manifest)
     return manifest
