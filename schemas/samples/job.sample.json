@@ -1,0 +1,67 @@
+{
+  "ch-life-psych-2026-12-08": {
+    "channel": "ch-life-psych",
+    "status": "진행",
+    "elements": {
+      "훅": {
+        "state": "재생성",
+        "round": 2,
+        "rejections": ["첫 문장이 너무 길다", "질문형보다 단정형이 낫다"]
+      },
+      "대본": {
+        "state": "선택 완료",
+        "round": 0,
+        "rejections": [],
+        "selected": { "id": "c2", "label": "역설 해소형 26초 대본" }
+      },
+      "음성": { "state": "후보 준비", "round": 0, "rejections": [] },
+      "영상 소스": { "state": "생성 중", "round": 0, "rejections": [] },
+      "자막 스타일": {
+        "state": "선택 완료",
+        "round": 0,
+        "rejections": [],
+        "selected": { "id": "c1", "label": "흰 글자 + 검정 드롭 섀도우, 프리셋 2번 보색" },
+        "preselection": {
+          "agent_pick": { "id": "c1", "label": "흰 글자 + 검정 드롭 섀도우, 프리셋 2번 보색" },
+          "reason": "레퍼런스 4편(비싼 생생우동) 자막 계층과 유사",
+          "history": [
+            { "round": 0, "agent_pick": { "id": "c1", "label": "흰 글자 + 검정 드롭 섀도우, 프리셋 2번 보색" }, "action": "수락", "at": "2026-12-08T09:12:00+09:00" }
+          ]
+        }
+      },
+      "BGM": {
+        "state": "선택 완료",
+        "round": 1,
+        "rejections": ["너무 웅장하다"],
+        "selected": { "id": "c4", "label": "라이트 코믹 리듬 112bpm" },
+        "preselection": {
+          "agent_pick": { "id": "c3", "label": "겨울 설렘 어쿠스틱 96bpm" },
+          "history": [
+            { "round": 0, "agent_pick": { "id": "c1", "label": "웅장한 Swell 오케스트라" }, "action": "교체", "chosen": { "id": "c2", "label": "긴박 신스 128bpm" }, "at": "2026-12-08T09:15:00+09:00" },
+            { "round": 1, "agent_pick": { "id": "c3", "label": "겨울 설렘 어쿠스틱 96bpm" }, "action": "교체", "chosen": { "id": "c4", "label": "라이트 코믹 리듬 112bpm" }, "at": "2026-12-08T09:21:00+09:00" }
+          ]
+        }
+      },
+      "화면 효과": {
+        "state": "후보 준비",
+        "round": 0,
+        "rejections": [],
+        "preselection": { "agent_pick": { "id": "c1", "label": "자막 전환마다 팝인(스케일 바운스)" } }
+      },
+      "컷 전환 트랜지션": {
+        "state": "후보 준비",
+        "round": 0,
+        "rejections": [],
+        "preselection": { "agent_pick": { "id": "c2", "label": "후쉬 + 0.2초 화이트 플래시" } }
+      }
+    }
+  },
+  "ch-issue-myth-2026-12-07": {
+    "channel": "ch-issue-myth",
+    "status": "완료",
+    "elements": {
+      "훅": { "state": "선택 완료", "round": 0, "rejections": [] },
+      "배경 스타일": { "state": "스타일 바꾸기", "round": 2, "rejections": ["너무 어둡다", "채널 톤과 안 맞다"] }
+    }
+  }
+}

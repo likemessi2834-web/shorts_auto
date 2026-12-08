@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:shorts-auto:schema:timeline",
+  "title": "timeline.json — 편집 타임라인 (render/·OpenChatCut 패치 대상)",
+  "description": "script/가 만들고 render/와 OpenChatCut(MCP)이 패치한다. 편집 연산(op)은 docs/04 §1 표준 편집 용어와 1:1로 대응한다(title = 표준 용어). 시간 단위는 초.",
+  "type": "object",
+  "required": ["job_id", "variant", "revision", "aspect_ratio", "duration_sec", "voice", "scenes", "lines", "edits", "patches"],
+  "additionalProperties": false,
+  "properties": {
+    "job_id": { "$ref": "#/$defs/job_id" },
+    "variant": { "enum": ["A", "B"], "description": "A = 원본, B = A/B 테스트 비교본(ab_test.schema.json)" },
+    "revision": {
+      "description": "현재 타임라인 리비전. 패치가 반영될 때마다 1씩 올라가며 Rollback 기준이 된다.",
+      "type": "integer",
+      "minimum": 0
+    },
+    "aspect_ratio": { "const": "9:16" },
+    "duration_sec": { "type": "number", "exclusiveMinimum": 0 },
+    "preset": { "type": "string", "description": "config/channels.json의 채널 비주얼 프리셋 id (채널당 2~4종)" },
+    "direction": {
+      "description": "연출 요소 이름 → 선택된 후보 label. job.schema.json elements와 같은 이름을 쓰며 새 연출 요소도 그대로 추가된다.",
+      "type": "object",
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "voice": { "$ref": "#/$defs/voice" },
+    "scenes": { "type": "array", "items": { "$ref": "#/$defs/scene" } },
+    "lines": { "type": "array", "items": { "$ref": "#/$defs/line" } },
+    "captions": { "type": "array", "items": { "$ref": "#/$defs/caption" } },
+    "audio": { "$ref": "#/$defs/audio" },
+    "edits": { "type": "array", "items": { "$ref": "#/$defs/edit" } },
+    "patches": { "type": "array", "items": { "$ref": "#/$defs/patch" } }
+  },
+  "allOf": [
+    {
+      "description": "단일 보이스면 모든 대사는 Voice A",
+      "if": { "properties": { "voice": { "properties": { "mode": { "const": "single" } } } } },
+      "then": { "properties": { "lines": { "items": { "properties": { "voice": { "const": "A" } } } } } }
+    },
+    {
+      "description": "보이스 변주(voice_switch)는 이중 합성에서만 쓴다",
+      "if": {
+        "required": ["edits"],
+        "properties": { "edits": { "contains": { "properties": { "op": { "const": "voice_switch" } }, "required": ["op"] } } }
+      },
+      "then": { "properties": { "voice": { "properties": { "mode": { "const": "dual" } } } } }
+    }
+  ],
+  "$defs": {
+    "job_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "sec": { "type": "number", "minimum": 0 },
+    "scene_id": { "type": "string", "pattern": "^sc_[0-9]{2,}$" },
+    "voice_profile": {
+      "type": "object",
+      "required": ["role", "profile"],
+      "additionalProperties": false,
+      "properties": {
+        "role": { "enum": ["main", "narration"], "description": "main = Voice A(메인), narration = Voice B(해설)" },
+        "profile": { "type": "string", "minLength": 1, "description": "로컬 TTS 보이스 프로필 id (/voices)" }
+      }
+    },
+    "voice": {
+      "description": "단일 보이스가 기본, 이중 합성(Voice A 메인 + Voice B 해설)도 지원",
+      "type": "object",
+      "required": ["mode", "voices"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "enum": ["single", "dual"], "default": "single" },
+        "voices": {
+          "type": "object",
+          "required": ["A"],
+          "additionalProperties": false,
+          "properties": {
+            "A": { "allOf": [{ "$ref": "#/$defs/voice_profile" }, { "properties": { "role": { "const": "main" } } }] },
+            "B": { "allOf": [{ "$ref": "#/$defs/voice_profile" }, { "properties": { "role": { "const": "narration" } } }] }
+          }
+        }
+      },
+      "if": { "properties": { "mode": { "const": "dual" } } },
+      "then": { "properties": { "voices": { "required": ["A", "B"] } } },
+      "else": { "properties": { "voices": { "not": { "required": ["B"] } } } }
+    },
+    "scene": {
+      "type": "object",
+      "required": ["id", "start", "end"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/scene_id" },
+        "start": { "$ref": "#/$defs/sec" },
+        "end": { "$ref": "#/$defs/sec" },
+        "source": { "type": "string", "description": "영상 소스 경로 또는 media/ 참조" }
+      }
+    },
+    "line": {
+      "description": "대본 한 줄(TTS 단위)과 보이스 태그",
+      "type": "object",
+      "required": ["id", "start", "end", "text", "voice"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^ln_[0-9]{2,}$" },
+        "scene": { "$ref": "#/$defs/scene_id" },
+        "start": { "$ref": "#/$defs/sec" },
+        "end": { "$ref": "#/$defs/sec" },
+        "text": { "type": "string", "minLength": 1 },
+        "voice": { "enum": ["A", "B"] }
+      }
+    },
+    "caption": {
+      "type": "object",
+      "required": ["id", "start", "end", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^cap_[0-9]{2,}$" },
+        "start": { "$ref": "#/$defs/sec" },
+        "end": { "$ref": "#/$defs/sec" },
+        "text": { "type": "string", "minLength": 1 },
+        "line": { "type": "string", "description": "정렬된 대사 id (ln_xx)" }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bgm": {
+          "type": "object",
+          "required": ["ref"],
+          "additionalProperties": false,
+          "properties": {
+            "ref": { "type": "string", "minLength": 1 },
+            "gain_db": { "type": "number" }
+          }
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["at", "ref"],
+            "additionalProperties": false,
+            "properties": {
+              "at": { "$ref": "#/$defs/sec" },
+              "ref": { "type": "string", "minLength": 1, "description": "sensory_sfx.json 항목 id 또는 파일" },
+              "label": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "op": {
+      "description": "표준 편집 용어(docs/04 §1)와 1:1. 용어가 추가되면 여기에 같은 형식으로 추가한다.",
+      "oneOf": [
+        { "const": "jump_cut", "title": "점프 컷", "description": "A. 컷 & 리듬" },
+        { "const": "fast_cut", "title": "패스트 컷", "description": "A. 컷 & 리듬" },
+        { "const": "pattern_interrupt", "title": "패턴 인터럽트", "description": "A. 컷 & 리듬" },
+        { "const": "match_cut", "title": "매치 컷", "description": "A. 컷 & 리듬" },
+        { "const": "before_after_split", "title": "비포/애프터 분할", "description": "A. 컷 & 리듬" },
+        { "const": "punch_in", "title": "펀치인 (줌인)", "description": "B. 카메라 & 모션" },
+        { "const": "zoom_out", "title": "줌아웃", "description": "B. 카메라 & 모션" },
+        { "const": "b_roll", "title": "B-roll 삽입", "description": "B. 카메라 & 모션" },
+        { "const": "callout", "title": "콜아웃 강조", "description": "B. 카메라 & 모션" },
+        { "const": "motion_card", "title": "모션 카드", "description": "B. 카메라 & 모션" },
+        { "const": "pop_in_bounce", "title": "팝인 / 스케일 바운스", "description": "B. 카메라 & 모션" },
+        { "const": "top_caption", "title": "상단 고정 캡션", "description": "C. 자막 & 타이포" },
+        { "const": "accent_color", "title": "보색 강조", "description": "C. 자막 & 타이포" },
+        { "const": "caption_invert", "title": "자막 반전", "description": "C. 자막 & 타이포" },
+        { "const": "keyword_popup", "title": "키워드 팝업", "description": "C. 자막 & 타이포" },
+        { "const": "voice_switch", "title": "보이스 변주", "description": "D. 음향 & 보이스 (이중 합성 전용)" },
+        { "const": "pause_insert", "title": "휴지 삽입", "description": "D. 음향 & 보이스" },
+        { "const": "speed_adjust", "title": "속도 조절", "description": "D. 음향 & 보이스" },
+        { "const": "ducking", "title": "덕킹 (Ducking)", "description": "D. 음향 & 보이스" },
+        { "const": "whoosh_pop", "title": "후쉬 / 팝", "description": "D. 음향 & 보이스" },
+        { "const": "sound_cut", "title": "사운드 컷", "description": "D. 음향 & 보이스" },
+        { "const": "hook_swap", "title": "초두 훅 교체", "description": "E. 스토리·쇼핑 전환·테스트 & 복구" },
+        { "const": "soft_bridge", "title": "소프트 브릿지", "description": "E. 스토리·쇼핑 전환·테스트 & 복구" },
+        { "const": "social_proof_badge", "title": "사회적 증거 배지", "description": "E. 스토리·쇼핑 전환·테스트 & 복구" },
+        { "const": "ab_variant", "title": "A/B 버전(B) 생성", "description": "E. B버전 생성 요청. 결과는 ab_test.schema.json 레코드" },
+        { "const": "patch_decision", "title": "승인 / 수정 / 거부", "description": "E. 패치 결정. 상태는 patches[].status에 기록" }
+      ]
+    },
+    "edit": {
+      "type": "object",
+      "required": ["id", "op", "start"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^ed_[0-9]{2,}$" },
+        "op": { "$ref": "#/$defs/op" },
+        "start": { "$ref": "#/$defs/sec" },
+        "end": { "$ref": "#/$defs/sec" },
+        "target": { "type": "string", "description": "대상 scene/line/caption id" },
+        "params": {
+          "description": "op별 세부 값(배율·배속·색 프리셋·길이 등). op별 세부 스키마는 render/ T-17에서 정한다.",
+          "type": "object"
+        },
+        "patch": { "type": "string", "description": "이 편집을 만든 패치 id (pt_xx). 없으면 초기 생성분" }
+      }
+    },
+    "patch": {
+      "description": "Prompt-to-Edit 패치 1건. 대기 → 승인 / 수정(재지시) / 거부(Revoke·Rollback)",
+      "type": "object",
+      "required": ["id", "instruction", "base_revision", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^pt_[0-9]{2,}$" },
+        "instruction": { "type": "string", "minLength": 1, "description": "사용자의 표준 용어 수정 지시" },
+        "ops": { "type": "array", "items": { "$ref": "#/$defs/op" }, "description": "지시에서 해석된 표준 용어" },
+        "base_revision": { "type": "integer", "minimum": 0, "description": "패치 적용 전 리비전 (Revoke 시 복원 지점)" },
+        "result_revision": { "type": "integer", "minimum": 0 },
+        "status": { "enum": ["대기", "승인", "수정", "거부"] },
+        "revise_instruction": { "type": "string", "minLength": 1, "description": "수정 선택 시 재수정 지시" },
+        "rollback_to_revision": { "type": "integer", "minimum": 0, "description": "거부 시 base_revision보다 이전으로 롤백할 때만" },
+        "created_at": { "type": "string", "format": "date-time" },
+        "decided_at": { "type": "string", "format": "date-time" }
+      },
+      "allOf": [
+        { "if": { "properties": { "status": { "const": "수정" } } }, "then": { "required": ["revise_instruction"] } },
+        { "if": { "properties": { "status": { "const": "대기" } } }, "then": { "not": { "required": ["decided_at"] } } },
+        { "if": { "properties": { "status": { "not": { "const": "거부" } } } }, "then": { "not": { "required": ["rollback_to_revision"] } } }
+      ]
+    }
+  }
+}

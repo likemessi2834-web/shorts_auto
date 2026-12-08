@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:shorts-auto:schema:ab_test",
+  "title": "A/B 테스트 레코드 (B버전 1건)",
+  "description": "승인 직후 제안된 B버전과 성과 비교 (docs/02 FR-09, docs/01 §4). 성과 수치는 업로드 후 YouTube Studio 캡처본에서 채운다.",
+  "type": "object",
+  "required": ["source_job", "variant", "variation", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "source_job": {
+      "description": "A버전 job id",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "variant": { "const": "B" },
+    "variation": {
+      "type": "object",
+      "required": ["type", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "description": "변주 종류. 시작 목록 외 새 종류도 snake_case로 추가할 수 있다.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "examples": ["ranking_order", "narrative_structure", "hook_swap"]
+        },
+        "description": { "type": "string", "minLength": 1 },
+        "narrative_structure": { "type": "string", "description": "전개 구조 변주일 때 narrative_structures.json id" }
+      }
+    },
+    "timeline": { "type": "string", "description": "B버전 timeline.json 경로 (variant = B)" },
+    "status": {
+      "description": "진행 = 제작·업로드·측정 중, 완료 = A·B 성과 입력 끝",
+      "enum": ["진행", "완료"]
+    },
+    "created_at": { "type": "string", "format": "date-time" },
+    "results": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "a": { "$ref": "#/$defs/metrics" },
+        "b": { "$ref": "#/$defs/metrics" },
+        "winner": { "enum": ["A", "B", "무승부"] },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "if": { "properties": { "status": { "const": "완료" } } },
+  "then": { "required": ["results"], "properties": { "results": { "required": ["a", "b"] } } },
+  "$defs": {
+    "metrics": {
+      "description": "Studio 캡처본 수치. 아직 모르는 값은 null.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "retention_pct": {
+          "description": "평균 지속률 %. 자동 루프 영상은 100을 넘을 수 있다.",
+          "type": ["number", "null"],
+          "minimum": 0
+        },
+        "views": { "type": ["integer", "null"], "minimum": 0 },
+        "swiped_away_pct": {
+          "description": "스와이프하여 넘김 비율 %",
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "captured_at": { "type": "string", "format": "date-time" },
+        "source": { "enum": ["studio_capture", "manual", "analytics_api"] }
+      }
+    }
+  }
+}
