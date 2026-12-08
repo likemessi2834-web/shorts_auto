@@ -108,14 +108,31 @@ def draft(job_id: str, n: int = 3, call: Optional[Caller] = None, index: Optiona
     picks = S.resolve_picks(plan, index)
     spec = build_spec(plan, picks, kb, el, opened["channel"], n)
     result, attempts = generate(spec, call or default_call)
-    cands = []
-    for i, c in enumerate(result["top"], 1):
-        cand = {"job_id": job_id, "element": SCRIPT, "id": f"s{i}", "agent_pick": c is result["chosen"],
-                "voice_mode": spec["voice_mode"], "chars_per_sec": spec["cps"], "line_gap_s": spec["gap"],
-                "est_duration_s": c["lines"][-1]["end_s"], "plan_end_s": spec["end_s"], "inputs": picks,
-                "reason": c["reason"], "log": c["log"], "lines": c["lines"]}
-        S.check_schema(S.SCRIPT_SCHEMA, cand, "대본 후보")
-        cands.append(cand)
+    cands = script_candidates(job_id, spec, result, picks)
+    pick = store_scripts(job_id, cands, result["reason"], index)
+    return {"job_id": job_id, "picks": picks, "candidates": cands, "agent_pick": dict(pick, reason=result["reason"]),
+            "attempts": attempts, "dropped": result["dropped"]}
+
+
+def script_candidate(job_id: str, spec: Dict[str, Any], c: Dict[str, Any], cid: str, agent_pick: bool,
+                     inputs: Dict[str, Any]) -> Dict[str, Any]:
+    """규칙을 통과한 대본 1개 → script.schema.json 형식(검증까지). 스타일 바꾸기·B버전(T-11)도 쓴다."""
+    cand = {"job_id": job_id, "element": SCRIPT, "id": cid, "agent_pick": agent_pick,
+            "voice_mode": spec["voice_mode"], "chars_per_sec": spec["cps"], "line_gap_s": spec["gap"],
+            "est_duration_s": c["lines"][-1]["end_s"], "plan_end_s": spec["end_s"], "inputs": inputs,
+            "reason": c["reason"], "log": c["log"], "lines": c["lines"]}
+    S.check_schema(S.SCRIPT_SCHEMA, cand, "대본 후보")
+    return cand
+
+
+def script_candidates(job_id: str, spec: Dict[str, Any], result: Dict[str, Any], picks: Dict[str, Any],
+                      prefix: str = "s") -> List[Dict[str, Any]]:
+    return [script_candidate(job_id, spec, c, f"{prefix}{i}", c is result["chosen"], picks)
+            for i, c in enumerate(result["top"], 1)]
+
+
+def store_scripts(job_id: str, cands: List[Dict[str, Any]], reason: str, index: Optional[Path] = None) -> Dict[str, str]:
+    """대본 후보 파일(<id>.json + <id>.tts.json)을 쓰고 후보 준비로. 에이전트 1순위 {id, label}을 돌려준다."""
     files: Dict[str, Any] = {}
     for c in cands:
         files[c["id"]] = c
@@ -123,9 +140,8 @@ def draft(job_id: str, n: int = 3, call: Optional[Caller] = None, index: Optiona
     S.write_candidates(job_id, SCRIPT, files, index)
     top = next(c for c in cands if c["agent_pick"])
     pick = {"id": top["id"], "label": _label(top)}
-    S.jobs.candidates_ready(job_id, SCRIPT, agent_pick=pick, reason=result["reason"], index=index)
-    return {"job_id": job_id, "picks": picks, "candidates": cands, "agent_pick": dict(pick, reason=result["reason"]),
-            "attempts": attempts, "dropped": result["dropped"]}
+    S.jobs.candidates_ready(job_id, SCRIPT, agent_pick=pick, reason=reason, index=index)
+    return pick
 
 
 def build_timeline(job_id: str, index: Optional[Path] = None, knowledge_dir: Optional[Path] = None) -> Dict[str, Any]:
