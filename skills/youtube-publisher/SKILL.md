@@ -8,7 +8,7 @@ description: 유튜브 채널 개설·설정, A/B 쇼츠 두 편 예약 게시, 
 
 # 유튜브 게시 스킬 (T-070, DEC-049)
 
-도구는 `src/yt_publisher.py` 하나다. 명령은 4개이고, 각 명령은 **처음부터 끝까지 한 번에** 돈다.
+도구는 같은 폴더의 `yt_publisher.py` 하나다. 명령은 4개이고, 각 명령은 **처음부터 끝까지 한 번에** 돈다.
 단계마다 화면을 확인하며 오가지 않는다(창 왔다 갔다 금지). 진행은 `upload_log.json`에 남는다.
 
 ## 0. 시작 전에 확인
@@ -20,16 +20,16 @@ description: 유튜브 채널 개설·설정, A/B 쇼츠 두 편 예약 게시, 
 ## 1. 명령
 
 ```
-python src/yt_publisher.py setup   --account <계정>
-python src/yt_publisher.py publish --account <계정> --a <A 폴더> --b <B 폴더> [--date YYYY-MM-DD] [--times HH:MM,HH:MM] [--file-a 파일 --file-b 파일] [--wait-comment]
-python src/yt_publisher.py comment --account <계정> --dir <폴더>
-python src/yt_publisher.py collect --account <계정> [--dir <폴더>]
+python skills/youtube-publisher/yt_publisher.py setup   --account <계정>
+python skills/youtube-publisher/yt_publisher.py publish --account <계정> --a <A 폴더> --b <B 폴더> [--date YYYY-MM-DD] [--times HH:MM,HH:MM] [--file-a 파일 --file-b 파일] [--wait-comment]
+python skills/youtube-publisher/yt_publisher.py comment --account <계정> --dir <폴더>
+python skills/youtube-publisher/yt_publisher.py collect --account <계정> [--dir <폴더>]
 ```
 
 - **setup**: 프로필 사진·배너·채널 설명·링크(맞춤설정 > 프로필, 마지막에 '게시'), 거주 국가·키워드·시청자층 '아동용 아님'(설정 > 채널), 업로드 기본값 카테고리·언어(설정 > 업로드 기본 설정). 이미 된 항목은 건너뛴다. 채널 이름·핸들은 채널을 처음 만들 때 사용자 확인 후 정한다.
 - **publish**: A/B 두 편을 그날 `publish_times` 두 시각(기본 19:00·21:00)에 예약한다. **먼저 올리는 쪽은 날짜마다 번갈아**(짝수 날 A 먼저). 예약은 저장 후 편집 화면을 다시 열어 날짜·시각을 읽고, 다르면 고친다. 결과(video_id, 게시 시각)는 각 폴더 `meta.json`의 `youtube`에 쓴다. 이미 올린 폴더는 건너뛴다. `--times 14:00,16:00`을 주면 이번 실행만 `publish_times` 대신 그 두 시각을 쓴다(기본값은 그대로, 번갈아 규칙도 그대로). 예약이어야 하는데 읽은 공개 상태가 예약이 아니면(`NOT_SCHEDULED`) 경고를 남기고 멈춘다(사람이 확인). `--wait-comment`면 각 게시 6분 뒤 고정댓글까지 단다(그동안 PC를 켜 둠).
 - **comment**: 쇼츠 화면의 **댓글 패널**에서 고정댓글을 달고 고정한다. 같은 댓글이 있으면 다시 달지 않는다.
-- **collect**: 게시 후 24시간·72시간·7일이 지난 영상의 성과를 `data/shorts_db.sqlite`의 `performance_metrics`에 넣는다(조회수, 본 시청자 비율, 평균 조회율, 좋아요, 구독 증가, 원문 일부). 같은 창 다시 돌려도 중복 없음. DB를 쓰기 전 `git pull`, 09:00~09:30에는 돌리지 않는다(CLAUDE.md 3-1).
+- **collect**: 게시 후 24시간·72시간·7일이 지난 영상의 성과를 `download/data/shorts_db.sqlite`의 `performance_metrics`에 넣는다(조회수, 본 시청자 비율, 평균 조회율, 좋아요, 구독 증가, 원문 일부). 같은 창 다시 돌려도 중복 없음. DB를 쓰기 전 `git pull`.
   - (맥락 안내, 규칙 아님) 새 채널은 업로드 직후 급상승 뒤 급락하거나 며칠 동안 전 영상이 같이 낮은 날이 흔하다는 경험담이 있다 [FD-0007]. 날짜가 다른 영상끼리의 차이에는 채널 전체 흐름이 섞인다. 비교는 같은 날 A/B 쌍의 7일 값(DEC-060)으로 하고, 한 쌍 결과로 규칙을 만들지 않는다.
   - (T-097) 처음 만든 표가 '72h'를 막아 성과가 저장되지 않던 문제를 `ensure_metric_columns`가 한 번 고친다 [FD-0014].
 

@@ -1,7 +1,7 @@
 ---
 id: routing
-version: 1
-updated: 2026-12-07
+version: 2
+updated: 2026-12-08
 owner: neon
 ---
 
@@ -15,6 +15,12 @@ owner: neon
 | carbon | opus | 구현 설계, 복잡한 구현 |
 | hydrogen | sonnet | 정해진 범위의 구현과 작성 |
 | gemini | 웹 (neon/carbon이 브라우저로 조작) | 브리프 기반 단순 작업 |
+
+## Antigravity 폴백
+- 메인 오케스트레이터는 Claude다. 역할별 모델은 `config/routing.json`이 정본이다.
+- `antigravity.status`가 `available`이면 각 역할의 `primary`, `exhausted`이면 `fallback`(Claude 모델군)을 쓴다. 상태는 사용자가 알려 주면 바꾼다.
+- 프로그램은 `scripts/llm.py`의 `model_for(역할)`로 모델을 고른다. Claude API로 부를 수 없는 모델(gemini 웹)은 항상 fallback이 대신한다.
+- 대화형 세션에서는 Claude 세션이 neon을 대신하고, carbon·hydrogen 일은 Opus·Sonnet 하위 에이전트에 브리프로 맡긴다.
 
 ## 공통 원칙
 - 결과를 검증하는 비용이 직접 하는 비용보다 작을 때만 아래로 넘긴다.
@@ -52,4 +58,5 @@ owner: neon
 - 같은 유형의 작업에 새 브리프를 만들지 않고 기존 브리프를 고친다.
 
 ## changelog
+- v2 (2026-12-08): Antigravity 폴백 규칙과 config/routing.json 추가(T-01)
 - v1 (2026-12-07): 최초 작성

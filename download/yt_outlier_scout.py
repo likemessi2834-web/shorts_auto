@@ -1,10 +1,10 @@
 """v1.2.0 Route 1·2·3-A: YouTube Data API v3로 이상치·급상승·키워드 후보를 모아 00_scout_candidates.json을 만든다.
 
 사용:
-  python scripts/yt_outlier_scout.py --mode channel  [--out <폴더>]            # Route 1 기본(상시)
-  python scripts/yt_outlier_scout.py --mode trending [--out <폴더>]            # Route 1 보조(search 최대 3회)
-  python scripts/yt_outlier_scout.py --mode keyword --keywords "키1,키2" [--out <폴더>]  # Route 2·3-A(키워드당 1회, 최대 5개)
-  python scripts/yt_outlier_scout.py --bootstrap-longform                      # 롱폼 시드 채널 초기 등록(search 3회)
+  python download/yt_outlier_scout.py --mode channel  [--out <폴더>]            # Route 1 기본(상시)
+  python download/yt_outlier_scout.py --mode trending [--out <폴더>]            # Route 1 보조(search 최대 3회)
+  python download/yt_outlier_scout.py --mode keyword --keywords "키1,키2" [--out <폴더>]  # Route 2·3-A(키워드당 1회, 최대 5개)
+  python download/yt_outlier_scout.py --bootstrap-longform                      # 롱폼 시드 채널 초기 등록(search 3회)
 
 - 키: .env YOUTUBE_API_KEY(출력·기록 안 함). 쿼터는 collector의 하루 상한·사용량 기록(api_usage)을 같이 쓴다.
 - 비용: channel = 채널당 playlistItems 1 + videos 1유닛, trending/keyword = search 100유닛/회 + videos 1유닛.
@@ -23,12 +23,12 @@ from pathlib import Path
 from typing import Dict, List
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "download"))
 import collector as C  # noqa: E402
 
-SEED_PATH = ROOT / "data" / "seed_channels.json"
-EXCLUDED_PATH = ROOT / "data" / "scout_excluded.json"
-DB = ROOT / "data" / "shorts_db.sqlite"
+SEED_PATH = ROOT / "download" / "data" / "seed_channels.json"
+EXCLUDED_PATH = ROOT / "download" / "data" / "scout_excluded.json"
+DB = ROOT / "download" / "data" / "shorts_db.sqlite"
 TOP_N = 5
 MAX_TRENDING_SEARCH = 3
 MAX_KEYWORDS = 5

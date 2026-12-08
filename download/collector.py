@@ -1,7 +1,7 @@
 ﻿"""
-레퍼런스 수집기 (T-055). YouTube Data API v3 + SQLite(data/shorts_db.sqlite).
+레퍼런스 수집기 (T-055). YouTube Data API v3 + SQLite(download/data/shorts_db.sqlite).
 
-한 줄 실행(클라우드 예약용):  python src/collector.py --run-all
+한 줄 실행(손으로, 예약 수집은 2026-12-08 중단):  python download/collector.py --run-all
   = 채널 발굴(--discover) -> 채널별 수집(쇼츠 180초 이하 + 롱폼) -> 일일 스냅숏(--daily) -> 요약 로그
 
 명령
@@ -32,9 +32,9 @@ from db import get_connection, init_db
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 SAMPLES_DIR = ROOT_DIR / "learning" / "samples"
-KEYWORDS_PATH = ROOT_DIR / "data" / "discover_keywords.json"
-RULES_PATH = ROOT_DIR / "data" / "channel_rules.json"   # 채널 제외 목록 + 조회수 상한 필터 채널 (T-055b)
-LOG_DIR = ROOT_DIR / "data" / "logs"
+KEYWORDS_PATH = ROOT_DIR / "download" / "data" / "discover_keywords.json"
+RULES_PATH = ROOT_DIR / "download" / "data" / "channel_rules.json"   # 채널 제외 목록 + 조회수 상한 필터 채널 (T-055b)
+LOG_DIR = ROOT_DIR / "download" / "data" / "logs"
 
 # ---- 상한·기준 (AG-20, T-055) ----
 DAILY_UNIT_LIMIT = 8_000        # 하루 전체 API 유닛 상한 (같은 날 여러 번 실행해도 합산)
@@ -227,7 +227,7 @@ def learned_ids() -> set:
 
 # ---------------------------------------------------------------- 채널 규칙 (T-055b)
 def load_rules() -> Dict[str, Dict]:
-    """data/channel_rules.json: {"excluded": {채널ID: 사유}, "high_views_only": {채널ID: 사유}}. 없으면 빈 규칙."""
+    """download/data/channel_rules.json: {"excluded": {채널ID: 사유}, "high_views_only": {채널ID: 사유}}. 없으면 빈 규칙."""
     try:
         d = json.loads(RULES_PATH.read_text(encoding="utf-8-sig"))
     except Exception:

@@ -6,7 +6,7 @@ Follows Karpathy Guidelines: Simple, atomic SQLite storage with full traceabilit
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent.parent / "data" / "shorts_db.sqlite"
+DB_PATH = Path(__file__).resolve().parent / "data" / "shorts_db.sqlite"
 
 
 def get_connection() -> sqlite3.Connection:
