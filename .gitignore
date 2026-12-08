@@ -34,3 +34,6 @@ tools/
 # 생성 미디어(docs/files.md §5): 폴더만 유지
 media/*
 !media/.gitkeep
+
+# 하위 에이전트 임시 작업 공간(git worktree)
+.claude/worktrees/

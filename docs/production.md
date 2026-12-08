@@ -1,6 +1,6 @@
 ---
 id: production
-version: 4
+version: 5
 updated: 2026-12-08
 owner: neon
 ---
@@ -16,8 +16,8 @@ owner: neon
 - 하루에 진행하는 job은 채널 수만큼만 둔다. 전날 job이 끝나지 않았으면 새 job보다 먼저 보고한다.
 
 ## 2. job id
-- 형식: `[channel_name]-YYYY-MM-DD` (예: `lio-english-2026-12-08`)
-- `channel_name`은 영문 소문자와 하이픈만 쓰는 고정 이름이다. `config/channels.json`에 등록할 때 정한다.
+- 형식: `[channel_name]-YYYY-MM-DD` (예: `discovery-shop-2026-12-08`)
+- `channel_name`은 영문 소문자·숫자·하이픈만 쓰는 고정 이름이다. `config/channels.json`에 등록할 때 정한다.
 - 채널의 표시 이름이 바뀌어도 `channel_name`은 바꾸지 않는다. 바꾸면 기존 job id와 연결이 끊긴다.
 
 ## 3. 요소와 상태
@@ -25,7 +25,7 @@ owner: neon
 
 ### 연출 요소 자율 발굴 (확장 규칙)
 6대 연출 요소는 최소 시작 목록이며 고정 제한이 아니다. 구현·분석·RSI 중 품질이나 전환율을 높일 새 요소(예: 컷 전환 트랜지션, 컬러 그레이딩/필터, 크롭 프리셋, 루프 연결 방식)를 발견하면 에이전트가 항목에 추가한다.
-1. 새 항목은 `schemas/`, `prompts/knowledge/style_preferences.json`, 이 문서, 위자드 UI에 함께 반영하고 해당 changelog에 기록한다.
+1. 새 항목은 `schemas/`, `prompts/knowledge/style_preferences.json`, 이 문서, 위자드 UI에 함께 반영하고 해당 changelog에 기록한다. `schemas/job.schema.json`은 새 요소를 자동으로 받으므로 설명 목록(`core_direction_elements`)만 갱신한다.
 2. 새 항목도 "에이전트 1순위 선제안 → 불만족 시 사용자 교체 선택 → 수락/교체 이력 RSI 학습" 루프에 자동 편입한다.
 3. 구조를 크게 바꾸는 항목 추가는 PR 보고 시 추가 이유와 예상 효과를 한 줄로 함께 적는다.
 
@@ -66,8 +66,8 @@ job마다 다음을 기록한다. 이 파일 하나가 제작 상태의 정본�
 
 ```json
 {
-  "lio-english-2026-12-08": {
-    "channel": "lio-english",
+  "discovery-shop-2026-12-08": {
+    "channel": "discovery-shop",
     "status": "진행",
     "elements": {
       "훅": {
@@ -92,6 +92,7 @@ job마다 다음을 기록한다. 이 파일 하나가 제작 상태의 정본�
 - 이슈에는 근거로 해당 job id들과 반려 사유를 적는다.
 
 ## changelog
+- v5 (2026-12-08): 예시 채널을 실제 채널(discovery-shop)로, channel_name에 숫자 허용, 확장 규칙에 job 스키마 자동 수용 명시(T-03)
 - v4 (2026-12-08): 연출 요소 자율 발굴 확장 규칙 추가(6대 요소는 최소 목록, 새 요소도 선제안→교체→RSI 루프 편입)
 - v3 (2026-12-08): 6대 연출 요소 선제안→교체 선택 및 수락/교체 이력 RSI 학습 규칙 추가
 - v2 (2026-12-08): 'neon 재검토' 명칭을 '스타일 바꾸기'로 통일

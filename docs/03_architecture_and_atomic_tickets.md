@@ -1,6 +1,6 @@
 ---
 id: shorts-architecture-tickets
-version: 4
+version: 5
 updated: 2026-12-08
 owner: neon
 ---
@@ -32,7 +32,7 @@ media/       # [git 제외] media/index.json + media/<job id>/<요소>/{candidat
 | Day | ID | 이슈 제목 (브랜치 요약) | 범위 (잠금) | 담당 | 완료 기준 (DoD) |
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | **D1** | T-01 | 모노레포·`LOCKS.md`·`skills/`·Claude 오케스트레이터 | 루트, `docs/` 🔒 | `neon` | 디렉토리 11종 생성, Antigravity→Claude 자동 폴백 설정 |
-| D1 | T-02 | `config/channels.json`(채널당 2~4 프리셋) & 어댑터 | `config/` 🔒 | `neon` | 3채널 × 멀티 보색·폰트·템플릿 프리셋 로드 통과 |
+| D1 | T-02 | `config/channels.json`(채널당 2~4 프리셋) & 어댑터 | `config/` 🔒 | `neon` | 4채널 × 멀티 보색·폰트·템플릿 프리셋 로드 통과 |
 | D1 | T-03 | `schemas/` 계약(`analysis`, `timeline`, `job`, `ab_test`) | `schemas/` 🔒 | `carbon` | 샘플 JSON 스키마 검증 100% 통과 |
 | D1 | T-04 | `prompts/knowledge/` 동적 DB(하드코딩 제거) & 브리프 | `prompts/` 🔒 | `hydrogen` | 전개구조·훅·SFX 동적 DB 분리, 출처 워터마크 허용 반영 |
 | **D2** | T-05 | `media/index.json` Job 상태 머신·`스타일 바꾸기`·Rollback | `studio/` | `carbon` | 2회 반려→`스타일 바꾸기` 전환·Revoke·Rollback 테스트 |
@@ -55,12 +55,13 @@ media/       # [git 제외] media/index.json + media/<job id>/<요소>/{candidat
 | D6 | T-22 | `studio/` 보이스 라이브러리(`/voices`) 원클릭 등록 UI | `studio/` | `hydrogen` | MP4 드래그앤드롭→즉시 프로필 등록·미리듣기 성공 |
 | D6 | T-23 | `studio/` Studio 캡처본 RSI 분석기 & 지속률 진단 | `studio/` | `carbon` | 캡처 지표+연출 수락/교체 이력 분석→`style_preferences.json` RSI 갱신 |
 | D6 | T-24 | `skills/` 3회 반복 스킬화 & 스킬 업데이트 자동 감지기 | `skills/`, `prompts/` 🔒 | `neon` | 반복 패턴 3회 감지→스킬 생성·기존 스킬 수정 제안 통과 |
-| **D7** | T-25 | 3개 채널 파일럿 3편 + A/B 버전 1편 E2E 제작 검증 | 전체(검수) | `neon` | 3채널 각 1편 + B버전 1편 완성 MP4·싱크 검증 통과 |
+| **D7** | T-25 | 4개 채널 파일럿 4편 + A/B 버전 1편 E2E 제작 검증 | 전체(검수) | `neon` | 4채널 각 1편 + B버전 1편 완성 MP4·싱크 검증 통과 |
 | D7 | T-26 | 장애 롤백 가드 & 30일 경과 중간 미디어 자동 정리 | `studio/`, `render/` | `hydrogen` | 오류 주입 시 스냅샷 보존·30일 경과 파일 삭제 확인 |
 | D7 | T-27 | `start_studio.sh` & AGPL 로컬 자동 설치 분리 스크립트 | 루트, `scripts/` | `hydrogen` | 1줄 기동 및 배포용 외부 의존성 로컬 설치 분리 검증 |
 | D7 | T-28 | API 어댑터 전환 점검 & 1주차 실전 운영 최종 승인 | `config/` 🔒, `docs/` 🔒 | `neon` | 전체 테스트 통과, 개발 전용 모드 분리 확인 후 완료 |
 
 ## changelog
+- v5 (2026-12-08): T-02·T-25 완료 기준을 기존 채널 4개 기준으로 수정
 - v4 (2026-12-08): T-20(6대 연출 선제안·교체 UI) 및 연출 제안 RSI(`style_preferences.json`) 반영
 - v3 (2026-12-07): Claude 오케스트레이터·Antigravity 폴백, `skills/` 자동 감지, 네이버 데이터랩·네이버/유튜브 어드바이저·뉴스 수집, 개발 전용 공동 분석(T-08), 순차 위자드·3지선다·A/B 테스트, AGPL 로컬 자동 설치 분리(T-27), `스타일 바꾸기` 반영
 - v2 (2026-12-07): `CLAUDE.md`, `tools.md`, `tickets.md`, `branching.md`, `routing.md` 반영
