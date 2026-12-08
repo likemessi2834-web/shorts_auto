@@ -1,0 +1,14 @@
+{
+  "_doc": "모델 라우팅 정본(docs/routing.md). antigravity.status가 available이면 각 역할의 primary, exhausted이면 fallback을 쓴다. Claude API로 부를 수 없는 모델(gemini-web)은 항상 fallback으로 대신한다. 상태는 사용자가 알려 주면 바꾼다.",
+  "orchestrator": "claude",
+  "antigravity": {
+    "status": "exhausted",
+    "updated": "2026-12-08"
+  },
+  "roles": {
+    "neon":     {"primary": "claude-fable-5-2",  "fallback": "claude-opus-5-5"},
+    "carbon":   {"primary": "claude-opus-5-5",   "fallback": "claude-opus-5-5"},
+    "hydrogen": {"primary": "claude-sonnet-5-5", "fallback": "claude-sonnet-5-5"},
+    "gemini":   {"primary": "gemini-web",        "fallback": "claude-sonnet-5-5"}
+  }
+}

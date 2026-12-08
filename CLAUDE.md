@@ -1,7 +1,7 @@
 ---
 id: claude-root
-version: 4
-updated: 2026-12-07
+version: 5
+updated: 2026-12-08
 owner: neon
 ---
 
@@ -32,15 +32,19 @@ owner: neon
 ## 디렉토리와 소유권
 
 ```
-download/   # yt-dlp 수집
+download/   # yt-dlp·소재 수집, YouTube Data API 레퍼런스 수집기와 DB(download/data/)
 analyze/    # 대본, 컷, 화면 분석
 script/     # 대본, 훅, 구성안
-render/     # 편집과 렌더링
+render/     # 편집과 렌더링, 소재(render/assets/: 채널 이미지·BGM·글꼴)
+studio/     # 로컬 웹 UI
+skills/     # 반복 작업 스킬 (skills/<이름>/SKILL.md, 예: youtube-publisher 업로드)
 schemas/    # 단계 간 데이터 스키마 (잠금)
-config/     # 설정, 라우팅 규칙 (잠금)
+config/     # 설정, 채널, 모델 라우팅 routing.json (잠금)
 prompts/    # 프롬프트, 브리프 (잠금)
 docs/       # 규칙 문서 (잠금)
 media/      # 생성 미디어 (git 제외)
+scripts/    # 공통 도구: Claude API 창구 llm.py·ask.py, 설치 스크립트
+WORST_REFERENCE/  # 2026-12-08 이전 업로드 82편 기록(성과 낮은 비교용)
 ```
 
 - 에이전트 하나는 한 단계 디렉토리만 맡고, 그 디렉토리만 수정한다.
@@ -58,6 +62,7 @@ media/      # 생성 미디어 (git 제외)
 8. **개발과 제작을 섞지 않는다.** 프로그램 수정은 GitHub 이슈로, 매일 영상 제작은 job 데이터로 관리한다. 이슈 없이 브랜치를 만들지 않는다.
 
 ## changelog
+- v5 (2026-12-08): 디렉토리 11종 + scripts/·WORST_REFERENCE/ 확정, 기존 자산 위치 반영(T-01)
 - v4 (2026-12-08): docs/01~05 설계·전략·레퍼런스 정본 링크 추가
 - v3 (2026-12-07): tickets.md, production.md 추가. 개발/제작 분리 규칙 추가
 - v2 (2026-12-07): 세부 규칙을 docs/로 분리. 충돌 즉시 해결, 단계당 브랜치 1개 규칙 추가

@@ -1,8 +1,9 @@
-"""RSI v1 공통: Claude API 호출(스킬 문서를 system으로 읽혀 JSON만 받는다).
+"""Claude API 공통 창구(메인 오케스트레이터 = Claude).
 
 - 키: 환경변수 ANTHROPIC_API_KEY, 없으면 프로젝트 루트 .env(git 제외)에서 읽는다. 키는 출력하지 않는다.
-- 모델: 기본 claude-opus-5-5 (RSI_MODEL 환경변수로 바꿀 수 있음).
-- 매 호출은 새 대화(독립 컨텍스트)다. shorts-qa-critic이 director의 대화를 보지 않게 하는 근거.
+- 모델: config/routing.json의 역할(neon·carbon·hydrogen·gemini)별 모델. Antigravity 한도가 소진(exhausted)이면
+  fallback(Claude 모델군)으로 자동 전환한다. LLM_MODEL 환경변수를 주면 그 모델로 고정한다.
+- 매 호출은 새 대화(독립 컨텍스트)다.
 """
 from __future__ import annotations
 
@@ -12,8 +13,20 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILLS = ROOT / ".claude" / "skills"
-MODEL = os.environ.get("RSI_MODEL", "claude-opus-5-5")
+SKILLS = ROOT / "skills"
+ROUTING = ROOT / "config" / "routing.json"
+
+
+def model_for(role: str = "carbon", routing: Optional[Path] = None) -> str:
+    """역할에 맞는 Claude 모델 이름. Antigravity가 available이면 primary, 아니면 fallback.
+    primary가 Claude API로 부를 수 없는 모델(claude-로 시작하지 않음)이면 fallback을 쓴다."""
+    if os.environ.get("LLM_MODEL"):
+        return os.environ["LLM_MODEL"]
+    cfg = json.loads((routing or ROUTING).read_text(encoding="utf-8"))
+    r = cfg["roles"][role]
+    available = cfg.get("antigravity", {}).get("status") == "available"
+    m = r["primary"] if available else r["fallback"]
+    return m if m.startswith("claude-") else r["fallback"]
 
 
 def _load_env() -> None:
@@ -67,11 +80,11 @@ def _check(resp) -> None:
 
 
 def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "high",
-              max_tokens: int = 16000) -> Dict[str, Any]:
+              max_tokens: int = 16000, role: str = "carbon") -> Dict[str, Any]:
     """구조화 출력(JSON 스키마 강제)으로 한 번 부른다. 거절 시 서버 측 대체 모델로 넘김(fallbacks=default)."""
     # 긴 출력(스토리보드 대본 4종 등)은 SDK가 스트리밍을 요구하므로 항상 스트리밍으로 받는다(결과는 같음).
     with client().beta.messages.stream(
-        model=MODEL,
+        model=model_for(role),
         max_tokens=max_tokens,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
@@ -85,13 +98,13 @@ def call_json(system: str, user: str, schema: Dict[str, Any], effort: str = "hig
 
 
 def call_research(system: str, user: str, max_searches: int = 8, effort: str = "high",
-                  max_tokens: int = 16000) -> str:
+                  max_tokens: int = 16000, role: str = "carbon") -> str:
     """웹 검색(서버 도구)으로 자료를 모아 글로 받는다. pause_turn이면 이어서 돌린다."""
     tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": max_searches}]
     messages: List[Dict[str, Any]] = [{"role": "user", "content": user}]
     for _ in range(6):
         resp = client().beta.messages.create(
-            model=MODEL,
+            model=model_for(role),
             max_tokens=max_tokens,
             betas=["server-side-fallback-2026-07-01"],
             fallbacks="default",

@@ -9,11 +9,11 @@ temp/
 __pycache__/
 node_modules/
 
-# DB: 레퍼런스 DB(data/shorts_db.sqlite)만 저장소에 포함(DEC-040), 나머지·저널은 제외
+# DB: 레퍼런스 DB(download/data/shorts_db.sqlite)만 저장소에 포함, 나머지·저널은 제외
 *.sqlite
-!data/shorts_db.sqlite
+!download/data/shorts_db.sqlite
 *.sqlite-journal
-data/logs/
+download/data/logs/
 
 # 영상·음성 등 대용량 산출물 (체크포인트 JSON·srt는 추적)
 output/**/*.mp4
@@ -30,3 +30,7 @@ WORST_REFERENCE/**/*.png
 .browser/
 upload/
 tools/
+
+# 생성 미디어(docs/files.md §5): 폴더만 유지
+media/*
+!media/.gitkeep

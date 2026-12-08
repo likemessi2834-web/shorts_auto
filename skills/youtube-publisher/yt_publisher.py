@@ -4,10 +4,10 @@ Runs on the PC that uploads (its own logged-in Chrome profile). Account values c
 config/accounts.json -> accounts[].youtube (no channel ids or paths in code, AG-37).
 One Chrome window, one tab, reused for every step; each command runs start to finish without asking.
 
-  python src/yt_publisher.py setup   --account ch4_mix
-  python src/yt_publisher.py publish --account ch4_mix --a <output dir> [--date 2026-11-14] [--times 14:00] [--file-a x.mp4]  (B버전 --b/--file-b는 비활성, patch_log v1.0.0) [--wait-comment]
-  python src/yt_publisher.py comment --account ch4_mix --dir <output dir>
-  python src/yt_publisher.py collect --account ch4_mix [--dir <output dir>]
+  python skills/youtube-publisher/yt_publisher.py setup   --account ch4_mix
+  python skills/youtube-publisher/yt_publisher.py publish --account ch4_mix --a <output dir> [--date 2026-11-14] [--times 14:00] [--file-a x.mp4]  (B버전 --b/--file-b는 비활성, patch_log v1.0.0) [--wait-comment]
+  python skills/youtube-publisher/yt_publisher.py comment --account ch4_mix --dir <output dir>
+  python skills/youtube-publisher/yt_publisher.py collect --account ch4_mix [--dir <output dir>]
 
 Every run appends steps to <output dir>/upload_log.json (or temp/yt_publisher/<account>.json for setup).
 Pitfalls handled (found 2026-11-13, T-069): schedule date defaults to tomorrow -> set and read back;
@@ -28,7 +28,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 KST = dt.timezone(dt.timedelta(hours=9))
 DEFAULT_CHROME = {
     "Darwin": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -619,7 +619,7 @@ def cmd_collect(acc: dict, page, args, log: Log):
     bases = [ROOT / top / acc["account_code"] for top in ("output", "WORST_REFERENCE")]
     dirs = [Path(args.dir)] if args.dir else sorted(
         p for b in bases if b.is_dir() for p in b.iterdir() if (p / "meta.json").is_file())
-    con = sqlite3.connect(ROOT / "data/shorts_db.sqlite")
+    con = sqlite3.connect(ROOT / "download/data/shorts_db.sqlite")
     ensure_metric_columns(con)
     now = dt.datetime.now(KST)
     for d in dirs:
