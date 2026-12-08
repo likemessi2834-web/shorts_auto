@@ -9,7 +9,8 @@
 - **Claude API**: `src/rsi_llm.py`, `src/rsi_ask.py` — 열쇠 `ANTHROPIC_API_KEY`
 - **유튜브 데이터 API**: `src/collector.py`, `src/db.py`, `scripts/yt_outlier_scout.py` — 열쇠 `YOUTUBE_API_KEY`
   - 수집 대상: `data/channel_rules.json`, `data/seed_channels.json`, `data/discover_keywords.json`, `data/scout_excluded.json`
-  - 레퍼런스 DB `data/shorts_db.sqlite`, 클라우드 예약 수집(매일 09:07 KST)
+  - 레퍼런스 DB `data/shorts_db.sqlite`(2026-12-08 기준 3,470편, 채널 117개)
+  - 클라우드 예약 수집(매일 09:07 KST)은 2026-12-08 사용자 결정으로 중단했다(Claude 사용량을 줄이려고). 더 모을 때만 `PYTHONPATH=src python src/collector.py --run-all`을 손으로 돌린다.
 - **업로드 도구**: `src/yt_publisher.py`, `.claude/skills/youtube-publisher/`
 - **WORST_REFERENCE/**: 초기화 전에 업로드한 82편의 기록(`meta.json` 등). 성과가 낮았던 비교용 사례다. 성과 수집(`yt_publisher.py collect`)은 계속 이 폴더도 읽는다.
 - **배경음악·글꼴**: `assets/bgm/`, `assets/fonts/` (새 규칙에서 쓸지 미정)
