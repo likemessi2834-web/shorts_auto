@@ -1,0 +1,279 @@
+"""analyze/ 파이프라인 테스트 (T-07, #34).
+
+실행: 저장소 루트에서 `python -m unittest analyze/test_pipeline.py`
+- 실제 실행: FFmpeg(길이·오디오·키프레임·음량·채도), 장면 분할(PySceneDetect 있으면 + FFmpeg 대체 경로), 스키마 검증.
+- 모의(mock): WhisperX·Qwen3-VL 호출, Demucs 하위 프로세스 — 실제 출력과 같은 구조를 돌려준다.
+"""
+
+import contextlib
+import io
+import json
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from analyze import cues, ffmpeg_tool, pipeline, scenes, separate, transcribe, vision
+from analyze.common import ROOT, has_module
+
+SAMPLE = json.loads((ROOT / "schemas" / "samples" / "analysis.sample.json").read_text(encoding="utf-8"))
+
+# WhisperX align + assign_word_speakers 결과 형태 (숫자 단어는 시각이 빠지는 경우가 있다)
+FAKE_WHISPERX = {"language": "ko", "segments": [
+    {"start": 0.1, "end": 1.4, "speaker": "SPEAKER_00", "words": [
+        {"word": "차쟁이", "start": 0.12, "end": 0.58, "score": 0.93, "speaker": "SPEAKER_00"},
+        {"word": "와이프", "start": 0.61, "end": 0.98, "score": 0.91, "speaker": "SPEAKER_00"},
+        {"word": "몰래", "start": 1.0, "end": 1.31, "score": 0.95, "speaker": "SPEAKER_00"}]},
+    {"start": 2.1, "end": 3.0, "speaker": "SPEAKER_01", "words": [
+        {"word": "3초", "speaker": "SPEAKER_01"},
+        {"word": "컷", "start": 2.6, "end": 2.9, "score": 0.8, "speaker": "SPEAKER_01"}]}]}
+
+# Qwen3-VL 답 (장면별). 하나는 코드펜스를 붙여 파서가 견디는지 본다.
+FAKE_VL = {
+    "sc_01": '{"note": "빨간 배경 앞 제품 클로즈업", "tags": ["closeup"], "subject_area_ratio": 0.8,'
+             ' "captions": [{"text": "차쟁이 가습기 공개", "role": "top_fixed", "style": "상단 흰 글자", "size": "large"}]}',
+    "sc_02": '```json\n{"note": "파란 배경, 물 붓기", "tags": ["functional_metaphor"], "subject_area_ratio": 0.7,'
+             ' "captions": [{"text": "(주유 아님)", "role": "subtitle", "style": "작은 회색", "size": "small"}]}\n```',
+    "sc_03": '{"note": "흑백 전환된 화면", "tags": ["desaturate"], "subject_area_ratio": 0.9, "captions": []}',
+}
+
+
+def fake_transcribe_run(video, workdir, audio=None, **_):
+    assert audio and Path(audio).is_file(), "WhisperX 입력 WAV가 있어야 한다"
+    return {"transcript": transcribe.normalize(FAKE_WHISPERX, "ko"), "notes": ["mock whisperx"]}
+
+
+def fake_vision_run(video, workdir, frames=(), **_):
+    out = []
+    for fr in frames:
+        assert Path(fr["path"]).is_file(), "키프레임 JPG가 있어야 한다"
+        out.append(dict(fr, **vision.parse_reply(FAKE_VL.get(fr.get("scene"), "{}"))))
+    return {"frames": out, "model": "mock-qwen3-vl"}
+
+
+def fake_demucs_cmd(args, timeout=None):
+    """`python -m demucs --two-stems vocals -n M -o OUT ... MIX` 의 파일 출력을 흉내 낸다."""
+    args = [str(a) for a in args]
+    assert args[1:3] == ["-m", "demucs"] and "--two-stems" in args
+    model_dir = Path(args[args.index("-o") + 1]) / args[args.index("-n") + 1]
+    model_dir.mkdir(parents=True)
+    for stem in separate.STEMS:  # 모의: 원본 믹스를 그대로 스템으로 쓴다 (톤+효과음 포함)
+        shutil.copy(args[-1], model_dir / f"{stem}.wav")
+    return b""
+
+
+@contextlib.contextmanager
+def heavy_mocks(transcribe_ok=True, vision_ok=True, separate_ok=True):
+    with contextlib.ExitStack() as st:
+        for mod, ok, name in ((transcribe, transcribe_ok, "WhisperX"), (vision, vision_ok, "Qwen3-VL"),
+                              (separate, separate_ok, "Demucs")):
+            st.enter_context(mock.patch.object(
+                mod, "available", return_value=(True, f"mock {name}") if ok else (False, f"{name} 미설치(테스트)")))
+        st.enter_context(mock.patch.object(transcribe, "run", side_effect=fake_transcribe_run))
+        st.enter_context(mock.patch.object(vision, "run", side_effect=fake_vision_run))
+        st.enter_context(mock.patch.object(separate, "run_cmd", side_effect=fake_demucs_cmd))
+        yield
+
+
+def make_test_video(path):
+    """6초: 빨강 2초 → 파랑 2초 → 회색 2초(흑백 전환), 440Hz 톤 + 3.0초 타격음 + 4.5~5.0초 무음."""
+    subprocess.run([
+        "ffmpeg", "-nostdin", "-y", "-v", "error",
+        "-f", "lavfi", "-i", "color=c=red:s=320x568:d=2:r=25",
+        "-f", "lavfi", "-i", "color=c=blue:s=320x568:d=2:r=25",
+        "-f", "lavfi", "-i", "color=c=gray:s=320x568:d=2:r=25",
+        "-f", "lavfi", "-i", "sine=f=440:d=6:sample_rate=44100",
+        "-filter_complex", "[0][1][2]concat=n=3:v=1:a=0[v];"
+        "[3]volume='if(between(t,3,3.15),7,if(between(t,4.5,5),0,2))':eval=frame[a]",
+        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac",
+        "-shortest", str(path)], check=True)
+
+
+class Base(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = Path(tempfile.mkdtemp(prefix="analyze-test-"))
+        cls.video = cls.tmp / "source.mp4"
+        make_test_video(cls.video)
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.tmp, ignore_errors=True)
+
+    def out(self, name):
+        return self.tmp / name / "analysis"
+
+    def run_pipeline(self, name, **kw):
+        with contextlib.redirect_stdout(io.StringIO()):
+            return pipeline.analyze(self.video, self.out(name), **kw)
+
+
+class TestFFmpeg(Base):
+    def test_probe(self):
+        info = ffmpeg_tool.probe(self.video)
+        self.assertAlmostEqual(info["duration_sec"], 6.0, delta=0.1)
+        self.assertEqual((info["fps"], info["width"], info["height"], info["has_audio"]), (25.0, 320, 568, True))
+
+    def test_extract_audio_16k_mono(self):
+        wav = ffmpeg_tool.extract_audio(self.video, self.tmp / "a" / "audio.wav")
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json", str(wav)],
+                             capture_output=True, check=True).stdout
+        st = json.loads(out)["streams"][0]
+        self.assertEqual((st["sample_rate"], st["channels"], st["codec_name"]), ("16000", 1, "pcm_s16le"))
+
+    def test_extract_frames(self):
+        items = ffmpeg_tool.extract_frames(self.video, [{"at": 1.0}, {"at": 5.0}], self.tmp / "frames")
+        self.assertEqual(len(items), 2)
+        self.assertTrue(all(Path(i["path"]).stat().st_size > 0 for i in items))
+
+
+class TestScenes(Base):
+    def assertThreeScenes(self, result):
+        sc = result["scenes"]
+        self.assertEqual([s["id"] for s in sc], ["sc_01", "sc_02", "sc_03"])
+        for got, want in zip([s["start"] for s in sc[1:]], [2.0, 4.0]):
+            self.assertAlmostEqual(got, want, delta=0.1)
+        self.assertEqual((sc[0]["start"], sc[-1]["end"]), (0.0, 6.0))
+
+    @unittest.skipUnless(has_module("scenedetect"), "PySceneDetect 미설치")
+    def test_pyscenedetect(self):
+        self.assertThreeScenes(scenes.run(self.video, self.tmp, 6.0, backend="pyscenedetect"))
+
+    def test_ffmpeg_fallback(self):
+        result = scenes.run(self.video, self.tmp, 6.0, backend="ffmpeg")
+        self.assertEqual(result["backend"], "ffmpeg")
+        self.assertThreeScenes(result)
+
+    def test_to_scenes_without_cuts(self):
+        self.assertEqual(scenes.to_scenes([], 5.0), [{"id": "sc_01", "start": 0.0, "end": 5.0}])
+
+
+class TestCues(Base):
+    def test_sfx_and_sound_cut_from_audio(self):
+        result = cues.run(self.video, self.tmp, 6.0, bgm_stem=self.video)
+        kinds = {e["kind"]: e for e in result["sfx_timeline"]}
+        self.assertAlmostEqual(kinds["point_sfx"]["at"], 3.0, delta=0.1)
+        self.assertAlmostEqual(kinds["sound_cut"]["at"], 4.5, delta=0.15)
+        self.assertEqual(result["swell_points"], [])
+
+    def test_desaturate_variation(self):
+        var = cues.run(self.video, self.tmp, 6.0)["variations"]
+        self.assertEqual(len(var), 1)
+        self.assertEqual(var[0]["element"], "desaturate")
+        self.assertAlmostEqual(var[0]["start"], 4.0, delta=0.25)
+
+    def test_no_stem_means_not_measured(self):
+        self.assertIsNone(cues.run(self.video, self.tmp, 6.0)["sfx_timeline"])
+
+    def test_swell_synthetic(self):
+        self.assertEqual(cues.detect_swells([-30.0] * 40 + [-15.0] * 40, 0.05), [2.0])
+
+
+class TestAdapters(Base):
+    def test_available_shape(self):
+        for mod in pipeline.TOOLS.values():
+            ok, reason = mod.available()
+            self.assertIsInstance(ok, bool)
+            self.assertTrue(reason)
+
+    def test_separate_mocked_yields_vocals_wav(self):
+        work = self.tmp / "sep"
+        with mock.patch.object(separate, "run_cmd", side_effect=fake_demucs_cmd):
+            stems = separate.run(self.video, work)
+        self.assertEqual(Path(stems["vocals"]), work / "stems" / "vocals.wav")
+        self.assertTrue(Path(stems["vocals"]).is_file() and Path(stems["no_vocals"]).is_file())
+        self.assertEqual(sorted(p.name for p in (work / "stems").iterdir()), ["no_vocals.wav", "vocals.wav"])
+
+    def test_transcribe_normalize(self):
+        tr = transcribe.normalize(FAKE_WHISPERX, "ko")
+        self.assertEqual(tr["speakers"], ["SPEAKER_00", "SPEAKER_01"])
+        filled = tr["words"][3]  # 시각이 빠진 '3초' → 이전 단어 끝·다음 단어 시작으로 보간
+        self.assertEqual((filled["text"], filled["start"], filled["end"]), ("3초", 1.31, 2.6))
+
+    def test_vision_summarize(self):
+        sc = [{"id": "sc_01", "start": 0, "end": 2}, {"id": "sc_02", "start": 2, "end": 4}]
+        frames = [dict(it, **vision.parse_reply(FAKE_VL[it["scene"]])) for it in vision.sample_times(sc, 4.0)]
+        v = vision.summarize(frames, sc)
+        self.assertEqual(v["subject_area_ratio"]["overall"], 0.75)
+        self.assertTrue(v["subject_area_ratio"]["closeup"])
+        self.assertEqual([c["role"] for c in v["caption_style_hierarchy"]], ["top_fixed", "bracket_note"])
+        self.assertIsNone(vision.summarize([{"at": 1, "start": 0, "end": 2, "note": "x"}], None)["subject_area_ratio"])
+
+
+class TestPipeline(Base):
+    def read(self, name, file="analysis.json"):
+        return json.loads((self.out(name) / file).read_text(encoding="utf-8"))
+
+    def test_end_to_end_local(self):
+        with heavy_mocks():
+            code, report = self.run_pipeline("full", meta={"job_id": "ch-sense-solve-2026-12-08"})
+        self.assertEqual(code, 0, report)
+        a = self.read("full")
+        self.assertEqual(pipeline.validate(a), [])
+        self.assertEqual(a["route"], "local")
+        self.assertEqual(len(a["scenes"]), 3)
+        self.assertEqual(a["transcript"]["language"], "ko")
+        self.assertTrue(a["subject_area_ratio"]["closeup"])
+        self.assertTrue(Path(a["stems"]["vocals"]).is_file())
+        self.assertIn("point_sfx", {e["kind"] for e in a["sfx_timeline"]})
+        self.assertEqual(a["variations"][0]["element"], "desaturate")
+        self.assertEqual(set(report["tools"]), set(pipeline.TOOLS))
+        self.assertTrue(all(t["status"] == "ran" for t in report["tools"].values()))
+
+    def test_skip_separate_still_valid(self):
+        with heavy_mocks():
+            code, report = self.run_pipeline("nosep", skip=["separate"])
+        self.assertEqual(code, 0)
+        a = self.read("nosep")
+        self.assertNotIn("stems", a)
+        self.assertEqual(a["sfx_timeline"], [])
+        self.assertEqual(report["tools"]["separate"]["status"], "skipped")
+        self.assertTrue(any(p.startswith("sfx_timeline: 측정 안 됨") for p in report["pending"]))
+
+    def test_missing_vision_writes_no_analysis(self):
+        with heavy_mocks(vision_ok=False):
+            code, report = self.run_pipeline("novision")
+        self.assertEqual(code, 2)
+        self.assertFalse((self.out("novision") / "analysis.json").exists())
+        r = self.read("novision", "analysis.report.json")
+        self.assertEqual(r["status"], "incomplete")
+        self.assertEqual(r["tools"]["vision"]["status"], "missing")
+        self.assertEqual(sorted(m.split(":")[0] for m in r["missing_required"]),
+                         ["subject_area_ratio", "visual_notes"])
+        self.assertNotIn("subject_area_ratio", r["partial"])
+
+    def test_missing_transcribe_gemini_route_with_draft(self):
+        draft = {k: SAMPLE[k] for k in pipeline.FIVE}
+        with heavy_mocks(transcribe_ok=False, vision_ok=False, separate_ok=False):
+            code_local, _ = self.run_pipeline("nolocal", draft=draft)
+            code, report = self.run_pipeline("gemini", route="gemini_web", draft=draft)
+        self.assertEqual(code_local, 2)  # route=local은 transcript·visual_notes 필수
+        self.assertEqual(code, 0, report)
+        a = self.read("gemini")
+        self.assertEqual(a["route"], "gemini_web")
+        self.assertEqual(a["bgm_mood"], SAMPLE["bgm_mood"])  # 5대 필드는 초안 우선
+        self.assertEqual(len(a["scenes"]), 3)  # 로컬 측정값은 그대로 들어간다
+        self.assertEqual(report["pending"], [])
+
+    def test_doctor(self):
+        buf = io.StringIO()
+        code = pipeline.doctor(out=buf)
+        self.assertEqual(code, 0)
+        for name in list(pipeline.TOOLS) + ["jsonschema"]:
+            self.assertIn(name, buf.getvalue())
+
+    def test_cli_run_and_bad_skip(self):
+        out = self.out("cli")
+        with heavy_mocks(), contextlib.redirect_stdout(io.StringIO()) as buf:
+            code = pipeline.main(["run", str(self.video), "--out", str(out), "--skip", "separate",
+                                  "--scene-backend", "ffmpeg", "--title", "테스트"])
+        self.assertEqual(code, 0, buf.getvalue())
+        self.assertEqual(self.read("cli")["source"]["title"], "테스트")
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            pipeline.main(["run", str(self.video), "--out", str(out), "--skip", "nope"])
+
+
+if __name__ == "__main__":
+    unittest.main()
