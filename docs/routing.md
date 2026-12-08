@@ -1,6 +1,6 @@
 ---
 id: routing
-version: 4
+version: 5
 updated: 2026-12-08
 owner: neon
 ---
@@ -14,7 +14,7 @@ owner: neon
 | neon | fable | 설계, 판단, 최종 통합과 검수 |
 | carbon | opus | 구현 설계, 복잡한 구현 |
 | hydrogen | sonnet | 정해진 범위의 구현과 작성 |
-| gemini | 웹 (neon/carbon이 브라우저로 조작) | 브리프 기반 단순 작업 |
+| gemini | 웹 (neon/carbon이 브라우저로 조작, Gemini 화면 설정: 모드 Task mode · 모델 Neon) | 브리프 기반 단순 작업 |
 
 ## Antigravity 폴백
 - 메인 오케스트레이터는 Claude다. 역할별 모델은 `config/routing.json`이 정본이다.
@@ -57,6 +57,11 @@ owner: neon
 - 틀려도 다시 시키면 되는 작업
 - 브라우저 조작 비용보다 작업량이 충분히 큰 작업
 
+## gemini 웹 설정
+- Gemini 웹을 쓸 때는 Gemini 화면에서 모드를 **Task mode**, 모델을 **Neon**으로 고른다. 설정값 정본은 `config/routing.json` roles.gemini.web.
+- 이 Neon은 Gemini 쪽 모델 이름이다. 조작하는 Claude 세션의 neon 역할과는 별개다.
+- 화면에 해당 모드·모델이 없으면 작업을 멈추고 사용자에게 알린다.
+
 ## gemini 영상 분석 위임
 - 영상 분석을 맡길 때는 명확하고 구체적인 지시서와 MP4로 추출한 영상 파일을 함께 준다. 링크만 주거나 지시서 없이 맡기지 않는다.
 - 지시서 정본은 `prompts/briefs/video-analysis.md`다. 새 분석 항목이 필요하거나 결과가 반복해서 어긋나면 지시서를 고치고, 고칠 내용은 필요하면 사용자와 검토한 뒤 반영한다.
@@ -72,6 +77,7 @@ owner: neon
 - 같은 유형의 작업에 새 브리프를 만들지 않고 기존 브리프를 고친다.
 
 ## changelog
+- v5 (2026-12-08): Gemini 웹 설정(모드 Task mode, 모델 Neon) 추가(#66)
 - v4 (2026-12-08): Gemini 영상 분석 위임 규칙(지시서 + MP4, 지시서는 필요 시 사용자 검토) 추가(#63)
 - v3 (2026-12-08): Claude API 한도 소진 시 Claude Code(구독) 자동 전환 추가(#42)
 - v2 (2026-12-08): Antigravity 폴백 규칙과 config/routing.json 추가(T-01)
