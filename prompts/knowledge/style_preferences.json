@@ -9,55 +9,15 @@
       "docs/production.md §3",
       "docs/04 §1"
     ],
-    "note": "seed. RSI store. 새 요소는 items와 elements에 같은 id 키를 추가한다. accept/replace는 option 카운터, 채널별 이력은 history에 적립."
+    "note": "seed. 연출 선제안 RSI 저장소(docs/01 §4). 새 연출 요소는 items에 같은 모양으로 하나 추가하면 된다(docs/production.md 확장 규칙). 수락·교체가 생기면 option의 accept/replace를 올리고 history에 {job_id, channel_name, offered, chosen, action} 한 줄을 쌓는다. 채널 목록은 config/channels.json이 정본."
   },
   "items": [
     {
       "id": "subtitle_style",
       "name": "자막 스타일",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
       "source": "docs/production.md §3",
-      "status": "seed"
-    },
-    {
-      "id": "subtitle_effect",
-      "name": "자막 효과",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
-      "source": "docs/production.md §3",
-      "status": "seed"
-    },
-    {
-      "id": "sfx",
-      "name": "효과음",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
-      "source": "docs/production.md §3",
-      "status": "seed"
-    },
-    {
-      "id": "bgm",
-      "name": "BGM",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
-      "source": "docs/production.md §3",
-      "status": "seed"
-    },
-    {
-      "id": "background_style",
-      "name": "배경 스타일",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
-      "source": "docs/production.md §3",
-      "status": "seed"
-    },
-    {
-      "id": "screen_effect",
-      "name": "화면 효과",
-      "description": "연출 요소. 옵션/1순위/이력은 elements에 둔다.",
-      "source": "docs/production.md §3",
-      "status": "seed"
-    }
-  ],
-  "elements": {
-    "subtitle_style": {
-      "name": "자막 스타일",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
           "id": "transparent_dropshadow",
@@ -99,8 +59,12 @@
       "first_choice": "transparent_dropshadow",
       "history": []
     },
-    "subtitle_effect": {
+    {
+      "id": "subtitle_effect",
       "name": "자막 효과",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
           "id": "pop_in_scale_bounce",
@@ -151,8 +115,12 @@
       "first_choice": "pop_in_scale_bounce",
       "history": []
     },
-    "sfx": {
+    {
+      "id": "sfx",
       "name": "효과음",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
           "id": "whoosh_pop",
@@ -185,42 +153,77 @@
       "first_choice": "whoosh_pop",
       "history": []
     },
-    "bgm": {
+    {
+      "id": "bgm",
       "name": "BGM",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
-          "id": "ducking",
-          "name": "덕킹",
-          "description": "연출 옵션 후보.",
-          "source": "docs/04 §1 D",
+          "id": "mood_flutter",
+          "name": "설렘",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
           "status": "seed",
           "accept": 0,
           "replace": 0
         },
         {
-          "id": "audio_swell",
-          "name": "Audio Swell",
-          "description": "연출 옵션 후보.",
-          "source": "docs/05 §2",
+          "id": "mood_premium",
+          "name": "고급",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
           "status": "seed",
           "accept": 0,
           "replace": 0
         },
         {
-          "id": "music_drop",
-          "name": "Music Drop",
-          "description": "연출 옵션 후보.",
-          "source": "docs/05 §1 #7",
+          "id": "mood_urgent",
+          "name": "긴박",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_comic",
+          "name": "코믹",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_regional",
+          "name": "지역색",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_swell",
+          "name": "웅장한 Swell",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
           "status": "seed",
           "accept": 0,
           "replace": 0
         }
       ],
-      "first_choice": "ducking",
+      "first_choice": "mood_comic",
       "history": []
     },
-    "background_style": {
+    {
+      "id": "background_style",
       "name": "배경 스타일",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
           "id": "product_focus_90",
@@ -262,8 +265,12 @@
       "first_choice": "product_focus_90",
       "history": []
     },
-    "screen_effect": {
+    {
+      "id": "screen_effect",
       "name": "화면 효과",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
       "options": [
         {
           "id": "pop_in_scale_bounce",
@@ -323,10 +330,5 @@
       "first_choice": "pop_in_scale_bounce",
       "history": []
     }
-  },
-  "channels": [
-    "ch-life-psych",
-    "ch-issue-myth",
-    "ch-sense-solve"
   ]
 }

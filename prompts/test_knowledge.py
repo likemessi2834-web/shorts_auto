@@ -52,12 +52,13 @@ class KnowledgeTest(unittest.TestCase):
         data = load("style_preferences")
         for el in ELEMENTS:
             with self.subTest(element=el):
-                e = data["elements"][el]
+                e = next(i for i in data["items"] if i["id"] == el)
                 option_ids = [o["id"] for o in e["options"]]
                 self.assertTrue(option_ids)
                 self.assertIn(e["first_choice"], option_ids)
                 self.assertIsInstance(e["history"], list)
-        self.assertTrue(set(ELEMENTS) <= {i["id"] for i in data["items"]})
+        self.assertNotIn("elements", data)  # 정본은 items 하나
+        self.assertNotIn("channels", data)  # 채널 정본은 config/channels.json
 
     def test_brief_length_and_header(self):
         text = BRIEF.read_text(encoding="utf-8")
