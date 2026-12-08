@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "id": "target_reward_rituals",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §3"
+    ],
+    "note": "seed, grows via reference/performance analysis"
+  },
+  "items": [
+    {
+      "id": "carguy",
+      "name": "차쟁이",
+      "description": "신차 천 걷기, 주유구, 스마트키, 시동음.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "rituals": [
+        "신차 천 걷기",
+        "주유구",
+        "스마트키",
+        "시동음"
+      ]
+    },
+    {
+      "id": "gourmet",
+      "name": "미식",
+      "description": "단면 절단, 디핑.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "rituals": [
+        "단면 절단",
+        "디핑"
+      ]
+    },
+    {
+      "id": "cat_butler",
+      "name": "집사",
+      "description": "코앞 클로즈업, 총총걸음.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "rituals": [
+        "코앞 클로즈업",
+        "총총걸음"
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "테크",
+      "description": "통제된 마찰, 전원 점등.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "rituals": [
+        "통제된 마찰",
+        "전원 점등"
+      ]
+    }
+  ]
+}

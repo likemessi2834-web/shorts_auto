@@ -1,0 +1,334 @@
+{
+  "_meta": {
+    "id": "style_preferences",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/01 §4",
+      "docs/production.md §3",
+      "docs/04 §1"
+    ],
+    "note": "seed. 연출 선제안 RSI 저장소(docs/01 §4). 새 연출 요소는 items에 같은 모양으로 하나 추가하면 된다(docs/production.md 확장 규칙). 수락·교체가 생기면 option의 accept/replace를 올리고 history에 {job_id, channel_name, offered, chosen, action} 한 줄을 쌓는다. 채널 목록은 config/channels.json이 정본."
+  },
+  "items": [
+    {
+      "id": "subtitle_style",
+      "name": "자막 스타일",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "transparent_dropshadow",
+          "name": "투명 배경+드롭 섀도우",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §4",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "top_fixed_caption",
+          "name": "상단 고정 캡션(3단어 기본+변주)",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 C",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "speaker_color_split",
+          "name": "발화자별 색 분리",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §2",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "paren_light_note",
+          "name": "(괄호) 초경량 해설",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §1 #7",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "transparent_dropshadow",
+      "history": []
+    },
+    {
+      "id": "subtitle_effect",
+      "name": "자막 효과",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "pop_in_scale_bounce",
+          "name": "팝인/스케일 바운스",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 B",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "complement_highlight",
+          "name": "보색 강조",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 C",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "subtitle_invert",
+          "name": "자막 반전",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 C",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "keyword_popup",
+          "name": "키워드 팝업",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 C",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "red_emotion_caption",
+          "name": "감정 고조 빨강 자막",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §2",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "pop_in_scale_bounce",
+      "history": []
+    },
+    {
+      "id": "sfx",
+      "name": "효과음",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "whoosh_pop",
+          "name": "후쉬/팝",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 D",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "sound_cut",
+          "name": "사운드 컷",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 D",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "explosion_red",
+          "name": "폭발 SFX+빨강 자막",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §1 #3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "whoosh_pop",
+      "history": []
+    },
+    {
+      "id": "bgm",
+      "name": "BGM",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "mood_flutter",
+          "name": "설렘",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_premium",
+          "name": "고급",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_urgent",
+          "name": "긴박",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_comic",
+          "name": "코믹",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_regional",
+          "name": "지역색",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "mood_swell",
+          "name": "웅장한 Swell",
+          "description": "bgm_mood_taxonomy의 분위기 태그. 계절·시기 태그(season_*)와 함께 쓴다. 덕킹은 믹싱 단계(T-14)라 선택지가 아니다.",
+          "source": "docs/05 §3",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "mood_comic",
+      "history": []
+    },
+    {
+      "id": "background_style",
+      "name": "배경 스타일",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "product_focus_90",
+          "name": "실사·제품 집중(90%+)",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §4",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "meme_mix_70_30",
+          "name": "밈·이질적 컷 혼합(70:30)",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §4",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "still_chart_kenburns",
+          "name": "100% 정지 이미지·차트(Ken Burns 100→108%)",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §4",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "fullscreen_100",
+          "name": "100% 풀스크린",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §1 #5",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "product_focus_90",
+      "history": []
+    },
+    {
+      "id": "screen_effect",
+      "name": "화면 효과",
+      "source": "docs/production.md §3",
+      "status": "seed",
+      "description": "연출 요소. options 중 first_choice를 에이전트가 1순위로 먼저 제안하고, 사용자가 교체하면 history와 카운터에 적립한다.",
+      "options": [
+        {
+          "id": "pop_in_scale_bounce",
+          "name": "팝인/스케일 바운스",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 B",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "punch_in",
+          "name": "펀치인(15~25%)",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 B",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "double_zoom_replay",
+          "name": "2회 줌인 리플레이",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §4",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "desaturate",
+          "name": "흑백 전환",
+          "description": "연출 옵션 후보.",
+          "source": "docs/05 §2",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "callout",
+          "name": "콜아웃 강조",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 B",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        },
+        {
+          "id": "pattern_interrupt",
+          "name": "패턴 인터럽트",
+          "description": "연출 옵션 후보.",
+          "source": "docs/04 §1 A",
+          "status": "seed",
+          "accept": 0,
+          "replace": 0
+        }
+      ],
+      "first_choice": "pop_in_scale_bounce",
+      "history": []
+    }
+  ]
+}

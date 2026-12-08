@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "id": "reaction_memes",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §3"
+    ],
+    "note": "seed, 카테고리만. 저작권 클립 URL은 넣지 않는다."
+  },
+  "items": [
+    {
+      "id": "emotion_embarrassed",
+      "name": "당황",
+      "description": "감정을 0.5초 만에 번역하는 밈 카테고리. 클립 URL 미포함.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "category": "당황",
+      "clips": []
+    },
+    {
+      "id": "emotion_sour",
+      "name": "시큼함",
+      "description": "감정을 0.5초 만에 번역하는 밈 카테고리. 클립 URL 미포함.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "category": "시큼함",
+      "clips": []
+    },
+    {
+      "id": "emotion_excited",
+      "name": "열광",
+      "description": "감정을 0.5초 만에 번역하는 밈 카테고리. 클립 URL 미포함.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "category": "열광",
+      "clips": []
+    },
+    {
+      "id": "emotion_deadpan",
+      "name": "정색",
+      "description": "감정을 0.5초 만에 번역하는 밈 카테고리. 클립 URL 미포함.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "category": "정색",
+      "clips": []
+    }
+  ]
+}

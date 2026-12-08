@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "id": "avoid_sources",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/01 §3"
+    ],
+    "note": "seed. 금지 항목은 비워 두고 neon 확인 후 적립. 출처 워터마크 및 하단 출처 기입은 허용."
+  },
+  "items": [
+    {
+      "id": "copyright_high_risk",
+      "name": "저작권 고위험 소스",
+      "description": "저작권 고위험 소스 목록. 구체 항목은 neon 확인 후 분석 중 적립한다.",
+      "source": "docs/01 §3",
+      "status": "seed",
+      "policy": "avoid",
+      "entries": []
+    },
+    {
+      "id": "exaggerated_clickbait",
+      "name": "과장 낚시 금지",
+      "description": "과장·낚시성 표현 금지 목록. 구체 항목은 분석 중 적립한다.",
+      "source": "docs/01 §3",
+      "status": "seed",
+      "policy": "avoid",
+      "entries": []
+    },
+    {
+      "id": "allow_source_watermark",
+      "name": "출처 워터마크 허용",
+      "description": "출처 워터마크는 허용한다.",
+      "source": "docs/01 §3",
+      "status": "seed",
+      "policy": "allow",
+      "allowed": true
+    },
+    {
+      "id": "allow_bottom_source_credit",
+      "name": "하단 출처 기입 허용",
+      "description": "영상 하단 출처 기입은 허용한다.",
+      "source": "docs/01 §3",
+      "status": "seed",
+      "policy": "allow",
+      "allowed": true
+    }
+  ]
+}

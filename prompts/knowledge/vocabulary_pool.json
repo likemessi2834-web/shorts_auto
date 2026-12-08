@@ -1,0 +1,104 @@
+{
+  "_meta": {
+    "id": "vocabulary_pool",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §3",
+      "docs/05 §1",
+      "docs/01 §2.3"
+    ],
+    "note": "seed, grows via reference/performance analysis"
+  },
+  "items": [
+    {
+      "id": "v_quietly",
+      "name": "조용히",
+      "description": "보편 소재와 결합하는 어휘.",
+      "source": "docs/05 §1 #1",
+      "status": "seed",
+      "kind": "keyword"
+    },
+    {
+      "id": "v_gen_z",
+      "name": "Z세대",
+      "description": "세대 라벨 이중 트리거 어휘.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "kind": "generation_label"
+    },
+    {
+      "id": "v_butler",
+      "name": "집사",
+      "description": "니치 보상 예고어.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "kind": "niche_reward"
+    },
+    {
+      "id": "v_carguy",
+      "name": "차쟁이",
+      "description": "니치 보상 예고어.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "kind": "niche_reward"
+    },
+    {
+      "id": "v_ani",
+      "name": "아니",
+      "description": "한국어 구어체 오프너.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "kind": "opener"
+    },
+    {
+      "id": "v_temu",
+      "name": "테무",
+      "description": "공유 스키마 어휘.",
+      "source": "docs/05 §1 #3",
+      "status": "seed",
+      "kind": "schema"
+    },
+    {
+      "id": "v_dad",
+      "name": "아빠",
+      "description": "공유 스키마 어휘.",
+      "source": "docs/05 §1 #3",
+      "status": "seed",
+      "kind": "schema"
+    },
+    {
+      "id": "v_wife_secret",
+      "name": "와이프 몰래",
+      "description": "부부 규범 밈 어휘.",
+      "source": "docs/05 §1 #10",
+      "status": "seed",
+      "kind": "norm_meme"
+    },
+    {
+      "id": "v_willpower_zero",
+      "name": "의지력 제로",
+      "description": "통념 반박 프레이밍 어휘.",
+      "source": "docs/05 §1 #5",
+      "status": "seed",
+      "kind": "framing"
+    },
+    {
+      "id": "v_yamujige",
+      "name": "야무지게~",
+      "description": "오디오 밈 변주.",
+      "source": "docs/05 §1 #9",
+      "status": "seed",
+      "kind": "audio_meme"
+    },
+    {
+      "id": "v_stack_us_pizza",
+      "name": "요즘×미국×미친듯이×토론중인",
+      "description": "단어 스태킹 사례.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "kind": "stacking"
+    }
+  ]
+}

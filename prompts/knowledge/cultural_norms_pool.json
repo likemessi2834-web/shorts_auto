@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "id": "cultural_norms_pool",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §3",
+      "docs/05 §1 #9, #10"
+    ],
+    "note": "seed, grows via reference/performance analysis"
+  },
+  "items": [
+    {
+      "id": "italian_food_unwritten_rules",
+      "name": "이탈리아 음식 불문율",
+      "description": "문화권 음식 규범 위반으로 논란·댓글을 유도한다.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "group": "문화권"
+    },
+    {
+      "id": "couple_wife_secret",
+      "name": "부부 규범(와이프 몰래)",
+      "description": "부부 간 규범 밈.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "group": "부부"
+    },
+    {
+      "id": "office_worker",
+      "name": "직장인 규범",
+      "description": "집단별 규범·통념 (축적 예정).",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "group": "직장인"
+    },
+    {
+      "id": "solo_living",
+      "name": "자취생 규범",
+      "description": "집단별 규범·통념 (축적 예정).",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "group": "자취생"
+    },
+    {
+      "id": "cat_butler",
+      "name": "집사 규범",
+      "description": "집단별 규범·통념 (축적 예정).",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "group": "집사"
+    }
+  ]
+}

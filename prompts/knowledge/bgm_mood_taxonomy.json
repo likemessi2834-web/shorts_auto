@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "id": "bgm_mood_taxonomy",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §3",
+      "docs/05 §1"
+    ],
+    "note": "seed. 계절·시기(season_period) x 감정 무드(mood) 두 축으로 BGM 태깅. 조합은 분석에서 적립.",
+    "axes": [
+      "season_period",
+      "mood"
+    ]
+  },
+  "items": [
+    {
+      "id": "season_winter",
+      "name": "겨울",
+      "description": "시기 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "season_period"
+    },
+    {
+      "id": "season_christmas",
+      "name": "크리스마스",
+      "description": "시기 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "season_period"
+    },
+    {
+      "id": "season_summer",
+      "name": "여름",
+      "description": "시기 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "season_period"
+    },
+    {
+      "id": "mood_flutter",
+      "name": "설렘",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    },
+    {
+      "id": "mood_premium",
+      "name": "고급",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    },
+    {
+      "id": "mood_urgent",
+      "name": "긴박",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    },
+    {
+      "id": "mood_comic",
+      "name": "코믹",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    },
+    {
+      "id": "mood_regional",
+      "name": "지역색",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    },
+    {
+      "id": "mood_swell",
+      "name": "웅장한 Swell",
+      "description": "감정 무드 태그.",
+      "source": "docs/05 §3",
+      "status": "seed",
+      "axis": "mood"
+    }
+  ]
+}

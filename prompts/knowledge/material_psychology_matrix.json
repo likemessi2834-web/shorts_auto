@@ -1,0 +1,117 @@
+{
+  "_meta": {
+    "id": "material_psychology_matrix",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §1",
+      "docs/05 §3"
+    ],
+    "note": "seed, grows via reference/performance analysis"
+  },
+  "items": [
+    {
+      "id": "universal_dual_target",
+      "name": "보편 소재 → 이중 타겟팅",
+      "description": "보편 소재에 `조용히`, `Z세대`를 결합해 기대 스키마를 맞힌다.",
+      "source": "docs/05 §1 #1",
+      "status": "seed",
+      "material": "보편 소재(치킨 등)",
+      "triggers": [
+        "expectation_schema_hit",
+        "generation_label_double"
+      ]
+    },
+    {
+      "id": "pet_closeup",
+      "name": "동물·반려 → 아기 스키마",
+      "description": "70%+ 근접 클로즈업, 동작 동기화 자막.",
+      "source": "docs/05 §1 #2",
+      "status": "seed",
+      "material": "고양이",
+      "triggers": [
+        "baby_schema"
+      ]
+    },
+    {
+      "id": "brand_family_schema",
+      "name": "브랜드+가족 → 공유 스키마",
+      "description": "테무+아빠 같은 공유 스키마 결합.",
+      "source": "docs/05 §1 #3",
+      "status": "seed",
+      "material": "테무/아빠",
+      "triggers": [
+        "shared_schema"
+      ]
+    },
+    {
+      "id": "single_product_price",
+      "name": "단일 상품 → 가격 앵커링",
+      "description": "모순 훅 후 가격 앵커링.",
+      "source": "docs/05 §1 #4",
+      "status": "seed",
+      "material": "단일 상품",
+      "triggers": [
+        "promise_payoff",
+        "curiosity_gap"
+      ]
+    },
+    {
+      "id": "gadget_willpower",
+      "name": "가젯 → 통념 반박",
+      "description": "의지력 제로 프레이밍과 다중 유저 시연.",
+      "source": "docs/05 §1 #5",
+      "status": "seed",
+      "material": "트레드밀 VR",
+      "triggers": [
+        "willpower_zero_framing"
+      ]
+    },
+    {
+      "id": "authority_figure",
+      "name": "권위 인물 → 기대 위반",
+      "description": "지위·명망 빌드업 후 반전.",
+      "source": "docs/05 §1 #6",
+      "status": "seed",
+      "material": "회장님",
+      "triggers": [
+        "status_expectation_violation"
+      ]
+    },
+    {
+      "id": "price_data_enemy",
+      "name": "가격 비교 → 공통의 적",
+      "description": "그래프와 시각적 진실성 휴리스틱.",
+      "source": "docs/05 §1 #8",
+      "status": "seed",
+      "material": "가성비 치킨",
+      "triggers": [
+        "visual_truth_heuristic"
+      ]
+    },
+    {
+      "id": "overseas_localization",
+      "name": "해외 클립 → 규범 위반",
+      "description": "현지화와 단어 스태킹, 댓글 유도.",
+      "source": "docs/05 §1 #9",
+      "status": "seed",
+      "material": "미국 피자",
+      "triggers": [
+        "word_stacking"
+      ]
+    },
+    {
+      "id": "hobbyist_gadget_collision",
+      "name": "취미 타겟×가젯 → 개념 충돌",
+      "description": "차쟁이×가습기와 로망 의례 점화.",
+      "source": "docs/05 §1 #10",
+      "status": "seed",
+      "material": "BMW 가습기",
+      "triggers": [
+        "concept_collision",
+        "niche_reward_preview"
+      ]
+    }
+  ]
+}

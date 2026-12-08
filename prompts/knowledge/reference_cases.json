@@ -1,0 +1,144 @@
+{
+  "_meta": {
+    "id": "reference_cases",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/05 §1"
+    ],
+    "note": "seed from docs/05 §1 10 references. 영상 URL·클립 미포함. 성과 지표는 분석 후 추가."
+  },
+  "items": [
+    {
+      "id": "ref_01",
+      "name": "요즘 치킨판",
+      "description": "고속 정보 큐레이션 (27초)",
+      "source": "docs/05 §1 #1",
+      "status": "seed",
+      "number": 1,
+      "length": "27초",
+      "archetype": "고속 정보 큐레이션",
+      "audio_tts_strategy": "풀 TTS(어미 변주) + 라이트 BGM + 절제 포인트 SFX",
+      "retention_psychology": "보편 소재+`조용히`, `Z세대` 이중 타겟팅, 기대 스키마 적중, 이분법 댓글 엔딩",
+      "shopping_strategy": "무대사 쇼핑 스티커 (억지 브릿지 금지)"
+    },
+    {
+      "id": "ref_02",
+      "name": "고양이 홈캠",
+      "description": "초단기 감각 루프 (7.8초)",
+      "source": "docs/05 §1 #2",
+      "status": "seed",
+      "number": 2,
+      "length": "7.8초",
+      "archetype": "초단기 감각 루프",
+      "audio_tts_strategy": "무TTS + 원음 + 코믹 리듬 BGM",
+      "retention_psychology": "7.8초 자동 루프(150%+), 아기 스키마, 70%+ 근접 클로즈업, 동작 동기화 자막",
+      "shopping_strategy": "무대사 쇼핑 스티커(홈캠) 또는 유입 펌프"
+    },
+    {
+      "id": "ref_03",
+      "name": "테무 아빠 사과",
+      "description": "이중 반전 스토리 (29.5초)",
+      "source": "docs/05 §1 #3",
+      "status": "seed",
+      "number": 3,
+      "length": "29.5초",
+      "archetype": "이중 반전 스토리",
+      "audio_tts_strategy": "하이브리드(2초·15초만 TTS + 원본 육성/웃음)",
+      "retention_psychology": "`테무`+`아빠` 공유 스키마, 15초 박스 자막 변주, 빨강 자막+폭발 SFX",
+      "shopping_strategy": "조회수 견인 전용"
+    },
+    {
+      "id": "ref_04",
+      "name": "비싼 생생우동",
+      "description": "역설 해소형(단일 상품) (26.5초)",
+      "source": "docs/05 §1 #4",
+      "status": "seed",
+      "number": 4,
+      "length": "26.5초",
+      "archetype": "역설 해소형(단일 상품)",
+      "audio_tts_strategy": "풀 TTS + 밈/CF + 상황별 포인트 SFX",
+      "retention_psychology": "모순 훅 → 10초 지연 → 가격 앵커링 → 장벽 허물기 → 16초 꿀팁 반전",
+      "shopping_strategy": "단일 상품 쇼핑 스티커 최강 공식"
+    },
+    {
+      "id": "ref_05",
+      "name": "트레드밀 VR",
+      "description": "풀스크린 가젯 직진형 (20.6초)",
+      "source": "docs/05 §1 #5",
+      "status": "seed",
+      "number": 5,
+      "length": "20.6초",
+      "archetype": "풀스크린 가젯 직진형",
+      "audio_tts_strategy": "구어체 TTS(`아니...`) + 고각성 게이밍 BGM",
+      "retention_psychology": "100% 풀스크린, `의지력 제로` 통념 반박, 다중 유저 교차 시연, 1.5초 화살표 CTA",
+      "shopping_strategy": "직접 CTA + 화살표 (가젯 전용)"
+    },
+    {
+      "id": "ref_06",
+      "name": "회장님 이동수단",
+      "description": "롱폼 접착제 TTS형 (16.9초)",
+      "source": "docs/05 §1 #6",
+      "status": "seed",
+      "number": 6,
+      "length": "16.9초",
+      "archetype": "롱폼 접착제 TTS형",
+      "audio_tts_strategy": "다지점 접착제 TTS 4마디 + 원본 육성",
+      "retention_psychology": "0초 Peak 선행 배치, 권위 빌드업(외장하드·비밀) → 언어유희·검소함 반전",
+      "shopping_strategy": "조회수 견인 전용 (롱폼 표준 템플릿)"
+    },
+    {
+      "id": "ref_07",
+      "name": "윈터 줄줄이 말해요",
+      "description": "16:9→9:16 주인공 압축 (38초)",
+      "source": "docs/05 §1 #7",
+      "status": "seed",
+      "number": 7,
+      "length": "38초",
+      "archetype": "16:9→9:16 주인공 압축",
+      "audio_tts_strategy": "무TTS + 예능 원음 + Music Drop(사운드 컷)",
+      "retention_psychology": "2회 성공→1회 배신 2연타(`자꾸`), 0.5초 2회 줌인 리플레이, `(괄호)` 초경량 해설",
+      "shopping_strategy": "조회수 견인 전용 (예능 크롭 템플릿)"
+    },
+    {
+      "id": "ref_08",
+      "name": "가성비 치킨",
+      "description": "100% 정지 이미지·차트형 (30.2초)",
+      "source": "docs/05 §1 #8",
+      "status": "seed",
+      "number": 8,
+      "length": "30.2초",
+      "archetype": "100% 정지 이미지·차트형",
+      "audio_tts_strategy": "풀 TTS + 문맥별 포인트 SFX + 크런치음",
+      "retention_psychology": "`공통의 적`(BBQ 23,000원) + 그래프 진실성 휴리스틱 + 반박 선제 대변 + 조건부 솔직 마무리",
+      "shopping_strategy": "동영상 0초 완전 자동화 쇼핑·정보 공식"
+    },
+    {
+      "id": "ref_09",
+      "name": "미국 피자 토론",
+      "description": "해외 클립 현지화 코미디 (25초)",
+      "source": "docs/05 §1 #9",
+      "status": "seed",
+      "number": 9,
+      "length": "25초",
+      "archetype": "해외 클립 현지화 코미디",
+      "audio_tts_strategy": "TTS + 오디오 밈 변주(`야무지게~`) + 지역색 BGM",
+      "retention_psychology": "`요즘×미국×미친듯이×토론중인` 1+1=3 스태킹, 문화 규범 위반 댓글 유도, 흑백 엔딩",
+      "shopping_strategy": "조회수 견인 전용 (해외 현지화 템플릿)"
+    },
+    {
+      "id": "ref_10",
+      "name": "BMW 가습기",
+      "description": "초단기 언베일링 가젯형 (14.5초)",
+      "source": "docs/05 §1 #10",
+      "status": "seed",
+      "number": 10,
+      "length": "14.5초",
+      "archetype": "초단기 언베일링 가젯형",
+      "audio_tts_strategy": "TTS + 물·시동음 ASMR + 웅장한 Audio Swell",
+      "retention_psychology": "`차쟁이×가습기` 충돌, `와이프 몰래` 부부 규범 밈, 신차 발표회 타겟 로망 의례 점화",
+      "shopping_strategy": "무대사 쇼핑 스티커 최상위 가젯 공식"
+    }
+  ]
+}

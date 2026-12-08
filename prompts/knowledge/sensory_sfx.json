@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "id": "sensory_sfx",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/01 §2.1",
+      "docs/04 §1 D",
+      "docs/05 §1",
+      "docs/05 §4"
+    ],
+    "note": "seed, grows via reference/performance analysis. 후보 풀(Soft Mapping)이며 예시일 뿐 고정 목록으로 강제하지 않는다.",
+    "mapping": "soft",
+    "forced_list": false
+  },
+  "items": [
+    {
+      "id": "whoosh",
+      "name": "후쉬",
+      "description": "전환 시 '휙' 효과음. 청각 패턴 인터럽트.",
+      "source": "docs/04 §1 D",
+      "status": "seed"
+    },
+    {
+      "id": "pop",
+      "name": "팝",
+      "description": "등장 시 '톡' 효과음.",
+      "source": "docs/04 §1 D",
+      "status": "seed"
+    },
+    {
+      "id": "sound_cut_music_drop",
+      "name": "사운드 컷 / Music Drop",
+      "description": "반전 직전 0.5초간 BGM 완전 정지.",
+      "source": "docs/04 §1 D; docs/05 §1 #7",
+      "status": "seed"
+    },
+    {
+      "id": "crunch",
+      "name": "크런치음",
+      "description": "정지 이미지·차트형에서 문맥별 포인트로 사용.",
+      "source": "docs/05 §1 #8",
+      "status": "seed"
+    },
+    {
+      "id": "asmr_water_engine",
+      "name": "물·시동음 ASMR",
+      "description": "디테일 구간의 ASMR.",
+      "source": "docs/05 §1 #10",
+      "status": "seed"
+    },
+    {
+      "id": "explosion_red_caption",
+      "name": "폭발 SFX + 빨강 자막",
+      "description": "감정 고조 순간 빨강 자막과 함께.",
+      "source": "docs/05 §1 #3, §2",
+      "status": "seed"
+    },
+    {
+      "id": "audio_swell",
+      "name": "Audio Swell",
+      "description": "웅장한 BGM 급상승으로 클라이맥스를 만든다.",
+      "source": "docs/05 §1 #10, §2",
+      "status": "seed"
+    },
+    {
+      "id": "carbonation_sound",
+      "name": "탄산 소리",
+      "description": "감각 효과음 예시.",
+      "source": "docs/01 §2.1",
+      "status": "seed"
+    },
+    {
+      "id": "knife_chop",
+      "name": "칼질",
+      "description": "감각 효과음 예시.",
+      "source": "docs/01 §2.1",
+      "status": "seed"
+    },
+    {
+      "id": "point_sfx_contextual",
+      "name": "상황별 포인트 SFX",
+      "description": "문맥에 맞는 절제된 포인트 효과음.",
+      "source": "docs/05 §1 #1, #4",
+      "status": "seed"
+    }
+  ]
+}
