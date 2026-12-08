@@ -1,6 +1,7 @@
-"""전개 엔진의 입출력: 소재 읽기, job·요소 확인, plan.json 쓰기, 위자드 후보 저장 (T-09, #44).
+"""script/ 입출력: 소재 읽기, job·요소 확인, plan.json 쓰기, 위자드 후보 저장 (T-09 #44),
+plan·selected 읽기, 대본 후보·TTS 입력 형식 (T-10 #45).
 
-job 상태는 studio/jobs.py API로만 바꾼다(정본 docs/production.md §3·§5).
+job 상태는 studio/jobs.py, 타임라인은 studio/timeline.py API로만 바꾼다(정본 docs/production.md §3·§5).
 후보 파일: media/<job id>/<요소>/candidates/<후보 id>.json, 플랜: media/<job id>/plan.json.
 """
 from __future__ import annotations
@@ -17,9 +18,11 @@ for _p in (ROOT / "studio", ROOT / "download"):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 import jobs  # noqa: E402
+import timeline as studio_timeline  # noqa: E402  (studio/timeline.py: init_timeline·get_timeline)
 from job_store import JobError, media_root, write_json_atomic  # noqa: E402
 
 PLAN_SCHEMA = Path(__file__).resolve().parent / "plan.schema.json"
+SCRIPT_SCHEMA = Path(__file__).resolve().parent / "script.schema.json"  # 대본 후보·selected.json (T-10)
 # plan.json 키 → media/index.json 요소 이름. 훅은 job 스키마 기본 요소, 제목·상단 캡션은 확장 요소(add_element).
 ELEMENTS = {"hook": "훅", "title": "제목", "top_caption": "상단 캡션"}
 WRITABLE = (jobs.GENERATING, jobs.REGENERATE)
@@ -87,18 +90,22 @@ def plan_path(job_id: str, index: Optional[Path] = None) -> Path:
     return media_root(index) / job_id / "plan.json"
 
 
-_validator: Optional[Draft202012Validator] = None
+_validators: Dict[Path, Draft202012Validator] = {}
+
+
+def check_schema(path: Path, data: Any, label: str) -> None:
+    """script/ 내부 스키마(plan·대본 후보) 검증. 어기면 첫 오류 경로와 함께 EngineError."""
+    if path not in _validators:
+        schema = json.loads(path.read_text(encoding="utf-8"))
+        _validators[path] = Draft202012Validator(schema, format_checker=FormatChecker())
+    errs = sorted(_validators[path].iter_errors(data), key=lambda e: list(e.absolute_path))
+    if errs:
+        where = "/".join(str(p) for p in errs[0].absolute_path) or "(root)"
+        raise EngineError(f"{label} 스키마 위반 {len(errs)}건, 첫 오류 {where}: {errs[0].message}")
 
 
 def validate_plan(plan: Dict[str, Any]) -> None:
-    global _validator
-    if _validator is None:
-        schema = json.loads(PLAN_SCHEMA.read_text(encoding="utf-8"))
-        _validator = Draft202012Validator(schema, format_checker=FormatChecker())
-    errs = sorted(_validator.iter_errors(plan), key=lambda e: list(e.absolute_path))
-    if errs:
-        where = "/".join(str(p) for p in errs[0].absolute_path) or "(root)"
-        raise EngineError(f"plan 스키마 위반 {len(errs)}건, 첫 오류 {where}: {errs[0].message}")
+    check_schema(PLAN_SCHEMA, plan, "plan")
     for key, block in plan["elements"].items():
         ids = [c["id"] for c in block["candidates"]]
         if len(ids) != len(set(ids)) or block["agent_pick"]["id"] not in ids:
@@ -119,18 +126,76 @@ def store_candidates(plan: Dict[str, Any], index: Optional[Path] = None) -> List
         if not block["stored"]:
             continue
         name = block["element"]
-        jobs.add_element(job_id, name, index=index)
-        folder = jobs.candidates_dir(job_id, name, index)
-        if folder.is_dir():  # 후보 폴더에는 현재 라운드 후보만 둔다(production.md §5)
-            for old in folder.iterdir():
-                if old.is_file():
-                    old.unlink()
         pick = block["agent_pick"]
-        for cand in block["candidates"]:
-            write_json_atomic(folder / f"{cand['id']}.json",
-                              {"job_id": job_id, "element": name, "plan_key": key,
-                               "agent_pick": cand["id"] == pick["id"], **cand})
+        write_candidates(job_id, name, {c["id"]: {"job_id": job_id, "element": name, "plan_key": key,
+                                                  "agent_pick": c["id"] == pick["id"], **c}
+                                        for c in block["candidates"]}, index)
         jobs.candidates_ready(job_id, name, agent_pick={"id": pick["id"], "label": pick["label"]},
                               reason=pick["reason"], index=index)
         done.append(name)
     return done
+
+
+def write_candidates(job_id: str, element: str, files: Dict[str, Any], index: Optional[Path] = None) -> Path:
+    """요소를 (없으면) 추가하고 후보 폴더를 비운 뒤 {파일 이름(확장자 없으면 .json): 내용}을 쓴다.
+    후보 폴더에는 현재 라운드 후보만 둔다(production.md §5). 한 후보의 여러 파일은 확장자만 다르게(s1.tts.json)."""
+    jobs.add_element(job_id, element, index=index)
+    folder = jobs.candidates_dir(job_id, element, index)
+    if folder.is_dir():
+        for old in folder.iterdir():
+            if old.is_file():
+                old.unlink()
+    for name, data in files.items():
+        write_json_atomic(folder / (name if "." in name else f"{name}.json"), data)
+    return folder
+
+
+# ---------- 대본·타임라인 입력 (T-10, #45) ----------
+
+def read_plan(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    path = plan_path(job_id, index)
+    if not path.is_file():
+        raise EngineError(f"{job_id}: {path} 없음 — 먼저 python -m script.engine plan {job_id} ...")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    validate_plan(data)
+    return data
+
+
+def read_selected(job_id: str, element: str, index: Optional[Path] = None) -> Optional[Dict[str, Any]]:
+    """media/<job>/<요소>/selected.json (위자드에서 고른 후보). 없으면 None."""
+    path = jobs.element_dir(job_id, element, index) / "selected.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
+
+
+def resolve_picks(plan: Dict[str, Any], index: Optional[Path] = None) -> Dict[str, Dict[str, Any]]:
+    """훅·제목·상단 캡션: 사용자가 고른 selected.json이 있으면 그것(source=selected), 없으면 plan의 agent_pick."""
+    out = {}
+    for key, name in ELEMENTS.items():
+        sel = read_selected(plan["job_id"], name, index)
+        if sel and (sel.get("text") or "").strip():
+            out[key] = {"id": sel.get("id") or "selected", "text": sel["text"].strip(), "source": "selected"}
+            continue
+        block = plan["elements"][key]
+        pid = block["agent_pick"]["id"]
+        cand = next((c for c in block["candidates"] if c["id"] == pid), None)
+        out[key] = {"id": pid, "text": cand["text"] if cand else block["agent_pick"]["label"], "source": "agent_pick"}
+    return out
+
+
+def tts_settings() -> Dict[str, Any]:
+    """config/tts.json의 줄 간격·배속 범위(읽기 전용). 없으면 rules 기본값."""
+    from . import rules as R
+
+    try:
+        cfg = json.loads((ROOT / "config" / "tts.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cfg = {}
+    sp = cfg.get("speed") or {}
+    return {"gap": float((cfg.get("dual") or {}).get("gap_sec", R.LINE_GAP_S)),
+            "speed_range": (float(sp.get("min", R.SPEED_RANGE[0])), float(sp.get("max", R.SPEED_RANGE[1])))}
+
+
+def tts_lines(lines: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """render/tts.py --dual 입력 형식: [{"voice": "A", "text": ..., "speed"?: ...}]."""
+    return [{"voice": ln["voice"], "text": ln["text"], **({"speed": ln["speed"]} if "speed" in ln else {})}
+            for ln in lines]

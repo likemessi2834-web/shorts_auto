@@ -31,18 +31,29 @@ class KnowledgeError(ValueError):
 
 def load(knowledge_dir: Optional[Path] = None) -> Dict[str, List[Dict[str, Any]]]:
     """{파일 id: items}. 없는 파일이나 items 없는 파일은 KnowledgeError."""
-    base = Path(knowledge_dir or KNOWLEDGE)
-    out = {}
-    for name in FILES:
-        path = base / f"{name}.json"
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError) as e:
-            raise KnowledgeError(f"지식 파일을 읽지 못함: {path} ({e})") from e
-        if not isinstance(data.get("items"), list):
-            raise KnowledgeError(f"{path}: items 목록 없음")
-        out[name] = data["items"]
-    return out
+    return {name: read_items(name, knowledge_dir) for name in FILES}
+
+
+def read_items(name: str, knowledge_dir: Optional[Path] = None) -> List[Dict[str, Any]]:
+    """prompts/knowledge/<name>.json의 items. 없거나 items가 없으면 KnowledgeError."""
+    path = Path(knowledge_dir or KNOWLEDGE) / f"{name}.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise KnowledgeError(f"지식 파일을 읽지 못함: {path} ({e})") from e
+    if not isinstance(data.get("items"), list):
+        raise KnowledgeError(f"{path}: items 목록 없음")
+    return data["items"]
+
+
+def style_elements(knowledge_dir: Optional[Path] = None) -> List[Dict[str, Any]]:
+    """연출 요소 선제안 목록(style_preferences.json items). 6대 요소 + 확장 규칙으로 추가된 항목 전부.
+    name = job 요소 이름, options = 후보, first_choice = 에이전트 1순위 option id (T-10, #45)."""
+    items = read_items("style_preferences", knowledge_dir)
+    bad = [it.get("id") for it in items if not isinstance(it, dict) or not it.get("name")]
+    if bad:
+        raise KnowledgeError(f"style_preferences.json: name 없는 항목 {bad}")
+    return items
 
 
 def structures(kb: Dict[str, List[Dict[str, Any]]]) -> Dict[str, Dict[str, Any]]:

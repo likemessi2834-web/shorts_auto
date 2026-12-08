@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:shorts-auto:script:script",
+  "title": "media/<job id>/대본/candidates/<id>.json · selected.json — 대본 후보 (script/ 내부 형식, T-10 #45)",
+  "description": "script/writer.py draft가 Claude 응답에 결정적 규칙(script/rules.py clean_script)을 적용한 뒤 쓴다. 같은 후보의 TTS 입력은 <id>.tts.json(render/tts.py --dual 형식). timeline(T-10)·음성 합성(T-13)이 selected.json을 읽는다. 시간은 KO_CHARS_PER_SEC 기준 추정치이며 실제 시각은 TTS·정렬(T-13)이 정한다.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["job_id", "element", "id", "agent_pick", "voice_mode", "chars_per_sec", "line_gap_s",
+               "est_duration_s", "plan_end_s", "inputs", "reason", "log", "lines"],
+  "$defs": {
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "source"],
+      "properties": {
+        "id": { "type": "string" },
+        "text": { "type": "string", "minLength": 1 },
+        "source": { "enum": ["selected", "agent_pick"], "description": "사용자가 고른 selected.json인지 plan의 에이전트 1순위인지" }
+      }
+    }
+  },
+  "properties": {
+    "job_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "element": { "const": "대본" },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+    "agent_pick": { "type": "boolean" },
+    "voice_mode": { "enum": ["single", "dual"] },
+    "chars_per_sec": { "type": "number", "exclusiveMinimum": 0 },
+    "line_gap_s": { "type": "number", "minimum": 0 },
+    "est_duration_s": { "type": "number", "exclusiveMinimum": 0 },
+    "plan_end_s": { "type": "number", "exclusiveMinimum": 0 },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hook", "title", "top_caption"],
+      "properties": {
+        "hook": { "$ref": "#/$defs/input" },
+        "title": { "$ref": "#/$defs/input" },
+        "top_caption": { "$ref": "#/$defs/input" }
+      }
+    },
+    "reason": { "type": "string" },
+    "log": { "type": "array", "items": { "type": "string" }, "description": "코드가 고친 것(보이스 태그·배속·휴지)" },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "beat_id", "voice", "text", "start_s", "end_s"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^ln_[0-9]{2,}$", "description": "timeline.json lines[].id와 같다" },
+          "beat_id": { "type": "string", "minLength": 1 },
+          "voice": { "enum": ["A", "B"], "description": "A = 메인, B = 해설(이중 보이스만)" },
+          "text": { "type": "string", "minLength": 1 },
+          "start_s": { "type": "number", "minimum": 0, "description": "추정 시작(초)" },
+          "end_s": { "type": "number", "minimum": 0, "description": "추정 끝(초)" },
+          "pause_after_s": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.5 },
+          "speed": { "type": "number", "minimum": 0.5, "maximum": 2 }
+        }
+      }
+    }
+  },
+  "if": { "properties": { "voice_mode": { "const": "single" } } },
+  "then": { "properties": { "lines": { "items": { "properties": { "voice": { "const": "A" } } } } } }
+}
