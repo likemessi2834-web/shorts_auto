@@ -130,7 +130,7 @@ class Ytdlp(unittest.TestCase):
         self.assertEqual(cmd[-1], url)
         for flag in ("--write-subs", "--write-info-json", "--no-playlist", "--merge-output-format"):
             self.assertIn(flag, cmd)
-        self.assertIn("/x/y/%(id)s.%(ext)s", cmd)
+        self.assertIn(str(Path("/x/y") / "%(id)s.%(ext)s"), cmd)
 
     def test_missing_binary_skips(self):
         cs, skip = ytdlp.collect(url="https://youtu.be/dQw4w9WgXcQ", which=lambda _: None,
