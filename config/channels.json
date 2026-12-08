@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "id": "channels",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "config",
+    "note": "채널 정본(docs/production.md §1~2, docs/01 §1, docs/02 FR-01). channel_name은 job id에 쓰는 고정 이름이라 바꾸지 않는다. 유튜브 채널 ID·업로드 설정은 config/accounts.json(account_code로 연결)이 정본이다. 프리셋 색은 2026-12-08 이전 컨펌 레이아웃·채널 배너에서 가져온 시작값이다."
+  },
+  "defaults": {
+    "ratio": {"views": 0.65, "shopping": 0.35},
+    "voice": {"mode": "single", "main": null, "narration": null}
+  },
+  "channels": [
+    {
+      "channel_name": "discovery-shop",
+      "display_name": "발견상점",
+      "account_code": "ch1_story",
+      "concept": "호기심·발명 썰: 파는 게 아니라 '이 신기한 걸 보여줄게'(발명 비하인드, 반전 역사, 신기한 탄생 배경)",
+      "default_preset": "white-card",
+      "presets": [
+        {"preset_id": "white-card", "label": "화이트 카드형", "template": "white-card",
+         "colors": {"background": "#FFFFFF", "title": "#111111", "caption": "#FFFFFF", "accent": "#FFD400"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "teal-night", "label": "딥틸 배너형", "template": "dark-wide",
+         "colors": {"background": "#002040", "title": "#FFFFFF", "caption": "#FFFFFF", "accent": "#FFD400"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Regular"}}
+      ]
+    },
+    {
+      "channel_name": "pro-secret-item",
+      "display_name": "프로의비밀템",
+      "account_code": "ch2_pro",
+      "concept": "살림·공간 해방: 분야별 프로(인테리어·카페·요리·호텔 청소·약사 등)와 연예인의 애장템·꿀템",
+      "default_preset": "dark-wide-lilac",
+      "presets": [
+        {"preset_id": "dark-wide-lilac", "label": "블랙 와이드 연보라", "template": "dark-wide",
+         "colors": {"background": "#000000", "title": "#FFFFFF", "title_second": "#CDB9FF", "caption": "#FFFFFF", "accent": "#64DCFF"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "violet-card", "label": "보라 카드형", "template": "white-card",
+         "colors": {"background": "#FFFFFF", "title": "#200040", "caption": "#FFFFFF", "accent": "#64DCFF"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Regular"}}
+      ]
+    },
+    {
+      "channel_name": "soldout-item",
+      "display_name": "품절대란템",
+      "account_code": "ch3_fomo",
+      "concept": "품절 대란·이슈(FOMO): 최근 이슈템, 품절 대란템, 브랜드 후광템, 백화점 꿀템",
+      "default_preset": "dark-news-yellow",
+      "presets": [
+        {"preset_id": "dark-news-yellow", "label": "블랙 뉴스 노랑", "template": "dark-news",
+         "colors": {"background": "#000000", "title": "#FFFFFF", "title_second": "#FFE600", "caption": "#FFFFFF", "accent": "#FFE600"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "amber-alert", "label": "앰버 경보형", "template": "white-card",
+         "colors": {"background": "#FFFFFF", "title": "#111111", "caption": "#FFFFFF", "accent": "#E0A000"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Regular"}}
+      ]
+    },
+    {
+      "channel_name": "inside-story-shop",
+      "display_name": "속사정상점",
+      "account_code": "ch4_mix",
+      "concept": "종합: 물건·브랜드 탄생 썰 + 프로·연예인 살림 꿀팁 + 품절 대란·이슈템. 물건마다 숨은 속사정(왜 만들었나, 프로는 왜 쓰나, 왜 품절됐나)",
+      "default_preset": "white-card",
+      "presets": [
+        {"preset_id": "white-card", "label": "화이트 카드형(썰 소재)", "template": "white-card",
+         "colors": {"background": "#FFFFFF", "title": "#111111", "caption": "#FFFFFF", "accent": "#FFD400"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "dark-wide-lilac", "label": "블랙 와이드 연보라(프로 소재)", "template": "dark-wide",
+         "colors": {"background": "#000000", "title": "#FFFFFF", "title_second": "#CDB9FF", "caption": "#FFFFFF", "accent": "#64DCFF"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "dark-news-yellow", "label": "블랙 뉴스 노랑(이슈 소재)", "template": "dark-news",
+         "colors": {"background": "#000000", "title": "#FFFFFF", "title_second": "#FFE600", "caption": "#FFFFFF", "accent": "#FFE600"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Bold"}},
+        {"preset_id": "crimson-card", "label": "크림슨 배너형", "template": "dark-wide",
+         "colors": {"background": "#800020", "title": "#FFFFFF", "caption": "#FFFFFF", "accent": "#FFD400"},
+         "fonts": {"title": "Pretendard-Bold", "body": "Pretendard-Regular"}}
+      ]
+    }
+  ]
+}

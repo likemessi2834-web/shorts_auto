@@ -1,6 +1,6 @@
 ---
 id: claude-root
-version: 5
+version: 6
 updated: 2026-12-08
 owner: neon
 ---
@@ -23,7 +23,7 @@ owner: neon
 | [docs/branching.md](docs/branching.md) | 브랜치, 충돌, 잠금 | 브랜치를 만들거나 merge할 때 |
 | [docs/tickets.md](docs/tickets.md) | 개발 이슈 관리 | 프로그램을 고치는 작업을 시작할 때 |
 | [docs/production.md](docs/production.md) | 제작 job, 후보 선택, 재생성 | 매일 영상을 만들 때 |
-| [docs/01_shorts_strategy_and_channel_playbook.md](docs/01_shorts_strategy_and_channel_playbook.md) | 쇼츠 전략, 3채널 플레이북, RSI | 기획·전략 확인 시 |
+| [docs/01_shorts_strategy_and_channel_playbook.md](docs/01_shorts_strategy_and_channel_playbook.md) | 쇼츠 전략, 채널 플레이북, RSI | 기획·전략 확인 시 |
 | [docs/02_prd_requirements_and_ux_spec.md](docs/02_prd_requirements_and_ux_spec.md) | 요구사항 정의서(PRD) & 위자드 UX | 기능·UI 설계 시 |
 | [docs/03_architecture_and_atomic_tickets.md](docs/03_architecture_and_atomic_tickets.md) | 모듈 분할 & 7일 개발 티켓(T-01~28) | 티켓 착수·개발 시 |
 | [docs/04_non_expert_editing_glossary_and_manual.md](docs/04_non_expert_editing_glossary_and_manual.md) | 비전문가 표준 편집 용어 & 매뉴얼 | 미세 수정·운영 시 |
@@ -62,6 +62,7 @@ WORST_REFERENCE/  # 2026-12-08 이전 업로드 82편 기록(성과 낮은 비�
 8. **개발과 제작을 섞지 않는다.** 프로그램 수정은 GitHub 이슈로, 매일 영상 제작은 job 데이터로 관리한다. 이슈 없이 브랜치를 만들지 않는다.
 
 ## changelog
+- v6 (2026-12-08): 채널 플레이북 링크 문구에서 '3채널' 삭제(기존 4채널 유지, T-02)
 - v5 (2026-12-08): 디렉토리 11종 + scripts/·WORST_REFERENCE/ 확정, 기존 자산 위치 반영(T-01)
 - v4 (2026-12-08): docs/01~05 설계·전략·레퍼런스 정본 링크 추가
 - v3 (2026-12-07): tickets.md, production.md 추가. 개발/제작 분리 규칙 추가
