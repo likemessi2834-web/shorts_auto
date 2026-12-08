@@ -1,0 +1,203 @@
+"""타임라인 패치 3지선다(승인 / 수정 / 거부)와 Revoke·Rollback (T-05, #32, FR-08).
+
+레이아웃:
+    media/<job id>/timeline/timeline.json        현재 타임라인(정본). revision = 지금 리비전, patches = 전체 패치 이력
+    media/<job id>/timeline/snapshots/<n>.json   리비전 n의 스냅샷. 한 번 쓰면 바꾸지 않는다.
+
+- 리비전 번호는 다시 쓰지 않는다. 새 패치의 result_revision = 지금까지 가장 큰 리비전 + 1.
+- 거부(Revoke)·수정·Rollback은 해당 스냅샷 내용으로 되돌리고 revision을 그 번호로 바꾼다.
+  patches 이력은 되돌리지 않는다(결정 기록은 지우지 않는다).
+- 대기 중인 패치는 한 번에 1개. 결정한 뒤에 다음 패치를 올린다.
+- 수정(revise)은 패치를 '수정'으로 닫고 base로 되돌린다. 재지시로 만든 타임라인은 propose_patch로 다시 올린다.
+"""
+from __future__ import annotations
+
+import copy
+import sys
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import jobs  # noqa: E402
+from job_store import JobError, media_root, now, read_json, validate, write_json_atomic  # noqa: E402
+
+PENDING, APPROVED, REVISED, REJECTED = "대기", "승인", "수정", "거부"
+
+
+def timeline_dir(job_id: str, index: Optional[Path] = None) -> Path:
+    return media_root(index) / job_id / "timeline"
+
+
+def _current(job_id: str, index: Optional[Path]) -> Path:
+    return timeline_dir(job_id, index) / "timeline.json"
+
+
+def _snapshot(job_id: str, revision: int, index: Optional[Path]) -> Path:
+    return timeline_dir(job_id, index) / "snapshots" / f"{revision}.json"
+
+
+def _check_job(job_id: str, index: Optional[Path]) -> None:
+    if jobs.get_job(job_id, index)["status"] == jobs.DONE:
+        raise JobError(f"{job_id}: 완료된 job의 타임라인은 바꿀 수 없음")
+
+
+def get_timeline(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    tl = read_json(_current(job_id, index))
+    if tl is None:
+        raise JobError(f"{job_id}: 타임라인 없음 (init_timeline 먼저)")
+    return tl
+
+
+def get_snapshot(job_id: str, revision: int, index: Optional[Path] = None) -> Dict[str, Any]:
+    snap = read_json(_snapshot(job_id, revision, index))
+    if snap is None:
+        raise JobError(f"{job_id}: 리비전 {revision} 스냅샷 없음")
+    return snap
+
+
+def _content(tl: Dict[str, Any]) -> Dict[str, Any]:
+    return {k: v for k, v in tl.items() if k not in ("revision", "patches")}
+
+
+def _save(job_id: str, tl: Dict[str, Any], index: Optional[Path], snapshot: bool = False) -> None:
+    validate("timeline", tl)
+    if snapshot:
+        write_json_atomic(_snapshot(job_id, tl["revision"], index), tl)
+    write_json_atomic(_current(job_id, index), tl)
+
+
+def _restored(job_id: str, tl: Dict[str, Any], revision: int, index: Optional[Path]) -> Dict[str, Any]:
+    """스냅샷 내용 + 현재 patches 이력, revision = 되돌린 번호."""
+    out = _content(get_snapshot(job_id, revision, index))
+    out["revision"], out["patches"] = revision, tl["patches"]
+    return out
+
+
+def _pending(tl: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    return next((p for p in tl["patches"] if p["status"] == PENDING), None)
+
+
+def _find(tl: Dict[str, Any], patch_id: str) -> Dict[str, Any]:
+    for p in tl["patches"]:
+        if p["id"] == patch_id:
+            return p
+    raise JobError(f"패치 없음: {patch_id}")
+
+
+def _lineage(tl: Dict[str, Any]) -> List[int]:
+    """현재 리비전부터 0까지 거슬러 올라가는 리비전 목록(Rollback 가능한 지점)."""
+    parent = {p["result_revision"]: p["base_revision"] for p in tl["patches"]}
+    chain = [tl["revision"]]
+    while chain[-1] in parent:
+        chain.append(parent[chain[-1]])
+    return chain
+
+
+def _tagged(patched: Dict[str, Any], base: Dict[str, Any], patch_id: str) -> Dict[str, Any]:
+    """패치로 새로 생긴 edit에 patch id를 붙인다(이미 있으면 그대로)."""
+    out = copy.deepcopy(_content(patched))
+    old = {e["id"] for e in base.get("edits", [])}
+    for e in out.get("edits", []):
+        if e.get("id") not in old:
+            e.setdefault("patch", patch_id)
+    return out
+
+
+def init_timeline(job_id: str, timeline: Dict[str, Any], index: Optional[Path] = None) -> Dict[str, Any]:
+    """script/가 만든 첫 타임라인(revision 0, patches [])을 등록. 같은 내용이면 다시 불러도 그대로."""
+    _check_job(job_id, index)
+    if timeline.get("job_id") != job_id:
+        raise JobError(f"타임라인 job_id {timeline.get('job_id')!r}가 {job_id}와 다름")
+    if timeline.get("revision") != 0 or timeline.get("patches"):
+        raise JobError("첫 타임라인은 revision 0, patches []여야 함")
+    validate("timeline", timeline)
+    if _current(job_id, index).exists():
+        if get_snapshot(job_id, 0, index) == timeline:
+            return get_timeline(job_id, index)
+        raise JobError(f"{job_id}: 이미 다른 타임라인이 있음 (바꾸려면 패치로)")
+    tl = copy.deepcopy(timeline)
+    _save(job_id, tl, index, snapshot=True)
+    return tl
+
+
+def propose_patch(job_id: str, instruction: str, patched: Dict[str, Any],
+                  ops: Optional[Iterable[str]] = None, index: Optional[Path] = None) -> Dict[str, Any]:
+    """패치 엔진(render/)이 만든 타임라인을 '대기' 패치로 올린다: base_revision → result_revision."""
+    _check_job(job_id, index)
+    if not isinstance(instruction, str) or not instruction.strip():
+        raise JobError("패치 지시(instruction)가 필요함")
+    if patched.get("job_id") != job_id:
+        raise JobError(f"패치 타임라인 job_id {patched.get('job_id')!r}가 {job_id}와 다름")
+    tl = get_timeline(job_id, index)
+    pend = _pending(tl)
+    if pend:
+        base = get_snapshot(job_id, pend["base_revision"], index)
+        if pend["instruction"] == instruction and _tagged(patched, base, pend["id"]) == _content(tl):
+            return pend  # 같은 패치를 다시 올린 경우
+        raise JobError(f"대기 중인 패치 {pend['id']}를 먼저 승인/수정/거부해야 함")
+    pid = f"pt_{len(tl['patches']) + 1:02d}"
+    result = max([0] + [p["result_revision"] for p in tl["patches"]]) + 1
+    rec = {"id": pid, "instruction": instruction}
+    if ops:
+        rec["ops"] = list(ops)
+    rec.update({"base_revision": tl["revision"], "result_revision": result,
+                "status": PENDING, "created_at": now()})
+    new = _tagged(patched, tl, pid)
+    new["revision"], new["patches"] = result, tl["patches"] + [rec]
+    _save(job_id, new, index, snapshot=True)
+    return rec
+
+
+def _decide(job_id: str, patch_id: str, status: str, index: Optional[Path],
+            extra: Optional[Dict[str, Any]] = None, restore: bool = False) -> Dict[str, Any]:
+    _check_job(job_id, index)
+    tl = get_timeline(job_id, index)
+    p = _find(tl, patch_id)
+    extra = extra or {}
+    if p["status"] == status and all(p.get(k) == v for k, v in extra.items()):
+        return p  # 같은 결정을 다시 보낸 경우
+    if p["status"] != PENDING:
+        raise JobError(f"{patch_id}은(는) 이미 '{p['status']}'라 {status} 불가 (대기 패치만 결정)")
+    p.update(extra)
+    p["status"], p["decided_at"] = status, now()
+    if restore:
+        tl = _restored(job_id, tl, p["base_revision"], index)
+    _save(job_id, tl, index)
+    return p
+
+
+def approve(job_id: str, patch_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    """승인: 패치 결과 리비전을 그대로 유지."""
+    return _decide(job_id, patch_id, APPROVED, index)
+
+
+def revise(job_id: str, patch_id: str, instruction: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    """수정: 재지시를 기록하고 base로 되돌린다. 재지시 결과는 propose_patch로 다시 올린다."""
+    if not isinstance(instruction, str) or not instruction.strip():
+        raise JobError("수정 지시가 필요함")
+    return _decide(job_id, patch_id, REVISED, index, {"revise_instruction": instruction}, restore=True)
+
+
+def reject(job_id: str, patch_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    """거부(Revoke): 패치 전 리비전(base_revision)으로 되돌린다."""
+    return _decide(job_id, patch_id, REJECTED, index, restore=True)
+
+
+def rollback(job_id: str, to_revision: int, index: Optional[Path] = None) -> Dict[str, Any]:
+    """현재 리비전의 조상(to_revision)으로 되돌린다. 대기 패치가 있으면 거부로 닫고,
+    base보다 이전이면 rollback_to_revision을 남긴다. 되돌린 타임라인을 돌려준다."""
+    _check_job(job_id, index)
+    tl = get_timeline(job_id, index)
+    pend = _pending(tl)
+    if pend is None and to_revision == tl["revision"]:
+        return tl  # 이미 그 리비전
+    if to_revision not in _lineage(tl)[1:]:
+        raise JobError(f"리비전 {to_revision}은(는) 현재 리비전 {tl['revision']}의 이전 지점이 아님 "
+                       f"(가능: {_lineage(tl)[1:]})")
+    if pend:
+        pend["status"], pend["decided_at"] = REJECTED, now()
+        if to_revision != pend["base_revision"]:
+            pend["rollback_to_revision"] = to_revision
+    tl = _restored(job_id, tl, to_revision, index)
+    _save(job_id, tl, index)
+    return tl
