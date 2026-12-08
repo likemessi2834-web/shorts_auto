@@ -214,8 +214,12 @@ class CommandTest(Base):
             s, cmd = self.runner.seen, self.runner.seen["cmd"]
             self.assertEqual(cmd[:4], ["/opt/bin/claude", "-p", "--output-format", "json"])
             self.assertEqual(cmd[cmd.index("--model") + 1], "claude-sonnet-5-5")
-            self.assertEqual(cmd[cmd.index("--tools") + 1], "Read")
+            self.assertNotIn("--tools", cmd)  # 구조화 출력은 도구 목록을 좁히지 않는다
             self.assertEqual(cmd[cmd.index("--allowedTools") + 1], "Read")
+            blocked = cmd[cmd.index("--disallowedTools") + 1].split(",")
+            for tool in ("Bash", "Edit", "Write"):
+                self.assertIn(tool, blocked)
+            self.assertNotIn("Read", blocked)
             self.assertEqual(cmd[cmd.index("--add-dir") + 1], str(Path(d).resolve()))
             self.assertEqual(cmd[cmd.index("--permission-mode") + 1], "dontAsk")
             for flag in ("--strict-mcp-config", "--no-session-persistence", "--disable-slash-commands", "--max-turns"):
@@ -240,6 +244,14 @@ class CommandTest(Base):
         self.assertNotIn("CLAUDECODE", env)
         self.assertEqual(s["kw"]["timeout"], 900)
         self.assertNotIn("shell", s["kw"])
+
+    def test_json_without_image_keeps_tools_open_but_blocks_writes(self):
+        self.assertEqual(llm.call_json("s", "u", SCHEMA), {"k": "v"})
+        cmd = self.runner.seen["cmd"]
+        self.assertNotIn("--tools", cmd)
+        self.assertNotIn("--allowedTools", cmd)
+        self.assertIn("Bash", cmd[cmd.index("--disallowedTools") + 1].split(","))
+        self.assertIn("--json-schema", cmd)
 
     def test_text_no_tools(self):
         self.runner.out = ok(result="결과")

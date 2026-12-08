@@ -142,11 +142,20 @@ def _cmd_safe_json(schema: Dict[str, Any]) -> str:
     return s
 
 
+BLOCKED_TOOLS = "Bash,Edit,Write,NotebookEdit,Task,WebFetch,WebSearch"
+
+
 def build_command(exe: str, *, model: str, system_file: str, max_turns: int, tools: str,
                   add_dirs: List[str], schema: Optional[Dict[str, Any]] = None) -> List[str]:
     cmd = [exe, "-p", "--output-format", "json", "--model", model, "--system-prompt-file", system_file,
            "--max-turns", str(max_turns), "--strict-mcp-config", "--no-session-persistence",
-           "--disable-slash-commands", "--permission-mode", "dontAsk", "--tools", tools]
+           "--disable-slash-commands", "--permission-mode", "dontAsk"]
+    if schema is None:
+        cmd += ["--tools", tools]  # 글로만 답할 때는 도구 목록 자체를 좁힌다
+    else:
+        # 구조화 출력이 내부 도구로 동작할 수 있어 --tools로 좁히지 않는다(검증 전 안전책).
+        # 대신 쓰기·실행 도구를 이름으로 막고, dontAsk가 승인이 필요한 나머지를 거부한다.
+        cmd += ["--disallowedTools", BLOCKED_TOOLS]
     if tools:
         cmd += ["--allowedTools", tools]
     for d in add_dirs:
