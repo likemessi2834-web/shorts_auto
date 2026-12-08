@@ -1,0 +1,17 @@
+{
+  "source_job": "ch-issue-myth-2026-12-07",
+  "variant": "B",
+  "variation": {
+    "type": "ranking_order",
+    "description": "TOP 5 제시 순서를 1위→5위로 뒤집어 초반 보상 선제시"
+  },
+  "timeline": "media/ch-issue-myth-2026-12-07/timeline.b.json",
+  "status": "완료",
+  "created_at": "2026-12-07T21:40:00+09:00",
+  "results": {
+    "a": { "retention_pct": 72.4, "views": 18230, "swiped_away_pct": 38.1, "captured_at": "2026-12-09T10:00:00+09:00", "source": "studio_capture" },
+    "b": { "retention_pct": 81.9, "views": 25410, "swiped_away_pct": 31.5, "captured_at": "2026-12-09T10:00:00+09:00", "source": "studio_capture" },
+    "winner": "B",
+    "note": "1위 선제시가 초반 스와이프를 줄임"
+  }
+}

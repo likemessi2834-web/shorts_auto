@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:shorts-auto:schema:job",
+  "title": "media/index.json — 제작 job 상태 정본",
+  "description": "job id → job 맵. 형식·상태 규칙의 정본은 docs/production.md §2·§3·§6. 채널 목록은 config/channels.json(T-02)이 정하므로 여기서는 channel_name 형식만 검사한다.",
+  "type": "object",
+  "propertyNames": { "$ref": "#/$defs/job_id" },
+  "additionalProperties": { "$ref": "#/$defs/job" },
+  "$defs": {
+    "channel_name": {
+      "description": "config/channels.json에 등록된 고정 채널 이름. 영문 소문자·숫자·하이픈.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "job_id": {
+      "description": "[channel_name]-YYYY-MM-DD (예: lio-english-2026-12-08)",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "core_direction_elements": {
+      "description": "6대 연출 요소 = 최소 시작 목록(고정 제한 아님). 새 연출 요소는 elements에 그대로 추가하고 이 목록과 elements.properties에 설명용으로 등록한다(production.md §3 확장 규칙).",
+      "enum": ["자막 스타일", "자막 효과", "효과음", "BGM", "배경 스타일", "화면 효과"]
+    },
+    "element_state": {
+      "description": "생성 중 → 후보 준비 → 선택 완료, 반려 시 재생성(최대 2회) → 스타일 바꾸기",
+      "enum": ["생성 중", "후보 준비", "선택 완료", "재생성", "스타일 바꾸기"]
+    },
+    "choice": {
+      "description": "후보 하나. 후보 파일은 지워지므로 RSI 학습용으로 사람이 읽을 수 있는 label을 함께 남긴다.",
+      "type": "object",
+      "required": ["id", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 }
+      }
+    },
+    "preselection_event": {
+      "description": "한 라운드의 에이전트 1순위 제안과 사용자의 수락/교체 결과 (RSI 학습 데이터)",
+      "type": "object",
+      "required": ["round", "agent_pick", "action"],
+      "additionalProperties": false,
+      "properties": {
+        "round": { "type": "integer", "minimum": 0, "maximum": 2 },
+        "agent_pick": { "$ref": "#/$defs/choice" },
+        "action": { "enum": ["수락", "교체"] },
+        "chosen": { "$ref": "#/$defs/choice", "description": "교체 시 사용자가 고른 후보" },
+        "at": { "type": "string", "format": "date-time" }
+      },
+      "if": { "properties": { "action": { "const": "교체" } } },
+      "then": { "required": ["chosen"] }
+    },
+    "preselection": {
+      "description": "연출 요소 선제안 블록. 6대 연출 요소와 새로 발굴된 연출 요소가 모두 쓴다.",
+      "type": "object",
+      "required": ["agent_pick"],
+      "additionalProperties": false,
+      "properties": {
+        "agent_pick": { "$ref": "#/$defs/choice", "description": "현재 라운드의 에이전트 1순위" },
+        "reason": { "type": "string", "description": "선제안 근거(레퍼런스 분석·style_preferences 등)" },
+        "history": { "type": "array", "items": { "$ref": "#/$defs/preselection_event" } }
+      }
+    },
+    "element": {
+      "type": "object",
+      "required": ["state", "round", "rejections"],
+      "additionalProperties": false,
+      "properties": {
+        "state": { "$ref": "#/$defs/element_state" },
+        "round": {
+          "description": "재생성 횟수. neon이 새 브리프를 쓰면 0으로 되돌린다.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "rejections": {
+          "description": "반려 사유 전체. 후보를 지워도 지우지 않는다.",
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "selected": { "$ref": "#/$defs/choice", "description": "선택 완료된 후보 (media/<job id>/<요소>/selected.*)" },
+        "preselection": { "$ref": "#/$defs/preselection" }
+      },
+      "if": { "properties": { "state": { "const": "스타일 바꾸기" } } },
+      "then": { "properties": { "round": { "const": 2 } } }
+    },
+    "job": {
+      "type": "object",
+      "required": ["channel", "status", "elements"],
+      "additionalProperties": false,
+      "properties": {
+        "channel": { "$ref": "#/$defs/channel_name" },
+        "status": { "enum": ["진행", "완료"], "description": "업로드까지 끝나면 완료" },
+        "elements": {
+          "description": "요소 이름 → 상태. 아래 이름은 시작 목록이며, 연출 요소 자율 발굴(production.md §3)로 새 이름을 추가해도 같은 element 규칙으로 검증된다.",
+          "type": "object",
+          "propertyNames": { "type": "string", "pattern": "^\\S(.*\\S)?$" },
+          "properties": {
+            "훅": { "$ref": "#/$defs/element" },
+            "대본": { "$ref": "#/$defs/element" },
+            "음성": { "$ref": "#/$defs/element" },
+            "영상 소스": { "$ref": "#/$defs/element" },
+            "자막 스타일": { "$ref": "#/$defs/element", "description": "6대 연출 요소" },
+            "자막 효과": { "$ref": "#/$defs/element", "description": "6대 연출 요소" },
+            "효과음": { "$ref": "#/$defs/element", "description": "6대 연출 요소 (SFX)" },
+            "BGM": { "$ref": "#/$defs/element", "description": "6대 연출 요소" },
+            "배경 스타일": { "$ref": "#/$defs/element", "description": "6대 연출 요소" },
+            "화면 효과": { "$ref": "#/$defs/element", "description": "6대 연출 요소 (팝인·스케일 바운스 등)" }
+          },
+          "additionalProperties": { "$ref": "#/$defs/element" }
+        }
+      }
+    }
+  }
+}

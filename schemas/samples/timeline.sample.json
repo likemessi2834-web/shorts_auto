@@ -1,0 +1,77 @@
+{
+  "job_id": "ch-life-psych-2026-12-08",
+  "variant": "A",
+  "revision": 3,
+  "aspect_ratio": "9:16",
+  "duration_sec": 26.5,
+  "preset": "preset-2",
+  "direction": {
+    "자막 스타일": "흰 글자 + 검정 드롭 섀도우, 프리셋 2번 보색",
+    "BGM": "라이트 코믹 리듬 112bpm",
+    "화면 효과": "자막 전환마다 팝인(스케일 바운스)"
+  },
+  "voice": {
+    "mode": "dual",
+    "voices": {
+      "A": { "role": "main", "profile": "voice-main-01" },
+      "B": { "role": "narration", "profile": "voice-calm-02" }
+    }
+  },
+  "scenes": [
+    { "id": "sc_01", "start": 0, "end": 2.1, "source": "media/ch-life-psych-2026-12-08/영상 소스/selected.mp4" },
+    { "id": "sc_02", "start": 2.1, "end": 10.4 },
+    { "id": "sc_03", "start": 10.4, "end": 18.0 },
+    { "id": "sc_04", "start": 18.0, "end": 26.5 }
+  ],
+  "lines": [
+    { "id": "ln_01", "scene": "sc_01", "start": 0.2, "end": 1.9, "text": "이 우동, 왜 비쌀까?", "voice": "A" },
+    { "id": "ln_02", "scene": "sc_02", "start": 2.3, "end": 9.8, "text": "아니, 같은 면인데 가격이 두 배입니다.", "voice": "A" },
+    { "id": "ln_03", "scene": "sc_04", "start": 18.2, "end": 22.0, "text": "정리하면, 국물 베이스가 다릅니다.", "voice": "B" }
+  ],
+  "captions": [
+    { "id": "cap_01", "start": 0.2, "end": 1.9, "text": "비싼 우동 정체", "line": "ln_01" },
+    { "id": "cap_02", "start": 2.3, "end": 9.8, "text": "같은 면, 두 배 가격", "line": "ln_02" }
+  ],
+  "audio": {
+    "bgm": { "ref": "bgm/light-comic-112", "gain_db": -18 },
+    "sfx": [{ "at": 16.0, "ref": "sfx/pop", "label": "팝" }]
+  },
+  "edits": [
+    { "id": "ed_01", "op": "top_caption", "start": 0, "end": 26.5, "params": { "text": "비싼 우동 정체" } },
+    { "id": "ed_02", "op": "punch_in", "start": 1.0, "end": 1.6, "target": "sc_01", "params": { "scale_pct": 20 } },
+    { "id": "ed_03", "op": "ducking", "start": 0, "end": 26.5, "params": { "gain_db": -14 } },
+    { "id": "ed_04", "op": "voice_switch", "start": 18.2, "end": 22.0, "target": "ln_03", "patch": "pt_02" },
+    { "id": "ed_05", "op": "pause_insert", "start": 15.6, "params": { "duration_sec": 0.4 }, "patch": "pt_03" }
+  ],
+  "patches": [
+    {
+      "id": "pt_01",
+      "instruction": "16초 반전 직전 0.5초 사운드 컷 넣어줘",
+      "ops": ["sound_cut"],
+      "base_revision": 0,
+      "result_revision": 1,
+      "status": "거부",
+      "created_at": "2026-12-08T09:58:00+09:00",
+      "decided_at": "2026-12-08T09:59:00+09:00"
+    },
+    {
+      "id": "pt_02",
+      "instruction": "18초 핵심 정리 2문장만 해설 보이스로 변주해 줘",
+      "ops": ["voice_switch"],
+      "base_revision": 1,
+      "result_revision": 2,
+      "status": "승인",
+      "created_at": "2026-12-08T10:02:00+09:00",
+      "decided_at": "2026-12-08T10:03:10+09:00"
+    },
+    {
+      "id": "pt_03",
+      "instruction": "정답 직전에 0.4초 휴지 넣어줘",
+      "ops": ["pause_insert"],
+      "base_revision": 2,
+      "result_revision": 3,
+      "status": "대기",
+      "created_at": "2026-12-08T10:05:00+09:00"
+    }
+  ]
+}
