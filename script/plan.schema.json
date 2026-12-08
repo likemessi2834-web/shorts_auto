@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:shorts-auto:script:plan",
+  "title": "media/<job id>/plan.json — 포맷별 전개 플랜 (script/ 내부 형식, T-09 #44)",
+  "description": "script/engine.py가 Claude 응답에 결정적 규칙(script/rules.py)을 적용한 뒤 쓴다. 대본·timeline 생성(T-10)이 읽는다. 단계 간 정본 스키마로 올릴 때는 schemas/로 옮긴다(잠금).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "job_id", "channel", "format", "created_at", "material", "structure", "beats",
+               "persona_bundle", "elements", "rules"],
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "pick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "reason"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+        "label": { "$ref": "#/$defs/text" },
+        "reason": { "$ref": "#/$defs/text" }
+      }
+    },
+    "element_block": {
+      "type": "object",
+      "required": ["element", "stored", "candidates", "agent_pick"],
+      "properties": {
+        "element": { "$ref": "#/$defs/text", "description": "media/index.json의 job 요소 이름" },
+        "stored": { "type": "boolean", "description": "이번 실행에서 위자드 후보로 저장했는지(선택 완료·후보 준비 요소는 건드리지 않음)" },
+        "agent_pick": { "$ref": "#/$defs/pick" }
+      }
+    }
+  },
+  "properties": {
+    "version": { "const": 1 },
+    "job_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "channel": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "format": { "enum": ["story", "ranking", "expose", "breaking", "auto"], "description": "요청한 포맷" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "id", "title", "url", "keywords"],
+      "properties": {
+        "kind": { "enum": ["inbox", "text"] },
+        "id": { "type": ["string", "null"], "description": "인박스 후보 id(media/inbox.json), 자유 입력이면 null" },
+        "title": { "$ref": "#/$defs/text" },
+        "url": { "type": "string" },
+        "source": { "type": "string" },
+        "keywords": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "reason", "ranking", "rules", "hint_reasons"],
+      "properties": {
+        "id": { "$ref": "#/$defs/text", "description": "prompts/knowledge/narrative_structures.json의 id" },
+        "name": { "$ref": "#/$defs/text" },
+        "reason": { "type": "string" },
+        "ranking": { "type": "boolean", "description": "랭킹 규칙(Build 생략·3초 카운트다운·1초 기준 줄)을 적용했는지" },
+        "rules": { "type": "array", "items": { "type": "string" } },
+        "hint_reasons": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "id", "name", "start_s", "end_s", "summary"],
+        "properties": {
+          "order": { "type": "integer", "minimum": 1 },
+          "id": { "$ref": "#/$defs/text" },
+          "name": { "$ref": "#/$defs/text" },
+          "start_s": { "type": "number", "minimum": 0 },
+          "end_s": { "type": "number", "exclusiveMinimum": 0 },
+          "summary": { "type": "string" },
+          "time_hint": { "type": "string", "description": "지식 파일의 시간 힌트(원문)" },
+          "within": { "type": "string", "description": "이 beat가 들어가는 상위 beat id(랭킹 선정 기준 줄 → countdown)" }
+        }
+      }
+    },
+    "persona_bundle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["topic", "structure_id", "voice_timbre", "prosody", "voice_mode", "reason"],
+      "properties": {
+        "topic": { "$ref": "#/$defs/text" },
+        "structure_id": { "$ref": "#/$defs/text" },
+        "voice_timbre": { "$ref": "#/$defs/text" },
+        "prosody": { "$ref": "#/$defs/text" },
+        "voice_mode": { "enum": ["single", "dual"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hook", "title", "top_caption"],
+      "properties": {
+        "hook": {
+          "allOf": [{ "$ref": "#/$defs/element_block" }],
+          "properties": { "candidates": { "type": "array", "minItems": 1, "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "text", "trigger_ids", "reason"],
+            "properties": { "id": { "type": "string" }, "text": { "$ref": "#/$defs/text" },
+                            "trigger_ids": { "type": "array", "items": { "type": "string" } },
+                            "reason": { "type": "string" } } } } }
+        },
+        "title": {
+          "allOf": [{ "$ref": "#/$defs/element_block" }],
+          "properties": { "candidates": { "type": "array", "minItems": 1, "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "text", "chars", "keyword", "hook_word", "reason"],
+            "properties": { "id": { "type": "string" }, "text": { "$ref": "#/$defs/text" },
+                            "chars": { "type": "integer", "minimum": 1, "description": "공백 제외 글자 수" },
+                            "keyword": { "type": "string" }, "hook_word": { "type": "string" },
+                            "reason": { "type": "string" } } } } }
+        },
+        "top_caption": {
+          "allOf": [{ "$ref": "#/$defs/element_block" }],
+          "properties": { "candidates": { "type": "array", "minItems": 1, "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "text", "words", "variation_basis", "variation_ref", "variation_reason"],
+            "properties": { "id": { "type": "string" }, "text": { "$ref": "#/$defs/text" },
+                            "words": { "type": "integer", "minimum": 1 },
+                            "variation_basis": { "enum": ["none", "keyword", "reference"] },
+                            "variation_ref": { "type": ["string", "null"] },
+                            "variation_reason": { "type": ["string", "null"],
+                                                  "description": "기본 단어 수가 아닐 때만 채운다(키워드·레퍼런스 근거)" } },
+            "if": { "properties": { "variation_basis": { "const": "none" } } },
+            "then": { "properties": { "variation_reason": { "type": "null" } } },
+            "else": { "properties": { "variation_reason": { "$ref": "#/$defs/text" } } } } } }
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["greeting_source", "title_chars", "caption_words", "attempts", "log", "dropped"],
+      "properties": {
+        "greeting_source": { "type": "string", "description": "인사 패턴 출처(avoid_sources 항목 또는 코드 기본값)" },
+        "title_chars": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+        "caption_words": { "type": "integer", "minimum": 1 },
+        "attempts": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "log": { "type": "array", "items": { "type": "string" }, "description": "코드가 고친 것(beat 제거·시간 고정 등)" },
+        "dropped": { "type": "array", "items": { "type": "string" }, "description": "규칙에서 빠진 후보와 사유" }
+      }
+    }
+  }
+}
