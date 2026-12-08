@@ -4,18 +4,38 @@
   "title": "analysis.json — 영상 분석 결과 (analyze/ 출력)",
   "description": "도구 출력(WhisperX·PySceneDetect·Qwen3-VL·Demucs, docs/02 FR-04)과 브리프 5대 필수 추출 필드(docs/05 §2)를 담는다. 5대 필드는 키가 늘 있어야 하며, 아직 측정하지 못한 필드는 pending에 이름을 적는다(빈 값 ≠ 없음). 시간 단위는 초, 비율은 0~1.",
   "type": "object",
-  "required": ["source", "route", "subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations"],
+  "required": [
+    "source",
+    "route",
+    "subject_area_ratio",
+    "sfx_timeline",
+    "bgm_mood",
+    "caption_style_hierarchy",
+    "variations"
+  ],
   "additionalProperties": false,
   "properties": {
     "source": {
       "type": "object",
-      "required": ["duration_sec"],
+      "required": [
+        "duration_sec"
+      ],
       "additionalProperties": false,
       "properties": {
-        "url": { "type": "string" },
-        "video_path": { "type": "string", "description": "download/가 받은 MP4 (media/ 아래)" },
-        "title": { "type": "string" },
-        "duration_sec": { "type": "number", "exclusiveMinimum": 0 },
+        "url": {
+          "type": "string"
+        },
+        "video_path": {
+          "type": "string",
+          "description": "download/가 받은 MP4 (media/ 아래)"
+        },
+        "title": {
+          "type": "string"
+        },
+        "duration_sec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
         "job_id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$",
@@ -25,20 +45,35 @@
     },
     "route": {
       "description": "local = analyze/ 로컬 도구 파이프라인, gemini_web = MP4+브리프를 Gemini 웹에 전달해 받은 초안 (docs/05 §2)",
-      "enum": ["local", "gemini_web"]
+      "enum": [
+        "local",
+        "gemini_web"
+      ]
     },
-    "transcript": { "$ref": "#/$defs/transcript" },
+    "transcript": {
+      "$ref": "#/$defs/transcript"
+    },
     "scenes": {
       "description": "PySceneDetect 장면 경계",
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "start", "end"],
+        "required": [
+          "id",
+          "start",
+          "end"
+        ],
         "additionalProperties": false,
         "properties": {
-          "id": { "$ref": "#/$defs/scene_id" },
-          "start": { "$ref": "#/$defs/sec" },
-          "end": { "$ref": "#/$defs/sec" }
+          "id": {
+            "$ref": "#/$defs/scene_id"
+          },
+          "start": {
+            "$ref": "#/$defs/sec"
+          },
+          "end": {
+            "$ref": "#/$defs/sec"
+          }
         }
       }
     },
@@ -47,45 +82,99 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["start", "note"],
+        "required": [
+          "start",
+          "note"
+        ],
         "additionalProperties": false,
         "properties": {
-          "scene": { "$ref": "#/$defs/scene_id" },
-          "start": { "$ref": "#/$defs/sec" },
-          "end": { "$ref": "#/$defs/sec" },
-          "note": { "type": "string", "minLength": 1 },
-          "tags": { "type": "array", "items": { "type": "string" } }
+          "scene": {
+            "$ref": "#/$defs/scene_id"
+          },
+          "start": {
+            "$ref": "#/$defs/sec"
+          },
+          "end": {
+            "$ref": "#/$defs/sec"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
         }
       }
     },
     "stems": {
       "description": "Demucs 분리 결과 (선택). vocals는 보이스 등록용 클린 음성.",
       "type": "object",
-      "required": ["vocals"],
-      "properties": { "vocals": { "type": "string" } },
-      "additionalProperties": { "type": "string" }
+      "required": [
+        "vocals"
+      ],
+      "properties": {
+        "vocals": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
     },
     "pending": {
       "description": "아직 측정하지 못했거나 일부만 측정한 5대 필드 이름(에이전트/Gemini 단계에서 채울 것). 여기 있는 필드의 빈 값([]·null)은 '측정 안 됨', 여기 없는 필드의 빈 배열은 '측정했고 없음'이다. 없으면 [].",
       "type": "array",
       "uniqueItems": true,
-      "items": { "enum": ["subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations"] }
+      "items": {
+        "enum": [
+          "subject_area_ratio",
+          "sfx_timeline",
+          "bgm_mood",
+          "caption_style_hierarchy",
+          "variations"
+        ]
+      }
     },
     "subject_area_ratio": {
       "description": "필수 1. 피사체 화면 점유율. 0.7 이상이면 근접 클로즈업. 측정 못 했으면 null + pending에 이름 (키는 늘 있다).",
-      "type": ["object", "null"],
-      "required": ["overall", "closeup"],
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "overall",
+        "closeup"
+      ],
       "additionalProperties": false,
       "properties": {
-        "overall": { "$ref": "#/$defs/ratio" },
-        "closeup": { "type": "boolean", "description": "70%+ 근접 클로즈업 여부" },
+        "overall": {
+          "$ref": "#/$defs/ratio"
+        },
+        "closeup": {
+          "type": "boolean",
+          "description": "70%+ 근접 클로즈업 여부"
+        },
         "per_scene": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["scene", "ratio"],
+            "required": [
+              "scene",
+              "ratio"
+            ],
             "additionalProperties": false,
-            "properties": { "scene": { "$ref": "#/$defs/scene_id" }, "ratio": { "$ref": "#/$defs/ratio" } }
+            "properties": {
+              "scene": {
+                "$ref": "#/$defs/scene_id"
+              },
+              "ratio": {
+                "$ref": "#/$defs/ratio"
+              }
+            }
           }
         }
       }
@@ -95,43 +184,90 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["at", "kind", "label"],
+        "required": [
+          "at",
+          "kind",
+          "label"
+        ],
         "additionalProperties": false,
         "properties": {
-          "at": { "$ref": "#/$defs/sec" },
-          "duration_sec": { "type": "number", "minimum": 0 },
-          "kind": { "enum": ["point_sfx", "asmr", "sound_cut"] },
-          "label": { "type": "string", "minLength": 1, "description": "예: 폭발, 시동음, 크런치음" }
+          "at": {
+            "$ref": "#/$defs/sec"
+          },
+          "duration_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "kind": {
+            "enum": [
+              "point_sfx",
+              "asmr",
+              "sound_cut"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "예: 폭발, 시동음, 크런치음"
+          }
         }
       }
     },
     "bgm_mood": {
       "description": "필수 3. BGM ↔ 분위기 매칭과 Audio Swell 전환 시점",
       "type": "object",
-      "required": ["segments", "swell_points"],
+      "required": [
+        "segments",
+        "swell_points"
+      ],
       "additionalProperties": false,
       "properties": {
         "segments": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["start", "end", "genre", "moods"],
+            "required": [
+              "start",
+              "end",
+              "genre",
+              "moods"
+            ],
             "additionalProperties": false,
             "properties": {
-              "start": { "$ref": "#/$defs/sec" },
-              "end": { "$ref": "#/$defs/sec" },
-              "genre": { "type": "string" },
-              "region": { "type": "string", "description": "지역색 (있을 때)" },
-              "tempo_bpm": { "type": "number", "exclusiveMinimum": 0 },
+              "start": {
+                "$ref": "#/$defs/sec"
+              },
+              "end": {
+                "$ref": "#/$defs/sec"
+              },
+              "genre": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string",
+                "description": "지역색 (있을 때)"
+              },
+              "tempo_bpm": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
               "moods": {
                 "type": "array",
-                "items": { "type": "string" },
+                "items": {
+                  "type": "string"
+                },
                 "description": "bgm_mood_taxonomy.json 태그 (계절·시기 × 감정 무드)"
               }
             }
           }
         },
-        "swell_points": { "type": "array", "items": { "$ref": "#/$defs/sec" }, "description": "클라이맥스 급상승 시점" }
+        "swell_points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sec"
+          },
+          "description": "클라이맥스 급상승 시점"
+        }
       }
     },
     "caption_style_hierarchy": {
@@ -139,21 +275,51 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["tier", "role", "style"],
+        "required": [
+          "tier",
+          "role",
+          "style"
+        ],
         "additionalProperties": false,
         "properties": {
-          "tier": { "type": "integer", "minimum": 1 },
-          "role": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
-          "style": { "type": "string", "minLength": 1, "description": "색·박스·위치 등 설명" },
-          "speaker": { "type": "string", "description": "발화자별 색 분리일 때" },
-          "paired_sfx": { "type": "string", "description": "함께 쓰인 효과음 (예: 폭발)" },
+          "tier": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "role": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "style": {
+            "type": "string",
+            "minLength": 1,
+            "description": "색·박스·위치 등 설명"
+          },
+          "speaker": {
+            "type": "string",
+            "description": "발화자별 색 분리일 때"
+          },
+          "paired_sfx": {
+            "type": "string",
+            "description": "함께 쓰인 효과음 (예: 폭발)"
+          },
           "examples": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["at", "text"],
+              "required": [
+                "at",
+                "text"
+              ],
               "additionalProperties": false,
-              "properties": { "at": { "$ref": "#/$defs/sec" }, "text": { "type": "string" } }
+              "properties": {
+                "at": {
+                  "$ref": "#/$defs/sec"
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
             }
           }
         }
@@ -164,54 +330,163 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["element", "start", "description"],
+        "required": [
+          "element",
+          "start",
+          "description"
+        ],
         "additionalProperties": false,
         "properties": {
-          "element": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
-          "start": { "$ref": "#/$defs/sec" },
-          "end": { "$ref": "#/$defs/sec" },
-          "description": { "type": "string", "minLength": 1 }
+          "element": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "start": {
+            "$ref": "#/$defs/sec"
+          },
+          "end": {
+            "$ref": "#/$defs/sec"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     },
-    "co_analysis": { "$ref": "#/$defs/co_analysis" }
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "선택. 레퍼런스 한 편의 요약(docs/05 §1 매트릭스 열). 공동 분석(T-08)·reference_cases 적립에 쓴다.",
+      "properties": {
+        "archetype": {
+          "type": "string",
+          "description": "포맷 아키타입(예: 역설 해소형, 초단기 감각 루프)"
+        },
+        "audio_tts_strategy": {
+          "type": "string",
+          "description": "오디오/TTS 전략(예: 풀 TTS + 포인트 SFX, 무TTS + 원음)"
+        },
+        "retention_devices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "핵심 리텐션·심리 장치"
+        },
+        "shopping_strategy": {
+          "type": "string",
+          "description": "쇼핑 연결 방식(예: 무대사 쇼핑 스티커, 조회수 견인 전용)"
+        }
+      }
+    },
+    "co_analysis": {
+      "$ref": "#/$defs/co_analysis"
+    }
   },
   "allOf": [
     {
       "description": "route=local은 로컬 측정값(대사·장면)이 있어야 한다. visual_notes는 Qwen3-VL이 없으면 빠질 수 있다.",
-      "if": { "properties": { "route": { "const": "local" } } },
-      "then": { "required": ["transcript", "scenes"] }
+      "if": {
+        "properties": {
+          "route": {
+            "const": "local"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "transcript",
+          "scenes"
+        ]
+      }
     },
     {
       "description": "subject_area_ratio가 null이면 pending에 이름이 있어야 한다(측정 안 됨을 명시).",
-      "if": { "required": ["subject_area_ratio"], "properties": { "subject_area_ratio": { "type": "null" } } },
-      "then": { "required": ["pending"], "properties": { "pending": { "contains": { "const": "subject_area_ratio" } } } }
+      "if": {
+        "required": [
+          "subject_area_ratio"
+        ],
+        "properties": {
+          "subject_area_ratio": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "pending"
+        ],
+        "properties": {
+          "pending": {
+            "contains": {
+              "const": "subject_area_ratio"
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
-    "sec": { "type": "number", "minimum": 0 },
-    "ratio": { "type": "number", "minimum": 0, "maximum": 1 },
-    "scene_id": { "type": "string", "pattern": "^sc_[0-9]{2,}$" },
+    "sec": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "scene_id": {
+      "type": "string",
+      "pattern": "^sc_[0-9]{2,}$"
+    },
     "transcript": {
       "description": "WhisperX 단어 단위 타임스탬프 + 화자 분리. 무대사 영상이면 words는 빈 배열.",
       "type": "object",
-      "required": ["language", "words"],
+      "required": [
+        "language",
+        "words"
+      ],
       "additionalProperties": false,
       "properties": {
-        "language": { "type": "string", "minLength": 2 },
-        "speakers": { "type": "array", "items": { "type": "string" } },
+        "language": {
+          "type": "string",
+          "minLength": 2
+        },
+        "speakers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "words": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["text", "start", "end"],
+            "required": [
+              "text",
+              "start",
+              "end"
+            ],
             "additionalProperties": false,
             "properties": {
-              "text": { "type": "string", "minLength": 1 },
-              "start": { "$ref": "#/$defs/sec" },
-              "end": { "$ref": "#/$defs/sec" },
-              "speaker": { "type": "string" },
-              "score": { "$ref": "#/$defs/ratio" }
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start": {
+                "$ref": "#/$defs/sec"
+              },
+              "end": {
+                "$ref": "#/$defs/sec"
+              },
+              "speaker": {
+                "type": "string"
+              },
+              "score": {
+                "$ref": "#/$defs/ratio"
+              }
             }
           }
         }
@@ -219,27 +494,49 @@
     },
     "co_step": {
       "type": "object",
-      "required": ["text"],
+      "required": [
+        "text"
+      ],
       "additionalProperties": false,
       "properties": {
-        "text": { "type": "string", "minLength": 1 },
-        "at": { "type": "string", "format": "date-time" }
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        }
       }
     },
     "co_analysis": {
       "description": "개발 단계 전용(배포 버전 제외, T-08). 에이전트 1차 분석 → 사용자 1차 의견 → 에이전트 검토/반박 → 사용자 최종 결정. 앞 단계 없이 뒤 단계를 쓸 수 없다.",
       "type": "object",
-      "required": ["agent_analysis"],
+      "required": [
+        "agent_analysis"
+      ],
       "additionalProperties": false,
       "properties": {
-        "agent_analysis": { "$ref": "#/$defs/co_step" },
-        "user_opinion": { "$ref": "#/$defs/co_step" },
-        "agent_review": { "$ref": "#/$defs/co_step" },
-        "user_decision": { "$ref": "#/$defs/co_step" }
+        "agent_analysis": {
+          "$ref": "#/$defs/co_step"
+        },
+        "user_opinion": {
+          "$ref": "#/$defs/co_step"
+        },
+        "agent_review": {
+          "$ref": "#/$defs/co_step"
+        },
+        "user_decision": {
+          "$ref": "#/$defs/co_step"
+        }
       },
       "dependentRequired": {
-        "agent_review": ["user_opinion"],
-        "user_decision": ["agent_review"]
+        "agent_review": [
+          "user_opinion"
+        ],
+        "user_decision": [
+          "agent_review"
+        ]
       }
     }
   }

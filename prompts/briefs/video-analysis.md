@@ -30,6 +30,8 @@ owner: prompts
 5. `variations`: 요소별 재미 변주. `element`, `start`, 있으면 `end`, `description`.
    element 예: `voice`, `meme_audio`, `caption`, `desaturate`(흑백 전환), `zoom_replay`(2회 줌인 리플레이).
 
+선택: `summary`에 포맷 아키타입(`archetype`)·오디오/TTS 전략(`audio_tts_strategy`)·리텐션 장치(`retention_devices`)·쇼핑 연결 방식(`shopping_strategy`)을 짧게 적는다.
+
 ## 출력 형태
 
 ```json
@@ -41,6 +43,8 @@ owner: prompts
   "caption_style_hierarchy": [{"tier": 1, "role": "emotion_peak", "style": "중앙 빨강 굵은 글자", "paired_sfx": "폭발",
                                "examples": [{"at": 9.6, "text": "부릉"}]}],
   "variations": [{"element": "zoom_replay", "start": 9.6, "end": 10.6, "description": "시동 순간 2회 줌인 리플레이"}],
+  "summary": {"archetype": "초단기 언베일링 가젯형", "audio_tts_strategy": "TTS + 시동음 ASMR + Audio Swell",
+              "retention_devices": ["기능 치환 유머", "타겟 로망 의례"], "shopping_strategy": "무대사 쇼핑 스티커"},
   "pending": []
 }
 ```
