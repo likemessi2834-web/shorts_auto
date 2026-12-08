@@ -1,0 +1,159 @@
+{
+  "_meta": {
+    "id": "hook_triggers",
+    "version": 1,
+    "updated": "2026-12-08",
+    "owner": "prompts",
+    "source": [
+      "docs/01 §2.1",
+      "docs/05 §1",
+      "docs/05 §3",
+      "docs/04 §1"
+    ],
+    "note": "seed, grows via reference/performance analysis"
+  },
+  "items": [
+    {
+      "id": "mirror_neuron",
+      "name": "거울 뉴런",
+      "description": "동작을 보는 것만으로 따라 하게 되는 반응을 이용하는 시각 요소. 예시이며 고정 목록 아님.",
+      "source": "docs/01 §2.1",
+      "status": "seed"
+    },
+    {
+      "id": "primacy_effect",
+      "name": "초두효과",
+      "description": "첫 장면의 시각 자극으로 인상을 선점한다.",
+      "source": "docs/01 §2.1",
+      "status": "seed"
+    },
+    {
+      "id": "curiosity_gap",
+      "name": "호기심 공백",
+      "description": "0~2초 안에 주제 명확성과 호기심 공백을 동시에 충족한다. 상투적 인사 금지.",
+      "source": "docs/01 §2.1",
+      "status": "seed"
+    },
+    {
+      "id": "three_word_copy",
+      "name": "3단어 핵심 카피(기본값)",
+      "description": "핵심 카피 기본값은 3단어이며 레퍼런스 분석과 키워드에 따라 변주한다.",
+      "source": "docs/01 §2.1",
+      "status": "seed",
+      "default": true,
+      "varies": true
+    },
+    {
+      "id": "word_stacking",
+      "name": "단어 스태킹",
+      "description": "여러 단어를 쌓아 1+1=3 효과를 낸다. 예: 요즘×미국×미친듯이×토론중인.",
+      "source": "docs/05 §1 #9, §3",
+      "status": "seed"
+    },
+    {
+      "id": "generation_label_double",
+      "name": "세대 라벨 이중 트리거",
+      "description": "세대 라벨로 이중 타겟팅한다. 예: Z세대.",
+      "source": "docs/05 §1 #1, §3",
+      "status": "seed"
+    },
+    {
+      "id": "willpower_zero_framing",
+      "name": "의지력 제로 프레이밍",
+      "description": "`의지력 제로` 통념을 반박하는 프레이밍.",
+      "source": "docs/05 §1 #5, §3",
+      "status": "seed"
+    },
+    {
+      "id": "status_expectation_violation",
+      "name": "지위·명망 편향+기대 위반",
+      "description": "권위를 쌓은 뒤 기대를 뒤집는 반전.",
+      "source": "docs/05 §1 #6, §3",
+      "status": "seed"
+    },
+    {
+      "id": "visual_truth_heuristic",
+      "name": "시각적 진실성 휴리스틱",
+      "description": "막대그래프, 뉴스/후기 캡처로 진실성을 부여한다.",
+      "source": "docs/05 §3",
+      "status": "seed"
+    },
+    {
+      "id": "niche_reward_preview",
+      "name": "니치 보상 예고어",
+      "description": "타겟 고유 단어로 보상을 예고한다. 예: 집사, 차쟁이.",
+      "source": "docs/05 §3",
+      "status": "seed"
+    },
+    {
+      "id": "colloquial_opener",
+      "name": "한국어 구어체 오프너",
+      "description": "`아니` 같은 구어체로 시작한다.",
+      "source": "docs/05 §3",
+      "status": "seed"
+    },
+    {
+      "id": "shared_schema",
+      "name": "공유 스키마 결합",
+      "description": "두 개념의 공유 스키마를 결합한다. 예: 테무+아빠.",
+      "source": "docs/05 §1 #3",
+      "status": "seed"
+    },
+    {
+      "id": "concept_collision",
+      "name": "개념 충돌",
+      "description": "이질적 개념을 충돌시킨다. 예: 차쟁이×가습기.",
+      "source": "docs/05 §1 #10",
+      "status": "seed"
+    },
+    {
+      "id": "expectation_schema_hit",
+      "name": "기대 스키마 적중",
+      "description": "보편 소재가 시청자의 기대 스키마를 정확히 맞힌다.",
+      "source": "docs/05 §1 #1",
+      "status": "seed"
+    },
+    {
+      "id": "baby_schema",
+      "name": "아기 스키마",
+      "description": "귀여운 대상을 근접 클로즈업(70%+)으로 보여준다.",
+      "source": "docs/05 §1 #2",
+      "status": "seed"
+    },
+    {
+      "id": "promise_payoff",
+      "name": "기대치 초과 회수",
+      "description": "마지막 클라이맥스에서 첫 제목의 기대치를 초과 달성한다.",
+      "source": "docs/05 §3",
+      "status": "seed"
+    },
+    {
+      "id": "functional_metaphor",
+      "name": "기능 치환 유머",
+      "description": "평범한 기능을 타 도메인 동작으로 1:1 치환한다.",
+      "source": "docs/05 §3",
+      "status": "seed"
+    },
+    {
+      "id": "dichotomy_comment_ending",
+      "name": "이분법 댓글 엔딩",
+      "description": "양자택일 질문으로 댓글을 유도한다.",
+      "source": "docs/05 §1 #1",
+      "status": "seed"
+    },
+    {
+      "id": "title_formula",
+      "name": "제목 공식",
+      "description": "핵심 키워드 + 후킹 어휘 − TMI. 공백 제외 15~30자, 홀수 우선.",
+      "source": "docs/01 §2.3",
+      "status": "seed"
+    },
+    {
+      "id": "initial_hook_swap",
+      "name": "초두 훅 교체",
+      "description": "앞 2초만 다른 후보로 교체한다. 예시 후보: 손실형.",
+      "source": "docs/04 §1 E",
+      "status": "seed"
+    }
+  ]
+}
