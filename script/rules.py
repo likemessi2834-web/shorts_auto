@@ -7,7 +7,9 @@
 - beat: 구조(narrative_structures.json)에 없는 beat는 버리고(랭킹의 Build 등), 빠진 beat는 위반.
   랭킹 구조는 time_hint로 시간을 고정한다: 범위(0~2s) 그대로, 'Ns부터' beat(카운트다운) 시작 = N초,
   길이 힌트(1s) beat(선정 기준 1줄)는 카운트다운 구간 안(순위 전환 중)에 그 길이로 넣는다.
-위반은 사유 문자열 목록으로 돌려준다 → engine이 Claude에게 한 번 다시 묻는다.
+- 대본(T-10, #45, clean_script): 단일 보이스는 모두 Voice A, 이중은 B를 정리·해설 줄에만. beat 순서 유지,
+  첫 줄 = 선택된 훅(인사 금지), 플랜 끝 × MIN_FILL ≤ 추정 길이(KO_CHARS_PER_SEC) ≤ 플랜 끝 시각.
+위반은 사유 문자열 목록으로 돌려준다 → engine·writer가 Claude에게 한 번 다시 묻는다.
 """
 from __future__ import annotations
 
@@ -200,3 +202,129 @@ def pick(kept: List[Dict[str, Any]], raw_pick: Optional[Dict[str, Any]], label: 
     if chosen not in top:
         top = top[:n - 1] + [chosen]
     return top, chosen, reason or f"남은 첫 {label} 후보"
+
+
+# ---------- 대본 (T-10, #45) ----------
+# 한국어 쇼츠 내레이션(TTS 1.0x) 말하기 속도 추정: 공백 제외 글자(≈음절)/초. 보수적으로 잡아 길이 초과를 막는다.
+KO_CHARS_PER_SEC = 6.0
+LINE_GAP_S, SPEED_RANGE = 0.25, (0.95, 1.18)  # config/tts.json(dual.gap_sec·speed)이 있으면 그것이 우선
+PAUSE_MAX_S = 0.5  # 휴지 삽입 0.3~0.5초(docs/04 §1 D)
+MAX_B_SHARE = 0.5  # 이중 보이스: 해설(Voice B) 줄은 절반 이하 — B는 정리·해설 줄에만(보이스 변주)
+MIN_FILL = 0.6  # 추정 길이가 플랜 끝의 60%도 안 되면 빈 구간(Dead Air)이 길어 다시 묻는다
+
+
+def line_seconds(text: str, speed: Optional[float] = None, cps: float = KO_CHARS_PER_SEC) -> float:
+    return chars(text) / (cps * (speed or 1.0))
+
+
+def _norm(text: str) -> str:
+    return re.sub(r"[\W_]+", "", text or "").lower()
+
+
+def _script_line(i: int, ln: Any, known: Dict[str, int], spec: Dict[str, Any], log: List[str], bad: List[str]):
+    if not isinstance(ln, dict):
+        bad.append(f"{i}번째 줄: 객체가 아님")
+        return None
+    text, bid = re.sub(r"\s+", " ", ln.get("text") or "").strip(), ln.get("beat_id")
+    if not text:
+        bad.append(f"{i}번째 줄: 빈 대사")
+    elif bid not in known:
+        bad.append(f"{i}번째 줄 '{text}': 플랜에 없는 beat {bid!r}")
+    elif w := _has_avoid(text, spec["avoid"]):
+        bad.append(f"{i}번째 줄 '{text}': 금지어 '{w}' 포함")
+    else:
+        out = {"beat_id": bid, "voice": ln.get("voice") if ln.get("voice") in ("A", "B") else "A", "text": text}
+        pause = _num(ln.get("pause_after_s"))
+        if pause and pause > EPS:
+            if pause > PAUSE_MAX_S:
+                log.append(f"{i}번째 줄 휴지 {pause}s → {PAUSE_MAX_S}s")
+            out["pause_after_s"] = round(min(pause, PAUSE_MAX_S), 2)
+        speed = _num(ln.get("speed"))
+        if speed and abs(speed - 1.0) > EPS:
+            lo, hi = spec["speed_range"]
+            fixed = round(min(max(speed, lo), hi), 3)
+            if abs(fixed - speed) > EPS:
+                log.append(f"{i}번째 줄 배속 {speed}x → {fixed}x (범위 {lo}~{hi})")
+            if abs(fixed - 1.0) > EPS:
+                out["speed"] = fixed
+        return out
+    return None
+
+
+def _voices(lines: List[Dict[str, Any]], mode: str, log: List[str], bad: List[str]) -> None:
+    nb = sum(ln["voice"] == "B" for ln in lines)
+    if mode != "dual":
+        if nb:
+            log.append(f"단일 보이스: Voice B 줄 {nb}개를 Voice A로")
+        for ln in lines:
+            ln["voice"] = "A"
+        return
+    if lines[0]["voice"] == "B":
+        lines[0]["voice"], nb = "A", nb - 1
+        log.append("이중 보이스: 첫 줄(훅)은 메인 Voice A로")
+    if nb == 0:
+        bad.append("이중 보이스인데 해설(Voice B) 줄이 없음 — 정리·해설 줄을 B로")
+    elif nb > MAX_B_SHARE * len(lines):
+        bad.append(f"해설(Voice B) 줄이 {nb}/{len(lines)}개 — B는 정리·해설 줄에만(절반 이하)")
+
+
+def _beat_order(lines: List[Dict[str, Any]], beats: List[Dict[str, Any]], bad: List[str]) -> None:
+    """상위 beat는 플랜 순서대로만 나온다. within beat(랭킹 선정 기준 줄)는 상위 beat 줄 사이에 들어간다."""
+    order = {b["id"]: i for i, b in enumerate(beats)}
+    host = {b["id"]: b.get("within") or b["id"] for b in beats}
+    last = -1
+    for ln in lines:
+        idx = order[host[ln["beat_id"]]]
+        if idx < last:
+            bad.append(f"beat 순서 어긋남: '{ln['text']}'({ln['beat_id']})가 {beats[last]['id']} 뒤에 옴")
+            break
+        last = idx
+    missing = [b["id"] for b in beats if b["id"] not in {ln["beat_id"] for ln in lines}]
+    if missing:
+        bad.append(f"대사가 없는 beat: {', '.join(missing)} — 모든 beat에 한 줄 이상")
+
+
+def layout(lines: List[Dict[str, Any]], beats: List[Dict[str, Any]], cps: float, gap: float) -> float:
+    """줄마다 추정 start_s·end_s를 채운다. beat 첫 줄은 플랜의 beat 시작보다 앞서지 않는다. 끝 시각을 돌려준다."""
+    start_of = {b["id"]: b["start_s"] for b in beats}
+    t, prev, end = 0.0, None, 0.0
+    for ln in lines:
+        if ln["beat_id"] != prev:
+            t = max(t, start_of[ln["beat_id"]])
+            prev = ln["beat_id"]
+        end = t + line_seconds(ln["text"], ln.get("speed"), cps)
+        ln["start_s"], ln["end_s"] = round(t, 2), round(end, 2)
+        t = end + ln.get("pause_after_s", 0.0) + gap
+    return round(end, 2)
+
+
+def clean_script(raw: Any, spec: Dict[str, Any]):
+    """(lines 또는 None, 기록, 위반). spec: beats·voice_mode·hook·greetings·avoid·cps·gap·speed_range·end_s.
+    단일 보이스는 모두 A, 이중은 첫 줄 A·B 있음·B 절반 이하. beat 순서, 첫 줄 = 선택 훅(인사 금지), 끝×MIN_FILL ≤ 길이 ≤ 끝."""
+    log: List[str] = []
+    bad: List[str] = []
+    beats = spec["beats"]
+    known = {b["id"]: i for i, b in enumerate(beats)}
+    raw_lines = raw.get("lines") if isinstance(raw, dict) else None
+    lines = [ln for i, r in enumerate(raw_lines or [], 1) if (ln := _script_line(i, r, known, spec, log, bad))]
+    if not lines:
+        return None, log, bad + ["대사가 한 줄도 없음"]
+    _voices(lines, spec["voice_mode"], log, bad)
+    _beat_order(lines, beats, bad)
+    first = lines[0]["text"]
+    if g := is_greeting(first, spec["greetings"]):
+        bad.append(f"첫 줄 '{first}': 상투적 인사('{g.strip()}')로 시작 — 0~2초는 훅으로 연다")
+    if spec.get("hook") and _norm(spec["hook"]) not in _norm(first):
+        bad.append(f"첫 줄 '{first}'에 선택된 훅 '{spec['hook']}'이 없음 — 훅 문구로 연다")
+    end = layout(lines, beats, spec["cps"], spec["gap"])
+    total = sum(chars(ln["text"]) for ln in lines)
+    if end > spec["end_s"] + EPS:
+        over = int((end - spec["end_s"]) * spec["cps"]) + 1
+        bad.append(f"추정 길이 {end}s가 플랜 끝 {spec['end_s']}s를 넘음(공백 제외 {total}자, "
+                   f"{spec['cps']}자/초) — 약 {over}자 줄인다")
+    elif end < MIN_FILL * spec["end_s"]:
+        bad.append(f"추정 길이 {end}s가 플랜 끝 {spec['end_s']}s의 {int(MIN_FILL * 100)}%보다 짧음"
+                   f"(공백 제외 {total}자) — 빈 구간 없이 beat를 채운다")
+    for i, ln in enumerate(lines, 1):
+        ln["id"] = f"ln_{i:02d}"
+    return (None if bad else lines), log, bad

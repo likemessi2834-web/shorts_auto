@@ -96,3 +96,47 @@ def trigger_ids(kb) -> List[str]:
 def structure_ids(candidates) -> List[str]:
     return [c["structure"]["id"] for c in candidates]
 
+
+# ---------- 대본 (T-10, #45) ----------
+SCRIPT_SYSTEM = """너는 한국어 유튜브 쇼츠 대본 작가다. 전개 플랜(plan)과 고른 훅·제목·상단 캡션(picks)으로 대본 후보를 쓴다.
+규칙(docs/01 §2, docs/04 §1 D, docs/05 §4):
+- 줄 = TTS가 한 번에 읽는 짧은 한 문장. beat_id는 beats의 id이고 beats 순서를 그대로 따르며 모든 beat에 한 줄 이상.
+  within이 있는 beat(예: 랭킹 선정 기준 1줄)는 그 상위 beat의 줄 사이(순위 전환 중)에 넣는다.
+- 첫 줄은 picks.hook 문구 그대로 연다(0~2초, 주제+호기심 공백). 상투적 인사(greeting_patterns)로 시작 금지.
+- 길이: (공백 제외 글자 수 ÷ chars_per_sec ÷ speed) + pause_after_s + 줄 사이 line_gap_s의 합이 plan_end_s를
+  넘지 않고, plan_end_s × min_fill 이상은 채운다. 공백 제외 글자 수는 budget_chars 근처(넘지 않게).
+- voice_mode single: 모든 줄 voice "A". dual: Voice A(메인)가 기본, Voice B(해설)는 정리·해설·요약 줄에만
+  (첫 줄은 A, B는 절반 이하).
+- pause_after_s: 반전·정답 직전 휴지(0.3~0.5초), 없으면 0. speed: 배속(speed_range 안), 기본 1.0.
+- persona_bundle의 음색(voice_timbre)·말끝 억양(prosody)에 맞는 말투. 제목·상단 캡션과 같은 주제를 유지한다.
+- 사실이 아닌 내용을 지어내지 않는다. avoid_words는 쓰지 않는다.
+- previous_rejections는 사용자가 지난 대본을 반려한 사유다. 같은 문제를 반복하지 않는다.
+- problems_last_time이 있으면 지난 응답이 코드 규칙에서 걸린 이유다. 모두 고쳐서 다시 낸다.
+- pick: 1순위 대본 index(0부터, 네가 낸 목록 기준)와 이유."""
+
+
+def script_schema(beat_ids: List[str]) -> Dict[str, Any]:
+    line = _obj({"beat_id": {"type": "string", "enum": list(beat_ids)}, "voice": {"type": "string", "enum": ["A", "B"]},
+                 "text": S, "pause_after_s": N, "speed": N})
+    return _obj({"scripts": {"type": "array", "items": _obj({"lines": {"type": "array", "items": line}, "reason": S})},
+                 "pick": _obj({"index": {"type": "integer"}, "reason": S})})
+
+
+def script_message(spec: Dict[str, Any], problems: List[str]) -> str:
+    """spec: writer.build_spec() 결과. problems: 재요청 사유(첫 요청이면 빈 목록)."""
+    plan = spec["plan"]
+    body = {
+        "channel": spec["channel"], "material": plan["material"],
+        "structure": {k: plan["structure"][k] for k in ("id", "name", "rules")},
+        "beats": spec["beats"], "persona_bundle": plan["persona_bundle"], "voice_mode": spec["voice_mode"],
+        "picks": {k: v["text"] for k, v in spec["picks"].items()},
+        "plan_end_s": spec["end_s"], "chars_per_sec": spec["cps"], "line_gap_s": spec["gap"],
+        "budget_chars": spec["budget_chars"], "min_fill": spec["min_fill"], "speed_range": list(spec["speed_range"]),
+        "greeting_patterns": spec["greetings"], "avoid_words": spec["avoid"],
+        "previous_rejections": spec["rejections"],
+    }
+    if problems:
+        body["problems_last_time"] = problems
+    return (f"아래 JSON 입력으로 대본 후보 {spec['ask_n']}개를 써서 응답 스키마대로만 답하라.\n\n"
+            + json.dumps(body, ensure_ascii=False, indent=1))
+
