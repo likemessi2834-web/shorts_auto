@@ -1,18 +1,16 @@
 """Qwen3-VL 어댑터: 키프레임 → 화면 메모(visual_notes), 피사체 점유율, 화면 자막 관찰.
 
-설정: model_id(ANALYZE_VL_MODEL, 기본 Qwen/Qwen3-VL-8B-Instruct; 저사양·CPU는 Qwen/Qwen3-VL-2B-Instruct),
-      device(ANALYZE_DEVICE). transformers>=4.57 필요.
+설정(인자 > 환경변수 > config/analysis.json): model_id(ANALYZE_VL_MODEL, vision.model_id; 저사양·CPU는
+      Qwen/Qwen3-VL-2B-Instruct), device(ANALYZE_DEVICE). transformers>=4.57 필요.
 run()은 모델 호출만, summarize()는 결과를 schema 필드로 모으는 순수 함수(테스트 대상).
 """
 
 import json
-import os
 import re
 from collections import Counter
 
-from .common import INSTALL_HINT, missing_modules, resolve_device, round_s
+from .common import INSTALL_HINT, missing_modules, resolve_device, round_s, setting
 
-DEFAULT_MODEL = "Qwen/Qwen3-VL-8B-Instruct"
 ROLES = ("top_fixed", "subtitle", "speaker_color", "emotion_peak", "twist_box",
          "bracket_note", "motion_sync_popup")
 SIZE_RANK = {"large": 1, "medium": 2, "small": 3}
@@ -32,7 +30,11 @@ def available():
     missing = missing_modules("transformers", "torch", "PIL")
     if missing:
         return False, f"{', '.join(missing)} 미설치 ({INSTALL_HINT})"
-    return True, "Qwen3-VL(transformers) model=" + os.environ.get("ANALYZE_VL_MODEL", DEFAULT_MODEL)
+    return True, "Qwen3-VL(transformers) model=" + str(_model_id())
+
+
+def _model_id(given=None):
+    return setting("vision", "model_id", given, "ANALYZE_VL_MODEL")
 
 
 def sample_times(scenes, duration, step=1.0):
@@ -70,7 +72,7 @@ def run(video, workdir, frames=(), model_id=None, device=None, max_new_tokens=38
     import torch  # 지연 import
     from transformers import AutoModelForImageTextToText, AutoProcessor
 
-    model_id = model_id or os.environ.get("ANALYZE_VL_MODEL", DEFAULT_MODEL)
+    model_id = _model_id(model_id)
     device = resolve_device(device)
     model = AutoModelForImageTextToText.from_pretrained(
         model_id, dtype="auto", device_map="auto" if device == "cuda" else device)

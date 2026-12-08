@@ -11,15 +11,18 @@
   5) 실행:  python -m analyze.pipeline run media/<id>/reference/source.mp4 --id <id>
        → media/<id>/analysis/analysis.json + analysis.report.json (+ audio.wav, keyframes/, stems/)
      CPU 예: --device cpu --whisper-model small --vl-model Qwen/Qwen3-VL-2B-Instruct
+     기본값(모델·장치·언어·효과음 임계값)은 config/analysis.json. CLI 옵션 > 환경변수 > 그 파일.
      Gemini 웹 초안 병합: --route gemini_web --draft gemini.json (5대 필드는 초안 우선,
        transcript·scenes·visual_notes·stems는 로컬 측정값 우선)
 
 == 동작 ==
 - 도구별 어댑터(ffmpeg_tool·scenes·transcribe·vision·separate·cues)는 available()/run() 공통 형태.
   없는 도구는 건너뛰고 analysis.report.json에 이유를 기록한다(--skip으로 직접 끌 수도 있음).
-- 스키마가 비울 수 없게 정한 값(subject_area_ratio, route=local의 transcript·scenes·visual_notes)을
-  채울 도구가 없으면 가짜 값을 넣지 않는다: analysis.json을 쓰지 않고 report에 status=incomplete로 남긴다.
-- 빈 배열이 허용되는 5대 필드(sfx_timeline 등)를 측정 못 하면 빈 값으로 쓰고 report.pending에 적는다.
+- route=local의 transcript·scenes를 채울 도구가 없으면 가짜 값을 넣지 않는다:
+  analysis.json을 쓰지 않고 report에 status=incomplete로 남긴다.
+- 5대 필드를 측정 못 했거나 일부만 측정했으면 빈 값(subject_area_ratio는 null)으로 쓰고 이름을
+  analysis.json의 pending에 적는다(빈 값 ≠ 없음). 이유는 report.pending에 적는다.
+  초안(--draft)의 pending 필드나 null 값은 초안 값이 아니라 '측정 안 됨'으로 다룬다.
 - analysis.json은 스키마 검증 통과 후에만 원자적으로 쓴다.
 종료 코드: 0 = 완료, 2 = incomplete(필수 값 부족·검증 실패), 1 = 입력/FFmpeg 오류.
 """
@@ -44,8 +47,8 @@ TOOLS = {"ffmpeg": ffmpeg_tool, "scenes": scenes, "transcribe": transcribe,
 SKIPPABLE = ("scenes", "transcribe", "vision", "separate", "cues")
 FIVE = ("subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations")
 LOCAL_ONLY = ("transcript", "scenes", "visual_notes", "stems")  # 로컬 측정값이 초안보다 우선
-EMPTY_OK = {"sfx_timeline": [], "bgm_mood": {"segments": [], "swell_points": []},
-            "caption_style_hierarchy": [], "variations": []}
+EMPTY = {"subject_area_ratio": None, "sfx_timeline": [], "bgm_mood": {"segments": [], "swell_points": []},
+         "caption_style_hierarchy": [], "variations": []}  # 측정 안 됨 자리값 (pending과 함께 쓴다)
 PARTIAL_NOTE = {
     "sfx_timeline": "시각·종류만 자동 감지(point_sfx/sound_cut). 소리 라벨·ASMR 판정은 에이전트/Gemini 단계",
     "bgm_mood": "swell_points만 측정. segments(장르·지역색·템포·무드)는 에이전트/Gemini 단계",
@@ -133,25 +136,32 @@ def measure(video, out_dir, runner, opts):
 
 
 def assemble(source, route, measured, draft=None):
-    """초안(draft)과 측정값을 합친다. 반환: (analysis, origin{field: draft|local|empty})"""
-    draft = {k: v for k, v in (draft or {}).items() if k not in ("source", "route")}
+    """초안(draft)과 측정값을 합친다. 반환: (analysis, origin{field: draft|local|empty})
+    analysis["pending"] = 측정 안 됨(empty) 또는 일부만 측정(local + PARTIAL_NOTE)인 5대 필드."""
+    draft = dict(draft or {})
+    skip = {"source", "route", "pending"} | set(draft.get("pending") or [])
+    draft = {k: v for k, v in draft.items() if k not in skip and v is not None}
     analysis, origin = {"source": source, "route": route}, {}
     for key, val in draft.items():
         analysis[key], origin[key] = val, "draft"
     for key, val in measured.items():
         if key in LOCAL_ONLY or key not in analysis:
             analysis[key], origin[key] = val, "local"
-    for key, empty in EMPTY_OK.items():
+    for key, empty in EMPTY.items():
         if key not in analysis:
             analysis[key], origin[key] = json.loads(json.dumps(empty)), "empty"
+    analysis["pending"] = [k for k in FIVE if origin[k] == "empty"
+                           or (origin[k] == "local" and k in PARTIAL_NOTE)]
     return analysis, origin
 
 
 def required_fields(route):
+    """스키마 required + route별 조건부 required (allOf의 route if/then)."""
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     req = list(schema["required"])
-    if route == "local":
-        req += schema["then"]["required"]
+    for rule in schema.get("allOf", []):
+        if rule.get("if", {}).get("properties", {}).get("route", {}).get("const") == route:
+            req += rule["then"]["required"]
     return req
 
 
@@ -183,8 +193,8 @@ def pending_notes(origin, tools):
         o = origin.get(key)
         if o == "empty":
             t = tools.get(SOURCE_OF[key], {})
-            notes.append(f"{key}: 측정 안 됨({SOURCE_OF[key]} {t.get('status', '미실행')}) — 빈 값으로 기록, "
-                         "에이전트/Gemini 단계에서 채워야 함")
+            notes.append(f"{key}: 측정 안 됨({SOURCE_OF[key]} {t.get('status', '미실행')}) — 빈 값(null/[])과 "
+                         "pending으로 기록, 에이전트/Gemini 단계에서 채워야 함")
         elif o == "local" and key in PARTIAL_NOTE:
             notes.append(f"{key}: {PARTIAL_NOTE[key]}")
     return notes

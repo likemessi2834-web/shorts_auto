@@ -1,6 +1,6 @@
 ---
 id: production
-version: 5
+version: 6
 updated: 2026-12-08
 owner: neon
 ---
@@ -53,13 +53,17 @@ owner: neon
 ## 5. 파일 관리
 
 ```
-media/<job id>/<요소>/candidates/   # 현재 라운드 후보만
-media/<job id>/<요소>/selected.*     # 선택된 1개
+media/<job id>/<요소>/candidates/<선택지 id>.<확장자>   # 현재 라운드 후보만
+media/<job id>/<요소>/selected.<확장자>                 # 선택된 1개
+media/<job id>/timeline/timeline.json                   # 현재 타임라인 (정본)
+media/<job id>/timeline/snapshots/<판 번호>.json         # 판별 스냅샷
 ```
 
+- 후보 파일 이름은 `media/index.json`에 기록하는 선택지 id(영문·숫자·`_`·`-`)다. 한 후보가 파일 여러 개면 확장자만 다르게 둔다.
 - 후보 폴더에는 현재 라운드의 후보만 둔다. 재생성하면 이전 후보를 지우고 덮어쓴다.
 - 선택이 끝나면 `selected`만 남기고 후보 폴더를 비운다.
 - 파일 이름에 라운드 번호나 날짜를 붙이지 않는다. 라운드 정보는 `media/index.json`에만 기록한다.
+- 판 번호 = `timeline.json`의 `revision`. 스냅샷은 한 번 쓰면 바꾸지 않고 번호도 다시 쓰지 않는다. 거부·Rollback은 이전 판으로 돌아간다.
 
 ## 6. 기록 (media/index.json)
 job마다 다음을 기록한다. 이 파일 하나가 제작 상태의 정본이다.
@@ -92,6 +96,7 @@ job마다 다음을 기록한다. 이 파일 하나가 제작 상태의 정본�
 - 이슈에는 근거로 해당 job id들과 반려 사유를 적는다.
 
 ## changelog
+- v6 (2026-12-08): §5에 후보 파일 이름 규칙(`candidates/<선택지 id>.<확장자>`)과 타임라인·판별 스냅샷 경로 추가(#38)
 - v5 (2026-12-08): 예시 채널을 실제 채널(discovery-shop)로, channel_name에 숫자 허용, 확장 규칙에 job 스키마 자동 수용 명시(T-03)
 - v4 (2026-12-08): 연출 요소 자율 발굴 확장 규칙 추가(6대 요소는 최소 목록, 새 요소도 선제안→교체→RSI 루프 편입)
 - v3 (2026-12-08): 6대 연출 요소 선제안→교체 선택 및 수락/교체 이력 RSI 학습 규칙 추가

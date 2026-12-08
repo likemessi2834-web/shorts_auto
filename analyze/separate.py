@@ -1,18 +1,18 @@
 """Demucs 어댑터: vocals.wav(클린 음성, FR-06 보이스 등록용) + no_vocals.wav(BGM·효과음).
 
 Demucs는 CLI(`python -m demucs`)로 별도 프로세스에서 돌린다 — torch 메모리를 파이프라인과 분리.
-설정: model(ANALYZE_DEMUCS_MODEL, 기본 htdemucs), device(ANALYZE_DEVICE).
+설정(인자 > 환경변수 > config/analysis.json): model(ANALYZE_DEMUCS_MODEL, demucs.model),
+      device(ANALYZE_DEVICE, device — null이면 Demucs가 고른다).
 출력: <workdir>/stems/vocals.wav, <workdir>/stems/no_vocals.wav  (workdir = media/<id>/analysis/)
 """
 
-import os
 import shutil
 import sys
 import tempfile
 from pathlib import Path
 
 from . import ffmpeg_tool
-from .common import INSTALL_HINT, ToolError, missing_modules, run_cmd
+from .common import INSTALL_HINT, ToolError, missing_modules, run_cmd, setting
 
 STEMS = ("vocals", "no_vocals")
 
@@ -26,8 +26,8 @@ def available():
 
 def run(video, workdir, model=None, device=None, timeout=1800, **_):
     """{"vocals": 경로, "no_vocals": 경로}"""
-    model = model or os.environ.get("ANALYZE_DEMUCS_MODEL", "htdemucs")
-    device = device or os.environ.get("ANALYZE_DEVICE")
+    model = setting("demucs", "model", model, "ANALYZE_DEMUCS_MODEL")
+    device = setting(None, "device", device, "ANALYZE_DEVICE")
     stems_dir = Path(workdir) / "stems"
     stems_dir.mkdir(parents=True, exist_ok=True)
     # Demucs는 44.1kHz 스테레오로 학습됐다 → 원본 음질 그대로 넘긴다.

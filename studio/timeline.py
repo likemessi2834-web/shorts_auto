@@ -1,12 +1,13 @@
 """타임라인 패치 3지선다(승인 / 수정 / 거부)와 Revoke·Rollback (T-05, #32, FR-08).
 
 레이아웃:
-    media/<job id>/timeline/timeline.json        현재 타임라인(정본). revision = 지금 리비전, patches = 전체 패치 이력
+    media/<job id>/timeline/timeline.json        현재 타임라인(정본). revision = 지금 리비전, patches = 전체 패치 이력,
+                                                 rollbacks = 대기 패치 없이 한 Rollback 이력
     media/<job id>/timeline/snapshots/<n>.json   리비전 n의 스냅샷. 한 번 쓰면 바꾸지 않는다.
 
 - 리비전 번호는 다시 쓰지 않는다. 새 패치의 result_revision = 지금까지 가장 큰 리비전 + 1.
 - 거부(Revoke)·수정·Rollback은 해당 스냅샷 내용으로 되돌리고 revision을 그 번호로 바꾼다.
-  patches 이력은 되돌리지 않는다(결정 기록은 지우지 않는다).
+  patches·rollbacks 이력은 되돌리지 않는다(결정 기록은 지우지 않는다).
 - 대기 중인 패치는 한 번에 1개. 결정한 뒤에 다음 패치를 올린다.
 - 수정(revise)은 패치를 '수정'으로 닫고 base로 되돌린다. 재지시로 만든 타임라인은 propose_patch로 다시 올린다.
 """
@@ -22,6 +23,7 @@ import jobs  # noqa: E402
 from job_store import JobError, media_root, now, read_json, validate, write_json_atomic  # noqa: E402
 
 PENDING, APPROVED, REVISED, REJECTED = "대기", "승인", "수정", "거부"
+HISTORY = ("revision", "patches", "rollbacks")  # 스냅샷 내용이 아닌 이력 필드
 
 
 def timeline_dir(job_id: str, index: Optional[Path] = None) -> Path:
@@ -56,7 +58,16 @@ def get_snapshot(job_id: str, revision: int, index: Optional[Path] = None) -> Di
 
 
 def _content(tl: Dict[str, Any]) -> Dict[str, Any]:
-    return {k: v for k, v in tl.items() if k not in ("revision", "patches")}
+    return {k: v for k, v in tl.items() if k not in HISTORY}
+
+
+def _with_history(content: Dict[str, Any], tl: Dict[str, Any], revision: int,
+                  patches: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """내용 + revision·patches, 현재 rollbacks 이력은 그대로 이어 붙인다."""
+    content["revision"], content["patches"] = revision, patches
+    if tl.get("rollbacks"):
+        content["rollbacks"] = tl["rollbacks"]
+    return content
 
 
 def _save(job_id: str, tl: Dict[str, Any], index: Optional[Path], snapshot: bool = False) -> None:
@@ -67,10 +78,8 @@ def _save(job_id: str, tl: Dict[str, Any], index: Optional[Path], snapshot: bool
 
 
 def _restored(job_id: str, tl: Dict[str, Any], revision: int, index: Optional[Path]) -> Dict[str, Any]:
-    """스냅샷 내용 + 현재 patches 이력, revision = 되돌린 번호."""
-    out = _content(get_snapshot(job_id, revision, index))
-    out["revision"], out["patches"] = revision, tl["patches"]
-    return out
+    """스냅샷 내용 + 현재 patches·rollbacks 이력, revision = 되돌린 번호."""
+    return _with_history(_content(get_snapshot(job_id, revision, index)), tl, revision, tl["patches"])
 
 
 def _pending(tl: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -108,8 +117,8 @@ def init_timeline(job_id: str, timeline: Dict[str, Any], index: Optional[Path] =
     _check_job(job_id, index)
     if timeline.get("job_id") != job_id:
         raise JobError(f"타임라인 job_id {timeline.get('job_id')!r}가 {job_id}와 다름")
-    if timeline.get("revision") != 0 or timeline.get("patches"):
-        raise JobError("첫 타임라인은 revision 0, patches []여야 함")
+    if timeline.get("revision") != 0 or timeline.get("patches") or timeline.get("rollbacks"):
+        raise JobError("첫 타임라인은 revision 0, patches [], rollbacks 없음이어야 함")
     validate("timeline", timeline)
     if _current(job_id, index).exists():
         if get_snapshot(job_id, 0, index) == timeline:
@@ -142,8 +151,7 @@ def propose_patch(job_id: str, instruction: str, patched: Dict[str, Any],
         rec["ops"] = list(ops)
     rec.update({"base_revision": tl["revision"], "result_revision": result,
                 "status": PENDING, "created_at": now()})
-    new = _tagged(patched, tl, pid)
-    new["revision"], new["patches"] = result, tl["patches"] + [rec]
+    new = _with_history(_tagged(patched, tl, pid), tl, result, tl["patches"] + [rec])
     _save(job_id, new, index, snapshot=True)
     return rec
 
@@ -185,7 +193,8 @@ def reject(job_id: str, patch_id: str, index: Optional[Path] = None) -> Dict[str
 
 def rollback(job_id: str, to_revision: int, index: Optional[Path] = None) -> Dict[str, Any]:
     """현재 리비전의 조상(to_revision)으로 되돌린다. 대기 패치가 있으면 거부로 닫고,
-    base보다 이전이면 rollback_to_revision을 남긴다. 되돌린 타임라인을 돌려준다."""
+    base보다 이전이면 rollback_to_revision을 남긴다. 대기 패치가 없으면 rollbacks에
+    {from_revision, to_revision, at}을 남긴다. 되돌린 타임라인을 돌려준다."""
     _check_job(job_id, index)
     tl = get_timeline(job_id, index)
     pend = _pending(tl)
@@ -198,6 +207,9 @@ def rollback(job_id: str, to_revision: int, index: Optional[Path] = None) -> Dic
         pend["status"], pend["decided_at"] = REJECTED, now()
         if to_revision != pend["base_revision"]:
             pend["rollback_to_revision"] = to_revision
+    else:
+        tl.setdefault("rollbacks", []).append(
+            {"from_revision": tl["revision"], "to_revision": to_revision, "at": now()})
     tl = _restored(job_id, tl, to_revision, index)
     _save(job_id, tl, index)
     return tl

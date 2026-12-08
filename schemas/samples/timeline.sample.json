@@ -58,7 +58,7 @@
       "id": "pt_02",
       "instruction": "18초 핵심 정리 2문장만 해설 보이스로 변주해 줘",
       "ops": ["voice_switch"],
-      "base_revision": 1,
+      "base_revision": 0,
       "result_revision": 2,
       "status": "승인",
       "created_at": "2026-12-08T10:02:00+09:00",

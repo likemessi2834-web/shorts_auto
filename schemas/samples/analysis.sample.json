@@ -59,6 +59,7 @@
     { "element": "voice", "start": 0, "end": 1.3, "description": "'와이프 몰래' 구간을 속삭임 톤으로 변주" },
     { "element": "zoom_replay", "start": 9.6, "end": 10.6, "description": "시동 순간 0.5초 2회 줌인 리플레이" }
   ],
+  "pending": [],
   "co_analysis": {
     "agent_analysis": { "text": "차쟁이×가습기 충돌과 언베일링 의례가 핵심 훅", "at": "2026-12-07T14:00:00+09:00" },
     "user_opinion": { "text": "와이프 몰래 밈이 더 크게 작동한 것 같다", "at": "2026-12-07T14:10:00+09:00" },

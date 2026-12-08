@@ -2,13 +2,14 @@
 
 의미 분류(ASMR인지, 무슨 소리인지, 장르·무드)는 하지 않는다. 그 부분은 Gemini 웹/에이전트 단계 몫이며,
 여기서는 시각과 종류만 측정해 '자동 감지' 라벨로 남긴다.
+임계값(sfx_jump_db·silent_db·swell_rise_db)의 기본값은 config/analysis.json의 cues.
 """
 
 import math
 from statistics import median
 
 from . import ffmpeg_tool
-from .common import round_s
+from .common import round_s, settings
 
 POINT_LABEL = "미분류 타격음(자동 감지)"
 CUT_LABEL = "Music Drop(자동 감지)"
@@ -19,8 +20,13 @@ def available():
     return ffmpeg_tool.available()
 
 
-def detect_sfx(env, win, jump_db=8.0, floor_db=-40.0, silent_db=-50.0, min_cut=0.2, merge=0.3):
+def _cfg(key, value):
+    return settings("cues")[key] if value is None else value
+
+
+def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0.2, merge=0.3):
     """음량 포락선에서 point_sfx(급상승)와 sound_cut(갑작스런 무음)을 찾는다."""
+    jump_db, silent_db = _cfg("sfx_jump_db", jump_db), _cfg("silent_db", silent_db)
     events, look = [], max(1, int(0.5 / win))
     i, last_hit = look, -1e9
     while i < len(env):
@@ -53,8 +59,9 @@ def _power_db(values):
     return 10 * math.log10(p + 1e-12)
 
 
-def detect_swells(env, win, span=1.5, rise_db=6.0, min_after=-30.0, silent_db=-50.0, gap=2.0):
+def detect_swells(env, win, span=1.5, rise_db=None, min_after=-30.0, silent_db=None, gap=2.0):
     """span초 전후 평균 음량 차이가 rise_db 이상인 지점(클라이맥스 급상승)."""
+    rise_db, silent_db = _cfg("swell_rise_db", rise_db), _cfg("silent_db", silent_db)
     n = max(1, int(span / win))
     cands = []
     for i in range(n, len(env) - n + 1):
