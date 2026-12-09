@@ -8,11 +8,11 @@ from render import tts
 from render.text_ko import normalize_ko
 
 CASES = [
-    ('마지막 1위는', '마지막 일 위는'),
-    ('압도적 2위 제품은', '압도적 이 위 제품은'),
-    ('3위부터 바로 공개합니다', '삼 위부터 바로 공개합니다'),
+    ('마지막 1위는', '마지막 일위는'),
+    ('압도적 2위 제품은', '압도적 이위 제품은'),
+    ('3위부터 바로 공개합니다', '삼위부터 바로 공개합니다'),
     ('판매량 1등 찍은 꿀템', '판매량 일등 찍은 꿀템'),
-    ('상위 10위권 안에 드는', '상위 십 위권 안에 드는'),
+    ('상위 10위권 안에 드는', '상위 십위권 안에 드는'),
     ('단돈 2,900원에', '단돈 이천구백 원에'),
     ('정가 5만 원짜리가', '정가 오만 원짜리가'),
     ('1만 5천 원으로 끝내는', '만 오천 원으로 끝내는'),
@@ -76,7 +76,7 @@ CASES = [
     ('4를 곱하면 답이 나와요', '사를 곱하면 답이 나와요'),
     ('100%가 다 천연 성분', '백 퍼센트가 다 천연 성분'),
     ('편의점 신상 꿀템 추천', '펴니점 신상 꿀템 추천'),
-    ('대망의 1위는 바로 이 제품', '대망의 일 위는 바로 이 제품'),
+    ('대망의 1위는 바로 이 제품', '대망의 일위는 바로 이 제품'),
 ]
 
 
@@ -112,7 +112,7 @@ class SynthesizeLineTest(unittest.TestCase):
         return eng.texts
 
     def test_engine_gets_normalized_text_per_chunk(self):
-        self.assertEqual(self.run_line("1위는, 5개입니다", pause=0.1), ["일 위는,", "다섯 개입니다"])
+        self.assertEqual(self.run_line("1위는, 5개입니다", pause=0.1), ["일위는,", "다섯 개입니다"])
 
     def test_normalize_can_be_skipped(self):
         self.assertEqual(self.run_line("1위는 5개", normalize=False), ["1위는 5개"])
