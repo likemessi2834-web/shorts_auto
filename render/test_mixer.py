@@ -313,7 +313,7 @@ class JobMixTest(unittest.TestCase):
         tl = mixer.studio_timeline.get_timeline(JOB, self.index)
         self.assertEqual(tl["audio"]["bgm"], {"ref": "carefree", "gain_db": -6.0})
         self.assertEqual(len(tl["audio"]["sfx"]), len(man["sfx"]["cues"]))
-        self.assertEqual([e["params"] for e in tl["edits"] if e["op"] == "ducking"], [{"db": -14.0}])
+        self.assertEqual([e["params"] for e in tl["edits"] if e["op"] == "ducking"], [{"gain_db": -14.0}])
         man2 = self.mix()  # 타임라인 audio.bgm이 이제 곡·이득을 정한다
         self.assertEqual(man2["bgm"]["track_source"], "타임라인 audio.bgm.ref")
         self.assertIsNone(mixer.record_to_timeline(JOB, man2, self.index))
