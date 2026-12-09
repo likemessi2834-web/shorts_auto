@@ -67,6 +67,10 @@ SWELL_VERY_QUIET_DB = -65.0         # 중앙값이 이보다 작으면 BGM이 �
 SWELL_QUIET_DB = -50.0              # 중앙값이 이보다 작으면 말소리 누설 가능성 → 보컬 휴지 확인
 SWELL_ONSET_SEC = 0.5               # 조용한 스템: 정점이 후보 시각에서 이 안에 있어야(뒤쪽 소리가 평균을 끌어올린 것 제외)
 SWELL_VOCAL_DIP_DB = 6.0            # 조용한 스템: 정점 순간 보컬이 보컬 중앙값보다 이만큼 낮아야(말 쉬는 틈) 인정
+SWELL_SUSTAIN_SEC = 0.5             # 오른 뒤 음량이(오르기 전 + rise/2)를 이 시간 이상 이어서 넘겨야 함(1~2프레임 스파이크 제외, #107)
+SWELL_SUSTAIN_BLOCK_SEC = 0.25      # 지속 확인은 이 길이 블록의 중앙값으로 판정(스파이크 한두 프레임에 속지 않음)
+SWELL_BURSTY_DB = 12.0              # 스템의 75% 지점 음량 - 중앙값이 이보다 크면 '대부분 조용 + 짧은 소리뿐' → BGM 없음으로 보고 건너뜀(#107)
+SWELL_VOCAL_MARGIN_DB = 0.5         # 보컬이 함께 올라도 BGM 상승폭이 보컬 상승폭을 rise*이 비율만큼 넘으면 누설이 아니라 진짜 상승(#107)
 
 
 def _percentile(values, q):
@@ -87,6 +91,9 @@ def detect_swells(env, win, span=1.5, rise_db=None, min_after=None, silent_db=No
       순간이 후보 시각에서 SWELL_ONSET_SEC 안에 있어야 한다(뒤쪽의 다른 소리가 평균을 끌어올린 경우 제외),
       (2) 그 순간의 보컬 음량이 보컬 중앙값보다 SWELL_VOCAL_DIP_DB 이상 낮아야 한다(말이 쉬는 틈에 터진 소리).
     vocals_env가 없으면 이 두 검사는 건너뛴다.
+    보컬이 함께 올라도 BGM 상승폭이 보컬 상승폭보다 rise_db * SWELL_VOCAL_MARGIN_DB 이상 크면 누설이 아니다(#107, 말과 함께 BGM이 커지는 경우).
+    #107 추가: (1) 지속 — after 음량이 (before + rise_db/2)를 SWELL_SUSTAIN_SEC 이상 이어서 넘어야 한다(짧은 스파이크 제외).
+    (2) 스템 75% 음량 - 중앙값이 SWELL_BURSTY_DB보다 크면 BGM이 없고 효과음 터짐뿐인 스템이라 빈 목록.
     """
     rise_db = _cfg("swell_rise_db", rise_db)
     n = max(1, int(span / win))
@@ -95,6 +102,10 @@ def detect_swells(env, win, span=1.5, rise_db=None, min_after=None, silent_db=No
     med, p10 = median(env), _percentile(env, 0.1)
     if med < SWELL_VERY_QUIET_DB:
         return []
+    if _percentile(env, 0.75) - med > SWELL_BURSTY_DB:
+        return []
+    blk = max(1, int(SWELL_SUSTAIN_BLOCK_SEC / win))
+    need = max(1, round(SWELL_SUSTAIN_SEC / (blk * win)))
     voc = vocals_env if vocals_env and len(vocals_env) >= len(env) else None
     voc_med = median(voc) if voc else None
     quiet = med < SWELL_QUIET_DB
@@ -109,8 +120,14 @@ def detect_swells(env, win, span=1.5, rise_db=None, min_after=None, silent_db=No
             continue
         if silent_db is not None and before <= silent_db:
             continue
+        ok = 0
+        while ok < need and i + (ok + 1) * blk <= len(env) and median(env[i + ok * blk:i + (ok + 1) * blk]) > before + rise_db / 2:
+            ok += 1
+        if ok < need:
+            continue
         if voc:
-            if _power_db(voc[i:i + n]) - _power_db(voc[i - n:i]) >= rise_db / 2:
+            voc_rise = _power_db(voc[i:i + n]) - _power_db(voc[i - n:i])
+            if voc_rise >= rise_db / 2 and (after - before) - voc_rise < rise_db * SWELL_VOCAL_MARGIN_DB:
                 continue
             if quiet:
                 peak = max(range(i, i + n), key=env.__getitem__)
