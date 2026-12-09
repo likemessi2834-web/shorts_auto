@@ -320,6 +320,32 @@ class TestPipeline(Base):
         self.assertTrue(all(origin[k] == "draft" for k in pipeline.FIVE if k not in draft["pending"]))
         self.assertEqual({k: v for k, v in analysis.items() if k not in ("source", "route")}, draft)
 
+    def test_empty_draft_swell_does_not_overwrite_measured(self):
+        draft = {k: json.loads(json.dumps(SAMPLE[k])) for k in pipeline.FIVE}
+        draft["bgm_mood"] = {"segments": SAMPLE["bgm_mood"]["segments"], "swell_points": []}
+        measured = {"bgm_mood": {"segments": [], "swell_points": [3.2, 9.9]}}
+        a, origin = pipeline.assemble({"duration_sec": 14.5}, "gemini_web", measured, draft)
+        self.assertEqual(a["bgm_mood"]["swell_points"], [3.2, 9.9])
+        self.assertEqual(a["bgm_mood"]["segments"], SAMPLE["bgm_mood"]["segments"])
+        # 로컬 측정이 없으면 초안 값을 그대로 쓴다
+        a, _ = pipeline.assemble({"duration_sec": 14.5}, "gemini_web", {}, draft)
+        self.assertEqual(a["bgm_mood"], draft["bgm_mood"])
+        # 로컬이 빈 sfx_timeline이면 초안의 비어 있지 않은 값을 쓴다
+        a, _ = pipeline.assemble({}, "gemini_web", {"sfx_timeline": []}, draft)
+        self.assertEqual(a["sfx_timeline"], draft["sfx_timeline"])
+
+    def test_per_scene_count_mismatch_noted_and_local_kept(self):
+        draft = {k: json.loads(json.dumps(SAMPLE[k])) for k in pipeline.FIVE}
+        draft["subject_area_ratio"] = {"overall": 0.4, "closeup": False, "per_scene": [
+            {"scene": "sc_01", "ratio": 0.4}, {"scene": "sc_02", "ratio": 0.4}]}
+        local = {"overall": 0.5, "closeup": False, "per_scene": [{"scene": "sc_01", "ratio": 0.5}]}
+        notes = []
+        a, origin = pipeline.assemble({}, "gemini_web", {"subject_area_ratio": local}, draft, notes)
+        self.assertEqual(a["subject_area_ratio"], local)
+        self.assertEqual(origin["subject_area_ratio"], "local")
+        self.assertEqual(len(notes), 1)
+        self.assertIn("Gemini 장면 수 2 ≠ 로컬 1", notes[0])
+
     def test_doctor(self):
         buf = io.StringIO()
         code = pipeline.doctor(out=buf)

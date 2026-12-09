@@ -135,8 +135,31 @@ def measure(video, out_dir, runner, opts):
     return info, measured
 
 
-def assemble(source, route, measured, draft=None):
+def _merge_measured(analysis, origin, measured, notes):
+    """측정형 필드는 로컬 우선. 초안 값은 로컬 값이 없을 때만 채우고, 빈 초안 값은 측정값을 덮지 않는다."""
+    loc = measured.get("sfx_timeline")
+    if loc:  # 시각·종류는 로컬 측정값이 정본
+        analysis["sfx_timeline"], origin["sfx_timeline"] = loc, "local"
+    swell = (measured.get("bgm_mood") or {}).get("swell_points")
+    if swell:
+        mood = dict(analysis.get("bgm_mood") or {})
+        mood["segments"] = mood.get("segments") or []
+        mood["swell_points"] = swell
+        analysis["bgm_mood"] = mood
+        origin["bgm_mood"] = "draft" if mood["segments"] else "local"
+    loc = measured.get("subject_area_ratio")
+    if loc and origin.get("subject_area_ratio") == "draft":
+        dps = (analysis["subject_area_ratio"] or {}).get("per_scene") or []
+        lps = loc.get("per_scene") or []
+        if dps and len(dps) != len(lps):
+            notes.append(f"subject_area_ratio.per_scene: Gemini 장면 수 {len(dps)} ≠ 로컬 {len(lps)} "
+                         "— 로컬 장면 분할 기준 측정값 사용")
+        analysis["subject_area_ratio"], origin["subject_area_ratio"] = loc, "local"
+
+
+def assemble(source, route, measured, draft=None, notes=None):
     """초안(draft)과 측정값을 합친다. 반환: (analysis, origin{field: draft|local|empty})
+    notes(list)를 주면 병합 중 알아둘 점(장면 수 불일치 등)을 덧붙인다.
     analysis["pending"] = 측정 안 됨(empty) 또는 일부만 측정(local + PARTIAL_NOTE)인 5대 필드."""
     draft = dict(draft or {})
     skip = {"source", "route", "pending"} | set(draft.get("pending") or [])
@@ -147,6 +170,7 @@ def assemble(source, route, measured, draft=None):
     for key, val in measured.items():
         if key in LOCAL_ONLY or key not in analysis:
             analysis[key], origin[key] = val, "local"
+    _merge_measured(analysis, origin, measured, notes if notes is not None else [])
     for key, empty in EMPTY.items():
         if key not in analysis:
             analysis[key], origin[key] = json.loads(json.dumps(empty)), "empty"
@@ -210,7 +234,8 @@ def analyze(video, out_dir, route="local", skip=(), draft=None, meta=None, opts=
     info, measured = measure(video, out_dir, runner, opts or {})
     source = {k: v for k, v in (meta or {}).items() if v}
     source.update(video_path=rel(video), duration_sec=info["duration_sec"])
-    analysis, origin = assemble(source, route, measured, draft)
+    merge_notes = []
+    analysis, origin = assemble(source, route, measured, draft, merge_notes)
     missing = missing_required(route, analysis, runner.tools)
     gone = {m.split(":")[0] for m in missing}  # 위 목록과 겹치는 required 오류는 한 번만 보인다
     errors = [e for e in validate(analysis)
@@ -221,7 +246,7 @@ def analyze(video, out_dir, route="local", skip=(), draft=None, meta=None, opts=
         "route": route, "video": rel(video), "probe": info,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "tools": runner.tools, "fields": origin,
-        "pending": pending_notes(origin, runner.tools),
+        "pending": pending_notes(origin, runner.tools), "notes": merge_notes,
         "missing_required": missing, "schema_errors": errors,
     }
     if ok:
