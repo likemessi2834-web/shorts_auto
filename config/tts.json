@@ -1,12 +1,12 @@
 {
   "_meta": {
     "id": "tts",
-    "version": 1,
-    "updated": "2026-12-08",
+    "version": 2,
+    "updated": "2026-12-09",
     "owner": "config",
-    "note": "render/ 보이스 등록·로컬 TTS 기본값(T-12, #47). 우선순위: CLI 옵션 > 환경변수(TTS_ENGINE·TTS_VOICES_DIR·TTS_COSYVOICE_DIR·TTS_COSYVOICE_MODEL·TTS_GPT_SOVITS_URL) > 이 파일. 경로가 상대경로면 저장소 루트 기준(cosyvoice2.model_dir은 repo_dir 기준). 엔진 설치·라이선스는 docs/tools.md."
+    "note": "render/ 보이스 등록·로컬 TTS 기본값(T-12, #47). 우선순위: CLI 옵션 > 환경변수(TTS_ENGINE·TTS_VOICES_DIR·TTS_COSYVOICE_DIR·TTS_COSYVOICE_MODEL·TTS_GPT_SOVITS_URL) > 이 파일. 경로가 상대경로면 저장소 루트 기준(cosyvoice2.model_dir은 repo_dir 기준). 엔진 설치·라이선스는 docs/tools.md. 기본 엔진은 A/B 청취 후 gpt_sovits(CPU에서 약 10배 빠름, #89)."
   },
-  "default_engine": "cosyvoice2",
+  "default_engine": "gpt_sovits",
   "language": "ko",
   "speed": {"min": 0.95, "max": 1.18, "default": 1.0},
   "pause": {"split_chars": ",，", "default_sec": 0.0},

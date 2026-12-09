@@ -18,6 +18,7 @@ from unittest import mock
 
 from analyze import separate, transcribe
 from render import segment, voices
+from render.engines import get_engine
 from render.common import ToolError, list_profiles, load_profile, to_wav, wav_info
 
 RULE = {"min_sec": 5.0, "max_sec": 15.0, "target_sec": 9.0, "min_level_db": -35.0,
@@ -152,7 +153,7 @@ class RegisterTest(unittest.TestCase):
         d = Path(p["dir"])
         self.assertEqual(sorted(x.name for x in d.iterdir()), ["profile.json", "ref.wav", "ref_hq.wav"])
         ref, hq = wav_info(d / "ref.wav"), wav_info(d / "ref_hq.wav")
-        self.assertEqual((ref["sample_rate"], ref["channels"]), (16000, 1))  # cosyvoice2 기본
+        self.assertEqual((ref["sample_rate"], ref["channels"]), (get_engine().ref_sample_rate, 1))  # 기본 엔진 기준
         self.assertEqual((hq["sample_rate"], hq["channels"]), (44100, 1))
         self.assertAlmostEqual(ref["duration_sec"], BEST[1] - BEST[0], delta=0.5)
         self.assertEqual(p["separation"]["method"], "demucs")
