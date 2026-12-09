@@ -7,6 +7,7 @@
        pip install -r analyze/requirements.txt
      CPU만: pip install -r analyze/requirements.txt  (느림 — 작은 모델 권장, 아래 옵션)
   3) 화자 분리(선택): Hugging Face 토큰을 HF_TOKEN 환경변수에 두고 pyannote 모델 약관 동의
+     TTS/실제 음성 판별(voice): onnxruntime + scikit-learn + CAM++ onnx(환경변수 ANALYZE_SPK_ONNX, 없으면 기본 경로)
   4) 점검:  python -m analyze.pipeline doctor
   5) 실행:  python -m analyze.pipeline run media/<id>/reference/source.mp4 --id <id>
        → media/<id>/analysis/analysis.json + analysis.report.json (+ audio.wav, keyframes/, stems/)
@@ -39,12 +40,12 @@ if __name__ == "__main__" and not __package__:  # `python analyze/pipeline.py`�
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     __package__ = "analyze"
 
-from . import cues, ffmpeg_tool, scenes, separate, transcribe, vision  # noqa: E402
+from . import cues, ffmpeg_tool, scenes, separate, transcribe, vision, voice  # noqa: E402
 from .common import ROOT, SCHEMA_PATH, ToolError, atomic_write_json, rel  # noqa: E402
 
 TOOLS = {"ffmpeg": ffmpeg_tool, "scenes": scenes, "transcribe": transcribe,
-         "vision": vision, "separate": separate, "cues": cues}
-SKIPPABLE = ("scenes", "transcribe", "vision", "separate", "cues")
+         "vision": vision, "separate": separate, "cues": cues, "voice": voice}
+SKIPPABLE = ("scenes", "transcribe", "vision", "separate", "cues", "voice")
 FIVE = ("subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations")
 LOCAL_ONLY = ("transcript", "scenes", "visual_notes", "stems")  # 로컬 측정값이 초안보다 우선
 EMPTY = {"subject_area_ratio": None, "sfx_timeline": [], "bgm_mood": {"segments": [], "swell_points": []},
@@ -52,7 +53,7 @@ EMPTY = {"subject_area_ratio": None, "sfx_timeline": [], "bgm_mood": {"segments"
 PARTIAL_NOTE = {
     "sfx_timeline": "시각·종류만 자동 감지(point_sfx/sound_cut). 소리 라벨·ASMR 판정은 에이전트/Gemini 단계",
     "bgm_mood": "swell_points만 측정. segments(장르·지역색·템포·무드)는 에이전트/Gemini 단계",
-    "variations": "desaturate만 측정. voice·meme_audio·caption·zoom_replay 변주는 에이전트/Gemini 단계",
+    "variations": "desaturate·voice(TTS 구간)만 측정. meme_audio·caption·zoom_replay 변주는 에이전트/Gemini 단계",
 }
 SOURCE_OF = {"transcript": "transcribe", "scenes": "scenes", "visual_notes": "vision",
              "subject_area_ratio": "vision", "caption_style_hierarchy": "vision",
@@ -133,7 +134,55 @@ def measure(video, out_dir, runner, opts):
             measured["sfx_timeline"] = cu["sfx_timeline"]
             measured["bgm_mood"] = {"segments": [], "swell_points": cu["swell_points"]}
         measured["variations"] = cu["variations"]
+
+    words = (measured.get("transcript") or {}).get("words")
+    if runner.ready("voice"):  # 분리(separate)·전사(transcribe) 뒤에: 보컬 스템과 단어 시각이 필요
+        if not words or not stems:
+            runner.tools["voice"] = {"status": "skipped", "detail": "전사 단어 또는 보컬 스템 없음"}
+        else:
+            vr = runner.call("voice", video, out_dir, words=words, vocals_stem=stems.get("vocals"), duration=dur)
+            if vr:
+                _apply_voice(measured, vr, runner.tools["voice"])
     return info, measured
+
+
+def _apply_voice(measured, vr, tool):
+    """voice 결과를 transcript(speaker, speakers)·variations에 반영하고 점수·상태를 report 도구 항목에 남긴다."""
+    tr = measured["transcript"]
+    for w, sp in zip(tr["words"], vr["speakers"]):
+        if sp:
+            w["speaker"] = sp
+    speakers = sorted({w["speaker"] for w in tr["words"] if "speaker" in w})
+    if speakers:
+        tr["speakers"] = speakers
+    if vr["variations"]:
+        measured["variations"] = sorted((measured.get("variations") or []) + vr["variations"],
+                                        key=lambda v: v["start"])
+    rep = dict(vr["report"])
+    if rep.pop("status", None) == "degraded":
+        tool["status"] = "degraded"
+    tool.update(rep)
+
+
+def _overlaps(a, b):
+    a_end, b_end = a.get("end", a["start"]), b.get("end", b["start"])
+    return a["start"] <= b_end and b["start"] <= a_end
+
+
+def _union_variations(draft, local, notes):
+    """variations 합집합. 로컬 측정 항목은 모두 남기고, 초안 항목은 같은 element의 로컬 항목과 시간이 겹치지 않을 때만
+    더한다(겹치면 로컬 값 사용). 겹쳐서 버린 초안 항목은 notes에 남긴다."""
+    kept, dropped = [], {}
+    for d in draft:
+        if any(l["element"] == d.get("element") and _overlaps(d, l) for l in local):
+            dropped.setdefault(d.get("element"), []).append(d)
+        else:
+            kept.append(d)
+    for el, ds in dropped.items():
+        spans = ", ".join(f"{d['start']}~{d.get('end', d['start'])}s" for d in ds)
+        notes.append(f"variations[{el}]: Gemini 초안 {len(ds)}건({spans})이 로컬 측정 구간과 겹쳐 로컬 값 사용 "
+                     "— 초안 설명이 더 맞으면 에이전트가 확인")
+    return sorted(kept + list(local), key=lambda v: (v["start"], v["element"]))
 
 
 def _merge_measured(analysis, origin, measured, notes):
@@ -148,6 +197,9 @@ def _merge_measured(analysis, origin, measured, notes):
         mood["swell_points"] = swell
         analysis["bgm_mood"] = mood
         origin["bgm_mood"] = "draft" if mood["segments"] else "local"
+    loc = measured.get("variations")
+    if loc and origin.get("variations") == "draft":  # element별 합집합: 초안이 있어도 로컬 측정 변주를 버리지 않는다
+        analysis["variations"] = _union_variations(analysis.get("variations") or [], loc, notes)
     loc = measured.get("subject_area_ratio")
     if loc and origin.get("subject_area_ratio") == "draft":
         dps = (analysis["subject_area_ratio"] or {}).get("per_scene") or []
