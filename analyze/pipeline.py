@@ -8,6 +8,7 @@
      CPU만: pip install -r analyze/requirements.txt  (느림 — 작은 모델 권장, 아래 옵션)
   3) 화자 분리(선택): Hugging Face 토큰을 HF_TOKEN 환경변수에 두고 pyannote 모델 약관 동의
      TTS/실제 음성 판별(voice): onnxruntime + scikit-learn + CAM++ onnx(환경변수 ANALYZE_SPK_ONNX, 없으면 기본 경로)
+  화면 지표(screen): numpy+opencv-python만 필요(루프·상하 분할·줌 리플레이·빨강 글자 후보, 30초 영상 약 4초)
   4) 점검:  python -m analyze.pipeline doctor
   5) 실행:  python -m analyze.pipeline run media/<id>/reference/source.mp4 --id <id>
        → media/<id>/analysis/analysis.json + analysis.report.json (+ audio.wav, keyframes/, stems/)
@@ -17,7 +18,7 @@
        transcript·scenes·visual_notes·stems는 로컬 측정값 우선)
 
 == 동작 ==
-- 도구별 어댑터(ffmpeg_tool·scenes·transcribe·vision·separate·cues)는 available()/run() 공통 형태.
+- 도구별 어댑터(ffmpeg_tool·scenes·transcribe·vision·separate·cues·voice·screen)는 available()/run() 공통 형태.
   없는 도구는 건너뛰고 analysis.report.json에 이유를 기록한다(--skip으로 직접 끌 수도 있음).
 - route=local의 transcript·scenes를 채울 도구가 없으면 가짜 값을 넣지 않는다:
   analysis.json을 쓰지 않고 report에 status=incomplete로 남긴다.
@@ -40,12 +41,12 @@ if __name__ == "__main__" and not __package__:  # `python analyze/pipeline.py`�
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     __package__ = "analyze"
 
-from . import cues, ffmpeg_tool, scenes, separate, transcribe, vision, voice  # noqa: E402
+from . import cues, ffmpeg_tool, scenes, screen, separate, transcribe, vision, voice  # noqa: E402
 from .common import ROOT, SCHEMA_PATH, ToolError, atomic_write_json, rel  # noqa: E402
 
 TOOLS = {"ffmpeg": ffmpeg_tool, "scenes": scenes, "transcribe": transcribe,
-         "vision": vision, "separate": separate, "cues": cues, "voice": voice}
-SKIPPABLE = ("scenes", "transcribe", "vision", "separate", "cues", "voice")
+         "vision": vision, "separate": separate, "cues": cues, "voice": voice, "screen": screen}
+SKIPPABLE = ("scenes", "transcribe", "vision", "separate", "cues", "voice", "screen")
 FIVE = ("subject_area_ratio", "sfx_timeline", "bgm_mood", "caption_style_hierarchy", "variations")
 LOCAL_ONLY = ("transcript", "scenes", "visual_notes", "stems")  # 로컬 측정값이 초안보다 우선
 EMPTY = {"subject_area_ratio": None, "sfx_timeline": [], "bgm_mood": {"segments": [], "swell_points": []},
@@ -53,7 +54,7 @@ EMPTY = {"subject_area_ratio": None, "sfx_timeline": [], "bgm_mood": {"segments"
 PARTIAL_NOTE = {
     "sfx_timeline": "시각·종류만 자동 감지(point_sfx/sound_cut). 소리 라벨·ASMR 판정은 에이전트/Gemini 단계",
     "bgm_mood": "swell_points만 측정. segments(장르·지역색·템포·무드)는 에이전트/Gemini 단계",
-    "variations": "desaturate·voice(TTS 구간)만 측정. meme_audio·caption·zoom_replay 변주는 에이전트/Gemini 단계",
+    "variations": "desaturate·voice(TTS 구간)·zoom_replay(컷 직후 확대 컷)만 측정. meme_audio·caption 변주는 에이전트/Gemini 단계",
 }
 SOURCE_OF = {"transcript": "transcribe", "scenes": "scenes", "visual_notes": "vision",
              "subject_area_ratio": "vision", "caption_style_hierarchy": "vision",
@@ -143,7 +144,22 @@ def measure(video, out_dir, runner, opts):
             vr = runner.call("voice", video, out_dir, words=words, vocals_stem=stems.get("vocals"), duration=dur)
             if vr:
                 _apply_voice(measured, vr, runner.tools["voice"])
+
+    sr = runner.call("screen", video, out_dir, duration=dur, has_audio=base["audio"] is not None)
+    if sr:
+        _apply_screen(measured, sr)
     return info, measured
+
+
+def _apply_screen(measured, sr):
+    """screen 결과를 반영한다. visual_notes: vision이 안 돌았으면 screen 결과만, 돌았으면 시작 시각 순 병합.
+    variations: 이미 측정된 것(desaturate·voice)과 시작 시각 순 병합."""
+    if sr["visual_notes"]:
+        measured["visual_notes"] = sorted((measured.get("visual_notes") or []) + sr["visual_notes"],
+                                          key=lambda n: n["start"])
+    if sr["variations"]:
+        measured["variations"] = sorted((measured.get("variations") or []) + sr["variations"],
+                                        key=lambda v: v["start"])
 
 
 def _apply_voice(measured, vr, tool):
@@ -221,7 +237,10 @@ def assemble(source, route, measured, draft=None, notes=None):
     for key, val in draft.items():
         analysis[key], origin[key] = val, "draft"
     for key, val in measured.items():
-        if key in LOCAL_ONLY or key not in analysis:
+        if key == "visual_notes" and origin.get(key) == "draft":  # 초안 화면 메모는 버리지 않고 로컬(screen·vision) 메모와 합친다
+            analysis[key] = sorted(analysis[key] + val, key=lambda n: n.get("start", 0))
+            origin[key] = "local"
+        elif key in LOCAL_ONLY or key not in analysis:
             analysis[key], origin[key] = val, "local"
     _merge_measured(analysis, origin, measured, notes if notes is not None else [])
     for key, empty in EMPTY.items():
