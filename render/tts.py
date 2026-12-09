@@ -25,6 +25,7 @@ from analyze.common import atomic_write_json
 from .common import (ToolError, clamp_speed, concat_wavs, list_profiles, load_profile, settings,
                      wav_info)
 from .engines import ENGINES, check_all, engine_name, get_engine
+from .text_ko import normalize_ko
 
 
 def split_pauses(text, pause_sec):
@@ -36,8 +37,9 @@ def split_pauses(text, pause_sec):
     return [p for p in parts if p] or [text.strip()]
 
 
-def synthesize_line(engine, text, profile, out_wav, speed=None, pause=None, log=print):
-    """한 줄 합성 → out_wav (config output.sample_rate 모노, 원자적). 실제 적용 배속을 돌려준다."""
+def synthesize_line(engine, text, profile, out_wav, speed=None, pause=None, log=print, normalize=True):
+    """한 줄 합성 → out_wav (config output.sample_rate 모노, 원자적). 실제 적용 배속을 돌려준다.
+    normalize=True면 엔진 입력만 한국어 읽기(숫자·단위·기호)로 바꾼다. 자막·manifest 문장은 원문 그대로."""
     if not str(text or "").strip():
         raise ValueError("빈 문장")
     speed, clamped = clamp_speed(speed)
@@ -51,7 +53,8 @@ def synthesize_line(engine, text, profile, out_wav, speed=None, pause=None, log=
         for i, chunk in enumerate(split_pauses(text, pause)):
             if items and pause > 0:
                 items.append(round(pause, 3))
-            items.append(str(engine.synthesize(chunk, profile, Path(tmp) / f"chunk_{i:02d}.wav", speed=speed)))
+            spoken = normalize_ko(chunk) if normalize else chunk
+            items.append(str(engine.synthesize(spoken, profile, Path(tmp) / f"chunk_{i:02d}.wav", speed=speed)))
         concat_wavs(items, out_wav, int(settings("output").get("sample_rate", 48000)))
     return speed
 
