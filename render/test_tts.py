@@ -19,7 +19,7 @@ from pathlib import Path
 from unittest import mock
 
 from render import engines, tts
-from render.common import ToolError, atomic_write_json, clamp_speed, wav_info
+from render.common import ToolError, atomic_write_json, clamp_speed, settings, wav_info
 from render.engines import Engine
 from render.test_voices import write_wav
 
@@ -78,7 +78,7 @@ class SpeedAndEngineTest(Base):
         self.assertEqual(clamp_speed(None), (1.0, False))
 
     def test_engine_selection(self):
-        self.assertEqual(engines.engine_name(), "cosyvoice2")
+        self.assertEqual(engines.engine_name(), settings("default_engine"), "인자·환경변수 없으면 config 기본값")
         with mock.patch.dict(os.environ, {"TTS_ENGINE": "gpt_sovits"}):
             self.assertEqual(engines.engine_name(), "gpt_sovits")
             self.assertEqual(engines.engine_name("cosyvoice2"), "cosyvoice2", "CLI 인자가 우선")
