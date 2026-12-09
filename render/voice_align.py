@@ -61,8 +61,13 @@ def build_alignment(job_id, entries, words_per_line, audio_name, duration, sourc
         if not aligned:
             row["words_estimated"] = True
         lines.append(row)
+    notes = list(notes or [])
+    if words_per_line is not None:  # 강제 정렬인데 단어를 못 찾은 줄: 대본과 음성이 크게 다르다는 신호
+        failed = [r["id"] for r in lines if r["source"] == "manifest"]
+        if failed:
+            notes.append(f"정렬 실패 {len(failed)}줄 → manifest 시각 사용(대본과 음성 불일치 확인): {', '.join(failed)}")
     return {"job_id": job_id, "source": source, "language": language, "audio": audio_name,
-            "duration_sec": round_s(duration), "tolerance_sec": SYNC_TOLERANCE_S, "notes": list(notes or []),
+            "duration_sec": round_s(duration), "tolerance_sec": SYNC_TOLERANCE_S, "notes": notes,
             "lines": lines}
 
 

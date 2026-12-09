@@ -190,6 +190,7 @@ class AlignTest(Base):
         al = out["alignment"]
         self.assertEqual(al["source"], "whisperx")
         self.assertEqual([r["source"] for r in al["lines"]], ["whisperx"] * 3 + ["manifest", "whisperx"])
+        self.assertTrue(any("정렬 실패 1줄" in n and al["lines"][3]["id"] in n for n in al["notes"]))
         tl = VT.studio_timeline.get_timeline(JOB, self.index)  # get_timeline→ _save가 스키마 검증을 이미 통과
         VT.studio_timeline.validate("timeline", tl)
         manifest = json.loads((VT.jobs.candidates_dir(JOB, VT.VOICE, self.index) / "take1.json")
