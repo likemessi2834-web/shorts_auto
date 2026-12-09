@@ -21,6 +21,32 @@ def available():
     return True, "WhisperX" + note
 
 
+def _vad_safe_globals():
+    """torch 2.6+ weights_only 로딩에서 whisperx 동봉 pyannote VAD 체크포인트가 쓰는 클래스만 허용한다(#77)."""
+    import collections
+    import contextlib
+    import typing
+
+    import torch
+    ser = getattr(torch, "serialization", None)
+    if ser is None or not hasattr(ser, "safe_globals"):
+        return contextlib.nullcontext()
+    allowed = [typing.Any, list, dict, int, collections.defaultdict]
+    try:
+        import torch.torch_version
+        from omegaconf.base import ContainerMetadata, Metadata
+        from omegaconf.dictconfig import DictConfig
+        from omegaconf.listconfig import ListConfig
+        from omegaconf.nodes import AnyNode
+        allowed += [torch.torch_version.TorchVersion, ContainerMetadata, Metadata, DictConfig, ListConfig, AnyNode]
+        from pyannote.audio.core.model import Introspection
+        from pyannote.audio.core.task import Problem, Resolution, Specifications
+        allowed += [Introspection, Problem, Resolution, Specifications]
+    except ImportError:
+        pass
+    return ser.safe_globals(allowed)
+
+
 def _diarization_pipeline(whisperx, token, device):
     try:
         from whisperx.diarize import DiarizationPipeline
@@ -45,8 +71,9 @@ def run(video, workdir, audio=None, model=None, device=None, compute_type=None, 
     notes = [f"whisperx model={model} device={device} compute={compute_type}"]
 
     audio_arr = whisperx.load_audio(str(audio or video))
-    asr = whisperx.load_model(model, device, compute_type=compute_type, language=language)
-    result = asr.transcribe(audio_arr, batch_size=batch_size)
+    with _vad_safe_globals():  # VAD 모델은 load_model·transcribe 중에 torch.load된다
+        asr = whisperx.load_model(model, device, compute_type=compute_type, language=language)
+        result = asr.transcribe(audio_arr, batch_size=batch_size)
     lang = result.get("language") or language or "und"
     if result.get("segments"):
         align_model, meta = whisperx.load_align_model(language_code=lang, device=device)
