@@ -117,6 +117,19 @@ def saturation_series(video, fps=5):
     return series
 
 
+def frames_array(video, fps=10, width=180, height=320, pix_fmt="rgb24"):
+    """한 번의 FFmpeg 디코드로 fps·크기를 줄인 프레임을 numpy로 돌려준다.
+    pix_fmt=rgb24 → (N, height, width, 3), gray → (N, height, width). 화면 지표(screen)용."""
+    import numpy as np  # 무거운 의존성은 호출 때만 로드
+    ch = {"rgb24": 3, "gray": 1}[pix_fmt]
+    raw = run_cmd(["ffmpeg", "-nostdin", "-v", "error", "-i", video, "-an",
+                   "-vf", f"fps={fps},scale={width}:{height}", "-f", "rawvideo", "-pix_fmt", pix_fmt, "-"])
+    size = width * height * ch
+    n = len(raw) // size
+    arr = np.frombuffer(raw[: n * size], dtype=np.uint8)
+    return arr.reshape((n, height, width, 3) if ch == 3 else (n, height, width))
+
+
 def run(video, workdir, sr=16000, **_):
     """측정 + WhisperX용 오디오 추출. {"probe": {...}, "audio": 경로 또는 None}"""
     info = probe(video)
