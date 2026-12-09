@@ -128,3 +128,77 @@ def pick_segment(duration, silences, envelope, win, rule):
                 if best is None or cand["score"] > best["score"]:
                     best = cand
     return best
+
+
+# ---- 문장 경계 맞추기 (#88) -------------------------------------------------------------
+# 규칙(단어 사이 경계 = 앞 단어 끝 ~ 뒤 단어 시작):
+#   1) 앞 단어가 문장부호(. ? ! … 。)로 끝나면 경계
+#   2) 단어 사이 간격이 PAUSE_SEC(0.35초) 이상이면 경계
+#   3) 앞 단어가 종결 어미 글자(다 요 까 죠 네 군)로 끝나고 간격이 0.08초 이상이면 경계
+#   단, 앞 단어가 연결 어미(…는데 …고 …서 …면 …지 …며 …니 …만)로 끝나면 부호·쉼이 있어도 경계가 아니다.
+#   받아쓰기가 '건지.'처럼 마침표를 붙여도 말은 이어지므로, 참조 대본 뒷말이 합성에 새어 나온다(실측 #88).
+# 구간의 시작은 "경계 바로 뒤 단어", 끝은 "경계 바로 앞 단어"여야 한다(문장 중간 절단 금지).
+# 분석 범위의 맨 앞·맨 뒤 단어는 파일 끝에 닿을 때만 경계로 본다(범위가 잘렸을 수 있으므로).
+PAUSE_SEC = 0.35
+SOFT_GAP_SEC = 0.08
+SENTENCE_PUNCT = ".?!…。"
+SENTENCE_END_CHARS = "다요까죠네군"
+CONNECTIVE_END_CHARS = "데고서면지며니만"
+EDGE_PAD_SEC = 0.1
+
+
+def _is_boundary(prev, nxt):
+    gap = nxt["start"] - prev["end"]
+    text = prev["text"].strip().rstrip("\"')」』”’ ")
+    core = text.rstrip(SENTENCE_PUNCT + ",， ")
+    if core and core[-1] in CONNECTIVE_END_CHARS:
+        return False
+    if text and text[-1] in SENTENCE_PUNCT:
+        return True
+    if gap >= PAUSE_SEC:
+        return True
+    return bool(text) and text[-1] in SENTENCE_END_CHARS and gap >= SOFT_GAP_SEC
+
+
+def snap_to_sentences(words, start, end, lo, hi, target, at_file_start=False, at_file_end=False):
+    """words[{text,start,end}](초, 파일 기준)로 [start,end] 구간을 문장 경계에 맞춘다.
+
+    문장 경계에서 시작·끝나고 길이가 lo~hi초인 (첫 단어, 끝 단어) 조합 중 원래 구간과 가장 가깝고
+    target 길이에 가까운 것을 고른다. 반환: {"start","end","duration","words":[...]} 또는 None.
+    구간 가장자리는 이웃 단어와의 간격 절반(최대 EDGE_PAD_SEC)만큼 여유를 둔다.
+    """
+    words = sorted((w for w in words if w.get("text", "").strip()), key=lambda w: w["start"])
+    n = len(words)
+    if n == 0:
+        return None
+    ok_start = [(i == 0 and at_file_start) or (i > 0 and _is_boundary(words[i - 1], words[i]))
+                for i in range(n)]
+    ok_end = [(i == n - 1 and at_file_end) or (i < n - 1 and _is_boundary(words[i], words[i + 1]))
+              for i in range(n)]
+
+    def edge(i, side):
+        w = words[i]
+        if side < 0:
+            room = (w["start"] - words[i - 1]["end"]) / 2 if i > 0 else EDGE_PAD_SEC
+            return max(0.0, w["start"] - min(EDGE_PAD_SEC, max(0.0, room)))
+        room = (words[i + 1]["start"] - w["end"]) / 2 if i < n - 1 else EDGE_PAD_SEC
+        return w["end"] + min(EDGE_PAD_SEC, max(0.0, room))
+
+    best = None
+    for i in range(n):
+        if not ok_start[i]:
+            continue
+        s = edge(i, -1)
+        for j in range(i, n):
+            e = edge(j, 1)
+            if e - s > hi + 1e-6:
+                break
+            if not ok_end[j] or e - s < lo - 1e-6:
+                continue
+            cost = abs(s - start) + abs(e - end) + 0.3 * abs((e - s) - target)
+            if best is None or cost < best[0]:
+                best = (cost, i, j, s, e)
+    if best is None:
+        return None
+    _, i, j, s, e = best
+    return {"start": round(s, 3), "end": round(e, 3), "duration": round(e - s, 3), "words": words[i:j + 1]}

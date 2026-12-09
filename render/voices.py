@@ -51,6 +51,28 @@ def _transcribe(clean, seg, scratch, language):
     return text
 
 
+REGION_PAD_SEC = 6.0  # 문장 경계를 찾으려고 후보 구간 앞뒤로 더 받아쓰는 길이
+
+
+def _align_to_sentences(clean, seg, m, rule, scratch, language, lo, hi, log):
+    """(seg, ref_text) — 받아쓴 단어 시각으로 구간을 문장 경계에 맞춘다(#88). 못 하면 None."""
+    r0 = max(0.0, seg["start"] - REGION_PAD_SEC)
+    r1 = min(m["duration"], seg["end"] + REGION_PAD_SEC)
+    region = to_wav(clean, Path(scratch) / "region16k.wav", 16000, r0, r1 - r0)
+    result = transcribe.run(str(region), scratch, audio=str(region), language=language, diarize=False)
+    words = [dict(w, start=w["start"] + r0, end=w["end"] + r0)
+             for w in result["transcript"]["words"] if w.get("start") is not None and w.get("end") is not None]
+    snap = segment.snap_to_sentences(words, seg["start"], seg["end"], lo, hi, float(rule["target_sec"]),
+                                     at_file_start=r0 <= 1e-6, at_file_end=r1 >= m["duration"] - 1e-6)
+    if snap is None or not any(seg["start"] - 1.0 < w["start"] < seg["end"] + 1.0 for w in snap["words"]):
+        return None
+    st = segment.window_stats(snap["start"], snap["end"], m["silences"], m["envelope"], m["win"],
+                              float(rule["silence_db"]), -60.0)
+    aligned = dict(seg, start=snap["start"], end=snap["end"], duration=snap["duration"], cut=False, **st)
+    aligned["score"] = segment.score(st, snap["duration"], False, rule)
+    return aligned, " ".join(w["text"].strip() for w in snap["words"])
+
+
 def _swap_in(stage, target):
     """stage 폴더를 target 자리에 넣는다. 기존 보이스는 옆으로 치웠다가 성공하면 지운다."""
     old = None
@@ -84,7 +106,13 @@ def register(source, voice_id, name=None, role="main", ref_text=None, engine=Non
             raise ToolError(f"WhisperX 없음({reason}) → 참조 구간 대본을 --ref-text로 입력해야 함")
     engine = engine_name(engine)
     ref_sr = int(engine_settings(engine).get("ref_sample_rate", 16000))
+    eng = engine_settings(engine)
     rule = segment.rules(min_sec=min_sec, max_sec=max_sec)
+    # 엔진이 참조 길이 범위(min_ref_sec/max_ref_sec)를 정해 두었으면 그 안에서 고른다(CLI 값이 우선)
+    lo = float(min_sec if min_sec is not None else eng.get("min_ref_sec", rule["min_sec"]))
+    hi = float(max_sec if max_sec is not None else min(float(rule["max_sec"]), float(eng.get("max_ref_sec", 1e9))))
+    if max_sec is None and "max_ref_sec" in eng:
+        rule["max_sec"] = hi
     if max_sec is not None:
         rule["target_sec"] = min(float(rule["target_sec"]), float(max_sec))
     if min_sec is not None:
@@ -105,10 +133,20 @@ def register(source, voice_id, name=None, role="main", ref_text=None, engine=Non
         if seg is None:
             raise ToolError(f"{rule['min_sec']:g}~{rule['max_sec']:g}초 연속 발화 구간을 찾지 못함 "
                             f"(음량 {rule['min_level_db']}dB 이상, 무음 비율 {rule['max_silence_ratio']} 이하)")
-        log(f"참조 구간: {seg['start']:.2f}~{seg['end']:.2f}초 ({seg['duration']:.2f}초)")
+        seg["aligned"] = False
+        text_source = "manual"
+        if ref_text is None:  # 단어 시각이 있으면 구간을 문장 경계에 맞춘다. 직접 입력(--ref-text)이면 건드리지 않는다
+            log("WhisperX로 문장 경계 찾는 중...")
+            hit = _align_to_sentences(clean, seg, m, rule, scratch, language, lo, hi, log)
+            if hit is not None:
+                (seg, ref_text), text_source = hit, "whisperx"
+                seg["aligned"] = True
+            else:
+                log("문장 경계를 찾지 못함 → 음량 기준 구간 유지")
+        log(f"참조 구간: {seg['start']:.2f}~{seg['end']:.2f}초 ({seg['duration']:.2f}초)"
+            f"{' [문장 경계]' if seg['aligned'] else ''}")
         to_wav(clean, stage / "ref_hq.wav", hq_sr, seg["start"], seg["duration"])
         to_wav(clean, stage / "ref.wav", ref_sr, seg["start"], seg["duration"])
-        text_source = "manual"
         if ref_text is None:
             log("WhisperX로 참조 구간 대본 추출 중...")
             ref_text, text_source = _transcribe(clean, seg, scratch, language), "whisperx"
@@ -120,7 +158,7 @@ def register(source, voice_id, name=None, role="main", ref_text=None, engine=Non
             "source": source.name,
             "source_duration_sec": round(m["duration"], 3),
             "separation": separation,
-            "segment": {k: seg[k] for k in ("start", "end", "duration")},
+            "segment": {k: seg[k] for k in ("start", "end", "duration", "aligned")},
             "quality": {k: seg[k] for k in ("silence_ratio", "mean_db", "std_db", "snr_db", "score", "cut")},
             "ref_wav": "ref.wav",
             "ref_sample_rate": ref_sr,
