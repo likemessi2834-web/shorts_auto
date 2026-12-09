@@ -11,9 +11,27 @@ from statistics import median
 from . import ffmpeg_tool
 from .common import round_s, settings
 
-POINT_LABEL = "미분류 타격음(자동 감지)"
+POINT_LABEL = "기타 효과음(자동 감지)"   # 종류를 못 정할 때의 정직한 라벨
 CUT_LABEL = "Music Drop(자동 감지)"
 DESAT_NOTE = "채도 급감 구간 — 흑백 전환(Desaturate) 추정 (FFmpeg signalstats 측정)"
+
+# 효과음 과검출 억제(#108). config/analysis.json은 건드리지 않고 모듈 상수로 둔다(sfx_jump_db·silent_db는 config 값 그대로).
+SFX_MIN_GAP_SEC = 1.0          # 이 안의 두 히트는 하나로 합친다(더 센 쪽만 남김)
+SFX_PEAK_ABOVE_P90_DB = 3.0    # BGM이 있는 스템: 정점이 스템 상위 10% 음량보다 이만큼 커야 효과음(그 이하는 BGM 드럼·리듬)
+SFX_STRONG_JUMP_DB = 20.0      # 위 조건 미달이어도 직전 대비 이만큼 이상 튀면 인정
+SFX_BGM_BURSTY_DB = 12.0       # 75% 지점 - 중앙값이 이보다 크면 BGM 없는 '효과음뿐' 스템 → 상대 필터 생략
+SFX_BGM_FLOOR_DB = -65.0       # 중앙값이 이보다 작으면 BGM 없음으로 본다
+
+# 효과음 종류 분류(#108): 스펙트럼 3가지 수치만 쓴다(ML 없음). 애매하면 '기타'.
+SFX_LOW_HZ, SFX_HIGH_HZ = 250.0, 2000.0
+SFX_LOW_SHARE = 0.6            # 250Hz 미만 에너지 비율 ≥ 이 값 → 저음 타격·폭발
+SFX_HIT_MAX_SEC = 2.0          # 저음이어도 이보다 길면 타격이 아니라 지속음(웅웅·험) → 기타
+SFX_HIGH_SHARE = 0.3           # 2kHz 초과 에너지 비율 ≥ 이 값(또는 무게중심 ≥ 2kHz) → 고음
+SFX_CLICK_MAX_SEC = 0.3        # 고음이면서 이보다 짧으면 클릭·팝, 길면 기타
+SFX_SWOOSH_MIN_SEC = 0.3       # 휙: 이 이상 길고
+SFX_SWOOSH_SHIFT = 1.8         # 앞 1/3 대비 뒤 1/3 무게중심이 이 배수 이상 오르거나 내려감
+SFX_LABELS = {"hit": "저음 타격·폭발(자동 감지)", "click": "클릭·팝(자동 감지)", "swoosh": "휙(자동 감지)",
+              "other": POINT_LABEL}
 
 
 def available():
@@ -24,8 +42,20 @@ def _cfg(key, value):
     return settings("cues")[key] if value is None else value
 
 
-def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0.2, merge=0.3):
-    """음량 포락선에서 point_sfx(급상승)와 sound_cut(갑작스런 무음)을 찾는다."""
+def _has_bgm(env):
+    """스템에 지속되는 BGM이 있는가 — 대부분 조용하고 짧은 소리뿐인 스템(효과음 전용)은 아니다."""
+    med = median(env)
+    return med > SFX_BGM_FLOOR_DB and _percentile(env, 0.75) - med < SFX_BGM_BURSTY_DB
+
+
+def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0.2, merge=0.3,
+               min_gap=SFX_MIN_GAP_SEC, peak_above_p90=SFX_PEAK_ABOVE_P90_DB):
+    """음량 포락선에서 point_sfx(급상승)와 sound_cut(갑작스런 무음)을 찾는다.
+
+    point_sfx는 (1) 직전 0.5초 중앙값 대비 jump_db 이상 급상승 (2) BGM 있는 스템이면 정점이 스템 상위 10%
+    음량 + peak_above_p90 이상(또는 SFX_STRONG_JUMP_DB 이상 급상승) — BGM 드럼·리듬 제외
+    (3) min_gap초 안에 둘이면 센 쪽만 남김. 라벨은 classify_sfx가 붙이기 전까지 '기타'.
+    """
     jump_db, silent_db = _cfg("sfx_jump_db", jump_db), _cfg("silent_db", silent_db)
     events, look = [], max(1, int(0.5 / win))
     i, last_hit = look, -1e9
@@ -36,8 +66,9 @@ def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0
             j = i
             while j < len(env) and env[j] - base >= jump_db / 2:
                 j += 1
+            peak = max(env[i:j + 1])
             events.append({"at": round_s(t), "kind": "point_sfx", "label": POINT_LABEL,
-                           "duration_sec": round_s((j - i) * win)})
+                           "duration_sec": round_s((j - i) * win), "_peak": peak, "_jump": peak - base})
             last_hit = t
             i = j
             continue
@@ -51,6 +82,67 @@ def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0
             i = max(j, i + 1)
             continue
         i += 1
+    if env and _has_bgm(env):
+        p90 = _percentile(env, 0.9)
+        events = [e for e in events if e["kind"] != "point_sfx" or e["_peak"] >= p90 + peak_above_p90
+                  or e["_jump"] >= SFX_STRONG_JUMP_DB]
+    kept, last = [], None
+    for e in events:  # min_gap 병합: 시간순으로 훑으며 가까운 히트는 정점이 큰 쪽만
+        if e["kind"] == "point_sfx":
+            if last is not None and e["at"] - last["at"] < min_gap:
+                if e["_peak"] <= last["_peak"]:
+                    continue
+                kept.remove(last)
+            last = e
+        kept.append(e)
+    for e in kept:
+        e.pop("_peak", None)
+        e.pop("_jump", None)
+    return kept
+
+
+def _band_shares(seg, sr):
+    """(무게중심 Hz, 저음 비율, 고음 비율) — Hann 창 FFT 파워 기준."""
+    import numpy as np
+    n = max(512, len(seg))
+    sp = np.abs(np.fft.rfft(seg * np.hanning(len(seg)), n)) ** 2
+    f = np.fft.rfftfreq(n, 1.0 / sr)
+    tot = sp.sum()
+    if tot <= 0:
+        return 0.0, 0.0, 0.0
+    return float((sp * f).sum() / tot), float(sp[f < SFX_LOW_HZ].sum() / tot), float(sp[f > SFX_HIGH_HZ].sum() / tot)
+
+
+def classify_sfx_segment(seg, sr, dur):
+    """한 히트의 샘플 → 'hit'|'click'|'swoosh'|'other'. dur은 포락선에서 잰 길이(초)."""
+    if len(seg) < 64:
+        return "other"
+    cent, low, high = _band_shares(seg, sr)
+    if low >= SFX_LOW_SHARE:
+        return "hit" if dur <= SFX_HIT_MAX_SEC else "other"
+    if dur >= SFX_SWOOSH_MIN_SEC and len(seg) >= sr * 0.3:
+        third = len(seg) // 3
+        c0, c1 = _band_shares(seg[:third], sr)[0], _band_shares(seg[-third:], sr)[0]
+        if c0 > 0 and c1 > 0 and max(c1 / c0, c0 / c1) >= SFX_SWOOSH_SHIFT:
+            return "swoosh"
+    if high >= SFX_HIGH_SHARE or cent >= SFX_HIGH_HZ:
+        return "click" if dur <= SFX_CLICK_MAX_SEC else "other"
+    return "other"
+
+
+def classify_sfx(events, samples, sr):
+    """point_sfx 라벨을 스펙트럼 분류로 채운다(제자리 수정). numpy가 없으면 '기타' 그대로."""
+    try:
+        import numpy as np
+    except ImportError:
+        return events
+    x = np.asarray(samples, dtype=np.float64) / 32768.0
+    for e in events:
+        if e["kind"] != "point_sfx":
+            continue
+        a = max(0, int((e["at"] - 0.02) * sr))
+        b = min(len(x), a + int(min(max(e["duration_sec"], 0.1) + 0.05, 1.0) * sr))
+        e["label"] = SFX_LABELS[classify_sfx_segment(x[a:b], sr, e["duration_sec"])]
     return events
 
 
@@ -171,6 +263,9 @@ def run(video, workdir, duration, bgm_stem=None, win=0.05, vocals_stem=None, **_
     if bgm_stem:
         env = ffmpeg_tool.loudness_envelope(bgm_stem, win=win)
         out["sfx_timeline"] = detect_sfx(env, win)
+        if any(e["kind"] == "point_sfx" for e in out["sfx_timeline"]):
+            samples, sr = ffmpeg_tool.pcm_samples(bgm_stem)
+            classify_sfx(out["sfx_timeline"], samples, sr)
         vocals_env = ffmpeg_tool.loudness_envelope(vocals_stem, win=win) if vocals_stem else None
         out["swell_points"] = detect_swells(env, win, vocals_env=vocals_env)
     out["variations"] = detect_desaturation(ffmpeg_tool.saturation_series(video), duration)
