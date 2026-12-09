@@ -271,7 +271,7 @@ def main(argv=None):
     m.add_argument("--loudnorm", action="store_true", help="마지막에 -14 LUFS 라우드니스 정규화")
     m.add_argument("--record", action="store_true", help="BGM·효과음·덕킹을 타임라인 패치로 남김(승인 포함)")
     p = sub.add_parser("sfx-preview", help="절차 효과음 전부를 WAV로 저장")
-    p.add_argument("--out", type=Path, default=ROOT / "media" / "sfx_cache")
+    p.add_argument("--out", type=Path, default=ROOT / "media" / "sfx_preview")  # sfx_cache(실제 효과음)를 덮어쓰지 않게
     args = ap.parse_args(argv)
     try:
         if args.cmd == "sfx-preview":
