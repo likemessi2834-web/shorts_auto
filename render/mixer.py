@@ -45,14 +45,14 @@ FADE_IN_S, FADE_OUT_S, LOOP_XFADE_S = 0.5, 1.5, 0.5
 DROP_GAIN_DB = -60.0  # 사운드 컷: BGM 완전 정지에 가까운 값
 DEFAULT_MOOD = "mood_comic"
 DEFAULT_TRACK = "carefree"
-# bgm_mood_taxonomy 무드 → catalog.json 곡 후보(앞이 우선). 계절 태그(season_*)에 맞는 곡은 catalog에 아직 없다.
+# bgm_mood_taxonomy 무드 → catalog.json 곡 후보(앞이 우선). px_*(Pixabay, 크레딧 불필요)는 들어 보고 순서 조정(#81). 계절 태그(season_*)에 맞는 곡은 catalog에 아직 없다.
 MOOD_TRACKS = {
     "mood_flutter": ["carefree", "life_of_riley", "dreamy_flashback"],
-    "mood_premium": ["wallpaper", "local_forecast__elevator", "inspired"],
-    "mood_urgent": ["cut_and_run", "investigations"],
-    "mood_comic": ["monkeys_spinning_monkeys", "fluffing_a_duck", "pixel_peeker_polka__faster"],
+    "mood_premium": ["wallpaper", "local_forecast__elevator", "inspired", "px_upbeat_corporate"],
+    "mood_urgent": ["cut_and_run", "investigations", "px_chase_rooftop", "px_mysterious_fog"],
+    "mood_comic": ["monkeys_spinning_monkeys", "fluffing_a_duck", "pixel_peeker_polka__faster", "px_comedy"],
     "mood_regional": ["hep_cats", "the_builder"],
-    "mood_swell": ["inspired", "mining_by_moonlight"],
+    "mood_swell": ["inspired", "mining_by_moonlight", "px_inspiring_emotional"],
 }
 
 
@@ -218,7 +218,7 @@ def build_mix(job_id, duck_db=DUCK_DB, bgm_override=None, do_loudnorm=False, ind
                   "alignment_source": alignment.get("source")},
         "bgm": {"element_option": mood, "option_source": mood_why, "track": track, "track_source": track_why,
                 "title": catalog[track]["title"], "credit": catalog[track]["credit"], "gain_db": bgm_gain,
-                "fade_in_sec": FADE_IN_S, "fade_out_sec": FADE_OUT_S, "license": "CC BY 4.0 (설명란 크레딧 필수)"},
+                "fade_in_sec": FADE_IN_S, "fade_out_sec": FADE_OUT_S, "license": catalog[track].get("license", "CC BY 4.0 (설명란 크레딧 필수)")},
         "duck": {"db": duck_db, "attack_sec": ATTACK_S, "release_sec": RELEASE_S, "merge_gap_sec": MERGE_GAP_S,
                  "regions": [list(r) for r in regions]},
         "sfx": {"element_option": sfx_opt, "option_source": sfx_why, "limit": sfx_cues.cue_limit(n / sr),
