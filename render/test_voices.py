@@ -114,6 +114,56 @@ class SegmentPickTest(unittest.TestCase):
         self.assertEqual([(r[0], r[1]) for r in runs], [(0.0, 5.0), (7.0, 10.0)])
 
 
+def W(text, start, end):
+    return {"text": text, "start": start, "end": end}
+
+
+# 파일 기준 절대 시각. 문장 A 6.5~9.9 / B 10.4~13.4 / C 13.9~18.4 (문장 사이 0.5초 간격, 문장 끝은 요·다)
+SENTENCE_WORDS = [W("저는", 6.5, 7.0), W("오늘", 7.1, 7.6), W("말씀드릴게요", 7.7, 9.9),
+                  W("이건", 10.4, 10.9), W("정말", 11.0, 11.5), W("중요합니다", 11.6, 13.4),
+                  W("그래서", 13.9, 14.4), W("지금부터", 14.5, 15.4), W("시작할게요", 15.5, 18.4)]
+
+
+class SnapToSentencesTest(unittest.TestCase):
+    """snap_to_sentences는 순수 함수 — 합성 단어 시각만 준다."""
+
+    def test_window_cutting_a_sentence_is_snapped(self):
+        # 음량 기준 구간 6.5~15.5는 문장 C(13.9~18.4) 한가운데서 끝난다
+        snap = segment.snap_to_sentences(SENTENCE_WORDS, 6.5, 15.5, 3.0, 10.0, 9.0, at_file_start=True)
+        self.assertEqual([w["text"] for w in snap["words"]],
+                         ["저는", "오늘", "말씀드릴게요", "이건", "정말", "중요합니다"])
+        self.assertAlmostEqual(snap["start"], 6.4, places=2)
+        self.assertAlmostEqual(snap["end"], 13.5, places=2)
+        self.assertTrue(3.0 <= snap["duration"] <= 10.0)
+
+    def test_start_in_mid_sentence_is_moved_to_sentence_start(self):
+        snap = segment.snap_to_sentences(SENTENCE_WORDS, 7.7, 13.4, 3.0, 10.0, 6.0, at_file_start=True)
+        self.assertEqual(snap["words"][0]["text"], "저는")
+        self.assertEqual(snap["words"][-1]["text"], "중요합니다")
+
+    def test_respects_max_length(self):
+        snap = segment.snap_to_sentences(SENTENCE_WORDS, 6.5, 18.4, 3.0, 8.5, 6.0, at_file_start=True, at_file_end=True)
+        self.assertLessEqual(snap["duration"], 8.5)
+        self.assertEqual(snap["words"][-1]["text"], "중요합니다" if snap["words"][0]["text"] == "저는"
+                         else "시작할게요")
+
+    def test_punctuation_and_pause_are_boundaries(self):
+        words = [W("안녕", 0.0, 0.4), W("하세요.", 0.45, 1.0), W("저는", 1.05, 1.5), W("철수", 1.55, 2.0),
+                 W("입니다", 2.8, 3.4)]  # "하세요." 문장부호 / "철수" 뒤 0.8초 쉼
+        snap = segment.snap_to_sentences(words, 1.0, 2.0, 0.5, 5.0, 1.0, at_file_end=True)
+        self.assertEqual([w["text"] for w in snap["words"]], ["저는", "철수"])
+
+    def test_region_edges_are_not_boundaries_unless_file_edge(self):
+        words = [W("가나", 0.0, 0.5), W("다라마", 0.55, 1.5)]  # 종결 부호·쉼 없음
+        self.assertIsNone(segment.snap_to_sentences(words, 0.0, 1.5, 0.5, 5.0, 1.0))
+        snap = segment.snap_to_sentences(words, 0.0, 1.5, 0.5, 5.0, 1.0, at_file_start=True, at_file_end=True)
+        self.assertEqual(len(snap["words"]), 2)
+
+    def test_no_candidate_returns_none(self):
+        self.assertIsNone(segment.snap_to_sentences([], 0, 5, 3, 10, 6))
+        self.assertIsNone(segment.snap_to_sentences(SENTENCE_WORDS, 6.5, 9.9, 20.0, 30.0, 25.0))
+
+
 class RegisterTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -147,13 +197,15 @@ class RegisterTest(unittest.TestCase):
 
     def test_register_with_demucs_and_whisperx(self):
         with mocks() as (sep, tr):
-            p = voices.register(self.mp4, "host_a", name="메인 진행", role="main", log=lambda *_: None)
+            p = voices.register(self.mp4, "host_a", name="메인 진행", role="main", engine="cosyvoice2",
+                                log=lambda *_: None)
         sep.assert_called_once()
-        tr.assert_called_once()
+        self.assertEqual(tr.call_count, 2, "문장 경계 탐색(구간 전후) 1회 + 경계를 못 찾아 구간 대본 1회")
+        self.assertFalse(p["segment"]["aligned"])
         d = Path(p["dir"])
         self.assertEqual(sorted(x.name for x in d.iterdir()), ["profile.json", "ref.wav", "ref_hq.wav"])
         ref, hq = wav_info(d / "ref.wav"), wav_info(d / "ref_hq.wav")
-        self.assertEqual((ref["sample_rate"], ref["channels"]), (get_engine().ref_sample_rate, 1))  # 기본 엔진 기준
+        self.assertEqual((ref["sample_rate"], ref["channels"]), (get_engine("cosyvoice2").ref_sample_rate, 1))  # 기본 엔진 기준
         self.assertEqual((hq["sample_rate"], hq["channels"]), (44100, 1))
         self.assertAlmostEqual(ref["duration_sec"], BEST[1] - BEST[0], delta=0.5)
         self.assertEqual(p["separation"]["method"], "demucs")
@@ -164,9 +216,40 @@ class RegisterTest(unittest.TestCase):
         self.assertEqual(p["engine_hints"]["ref_sample_rates"]["gpt_sovits"], 32000)
         self.assertEqual(self.leftovers(), [])
 
+    def test_register_aligns_reference_to_sentence_boundaries(self):
+        """gpt_sovits(3~10초) 기본: 음량 구간 6.5~15.5는 문장 C를 자른다 → 문장 A+B(6.4~13.5)로 맞추고 대본도 같은 단어."""
+        region_start = 0.5  # 구간 시작 6.5 - 6초 여유
+
+        def fake(video, workdir, audio=None, **kw):
+            if Path(audio).name != "region16k.wav":
+                raise AssertionError("단어 시각이 있으면 구간 대본을 따로 받아쓰지 않는다")
+            return {"transcript": {"language": "ko", "words": [
+                W(w["text"], w["start"] - region_start, w["end"] - region_start)
+                for w in [W("앞말", 2.0, 2.5)] + SENTENCE_WORDS]},
+                "notes": []}
+
+        with mocks(transcribe_fn=fake):
+            p = voices.register(self.mp4, "snap1", log=lambda *_: None)
+        seg = p["segment"]
+        self.assertTrue(seg["aligned"])
+        self.assertAlmostEqual(seg["start"], 6.4, delta=0.1)
+        self.assertAlmostEqual(seg["end"], 13.5, delta=0.1)
+        self.assertEqual(p["ref_text"], "저는 오늘 말씀드릴게요 이건 정말 중요합니다")
+        self.assertEqual(p["ref_text_source"], "whisperx")
+        self.assertAlmostEqual(wav_info(Path(p["dir"]) / "ref.wav")["duration_sec"], seg["duration"], delta=0.1)
+
+    def test_manual_ref_text_keeps_loudness_segment(self):
+        with mocks() as (_, tr):
+            p = voices.register(self.mp4, "man1", ref_text="직접 입력 대본", engine="cosyvoice2",
+                                log=lambda *_: None)
+        tr.assert_not_called()
+        self.assertFalse(p["segment"]["aligned"])
+        self.assertEqual((p["ref_text"], p["ref_text_source"]), ("직접 입력 대본", "manual"))
+        self.assertAlmostEqual(p["segment"]["end"], BEST[1], delta=0.3)
+
     def test_fallback_to_raw_audio_without_demucs(self):
         with mocks(demucs=False) as (sep, _):
-            p = voices.register(self.mp4, "raw1", log=lambda *_: None)
+            p = voices.register(self.mp4, "raw1", engine="cosyvoice2", log=lambda *_: None)
         sep.assert_not_called()
         self.assertEqual(p["separation"]["method"], "none")
         self.assertIn("미설치", p["separation"]["note"])
