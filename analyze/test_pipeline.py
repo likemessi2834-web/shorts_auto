@@ -193,12 +193,27 @@ class TestCues(Base):
         loud = [-40.0] * 100 + [-25.0] * 100  # 조용하지 않은 스템은 보컬이 말해도 막지 않음
         self.assertEqual(cues.detect_swells(loud, 0.05, vocals_env=voc_flat), [5.0])
 
+    def test_swell_sustained_rise_vs_spike(self):  # #107
+        sustained = [-40.0] * 200 + [-20.0] * 70 + [-40.0] * 30  # 10번: 3.5초 유지되는 BGM 상승
+        self.assertEqual(cues.detect_swells(sustained, 0.05), [10.0])
+        spike = [-40.0] * 100 + [-10.0] * 2 + [-40.0] * 98  # 0.1초 스파이크
+        self.assertEqual(cues.detect_swells(spike, 0.05), [])
+
+    def test_swell_rise_with_vocals_rising_too(self):  # #107: 말과 함께 BGM이 훨씬 크게 오르면 진짜 상승
+        env = [-40.0] * 200 + [-20.0] * 70 + [-40.0] * 30
+        voc = [-30.0] * 200 + [-18.0] * 100  # 보컬 +12dB, BGM +20dB
+        self.assertEqual(cues.detect_swells(env, 0.05, vocals_env=voc), [10.0])
+
+    def test_swell_bursty_stem_is_no_bgm(self):  # #107: 08번 — 대부분 조용하고 효과음만 터지는 스템
+        env = ([-58.0] * 40 + [-25.0] * 30) * 4
+        self.assertEqual(cues.detect_swells(env, 0.05), [])
+
     def test_swell_late_peak_excluded_on_quiet_stem(self):
         # 조용한 스템에서 짧은 소리 A 바로 뒤(0.8초)에 더 큰 소리 B → A 후보는 정점이 뒤쪽(B)이라 제외. B는 파일 끝이라 후보 없음
         voc = [-20.0] * 160 + [-45.0] * 30  # 두 소리 모두 보컬 휴지 구간
-        only_a = [-60.0] * 164 + [-30.0] + [-60.0] * 25
+        only_a = [-60.0] * 160 + [-30.0] * 12 + [-60.0] * 18
         self.assertEqual(cues.detect_swells(only_a, 0.05, vocals_env=voc), [8.0])
-        a_then_b = [-60.0] * 164 + [-30.0] + [-60.0] * 15 + [-20.0] + [-60.0] * 9
+        a_then_b = [-60.0] * 160 + [-30.0] * 12 + [-60.0] * 3 + [-20.0] * 8 + [-60.0] * 7
         self.assertEqual(cues.detect_swells(a_then_b, 0.05, vocals_env=voc), [])
 
 
