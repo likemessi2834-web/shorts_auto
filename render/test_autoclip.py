@@ -151,7 +151,7 @@ class LongForm(unittest.TestCase):
                  {"text": "결론은", "start": 560.0, "end": 560.5}, {"text": "이겁니다.", "start": 560.6, "end": 561.2},
                  {"text": "구독", "start": 592.0, "end": 592.4}, {"text": "좋아요", "start": 592.5, "end": 593.0}]
         tr = self.tmp / "tr.json"
-        tr.write_text(json.dumps({"transcript": {"language": "ko", "words": words}}, ensure_ascii=False))
+        tr.write_text(json.dumps({"transcript": {"language": "ko", "words": words}}, ensure_ascii=False), encoding="utf-8")
         seen = {}
 
         def fake(**kw):
