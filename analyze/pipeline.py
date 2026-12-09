@@ -276,7 +276,8 @@ def build_opts(a):
     drop_none = lambda d: {k: v for k, v in d.items() if v is not None}  # noqa: E731
     return {
         "scenes": drop_none({"backend": a.scene_backend, "threshold": a.scene_threshold}),
-        "transcribe": drop_none({"model": a.whisper_model, "device": a.device, "language": a.language}),
+        "transcribe": drop_none({"model": a.whisper_model, "device": a.device, "language": a.language,
+                                    "asr_prompt": a.asr_prompt or None}),
         "vision": drop_none({"model_id": a.vl_model, "device": a.device, "frame_step": a.frame_step}),
         "separate": drop_none({"model": a.demucs_model, "device": a.device}),
     }
@@ -299,7 +300,9 @@ def parse_args(argv):
     r.add_argument("--job-id", help="source.job_id (기본: --id가 job id 형식이면 그것)")
     r.add_argument("--device", choices=("cuda", "cpu"))
     r.add_argument("--language", help="WhisperX 언어 고정 (예: ko)")
-    r.add_argument("--whisper-model")
+    r.add_argument("--whisper-model", help="예: small, medium, large-v3 (HF 캐시에 있어야 함)")
+    r.add_argument("--asr-prompt", help="ASR 고유명사 힌트(예: 영상 제목). 기본 끔")
+    r.add_argument("--title-as-asr-prompt", action="store_true", help="--title을 ASR 힌트로 사용")
     r.add_argument("--vl-model")
     r.add_argument("--frame-step", type=float)
     r.add_argument("--demucs-model")
@@ -307,6 +310,8 @@ def parse_args(argv):
     r.add_argument("--scene-threshold", type=float)
     a = p.parse_args(argv)
     if a.cmd == "run":
+        if a.title_as_asr_prompt and not a.asr_prompt:
+            a.asr_prompt = a.title
         a.skip = [s.strip() for s in a.skip.split(",") if s.strip()]
         bad = [s for s in a.skip if s not in SKIPPABLE]
         if bad:
