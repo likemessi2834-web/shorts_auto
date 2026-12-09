@@ -216,7 +216,8 @@ class GptSovitsTest(Base):
         with mock.patch.object(engines, "_http", side_effect=urllib.error.URLError("refused")):
             self.assertFalse(engines.GptSovitsEngine().available()[0])
         long_profile = dict(profile, segment={"duration": 12.0})
-        with self.assertRaisesRegex(ToolError, "3~10초"):
+        lim = engines.engine_settings("gpt_sovits")
+        with self.assertRaisesRegex(ToolError, f"{lim['min_ref_sec']:g}~{lim['max_ref_sec']:g}초"):
             engines.GptSovitsEngine().build_request("x", long_profile)
 
 

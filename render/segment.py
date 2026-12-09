@@ -135,18 +135,24 @@ def pick_segment(duration, silences, envelope, win, rule):
 #   1) 앞 단어가 문장부호(. ? ! … 。)로 끝나면 경계
 #   2) 단어 사이 간격이 PAUSE_SEC(0.35초) 이상이면 경계
 #   3) 앞 단어가 종결 어미 글자(다 요 까 죠 네 군)로 끝나고 간격이 0.08초 이상이면 경계
+#   단, 앞 단어가 연결 어미(…는데 …고 …서 …면 …지 …며 …니 …만)로 끝나면 부호·쉼이 있어도 경계가 아니다.
+#   받아쓰기가 '건지.'처럼 마침표를 붙여도 말은 이어지므로, 참조 대본 뒷말이 합성에 새어 나온다(실측 #88).
 # 구간의 시작은 "경계 바로 뒤 단어", 끝은 "경계 바로 앞 단어"여야 한다(문장 중간 절단 금지).
 # 분석 범위의 맨 앞·맨 뒤 단어는 파일 끝에 닿을 때만 경계로 본다(범위가 잘렸을 수 있으므로).
 PAUSE_SEC = 0.35
 SOFT_GAP_SEC = 0.08
 SENTENCE_PUNCT = ".?!…。"
 SENTENCE_END_CHARS = "다요까죠네군"
+CONNECTIVE_END_CHARS = "데고서면지며니만"
 EDGE_PAD_SEC = 0.1
 
 
 def _is_boundary(prev, nxt):
     gap = nxt["start"] - prev["end"]
     text = prev["text"].strip().rstrip("\"')」』”’ ")
+    core = text.rstrip(SENTENCE_PUNCT + ",， ")
+    if core and core[-1] in CONNECTIVE_END_CHARS:
+        return False
     if text and text[-1] in SENTENCE_PUNCT:
         return True
     if gap >= PAUSE_SEC:

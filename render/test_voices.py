@@ -153,6 +153,17 @@ class SnapToSentencesTest(unittest.TestCase):
         snap = segment.snap_to_sentences(words, 1.0, 2.0, 0.5, 5.0, 1.0, at_file_end=True)
         self.assertEqual([w["text"] for w in snap["words"]], ["저는", "철수"])
 
+    def test_connective_ending_is_not_boundary(self):
+        # '거였는데' 뒤 0.6초 쉼·'건지.' 마침표가 있어도 말이 이어지므로 경계가 아니다(#88 실측 누설)
+        words = [W("노는", 0.0, 0.4), W("거였는데", 0.45, 1.0), W("봄방구에서", 1.6, 2.2), W("살", 2.25, 2.5),
+                 W("수", 2.55, 2.7), W("있었거든요.", 2.75, 3.4), W("근데", 3.5, 3.8), W("그런", 3.85, 4.1),
+                 W("건지.", 4.15, 4.5), W("엄청", 5.2, 5.6), W("좋아요.", 5.65, 6.2)]
+        self.assertFalse(segment._is_boundary(words[1], words[2]))
+        self.assertFalse(segment._is_boundary(words[8], words[9]))
+        self.assertTrue(segment._is_boundary(words[5], words[6]))
+        snap = segment.snap_to_sentences(words, 0.0, 4.5, 0.5, 5.0, 4.5, at_file_start=True)
+        self.assertEqual(snap["words"][-1]["text"], "있었거든요.")
+
     def test_region_edges_are_not_boundaries_unless_file_edge(self):
         words = [W("가나", 0.0, 0.5), W("다라마", 0.55, 1.5)]  # 종결 부호·쉼 없음
         self.assertIsNone(segment.snap_to_sentences(words, 0.0, 1.5, 0.5, 5.0, 1.0))
@@ -229,7 +240,7 @@ class RegisterTest(unittest.TestCase):
                 "notes": []}
 
         with mocks(transcribe_fn=fake):
-            p = voices.register(self.mp4, "snap1", log=lambda *_: None)
+            p = voices.register(self.mp4, "snap1", engine="cosyvoice2", log=lambda *_: None)  # 7.1초 창: 엔진 상한과 무관하게 정렬만 본다
         seg = p["segment"]
         self.assertTrue(seg["aligned"])
         self.assertAlmostEqual(seg["start"], 6.4, delta=0.1)
