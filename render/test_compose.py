@@ -47,7 +47,7 @@ def timeline(job_id):
                 {"id": "ed_04", "op": "pause_insert", "start": 2.2, "target": "ln_02", "params": {"duration_sec": 0.1}},
                 {"id": "ed_05", "op": "soft_bridge", "start": 3.1, "end": DUR, "target": "sc_02", "params": {}},
                 {"id": "ed_06", "op": "keyword_popup", "start": 3.2, "params": {"text": "1위"}},
-                {"id": "ed_07", "op": "ducking", "start": 0, "end": DUR, "params": {"db": -14}}],
+                {"id": "ed_07", "op": "ducking", "start": 0, "end": DUR, "params": {"gain_db": -14}}],
             "patches": []}
 
 

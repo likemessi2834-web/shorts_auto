@@ -240,10 +240,11 @@ def record_to_timeline(job_id, manifest, index=None):
                     "sfx": [{"at": c["at"], "ref": c["sfx"], "label": c["reason"][:60]} for c in manifest["sfx"]["cues"]]}
     duck = [e for e in new["edits"] if e["op"] == "ducking"]
     if duck:
-        duck[0]["params"] = {**(duck[0].get("params") or {}), "db": manifest["duck"]["db"]}
+        old = {k: v for k, v in (duck[0].get("params") or {}).items() if k != "db"}  # 옛 이름 db → gain_db
+        duck[0]["params"] = {**old, "gain_db": manifest["duck"]["db"]}
     else:
         new["edits"].append({"id": f"ed_{len(new['edits']) + 1:02d}", "op": "ducking", "start": 0,
-                             "end": new["duration_sec"], "params": {"db": manifest["duck"]["db"]}})
+                             "end": new["duration_sec"], "params": {"gain_db": manifest["duck"]["db"]}})
     if {k: v for k, v in new.items() if k not in studio_timeline.HISTORY} == studio_timeline._content(tl):
         return None
     patch = studio_timeline.propose_patch(
