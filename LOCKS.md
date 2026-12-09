@@ -9,3 +9,4 @@ owner: neon
 
 | 경로 | 브랜치 | 이슈 | 담당 | 시작 | 상태 |
 |---|---|---|---|---|---|
+| config/tts.json | fix/88-ref-sentence-boundary | #88 | neon | 2026-12-09 | 잠금 |
