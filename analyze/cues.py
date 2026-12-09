@@ -30,6 +30,17 @@ SFX_HIGH_SHARE = 0.3           # 2kHz 초과 에너지 비율 ≥ 이 값(또는
 SFX_CLICK_MAX_SEC = 0.3        # 고음이면서 이보다 짧으면 클릭·팝, 길면 기타
 SFX_SWOOSH_MIN_SEC = 0.3       # 휙: 이 이상 길고
 SFX_SWOOSH_SHIFT = 1.8         # 앞 1/3 대비 뒤 1/3 무게중심이 이 배수 이상 오르거나 내려감
+# 후속(#114): Music Drop은 '지속되던 BGM이 갑자기 끊김'만. 효과음뿐인 스템(08)의 소리 사이 무음은 제외.
+CUT_PRE_SEC = 0.5              # 끊기기 직전 이 시간 동안 계속 소리(silent_db 초과)가 이어져야 한다
+CUT_PRE_BLOCK_SEC = 0.1        # 위 지속 확인은 이 블록 중앙값으로(1프레임 스파이크 제외)
+# 지속음(ASMR 추정, #114): BGM 스템에서 중앙값보다 SUSTAIN_DIP_DB 이상 낮지만 무음은 아닌 소리가 SUSTAIN_MIN_SEC 이상 이어지고
+# 양옆(SUSTAIN_SIDE_SEC 안)에 BGM이 SUSTAIN_SIDE_DB 이상 더 크게 있는 구간(BGM이 빠지고 질감 있는 소리만 남은 틈). 시작·끝에 걸린 구간(페이드)은 제외.
+SUSTAIN_DIP_DB = 6.0
+SUSTAIN_MIN_SEC = 1.5
+SUSTAIN_BLOCK_SEC = 0.25
+SUSTAIN_SIDE_SEC = 1.5
+SUSTAIN_SIDE_DB = 8.0
+SUSTAIN_LABEL = "ASMR·지속음(자동 감지)"
 SFX_LABELS = {"hit": "저음 타격·폭발(자동 감지)", "click": "클릭·팝(자동 감지)", "swoosh": "휙(자동 감지)",
               "other": POINT_LABEL}
 
@@ -48,6 +59,40 @@ def _has_bgm(env):
     return med > SFX_BGM_FLOOR_DB and _percentile(env, 0.75) - med < SFX_BGM_BURSTY_DB
 
 
+def _sustained_before(env, i, win, silent_db):
+    """i 직전 CUT_PRE_SEC 동안 짧은 블록 중앙값이 모두 silent_db를 넘는가."""
+    blk = max(1, int(CUT_PRE_BLOCK_SEC / win))
+    n = max(1, int(CUT_PRE_SEC / win) // blk)
+    if i < n * blk:
+        return False
+    return all(median(env[i - (k + 1) * blk:i - k * blk]) > silent_db for k in range(n))
+
+
+def detect_sustained(env, win, silent_db=None):
+    """BGM 스템에서 'BGM이 빠지고 작은 소리만 이어지는' 구간 → point_sfx(지속음) 목록. BGM 없는 스템이면 빈 목록."""
+    silent_db = _cfg("silent_db", silent_db)
+    if not env or not _has_bgm(env):
+        return []
+    med = median(env)
+    blk = max(1, int(SUSTAIN_BLOCK_SEC / win))
+    bm = [median(env[k:k + blk]) for k in range(0, len(env) - blk + 1, blk)]
+    side = max(1, int(SUSTAIN_SIDE_SEC / (blk * win)))
+    out, start = [], None
+    for k, v in enumerate(bm + [1e9]):
+        inside = silent_db < v < med - SUSTAIN_DIP_DB
+        if inside and start is None:
+            start = k
+        if not inside and start is not None:
+            a, b, start = start, k, None
+            if (b - a) * blk * win < SUSTAIN_MIN_SEC or a < 1 or b >= len(bm):
+                continue
+            level = median(bm[a:b])
+            if max(bm[max(0, a - side):a]) >= level + SUSTAIN_SIDE_DB and max(bm[b:b + side]) >= level + SUSTAIN_SIDE_DB:
+                out.append({"at": round_s(a * blk * win), "kind": "point_sfx", "label": SUSTAIN_LABEL,
+                            "duration_sec": round_s((b - a) * blk * win)})
+    return out
+
+
 def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0.2, merge=0.3,
                min_gap=SFX_MIN_GAP_SEC, peak_above_p90=SFX_PEAK_ABOVE_P90_DB):
     """음량 포락선에서 point_sfx(급상승)와 sound_cut(갑작스런 무음)을 찾는다.
@@ -55,8 +100,11 @@ def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0
     point_sfx는 (1) 직전 0.5초 중앙값 대비 jump_db 이상 급상승 (2) BGM 있는 스템이면 정점이 스템 상위 10%
     음량 + peak_above_p90 이상(또는 SFX_STRONG_JUMP_DB 이상 급상승) — BGM 드럼·리듬 제외
     (3) min_gap초 안에 둘이면 센 쪽만 남김. 라벨은 classify_sfx가 붙이기 전까지 '기타'.
+    sound_cut(Music Drop)은 BGM 있는 스템에서, 끊기기 직전 CUT_PRE_SEC 동안 소리가 이어지던 경우만(#114).
+    BGM 있는 스템에서 스파이크 기준을 못 넘는 지속음(BGM이 빠진 틈의 질감 소리)은 detect_sustained가 따로 찾아 합친다.
     """
     jump_db, silent_db = _cfg("sfx_jump_db", jump_db), _cfg("silent_db", silent_db)
+    has_bgm = bool(env) and _has_bgm(env)
     events, look = [], max(1, int(0.5 / win))
     i, last_hit = look, -1e9
     while i < len(env):
@@ -76,13 +124,13 @@ def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0
             j = i
             while j < len(env) and env[j] < silent_db:
                 j += 1
-            if (j - i) * win >= min_cut:
+            if (j - i) * win >= min_cut and has_bgm and _sustained_before(env, i, win, silent_db):
                 events.append({"at": round_s(t), "kind": "sound_cut", "label": CUT_LABEL,
                                "duration_sec": round_s((j - i) * win)})
             i = max(j, i + 1)
             continue
         i += 1
-    if env and _has_bgm(env):
+    if has_bgm:
         p90 = _percentile(env, 0.9)
         events = [e for e in events if e["kind"] != "point_sfx" or e["_peak"] >= p90 + peak_above_p90
                   or e["_jump"] >= SFX_STRONG_JUMP_DB]
@@ -95,6 +143,10 @@ def detect_sfx(env, win, jump_db=None, floor_db=-40.0, silent_db=None, min_cut=0
                 kept.remove(last)
             last = e
         kept.append(e)
+    for e in detect_sustained(env, win, silent_db):  # 스파이크 아닌 지속음: 근처(±min_gap)에 이미 히트가 있으면 생략
+        if all(abs(e["at"] - k["at"]) >= min_gap for k in kept if k["kind"] == "point_sfx"):
+            kept.append(e)
+    kept.sort(key=lambda e: e["at"])
     for e in kept:
         e.pop("_peak", None)
         e.pop("_jump", None)
@@ -138,7 +190,7 @@ def classify_sfx(events, samples, sr):
         return events
     x = np.asarray(samples, dtype=np.float64) / 32768.0
     for e in events:
-        if e["kind"] != "point_sfx":
+        if e["kind"] != "point_sfx" or e["label"] == SUSTAIN_LABEL:
             continue
         a = max(0, int((e["at"] - 0.02) * sr))
         b = min(len(x), a + int(min(max(e["duration_sec"], 0.1) + 0.05, 1.0) * sr))

@@ -185,6 +185,39 @@ class TestCues(Base):
         self.assertFalse(cues._has_bgm(env))
         self.assertEqual(len([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "point_sfx"]), 3)
 
+    def test_sound_cut_needs_sustained_bgm_before(self):  # #114
+        env = [-30.0] * 100 + [-70.0] * 8 + [-30.0] * 92  # 계속되던 BGM이 0.4초 끊김 = Music Drop
+        cuts = [e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"]
+        self.assertEqual([e["at"] for e in cuts], [5.0])
+        # 효과음뿐인 스템(소리 사이 무음): 무음이 Music Drop으로 오인되면 안 된다
+        env = ([-60.0] * 20 + [-25.0] * 16 + [-70.0] * 8) * 6
+        self.assertFalse(cues._has_bgm(env))
+        self.assertEqual([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"], [])
+        # BGM 스템이어도 직전에 소리가 0.5초 이어지지 않았으면(3프레임 소리 뒤 무음) 끊김이 아니다: 첫 끊김만 인정
+        env = [-30.0] * 100 + [-70.0] * 40 + [-30.0] * 3 + [-70.0] * 8 + [-30.0] * 49
+        self.assertEqual(len([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"]), 1)
+
+    def test_sustained_texture_between_bgm(self):  # #114: BGM이 빠진 틈의 질감 소리(10번 7.5~9.95초)
+        env = [-22.0] * 60 + [-40.0, -44.0, -38.0, -42.0, -39.0] * 8 + [-22.0] * 60
+        pts = [e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "point_sfx"]
+        self.assertEqual(len(pts), 1)
+        self.assertEqual(pts[0]["label"], cues.SUSTAIN_LABEL)
+        self.assertAlmostEqual(pts[0]["at"], 3.0, delta=0.3)
+        self.assertGreaterEqual(pts[0]["duration_sec"], 1.5)
+        ev = [dict(pts[0])]
+        cues.classify_sfx(ev, [1000] * 16000, 16000)  # 분류가 지속음 라벨을 덮어쓰지 않는다
+        self.assertEqual(ev[0]["label"], cues.SUSTAIN_LABEL)
+
+    def test_sustained_texture_rejects_fade_silence_and_sfx_only(self):  # #114
+        fade_in = [-40.0] * 40 + [-22.0] * 160  # 시작이 조용: 한쪽만 BGM
+        self.assertEqual(cues.detect_sustained(fade_in, 0.05), [])
+        silence = [-22.0] * 60 + [-70.0] * 40 + [-22.0] * 60  # 무음(silent_db 미만)은 지속음이 아님
+        self.assertEqual(cues.detect_sustained(silence, 0.05), [])
+        short = [-22.0] * 60 + [-40.0] * 20 + [-22.0] * 60  # 1초: 너무 짧음
+        self.assertEqual(cues.detect_sustained(short, 0.05), [])
+        sfx_only = ([-55.0] * 30 + [-30.0] * 20) * 4  # BGM 없는 스템
+        self.assertEqual(cues.detect_sustained(sfx_only, 0.05), [])
+
     def test_sfx_labels_by_spectrum(self):  # #108
         import numpy as np
         sr = 16000
