@@ -59,15 +59,66 @@ def _power_db(values):
     return 10 * math.log10(p + 1e-12)
 
 
-def detect_swells(env, win, span=1.5, rise_db=None, min_after=-30.0, silent_db=None, gap=2.0):
-    """span초 전후 평균 음량 차이가 rise_db 이상인 지점(클라이맥스 급상승)."""
-    rise_db, silent_db = _cfg("swell_rise_db", rise_db), _cfg("silent_db", silent_db)
+# Swell 전용 기본값(#97). 절대 음량이 아니라 스템 자신의 음량 분포를 기준으로 삼는다.
+SWELL_AFTER_ABOVE_MEDIAN_DB = 1.0   # 오른 뒤 음량이 스템 중앙값보다 이만큼 커야 함
+SWELL_BEFORE_BELOW_P10_DB = 6.0     # 오르기 전 음량이 스템 하위 10% 음량보다 이 이상 낮으면 무음 취급
+SWELL_FLOOR_DB = -80.0              # 이보다 작은 스템은 사실상 무음 — 비교하지 않는다
+SWELL_VERY_QUIET_DB = -65.0         # 중앙값이 이보다 작으면 BGM이 아니라 잔향·누설뿐이라 판단해 건너뜀
+SWELL_QUIET_DB = -50.0              # 중앙값이 이보다 작으면 말소리 누설 가능성 → 보컬 휴지 확인
+SWELL_ONSET_SEC = 0.5               # 조용한 스템: 정점이 후보 시각에서 이 안에 있어야(뒤쪽 소리가 평균을 끌어올린 것 제외)
+SWELL_VOCAL_DIP_DB = 6.0            # 조용한 스템: 정점 순간 보컬이 보컬 중앙값보다 이만큼 낮아야(말 쉬는 틈) 인정
+
+
+def _percentile(values, q):
+    s = sorted(values)
+    return s[int(q * (len(s) - 1))]
+
+
+def detect_swells(env, win, span=1.5, rise_db=None, min_after=None, silent_db=None, gap=2.0, vocals_env=None):
+    """span초 전후 평균 음량 차이가 rise_db 이상인 지점(클라이맥스 급상승).
+
+    음량 기준은 스템 자신의 분포에 상대적이다(절대 -30/-50dBFS 고정은 작게 마스터링된 스템을 놓쳤다, #97).
+    - 오른 뒤(after) > 스템 중앙값 + SWELL_AFTER_ABOVE_MEDIAN_DB, 오르기 전(before) > 하위 10% - SWELL_BEFORE_BELOW_P10_DB.
+    - min_after·silent_db를 직접 넘기면 예전처럼 절대 기준(dBFS)을 추가로 건다. 기본(None)은 상대 기준만 쓴다.
+    - 스템 중앙값이 SWELL_VERY_QUIET_DB보다 작으면 BGM이 없는 것으로 보고 빈 목록을 돌려준다.
+    말소리 누설 방어(vocals_env = 같은 win의 보컬 스템 포락선, 선택):
+    - 보컬이 같은 시점에 rise_db/2 이상 함께 오르면 말소리가 새어 든 것이므로 제외한다.
+    - 중앙값이 SWELL_QUIET_DB보다 작은 아주 조용한 스템은 누설이 쉬워서 두 조건을 더 건다: (1) after 구간의 가장 큰
+      순간이 후보 시각에서 SWELL_ONSET_SEC 안에 있어야 한다(뒤쪽의 다른 소리가 평균을 끌어올린 경우 제외),
+      (2) 그 순간의 보컬 음량이 보컬 중앙값보다 SWELL_VOCAL_DIP_DB 이상 낮아야 한다(말이 쉬는 틈에 터진 소리).
+    vocals_env가 없으면 이 두 검사는 건너뛴다.
+    """
+    rise_db = _cfg("swell_rise_db", rise_db)
     n = max(1, int(span / win))
+    if len(env) < 2 * n:
+        return []
+    med, p10 = median(env), _percentile(env, 0.1)
+    if med < SWELL_VERY_QUIET_DB:
+        return []
+    voc = vocals_env if vocals_env and len(vocals_env) >= len(env) else None
+    voc_med = median(voc) if voc else None
+    quiet = med < SWELL_QUIET_DB
     cands = []
     for i in range(n, len(env) - n + 1):
         before, after = _power_db(env[i - n:i]), _power_db(env[i:i + n])
-        if after > min_after and before > silent_db and after - before >= rise_db:
-            cands.append((after - before, i * win))
+        if after - before < rise_db or after < SWELL_FLOOR_DB:
+            continue
+        if after <= med + SWELL_AFTER_ABOVE_MEDIAN_DB or before <= p10 - SWELL_BEFORE_BELOW_P10_DB:
+            continue
+        if min_after is not None and after <= min_after:
+            continue
+        if silent_db is not None and before <= silent_db:
+            continue
+        if voc:
+            if _power_db(voc[i:i + n]) - _power_db(voc[i - n:i]) >= rise_db / 2:
+                continue
+            if quiet:
+                peak = max(range(i, i + n), key=env.__getitem__)
+                if (peak - i) * win > SWELL_ONSET_SEC:
+                    continue
+                if min(voc[max(0, peak - 1):peak + 2]) > voc_med - SWELL_VOCAL_DIP_DB:
+                    continue
+        cands.append((after - before, i * win))
     points = []
     for _, t in sorted(cands, reverse=True):
         if all(abs(t - p) >= gap for p in points):
@@ -97,12 +148,13 @@ def detect_desaturation(series, duration, ratio=0.25, min_len=0.5, min_median=10
              "description": DESAT_NOTE} for a, b in runs if b - a >= min_len]
 
 
-def run(video, workdir, duration, bgm_stem=None, win=0.05, **_):
+def run(video, workdir, duration, bgm_stem=None, win=0.05, vocals_stem=None, **_):
     """{"sfx_timeline", "swell_points", "variations"} — 측정 못 한 항목은 None."""
     out = {"sfx_timeline": None, "swell_points": None, "variations": []}
     if bgm_stem:
         env = ffmpeg_tool.loudness_envelope(bgm_stem, win=win)
         out["sfx_timeline"] = detect_sfx(env, win)
-        out["swell_points"] = detect_swells(env, win)
+        vocals_env = ffmpeg_tool.loudness_envelope(vocals_stem, win=win) if vocals_stem else None
+        out["swell_points"] = detect_swells(env, win, vocals_env=vocals_env)
     out["variations"] = detect_desaturation(ffmpeg_tool.saturation_series(video), duration)
     return out

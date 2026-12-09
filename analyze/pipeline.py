@@ -126,7 +126,8 @@ def measure(video, out_dir, runner, opts):
         measured["stems"] = {k: rel(v) for k, v in stems.items()}
 
     cu = runner.call("cues", video, out_dir, duration=dur,
-                     bgm_stem=stems.get("no_vocals") if stems else None)
+                     bgm_stem=stems.get("no_vocals") if stems else None,
+                     vocals_stem=stems.get("vocals") if stems else None)
     if cu:
         if cu["sfx_timeline"] is not None:
             measured["sfx_timeline"] = cu["sfx_timeline"]

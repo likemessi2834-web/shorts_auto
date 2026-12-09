@@ -176,6 +176,32 @@ class TestCues(Base):
         self.assertEqual(cues.detect_swells([-30.0] * 40 + [-15.0] * 40, 0.05), [2.0])
 
 
+    def test_swell_relative_quiet_stem(self):
+        env = [-60.0] * 100 + [-45.0] * 100  # 작은 스템(중앙값 -52)도 +15dB 상승이면 잡는다(절대 -30dBFS 기준 아님)
+        self.assertEqual(cues.detect_swells(env, 0.05), [5.0])
+        self.assertEqual(cues.detect_swells(env, 0.05, min_after=-30.0), [])  # 절대 기준을 직접 주면 예전처럼 동작
+        self.assertEqual(cues.detect_swells([-80.0] * 200, 0.05), [])
+
+    def test_swell_speech_leak_excluded(self):
+        env = [-60.0] * 100 + [-45.0] * 100
+        voc_rise = [-30.0] * 100 + [-15.0] * 100  # 보컬도 같은 시점에 +15dB 상승 → 말소리 누설
+        self.assertEqual(cues.detect_swells(env, 0.05, vocals_env=voc_rise), [])
+        voc_flat = [-20.0] * 200
+        self.assertEqual(cues.detect_swells(env, 0.05, vocals_env=voc_flat), [])  # 조용한 스템 + 보컬이 말하는 중
+        voc_pause = [-20.0] * 98 + [-45.0] * 6 + [-20.0] * 96  # 정점 순간 말이 쉬는 틈 → 진짜 효과음/BGM
+        self.assertEqual(cues.detect_swells(env, 0.05, vocals_env=voc_pause), [5.0])
+        loud = [-40.0] * 100 + [-25.0] * 100  # 조용하지 않은 스템은 보컬이 말해도 막지 않음
+        self.assertEqual(cues.detect_swells(loud, 0.05, vocals_env=voc_flat), [5.0])
+
+    def test_swell_late_peak_excluded_on_quiet_stem(self):
+        # 조용한 스템에서 짧은 소리 A 바로 뒤(0.8초)에 더 큰 소리 B → A 후보는 정점이 뒤쪽(B)이라 제외. B는 파일 끝이라 후보 없음
+        voc = [-20.0] * 160 + [-45.0] * 30  # 두 소리 모두 보컬 휴지 구간
+        only_a = [-60.0] * 164 + [-30.0] + [-60.0] * 25
+        self.assertEqual(cues.detect_swells(only_a, 0.05, vocals_env=voc), [8.0])
+        a_then_b = [-60.0] * 164 + [-30.0] + [-60.0] * 15 + [-20.0] + [-60.0] * 9
+        self.assertEqual(cues.detect_swells(a_then_b, 0.05, vocals_env=voc), [])
+
+
 class TestAdapters(Base):
     def test_available_shape(self):
         for mod in pipeline.TOOLS.values():
