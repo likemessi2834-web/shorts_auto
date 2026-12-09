@@ -27,3 +27,18 @@
 
 | 파일 | 출처 | 원본 URL | 라이선스 | 받은 날 |
 |---|---|---|---|---|
+| `media/sfx_cache/whoosh_48000.wav` | BigSoundBank "Whoosh #4" | https://bigsoundbank.com/whoosh-4-s1796.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/pop_48000.wav` | BigSoundBank "Champagne cork #1" | https://bigsoundbank.com/champagne-cork-s0211.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/sound_cut_music_drop_48000.wav` | BigSoundBank "Punch #1" | https://bigsoundbank.com/punch-s0105.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/crunch_48000.wav` | BigSoundBank "Eating potato chips #1" | https://bigsoundbank.com/eating-potato-chips-s1430.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/asmr_water_engine_48000.wav` | BigSoundBank "Water bubbles" | https://bigsoundbank.com/water-bubbles-s0150.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/explosion_red_caption_48000.wav` | BigSoundBank "Explosion #1" | https://bigsoundbank.com/explosion-s1807.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/carbonation_sound_48000.wav` | BigSoundBank "Can of soda (opening)" | https://bigsoundbank.com/can-of-soda-opening-s0116.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/knife_chop_48000.wav` | BigSoundBank "Cutting board, zucchini #1" | https://bigsoundbank.com/cutting-board-zucchini-s2068.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/click_48000.wav` | BigSoundBank "Raspberry Mouse, single click" | https://bigsoundbank.com/raspberry-mouse-single-s1735.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/point_sfx_contextual_48000.wav` | BigSoundBank "Raspberry Mouse, single click" | https://bigsoundbank.com/raspberry-mouse-single-s1735.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_cache/ding_48000.wav` | BigSoundBank "Small Bell #1" | https://bigsoundbank.com/small-bell-s0292.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+
+- 원본은 `media/downloads/sfx_cc0/`(git 제외)에 그대로 두고, 48kHz 모노로 바꾼 뒤 가장 센 지점 앞에서 잘라 최대 진폭 0.8로 맞췄다(#81).
+- `riser`·`audio_swell`은 아직 합성음이다. 후보는 Freesound CC0 "Riser sound effect short"(https://freesound.org/people/syntheffects/sounds/685256/)인데, 다운로드에 로그인이 필요하다.
+- 주의: `python -m render.mixer sfx-preview`는 기본 출력이 `media/sfx_cache/`라서 받은 파일을 합성음으로 덮어쓴다. 받은 파일을 넣은 뒤에는 `--out`으로 다른 폴더를 주고 돌린다.
