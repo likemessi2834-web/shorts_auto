@@ -90,6 +90,15 @@ def loudness_envelope(media, win=0.05, sr=16000):
     return env
 
 
+def pcm_samples(media, sr=16000):
+    """모노 16bit 샘플(array('h'))과 샘플레이트 — 효과음 종류 분류(스펙트럼 측정)용."""
+    raw = run_cmd(["ffmpeg", "-nostdin", "-v", "error", "-i", media, "-vn",
+                   "-ac", 1, "-ar", sr, "-f", "s16le", "-"])
+    samples = array("h")
+    samples.frombytes(raw[: len(raw) // 2 * 2])
+    return samples, sr
+
+
 def saturation_series(video, fps=5):
     """[(초, 평균 채도 SATAVG)] — signalstats로 흑백 전환(Desaturate) 측정용."""
     out = run_cmd(["ffmpeg", "-nostdin", "-v", "error", "-i", video, "-an",

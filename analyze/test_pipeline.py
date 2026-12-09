@@ -163,6 +163,49 @@ class TestCues(Base):
         self.assertAlmostEqual(kinds["sound_cut"]["at"], 4.5, delta=0.15)
         self.assertEqual(result["swell_points"], [])
 
+    def test_sfx_bgm_drums_rejected_real_hit_kept(self):  # #108
+        win = 0.05
+        env = [-35.0] * 600
+        for k in range(8, 600, 10):  # 0.5초마다 BGM 킥: 직전 +10dB, 정점이 스템 상위 10% 부근
+            env[k] = env[k + 1] = -25.0
+        env[400:406] = [-12.0] * 6  # 진짜 효과음: 스템 상위보다 훨씬 큼(+13dB)
+        pts = [e for e in cues.detect_sfx(env, win) if e["kind"] == "point_sfx"]
+        self.assertEqual(len(pts), 1)
+        self.assertAlmostEqual(pts[0]["at"], 20.0, delta=0.15)
+
+    def test_sfx_min_gap_keeps_stronger(self):  # #108
+        env = [-45.0] * 100 + [-25.0] * 3 + [-45.0] * 7 + [-15.0] * 3 + [-45.0] * 87  # 0.5초 간격 두 히트(BGM 위)
+        pts = [e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "point_sfx"]
+        self.assertEqual([e["at"] for e in pts], [5.5])
+        far = env[:100] + [-25.0] * 3 + [-45.0] * 27 + [-15.0] * 3 + [-45.0] * 67
+        self.assertEqual(len([e for e in cues.detect_sfx(far, 0.05) if e["kind"] == "point_sfx"]), 2)
+
+    def test_sfx_only_stem_skips_relative_filter(self):  # #108: 효과음뿐인 스템(08번)은 BGM 기준을 적용하지 않음
+        env = ([-48.0] * 30 + [-30.0] * 20) * 3  # 40%가 큰 소리 = 지속 BGM 없음
+        self.assertFalse(cues._has_bgm(env))
+        self.assertEqual(len([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "point_sfx"]), 3)
+
+    def test_sfx_labels_by_spectrum(self):  # #108
+        import numpy as np
+        sr = 16000
+        t = np.arange(int(0.5 * sr)) / sr
+        thump = np.sin(2 * np.pi * 60 * t) * np.exp(-t * 6)
+        tick = np.random.default_rng(1).standard_normal(int(0.04 * sr))
+        tick = np.convolve(tick, [1, -1])[:len(tick)]  # 고역 강조 노이즈
+        sweep = np.sin(2 * np.pi * (300 * t + 3000 * t * t))  # 300Hz → 3.3kHz로 오르는 휙
+        mid = np.sin(2 * np.pi * 800 * t)  # 중역 지속음: 어느 쪽도 아님
+        pcm = lambda x: (x / (abs(x).max() + 1e-9) * 20000).astype(np.int16)
+        self.assertEqual(cues.classify_sfx_segment(pcm(thump) / 32768.0, sr, 0.5), "hit")
+        self.assertEqual(cues.classify_sfx_segment(pcm(thump) / 32768.0, sr, 3.0), "other")
+        self.assertEqual(cues.classify_sfx_segment(pcm(tick) / 32768.0, sr, 0.04), "click")
+        self.assertEqual(cues.classify_sfx_segment(pcm(sweep) / 32768.0, sr, 0.5), "swoosh")
+        self.assertEqual(cues.classify_sfx_segment(pcm(mid) / 32768.0, sr, 0.5), "other")
+        ev = [{"at": 0.0, "kind": "point_sfx", "label": cues.POINT_LABEL, "duration_sec": 0.5},
+              {"at": 0.0, "kind": "sound_cut", "label": cues.CUT_LABEL, "duration_sec": 0.5}]
+        cues.classify_sfx(ev, pcm(thump), sr)
+        self.assertEqual(ev[0]["label"], cues.SFX_LABELS["hit"])
+        self.assertEqual(ev[1]["label"], cues.CUT_LABEL)
+
     def test_desaturate_variation(self):
         var = cues.run(self.video, self.tmp, 6.0)["variations"]
         self.assertEqual(len(var), 1)
