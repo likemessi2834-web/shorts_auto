@@ -23,3 +23,10 @@ pillow>=10
 
 # Demucs: vocals / no_vocals 분리
 demucs>=4.0.1
+
+# TTS/실제 음성 판별(voice): CAM++ 화자 임베딩(onnx, 환경변수 ANALYZE_SPK_ONNX)과 군집화. 없으면 음향 지표만(degraded)
+onnxruntime
+scikit-learn
+librosa
+soundfile
+scipy
