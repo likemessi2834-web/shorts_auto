@@ -42,3 +42,10 @@
 - 원본은 `media/downloads/sfx_cc0/`(git 제외)에 그대로 두고, 48kHz 모노로 바꾼 뒤 가장 센 지점 앞에서 잘라 최대 진폭 0.8로 맞췄다(#81).
 - `riser`·`audio_swell`은 아직 합성음이다. 후보는 Freesound CC0 "Riser sound effect short"(https://freesound.org/people/syntheffects/sounds/685256/)인데, 다운로드에 로그인이 필요하다.
 - 주의: `python -m render.mixer sfx-preview`는 기본 출력이 `media/sfx_cache/`라서 받은 파일을 합성음으로 덮어쓴다. 받은 파일을 넣은 뒤에는 `--out`으로 다른 폴더를 주고 돌린다.
+| `media/sfx_cache/riser_48000.wav` | Mixkit "Cinematic trailer riser" (sfx 790, 2.6초) | https://mixkit.co/free-sound-effects/riser/ | Mixkit Sound Effects Free License (상업·유튜브 가능, 단독 재배포 금지) | 2026-12-09 |
+| `media/sfx_alt/whoosh_b_48000.wav` | BigSoundBank "Whoosh #3" | https://bigsoundbank.com/whoosh-3-s1795.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_alt/pop_b_48000.wav` | BigSoundBank "Bubbles Burst" 1.48~1.78초 한 번만 잘라 씀 | https://bigsoundbank.com/bubbles-burst-s1074.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_alt/ding_b_48000.wav` | BigSoundBank "Microwave Bell" | https://bigsoundbank.com/microwave-bell-s1631.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+| `media/sfx_alt/click_b_48000.wav` | BigSoundBank "Apple Magic Mouse, Single Click" | https://bigsoundbank.com/apple-magic-mouse-single-click-s1742.html | CC0 1.0 (Free and royalty-free) | 2026-12-09 |
+
+`media/sfx_alt/`는 같은 종류의 두 번째 소리(후보)다. 믹서는 아직 `sfx_cache/<id>_48000.wav` 하나만 쓴다 — 들어 보고 더 나은 쪽을 `sfx_cache`로 복사하면 바로 적용된다. 바꾸기 전 합성 riser는 `media/downloads/sfx_bgm_1209/riser_synthetic_backup_48000.wav`에 남겨 둠. 원본 파일 전부 `media/downloads/sfx_bgm_1209/`.
