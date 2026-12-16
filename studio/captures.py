@@ -59,6 +59,11 @@ def save_captures(job_id: str, files: List[Dict[str, Any]], index: Optional[Path
     """files = [{"filename", "data": bytes}]. 하나라도 틀리면 아무것도 저장하지 않는다.
     돌려주는 path는 media 폴더 기준 상대 경로(posix)."""
     jobs.get_job(job_id, index)  # 없으면 JobError(job 없음)
+    return save_to(captures_dir(job_id, index), media_root(index), files)
+
+
+def save_to(folder: Path, root: Path, files: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """검증 후 folder에 저장(job 없는 인박스 캡처도 같은 규칙, #94). path는 root 기준 상대 경로."""
     if not files:
         raise JobError("캡처 파일이 없음")
     if len(files) > MAX_FILES:
@@ -71,9 +76,7 @@ def save_captures(job_id: str, files: List[Dict[str, Any]], index: Optional[Path
         if not data:
             raise JobError(f"{f['filename']!r}: 빈 파일")
         planned.append((safe_name(f["filename"], data), data, f["filename"]))
-    folder = captures_dir(job_id, index)
     folder.mkdir(parents=True, exist_ok=True)
-    root = media_root(index)
     out = []
     for name, data, original in planned:
         path = folder / name

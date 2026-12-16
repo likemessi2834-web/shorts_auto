@@ -20,6 +20,8 @@ import uvicorn
 from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import api_channels  # noqa: E402
+import api_inbox  # noqa: E402
 import api_timeline  # noqa: E402
 import captures  # noqa: E402
 import events  # noqa: E402
@@ -314,7 +316,7 @@ class TestOpenApi(unittest.TestCase):
         app = server.create_app()
         spec = TestClient(app, base_url="http://127.0.0.1").get("/openapi.json").json()
         documented = {(m.upper(), p) for p, ops in spec["paths"].items() for m in ops}
-        routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes]
+        routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
         expected = {
@@ -331,6 +333,9 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/timeline/patches/{patch_id}/revise"),
             ("POST", "/jobs/{job_id}/timeline/patches/{patch_id}/reject"),
             ("POST", "/jobs/{job_id}/timeline/rollback"), ("POST", "/jobs/{job_id}/timeline/final-approve"),
+            ("GET", "/channels"), ("GET", "/channels/{name}/presets"), ("GET", "/studio/selection"),
+            ("PUT", "/studio/selection"), ("GET", "/inbox"), ("GET", "/inbox/news"), ("POST", "/inbox/captures"),
+            ("POST", "/inbox/input"),
         }
         self.assertEqual(documented, expected)
         timeline_ops = [ops for p, ops in spec["paths"].items() if "/timeline" in p]
