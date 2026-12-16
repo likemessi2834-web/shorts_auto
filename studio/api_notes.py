@@ -3,7 +3,8 @@
 - 첨부: GET /jobs/{job}/notes(?stage=), POST /jobs/{job}/notes/{stage}/files(멀티파트 files[] + tags·memo),
         POST …/{stage}/urls, POST …/{stage}/library-links, PUT·DELETE /jobs/{job}/notes/attachments/{id},
         GET /jobs/{job}/notes/attachments/{id}/file (미리보기·내려받기, ?download=1)
-- 피드백: POST /jobs/{job}/notes/{stage}/feedback, PUT /jobs/{job}/notes/feedback/{id} (상태 열림|반영함|보류·반영한 곳)
+- 피드백: POST /jobs/{job}/notes/{stage}/feedback, PUT /jobs/{job}/notes/feedback/{id} (상태 열림|보류|닫힘(예전 반영함)·반영한 곳)
+  응답·합의·반영 루프는 api_feedback.py(#132).
 - 서랍: GET /library(?tag=&q=), POST /library/files·/library/urls, PUT·DELETE /library/{id}, GET /library/{id}/file
 - 파일은 id로만 찾는다(경로를 받지 않음). 실제 경로가 media 폴더 밖이면 404. 응답에 nosniff·sandbox CSP.
 - 업로드는 UploadFile 스트림을 1MB씩 임시 파일로 옮기며 검사한다(300MB 영상도 메모리에 다 올리지 않음).
@@ -144,13 +145,14 @@ def attachment_file(job_id: str, att_id: str, request: Request, download: bool =
 def add_feedback(job_id: str, stage: str, body: FeedbackIn, request: Request) -> Dict[str, Any]:
     with request.app.state.lock:
         rec = feedback.add_feedback(job_id, stage, body.text, applied_to=body.applied_to, index=_idx(request))
+    request.app.state.bus.publish("feedback", job_id, action="added", stage=stage, ids=[rec["id"]], status=rec["status"])
     _emit(request, job_id, "feedback_added", stage, [rec["id"]])
     return rec
 
 
 @router.put("/jobs/{job_id}/notes/feedback/{fb_id}")
 def update_feedback(job_id: str, fb_id: str, body: FeedbackUpdate, request: Request) -> Dict[str, Any]:
-    """상태(열림|반영함|보류)·내용·반영한 곳. 상태나 반영한 곳이 바뀌면 history에 남는다."""
+    """상태(열림|보류|닫힘, 예전 '반영함'=닫힘)·내용·반영한 곳. 상태나 반영한 곳이 바뀌면 history에 남는다."""
     with request.app.state.lock:
         rec = feedback.update_feedback(job_id, fb_id, body.status, body.text, body.applied_to, index=_idx(request))
     _emit(request, job_id, "feedback_updated", rec["stage"], [fb_id])

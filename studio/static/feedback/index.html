@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>피드백 센터 · shorts_auto studio</title>
+  <link rel="stylesheet" href="/feedback/assets/center.css">
+  <link rel="stylesheet" href="/feedback/assets/thread.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="back" href="/dashboard">← 제작 흐름 대시보드</a>
+    <div class="brand">피드백 센터 <small>수용·비판 → 반영 루프</small></div>
+    <div class="spacer"></div>
+    <div id="live" class="live"><i></i><span>연결 중</span></div>
+  </header>
+  <section id="stats" class="stats"></section>
+  <nav class="tabs">
+    <button class="tab on" data-tab="all">전체</button>
+    <button class="tab" data-tab="mine">내 결정 필요 <b id="mineCnt">0</b></button>
+    <button class="tab" data-tab="rules">규칙 후보</button>
+  </nav>
+  <section class="filters" id="filters">
+    <select id="fStatus"><option value="">상태 전체</option></select>
+    <select id="fStage"><option value="">단계 전체</option></select>
+    <select id="fJob"><option value="">job 전체</option></select>
+    <select id="fSource"><option value="">출처 전체</option></select>
+    <select id="fAuthor"><option value="user">사용자 피드백</option><option value="supervisor">감독 판정</option><option value="">모두</option></select>
+    <span class="spacer"></span>
+    <span id="selInfo" class="muted small"></span>
+    <button class="mini" id="groupBtn" disabled>묶어서 규칙 후보로</button>
+  </section>
+  <section id="group" class="group" hidden>
+    <div class="small">고른 피드백 <b id="groupCnt">0</b>개를 규칙 후보 하나로 (잠금 폴더 규칙은 neon에게 전달만)</div>
+    <input class="in" id="gTitle" placeholder="제목(선택)">
+    <input class="in" id="gTarget" placeholder="들어갈 곳 예: docs/production.md">
+    <textarea class="in" id="gText" rows="2" placeholder="규칙 글(직접 쓰기). 비워 두고 'Claude로 요약'을 눌러도 됨"></textarea>
+    <div class="row"><button class="mini pri" id="gManual">직접 쓴 글로 올리기</button>
+      <button class="mini" id="gClaude">Claude로 요약(1회)</button><button class="mini" id="gCancel">취소</button></div>
+  </section>
+  <main id="list" class="list"></main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/feedback/assets/thread.js"></script>
+  <script src="/feedback/assets/center.js"></script>
+</body>
+</html>

@@ -21,6 +21,7 @@ from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import api_channels  # noqa: E402
+import api_feedback  # noqa: E402
 import api_flow  # noqa: E402
 import api_inbox  # noqa: E402
 import api_notes  # noqa: E402
@@ -322,7 +323,8 @@ class TestOpenApi(unittest.TestCase):
         documented = {(m.upper(), p) for p, ops in spec["paths"].items() for m in ops}
         routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes,
                                                   *api_flow.router.routes, *api_notes.router.routes,
-                                                  *api_supervisor.router.routes, *api_wizard.router.routes]
+                                                  *api_supervisor.router.routes, *api_wizard.router.routes,
+                                                  *api_feedback.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
         expected = {
@@ -358,6 +360,11 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/wizard/{step}/recheck"), ("POST", "/jobs/{job_id}/wizard/{step}/generate"),
             ("GET", "/jobs/{job_id}/wizard/file"), ("POST", "/inbox/{inbox_id}/to-job"),
             ("POST", "/supervisor/proposals/{pid}/approve"), ("POST", "/supervisor/proposals/{pid}/reject"),
+            ("GET", "/jobs/{job_id}/notes/feedback/{fb_id}"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/respond"),
+            ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/rebut"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/agree"),
+            ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/apply"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/confirm"),
+            ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/reopen"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/hold"),
+            ("GET", "/feedback"), ("GET", "/feedback/stats"), ("GET", "/feedback/groups"), ("POST", "/feedback/groups"),
         }
         self.assertEqual(documented, expected)
         timeline_ops = [ops for p, ops in spec["paths"].items() if "/timeline" in p]

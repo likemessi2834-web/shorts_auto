@@ -72,7 +72,7 @@ def _status_at(fb: Dict[str, Any], at: Any) -> str:
     for h in fb.get("history", []):
         ht = flow._parse(h.get("at"))
         if ht is not None and t is not None and ht <= t:
-            st = h.get("status", st)
+            st = feedback.norm_status(h.get("status", st))
     return st
 
 
@@ -120,7 +120,7 @@ def metrics(index: Optional[Path] = None) -> Dict[str, Any]:
                 continue
             ut = flow._parse(u.get("created_at"))
             hit = next((p for p in passes if p["stage"] == u["stage"] and ut is not None
-                        and ((flow._parse(p["created_at"]) or ut) < ut or _status_at(u, p["created_at"]) == feedback.OPEN)),
+                        and ((flow._parse(p["created_at"]) or ut) < ut or feedback.is_active(_status_at(u, p["created_at"])))),
                        None)
             if hit:
                 stages[u["stage"]]["missed_user"] += 1
@@ -205,6 +205,30 @@ def propose(caller: Optional[SV.Caller] = None, index: Optional[Path] = None) ->
                              "created": [c["id"] for c in created], "skipped": len(skipped)})
         write_json_atomic(proposals_path(index), data)
     return {"run_id": run_id, "summary": raw["summary"], "created": created, "skipped": skipped}
+
+
+def add_proposal(stage: str, text: str, why: str, evidence: List[str], action: str = "add",
+                 item_id: Optional[str] = None, target: str = "checklist", index: Optional[Path] = None) -> Dict[str, Any]:
+    """Claude 없이 개선안 1건을 올린다(#132 피드백 루프의 '체크리스트' 반영). 승인해야 적용된다(대기),
+    잠금 폴더(prompts/·docs/)를 가리키면 neon 전달. 적용할 수 없는 제안(없는 항목 id·글 길이)은 JobError."""
+    notes.check_stage(stage)
+    if target not in TARGETS or action not in ACTIONS:
+        raise JobError(f"target은 {', '.join(TARGETS)}, action은 {', '.join(ACTIONS)} 중 하나")
+    p = {"target": target, "stage": stage, "action": action, "item_id": item_id, "text": (text or "").strip(),
+         "why": (why or "").strip()[:1000], "evidence": list(evidence)[:10]}
+    neon = target != "checklist" or bool(LOCKED.search(p["text"]))
+    cl = CL.load_checklist(index)
+    err = None if neon else _check(p, cl)
+    if err:
+        raise JobError(f"체크리스트 제안 불가: {err}")
+    with notes._LOCK:
+        data = _load(index)
+        rec = {"id": notes.new_id("pr"), "run_id": None, "status": NEON if neon else PENDING, **p,
+               "base_version": cl.get("version", 1), "created_at": now(), "decided_at": None, "decision_note": "",
+               "applied_version": None, "origin": "feedback"}
+        data["items"].append(rec)
+        write_json_atomic(proposals_path(index), data)
+    return rec
 
 
 def _decide(pid: str, status: str, note: str, index: Optional[Path]) -> Dict[str, Any]:

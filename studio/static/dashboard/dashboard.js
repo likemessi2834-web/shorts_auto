@@ -5,7 +5,7 @@
   const $ = (id) => document.getElementById(id);
   const OVERVIEW = "__overview__";
   const PANEL_W = 400;
-  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note", "supervisor"];
+  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note", "supervisor", "feedback"];
 
   const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false, tab: "detail", sup: { rsi: null, reviews: [] } };
   const canvas = $("canvas"), world = $("world"), nodesEl = $("nodes"), svg = $("edges"), layer = $("edgeLayer");
@@ -203,11 +203,20 @@
         const newJob = ev.type === "job";
         if (ev.type === "note" && !ev.job_id) { Notes.reloadLibrary(); return schedule(false); }
         if (ev.type === "supervisor") return schedule(false); // 동의율·제안은 job과 상관없이 바뀐다
+        if (ev.type === "feedback") needs(); // 센터 버튼 개수(#132)
         if (state.mode === "overview") return schedule(newJob);
         if (ev.job_id === state.jobId || ev.type === "inbox") return schedule(newJob);
         if (newJob) schedule(true);
       });
     }
+  }
+
+  // 피드백 센터 버튼의 '내 결정 필요' 개수(#132)
+  async function needs() {
+    try {
+      const r = await fetch("/feedback?needs_me=true&author=user").then((x) => x.json());
+      const b = $("fbNeeds"); b.textContent = r.count; b.hidden = !r.count;
+    } catch (e) { /* 센터 개수는 없어도 된다 */ }
   }
 
   // ---------- 시작 ----------
@@ -219,5 +228,6 @@
       : (list.length ? list[0].id : OVERVIEW);
     await choose(first, false);
     connect();
+    needs();
   })();
 })();

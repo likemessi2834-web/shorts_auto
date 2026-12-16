@@ -39,8 +39,6 @@ class RunCtx:
 # 아직 script/·render/에 없는 생성기: 이름 → 501 안내. 테스트·데모는 가짜 실행기로 채울 수 있다.
 MISSING = {
     "source": "소재는 생성기가 없음 — 인박스 카드에서 고르기(POST /inbox/{id}/to-job)",
-    "direction_regen": "연출 요소 재생성 생성기가 아직 없음(script/direction.py preselect는 '생성 중' 요소만 선제안) — "
-                       "script/에 '반려된 1순위를 빼고 다시 제안'하는 재생성이 필요",
     "voice_restyle": "음성 스타일 바꾸기 생성기가 아직 없음(script/restyle.py는 글·연출 요소만) — neon이 직접 새 브리프",
     "video_restyle": "영상 소스 스타일 바꾸기 생성기가 아직 없음(script/restyle.py 범위 밖) — neon이 직접 새 브리프",
 }
@@ -135,6 +133,15 @@ def run_direction(ctx: RunCtx) -> str:
     return "선제안: " + (", ".join(done) or "없음")
 
 
+def run_direction_regen(ctx: RunCtx) -> str:
+    """재생성 상태 연출 요소: 반려된 1순위·사유를 반영한 새 후보 + 1순위(script/direction.regenerate, #134)."""
+    _root_on_path()
+    from script import direction
+    ctx.progress(f"{ctx.step} 재생성: 반려 후보·사유 반영해 새 후보 만드는 중")
+    r = direction.regenerate(ctx.job_id, ctx.step, index=ctx.index)
+    return f"{ctx.step} 재생성 후보 {len(r['candidates'])}개, 1순위 {r['pick']['label']}"
+
+
 def run_restyle(ctx: RunCtx) -> str:
     _root_on_path()
     from script import restyle
@@ -172,6 +179,7 @@ def run_render(ctx: RunCtx) -> str:
 
 DEFAULT_RUNNERS: Dict[str, Callable[[RunCtx], str]] = {
     "plan": run_plan, "script": run_script, "voice": run_voice, "direction": run_direction,
+    "direction_regen": run_direction_regen,
     "restyle": run_restyle, "video_source": run_video_source, "render": run_render,
 }
 

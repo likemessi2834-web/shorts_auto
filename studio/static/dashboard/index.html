@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="/dashboard/assets/dashboard.css">
   <link rel="stylesheet" href="/dashboard/assets/notes.css">
   <link rel="stylesheet" href="/dashboard/assets/supervisor.css">
+  <link rel="stylesheet" href="/feedback/assets/thread.css">
 </head>
 <body>
   <header class="bar">
@@ -21,6 +22,9 @@
     <button class="tool" id="drawerBtn" title="여러 job에서 다시 쓰는 참고 자료(media/library/)">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 4h16v6H4zM4 14h16v6H4zM10 7h4M10 17h4"/></svg><span class="lbl">참고 자료 서랍</span></button>
+    <a class="tool fbcenter-btn" id="fbCenterBtn" href="/feedback/center" title="모든 job·단계 피드백: 수용/비판 → 반영 루프(#132)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5h16v11H9l-5 4z"/></svg><span class="lbl">피드백 센터</span><b id="fbNeeds" hidden>0</b></a>
     <div id="live" class="live" title="GET /events 실시간 연결"><i></i><span>연결 중</span></div>
     <div class="tools">
       <button class="tool" id="zoomOut" title="축소">−</button>
@@ -70,6 +74,7 @@
   <div id="toast" class="toast" role="status"></div>
 
   <script src="/dashboard/assets/graph.js"></script>
+  <script src="/feedback/assets/thread.js"></script>
   <script src="/dashboard/assets/notes.js"></script>
   <script src="/dashboard/assets/supervisor.js"></script>
   <script src="/dashboard/assets/panel.js"></script>

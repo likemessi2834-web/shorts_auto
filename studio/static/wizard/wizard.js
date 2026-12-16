@@ -104,7 +104,8 @@
       const pick = s.candidates.find((c) => c.agent_pick);
       const alts = s.candidates.filter((c) => !c.agent_pick);
       let h = pick ? cand(pick, s, "pick") : `<div class="banner info"><div class="grow">추천(1순위)이 없음 — 아래에서 골라 주세요</div></div>`;
-      if (alts.length) h += `<h3>다른 후보 ${alts.length}개</h3><div class="alts">${alts.map((c) => cand(c, s, "alt")).join("")}</div>`;
+      if (alts.length) h += `<h3>다른 후보 ${alts.length}개</h3><input id="swapReason" class="swap-reason" placeholder="교체 이유(선택) — 적으면 피드백 센터에서 Claude와 이야기할 수 있음">` +
+        `<div class="alts">${alts.map((c) => cand(c, s, "alt")).join("")}</div>`;
       if (!s.candidates.length) h += `<p class="empty">후보 파일이 없음</p>`;
       const left = s.max_round - s.round;
       h += `<details class="rej"><summary>전부 마음에 안 듦 — 반려하기 ${left > 0 ? `(재생성 ${left}회 남음)` : "(다음 반려는 스타일 바꾸기)"}</summary>` +
@@ -206,12 +207,16 @@
     const st = enc(view);
     try {
       if (a === "accept") { await call("POST", api(`/${st}/accept`)); toast("추천 수락 → 다음 단계"); return load(); }
-      if (a === "choose") { await call("POST", api(`/${st}/choose`), { id: el.dataset.id }); toast("후보 교체 → 다음 단계"); return load(); }
+      if (a === "choose") {
+        const reason = (($("swapReason") || {}).value || "").trim();
+        const r = await call("POST", api(`/${st}/choose`), { id: el.dataset.id, reason: reason || null });
+        toast(r.feedback_id ? "후보 교체 → 다음 단계 · 교체 이유는 피드백 센터로" : "후보 교체 → 다음 단계"); fbNeeds(); return load();
+      }
       if (a === "reject") {
         const reason = ($("reason").value || "").trim();
         if (!reason) return toast("반려 사유를 적어 주세요", true);
         const r = await call("POST", api(`/${st}/reject`), { reason });
-        toast(r.restyle ? "반려 → 스타일 바꾸기" : "반려 → 재생성"); return reload();
+        toast((r.restyle ? "반려 → 스타일 바꾸기" : "반려 → 재생성") + " · 사유는 피드백 센터에서 Claude 검토 가능"); fbNeeds(); return reload();
       }
       if (a === "reopen") { await call("POST", api(`/${st}/reopen`)); toast("다시 고르기: 후보를 다시 만드세요"); return reload(); }
       if (a === "recheck") { await call("POST", api(`/${st}/recheck`)); return reload(); }
@@ -234,6 +239,15 @@
   $("prevBtn").onclick = () => { const i = data.overview.steps.findIndex((x) => x.step === view); if (i > 0) go(data.overview.steps[i - 1].step); };
   $("nextBtn").onclick = () => act("next");
 
+  // ---------- 피드백 센터 버튼(#132) ----------
+  $("fbCenter").href = `/feedback/center?job=${enc(JOB)}`;
+  async function fbNeeds() {
+    try {
+      const r = await call("GET", `/feedback?needs_me=true&author=user&job=${enc(JOB)}`);
+      $("fbNeeds").textContent = r.count; $("fbNeeds").hidden = !r.count;
+    } catch (e) { /* 개수는 없어도 된다 */ }
+  }
+
   // ---------- SSE ----------
   function live() {
     const es = new EventSource(`/events?job_id=${enc(JOB)}`), dot = $("live");
@@ -252,6 +266,7 @@
       later();
     });
     ["element", "job"].forEach((type) => es.addEventListener(type, later));
+    es.addEventListener("feedback", fbNeeds);
   }
 
   const want = new URLSearchParams(location.search).get("step");
@@ -262,5 +277,6 @@
       if (s && !s.locked) await go(want); else if (s) toast(`'${want}'은(는) 아직 잠김 — 갈 수 있는 곳: ${data.overview.reach}`, true);
     }
     live();
+    fbNeeds();
   })();
 })();

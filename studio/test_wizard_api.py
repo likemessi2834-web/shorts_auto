@@ -18,6 +18,7 @@ import demo_wizard  # noqa: E402
 import jobs  # noqa: E402
 import server  # noqa: E402
 import wizard_flow as WF  # noqa: E402
+import wizard_run  # noqa: E402
 from job_store import DEFAULT_INDEX, write_json_atomic  # noqa: E402
 
 DAY = "2030-03-01"
@@ -286,13 +287,34 @@ class TestDefaultRunners(Base):
         super().setUp()
         self.app.state.wizard_gen.runners = {k: v for k, v in self.app.state.wizard_gen.runners.items()
                                              if k not in ("direction_regen", "voice_restyle", "video_restyle")}
+        self.app.state.wizard_gen.runners["direction_regen"] = wizard_run.run_direction_regen  # #134 진짜 재생성
 
-    def test_missing_generators_501(self):
+    def test_direction_regen_real_runner(self):
+        """반려 → 재생성(script/direction.regenerate, 임시 index): 반려된 1순위를 빼고 새 후보·1순위 → 후보 준비."""
         self.select_upto("음성")
         self.ready("자막 스타일")
+        first = jobs.get_job(JOB, self.index)["elements"]["자막 스타일"]["preselection"]["agent_pick"]["id"]
         self.ok("post", f"/jobs/{JOB}/wizard/자막 스타일/reject", json={"reason": "너무 화려함"})
-        r = self.gen("자막 스타일", 501)
-        self.assertIn("재생성 생성기가 아직 없음", r["detail"])
+        self.gen("자막 스타일")
+        last = self.flow()["generation"]["last"]
+        self.assertEqual(last["status"], "done", last)
+        self.assertIn("재생성 후보", last["message"])
+        el = jobs.get_job(JOB, self.index)["elements"]["자막 스타일"]
+        self.assertEqual(el["state"], jobs.READY)
+        self.assertNotEqual(el["preselection"]["agent_pick"]["id"], first)
+
+    def test_missing_generators_501(self):
+        self.select_upto("대본")
+        self.ready("음성")
+        for _ in range(10):
+            el = jobs.get_job(JOB, self.index)["elements"]["음성"]
+            if el["state"] == jobs.RESTYLE:
+                break
+            if el["state"] != jobs.READY:
+                self.ready("음성")
+            self.ok("post", f"/jobs/{JOB}/wizard/음성/reject", json={"reason": "너무 느림"})
+        r = self.gen("음성", 501)
+        self.assertIn("음성 스타일 바꾸기 생성기가 아직 없음", r["detail"])
         self.assertEqual(self.flow()["generation"]["running"], None)
 
     def test_resolve_table(self):

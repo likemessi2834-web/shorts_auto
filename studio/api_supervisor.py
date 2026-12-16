@@ -2,7 +2,8 @@
 
 - POST /jobs/{job}/supervisor/{stage}/review    감독 검토 1회(Claude 1회, 버튼으로만). 실패·형식 오류 → 502, 저장 없음.
 - GET  /jobs/{job}/supervisor(?stage=)          판정 전문(이유·문제·체크 결과·근거 없음·확신도)
-- POST /jobs/{job}/notes/feedback/{fb}/reactions {kind: agree|disagree, note} — 감독 판정에만(그 밖 409)
+- POST /jobs/{job}/notes/feedback/{fb}/reactions {kind: agree|disagree, note} — 감독 판정에만(그 밖 409).
+  반대 + 메모면 연결된 사용자 피드백(source=supervisor)을 만든다 → 피드백 루프(#132), 응답에 feedback_id.
 - GET  /supervisor/checklist                    체크리스트(version·changelog). 바꾸는 길은 제안 승인뿐.
 - GET  /supervisor/rsi                          단계별 동의율·놓친 문제·과잉 지적 + 사례
 - POST /supervisor/rsi/propose                  개선안 요청(Claude 1회) → 대기 / neon 전달 항목
@@ -22,6 +23,7 @@ from pydantic import BaseModel
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import feedback  # noqa: E402
+import feedback_loop as FL  # noqa: E402
 import notes  # noqa: E402
 import supervisor as SV  # noqa: E402
 import supervisor_checklist as CL  # noqa: E402
@@ -73,6 +75,13 @@ def react(job_id: str, fb_id: str, body: ReactionIn, request: Request) -> Dict[s
         if rec.get("author") != "supervisor":
             raise JobError("감독 판정이 아니면 동의/반대 불가")
         rec = feedback.add_reaction(job_id, fb_id, body.kind, body.note or "", index=idx)
+        linked = FL.link_feedback(job_id, rec["stage"], body.note or "", "supervisor",
+                                  {"kind": "supervisor", "fb_id": fb_id, "verdict": rec.get("verdict")},
+                                  idx) if body.kind == "disagree" else None
+    if linked:  # 반대 메모 → 연결된 사용자 피드백(source=supervisor) → 피드백 루프(#132)
+        request.app.state.bus.publish("feedback", job_id, action="linked", stage=linked["stage"], ids=[linked["id"]],
+                                      status=linked["status"])
+        rec = {**rec, "feedback_id": linked["id"]}
     _emit(request, job_id, "reaction", stage=rec["stage"], ids=[fb_id], kind=body.kind)
     return rec
 
