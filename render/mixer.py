@@ -245,7 +245,7 @@ def record_to_timeline(job_id, manifest, index=None):
     else:
         new["edits"].append({"id": f"ed_{len(new['edits']) + 1:02d}", "op": "ducking", "start": 0,
                              "end": new["duration_sec"], "params": {"gain_db": manifest["duck"]["db"]}})
-    if {k: v for k, v in new.items() if k not in studio_timeline.HISTORY} == studio_timeline._content(tl):
+    if studio_timeline.content(new) == studio_timeline.content(tl):
         return None
     patch = studio_timeline.propose_patch(
         job_id, f"BGM·효과음 믹스 반영(자동): {manifest['bgm']['track']}, 효과음 {len(manifest['sfx']['cues'])}개, "

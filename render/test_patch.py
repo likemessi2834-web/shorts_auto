@@ -32,7 +32,7 @@ def initial_timeline():
 
 
 def content(tl):
-    return {k: v for k, v in tl.items() if k not in P.studio_timeline.HISTORY}
+    return P.studio_timeline.content(tl)
 
 
 class EngineTest(unittest.TestCase):

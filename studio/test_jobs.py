@@ -366,6 +366,110 @@ class TestTimeline(Base):
         self.assertEqual(leftovers, [])
 
 
+class TestTimelineVariant(TestTimeline):
+    """B버전 타임라인(media/<job>/ab/<variant>/timeline/)과 최종 승인 (#55). A 시나리오도 그대로 다시 돈다."""
+    V = "ranking_order"
+
+    def setUp(self):
+        super().setUp()
+        self.tlb = copy.deepcopy(self.tl0)
+        self.tlb["variant"] = "B"
+        self.call(T.init_timeline, JOB, self.tlb, variant=self.V)
+
+    def b(self):
+        return self.call(T.get_timeline, JOB, variant=self.V)
+
+    def assert_a_untouched(self):
+        a = self.current()
+        self.assertEqual((a["revision"], a["patches"], a["variant"]), (0, [], "A"))
+        self.assertEqual(T.content(a), T.content(self.tl0))
+
+    def test_paths_and_variant_field(self):
+        d = self.call(T.timeline_dir, JOB, variant=self.V)
+        self.assertEqual(d, self.tmp / "media" / JOB / "ab" / self.V / "timeline")
+        self.assertTrue((d / "snapshots" / "0.json").exists())
+        self.assertEqual(self.call(T.init_timeline, JOB, self.tlb, variant=self.V)["revision"], 0)  # 같은 내용 재등록
+        with self.assertRaisesRegex(JobError, "'B'"):
+            self.call(T.init_timeline, JOB, self.tl0, variant="hook_swap")  # variant 필드 A
+
+    def test_bad_variant_names_rejected(self):
+        for bad in ("..", "../x", "a/b", "a\\b", "", "B 버전", "x" * 65, ".hidden", 3):
+            with self.subTest(bad=bad), self.assertRaisesRegex(JobError, "variant"):
+                self.call(T.get_timeline, JOB, variant=bad)
+        with self.assertRaisesRegex(JobError, "variant"):
+            self.call(T.init_timeline, JOB, self.tlb, variant="../timeline")
+        self.assertEqual([p.name for p in (self.tmp / "media" / JOB / "ab").iterdir()], [self.V])  # 새 폴더 없음
+
+    def test_b_approve_isolated_from_a(self):
+        rec = self.call(T.propose_patch, JOB, "B 팝업", patched(self.tlb, "ed_06"), variant=self.V)
+        self.assertEqual((rec["id"], rec["result_revision"]), ("pt_01", 1))
+        self.call(T.approve, JOB, "pt_01", variant=self.V)
+        b = self.b()
+        self.assertEqual((b["revision"], b["patches"][0]["status"], b["variant"]), (1, "승인", "B"))
+        self.assertEqual(list(job_store.validator("timeline").iter_errors(b)), [])
+        self.assert_a_untouched()
+        # A의 패치 번호·리비전은 B와 별개
+        self.assertEqual(self.call(T.propose_patch, JOB, "A 쉼", patched(self.tl0, "ed_07"))["id"], "pt_01")
+        self.assertEqual(self.b()["revision"], 1)
+
+    def test_b_reject_and_revise_isolated_from_a(self):
+        self.call(T.propose_patch, JOB, "B 팝업", patched(self.tlb, "ed_06"), variant=self.V)
+        with self.assertRaisesRegex(JobError, "패치 없음"):
+            self.call(T.reject, JOB, "pt_01")  # A에는 그 패치가 없다
+        self.call(T.reject, JOB, "pt_01", variant=self.V)
+        b = self.b()
+        self.assertEqual((b["revision"], b["patches"][0]["status"]), (0, "거부"))
+        self.assertEqual(T.content(b), T.content(self.tlb))
+        self.call(T.propose_patch, JOB, "B 쉼", patched(self.tlb, "ed_07"), variant=self.V)
+        self.call(T.revise, JOB, "pt_02", "0.3초로", variant=self.V)
+        self.assertEqual(self.b()["patches"][1]["status"], "수정")
+        self.assert_a_untouched()
+
+    def test_b_rollback_isolated_from_a(self):
+        self.call(T.propose_patch, JOB, "a", patched(self.tlb, "ed_06"), variant=self.V)
+        self.call(T.approve, JOB, "pt_01", variant=self.V)
+        self.call(T.propose_patch, JOB, "b", patched(self.b(), "ed_07", start=6.0), variant=self.V)
+        self.call(T.approve, JOB, "pt_02", variant=self.V)
+        self.assertEqual(T.lineage(self.b()), [2, 1, 0])
+        with self.assertRaisesRegex(JobError, "이전 지점"):
+            self.call(T.rollback, JOB, 1)  # A에는 리비전 1이 없다
+        tl = self.call(T.rollback, JOB, 0, variant=self.V)
+        self.assertEqual(tl["revision"], 0)
+        self.assertEqual(tl["rollbacks"][0]["from_revision"], 2)
+        self.assertEqual(T.content(tl), T.content(self.tlb))
+        self.assert_a_untouched()
+
+    def test_final_approve_records_and_refuses_pending(self):
+        self.call(T.propose_patch, JOB, "a", patched(self.tlb, "ed_06"), variant=self.V)
+        with self.assertRaisesRegex(JobError, "pt_01.*최종 승인"):
+            self.call(T.final_approve, JOB, variant=self.V)
+        self.assertNotIn("approved_revision", self.b())
+        self.call(T.approve, JOB, "pt_01", variant=self.V)
+        tl = self.call(T.final_approve, JOB, variant=self.V)
+        self.assertEqual(tl["approved_revision"], 1)
+        self.assertTrue(tl["approved_at"].endswith("+00:00"))
+        self.assertEqual(self.b(), tl)
+        self.assertEqual(list(job_store.validator("timeline").iter_errors(tl)), [])
+        self.assertEqual(self.call(T.final_approve, JOB, variant=self.V), tl)  # 같은 리비전이면 그대로
+        self.assertNotIn("approved_revision", self.current())  # A는 별개
+        # 이력 필드라 내용 비교·스냅샷 되돌리기에 섞이지 않고, Rollback 뒤에도 남는다
+        self.assertEqual(T.content(tl), T.content(self.call(T.get_snapshot, JOB, 1, variant=self.V)))
+        back = self.call(T.rollback, JOB, 0, variant=self.V)
+        self.assertEqual((back["revision"], back["approved_revision"]), (0, 1))
+        again = self.call(T.final_approve, JOB, variant=self.V)
+        self.assertEqual(again["approved_revision"], 0)
+
+    def test_final_approve_default_a_and_completed_job(self):
+        tl = self.call(T.final_approve, JOB)
+        self.assertEqual(tl["approved_revision"], 0)
+        self.call(T.propose_patch, JOB, "a", patched(self.tl0, "ed_06"))
+        self.assertEqual(self.current()["approved_revision"], 0)  # 새 패치에도 기록은 이어진다
+        self.call(T.approve, JOB, "pt_01")
+        self.call(jobs.complete, JOB)
+        with self.assertRaisesRegex(JobError, "완료된 job"):
+            self.call(T.final_approve, JOB)
+
+
 def _strip(tl):
     return {k: v for k, v in tl.items() if k not in ("revision", "patches")}
 

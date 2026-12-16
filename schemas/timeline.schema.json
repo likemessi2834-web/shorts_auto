@@ -33,8 +33,15 @@
       "description": "대기 패치 없이 한 Rollback 이력(스냅샷 서랍 등). 대기 패치를 닫는 Rollback은 그 패치의 거부 기록(rollback_to_revision)에 남으므로 여기에 쓰지 않는다. 이력은 되돌리지 않는다.",
       "type": "array",
       "items": { "$ref": "#/$defs/rollback" }
-    }
+    },
+    "approved_revision": {
+      "description": "최종 승인한 리비전(#55, studio final_approve). 스냅샷 내용이 아닌 이력 필드라 이후 패치·Rollback을 거쳐도 남는다. revision과 다르면 최종 승인 뒤에 바뀐 것.",
+      "type": "integer",
+      "minimum": 0
+    },
+    "approved_at": { "description": "최종 승인 시각(UTC ISO 8601)", "type": "string", "format": "date-time" }
   },
+  "dependentRequired": { "approved_revision": ["approved_at"], "approved_at": ["approved_revision"] },
   "allOf": [
     {
       "description": "단일 보이스면 모든 대사는 Voice A",

@@ -47,10 +47,6 @@ def clarification(tl: Dict[str, Any], instruction: str, ops: List[Dict[str, Any]
     return {"status": NEEDS, "instruction": instruction, "questions": qs} if qs else None
 
 
-def _content(tl: Dict[str, Any]) -> Dict[str, Any]:
-    return {k: v for k, v in tl.items() if k not in studio_timeline.HISTORY}
-
-
 def _pending(tl: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     return next((p for p in tl["patches"] if p["status"] == PENDING), None)
 
@@ -68,7 +64,7 @@ def _op_names(ops: List[Dict[str, Any]]) -> List[str]:
 
 def _patched(base: Dict[str, Any], ops: List[Dict[str, Any]], backend: Optional[PatchBackend]) -> Dict[str, Any]:
     new = (backend or get_backend()).apply(base, ops)
-    if _content(new) == _content(base):
+    if studio_timeline.content(new) == studio_timeline.content(base):
         raise PatchError("패치 결과가 지금 판과 같음(바뀐 내용 없음)")
     return new
 
@@ -166,7 +162,8 @@ def reject(job_id: str, patch_id: Optional[str] = None, to_revision: Optional[in
 def status(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
     tl = studio_timeline.get_timeline(job_id, index)
     return {"job_id": job_id, "revision": tl["revision"], "pending": _pending(tl), "patches": tl["patches"],
-            "rollbacks": tl.get("rollbacks", []), "edits": len(tl.get("edits", []))}
+            "rollbacks": tl.get("rollbacks", []), "rollback_points": studio_timeline.lineage(tl)[1:],
+            "edits": len(tl.get("edits", []))}
 
 
 # ---- CLI ----

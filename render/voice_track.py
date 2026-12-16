@@ -147,7 +147,7 @@ def apply_alignment(job_id, alignment, index=None):
     """정렬 시각으로 타임라인 재시각 → 자동 타이밍 패치(propose_patch → approve). 바뀐 게 없으면 None."""
     tl = read_timeline(job_id, index, required=True)
     new = voice_align.retime(tl, alignment)
-    if {k: v for k, v in new.items() if k not in studio_timeline.HISTORY} == studio_timeline._content(tl):
+    if studio_timeline.content(new) == studio_timeline.content(tl):
         return None
     src = "WhisperX 강제 정렬" if alignment["source"] == "whisperx" else "합성 manifest 시각"
     patch = studio_timeline.propose_patch(

@@ -213,6 +213,18 @@ class TestTimeline(SchemaBase):
         self.assertInvalid(doc)  # revise_instruction missing
         doc["patches"][2]["revise_instruction"] = "0.3초로 줄여줘"
         self.assertValid(doc)
+
+    def test_final_approval_fields(self):  # #55
+        doc = sample("timeline")
+        doc.update(approved_revision=doc["revision"], approved_at="2026-12-16T03:00:00+00:00")
+        self.assertValid(doc)
+        for drop in ("approved_revision", "approved_at"):
+            bad = copy.deepcopy(doc)
+            del bad[drop]
+            self.assertInvalid(bad)  # 둘은 함께 있어야 함
+        bad = copy.deepcopy(doc)
+        bad["approved_revision"] = -1
+        self.assertInvalid(bad)
         doc = sample("timeline")
         doc["patches"][1]["rollback_to_revision"] = 0
         self.assertInvalid(doc)  # rollback only on 거부
