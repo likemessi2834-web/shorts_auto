@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보이스 라이브러리 · shorts_auto studio</title>
+  <link rel="stylesheet" href="/voices/assets/voices.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="back" href="/dashboard">← 제작 흐름 대시보드</a>
+    <div class="brand">보이스 라이브러리 <small>MP4 → 목소리 프로필 → 미리듣기</small></div>
+    <div class="spacer"></div>
+    <div id="live" class="live"><i></i><span>연결 중</span></div>
+  </header>
+
+  <main class="wrap">
+    <div class="note" role="note">다른 크리에이터 목소리는 시험·비교용입니다. 실제 채널 사용은 따로 결정하세요.</div>
+
+    <section class="reg">
+      <div id="drop" class="drop" tabindex="0" role="button" aria-label="MP4 파일 올리기">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 16v4h16v-4"/></svg>
+        <div class="big">MP4를 끌어다 놓으면 바로 등록</div>
+        <div class="muted small">또는 여기를 눌러 파일 고르기 · mp4·mov·wav·mp3 (영상 300MB, 오디오 50MB까지)</div>
+        <input id="file" type="file" accept=".mp4,.mov,.wav,.mp3,video/mp4,video/quicktime,audio/wav,audio/mpeg" hidden>
+      </div>
+      <div class="fields">
+        <label>이름 <input id="name" class="in" maxlength="40" placeholder="비우면 파일 이름"></label>
+        <label>역할 <select id="role" class="in"><option value="main">메인(Voice A)</option><option value="narration">해설(Voice B)</option></select></label>
+        <label>엔진 <select id="engine" class="in"><option value="">기본(설정값)</option><option value="gpt_sovits">GPT-SoVITS</option><option value="cosyvoice2">CosyVoice2</option></select></label>
+        <label class="wide">참조 대본(선택) <input id="refText" class="in" placeholder="비우면 받아쓰기로 자동 추출"></label>
+      </div>
+      <div id="prog" class="prog" hidden>
+        <div class="prog-h"><b id="progTitle"></b><span id="progMsg" class="muted small"></span></div>
+        <div class="bar-bg"><div id="progBar" class="bar-fg"></div></div>
+        <ol id="phases" class="phases"><li data-p="업로드">업로드</li><li data-p="분리">분리</li><li data-p="받아쓰기">받아쓰기</li><li data-p="문장 맞추기">문장 맞추기</li><li data-p="등록 완료">등록 완료</li></ol>
+      </div>
+    </section>
+
+    <h2 class="h2">등록된 보이스 <span id="count" class="muted small"></span></h2>
+    <div id="list" class="list"></div>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/voices/assets/voices.js"></script>
+</body>
+</html>

@@ -28,6 +28,7 @@ import api_notes  # noqa: E402
 import api_review  # noqa: E402
 import api_supervisor  # noqa: E402
 import api_timeline  # noqa: E402
+import api_voices  # noqa: E402
 import api_wizard  # noqa: E402
 import captures  # noqa: E402
 import events  # noqa: E402
@@ -325,7 +326,7 @@ class TestOpenApi(unittest.TestCase):
         routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes,
                                                   *api_flow.router.routes, *api_notes.router.routes,
                                                   *api_supervisor.router.routes, *api_wizard.router.routes, *api_review.router.routes,
-                                                  *api_feedback.router.routes]
+                                                  *api_feedback.router.routes, *api_voices.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
         expected = {
@@ -370,6 +371,8 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/review/approve"), ("POST", "/jobs/{job_id}/review/revoke"),
             ("POST", "/jobs/{job_id}/review/reject"), ("POST", "/jobs/{job_id}/review/revise"),
             ("POST", "/jobs/{job_id}/review/render"), ("GET", "/jobs/{job_id}/review/ab"), ("POST", "/jobs/{job_id}/review/ab"),
+            ("GET", "/voices"), ("POST", "/voices"), ("GET", "/voices/{voice_id}/ref"), ("POST", "/voices/{voice_id}/preview"),
+            ("GET", "/voices/{voice_id}/preview.wav"), ("DELETE", "/voices/{voice_id}"),
         }
         self.assertEqual(documented, expected)
         timeline_ops = [ops for p, ops in spec["paths"].items() if "/timeline" in p]
