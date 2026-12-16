@@ -122,3 +122,8 @@ pre.json { background: #15161a; border: 1px solid var(--line); border-radius: 8p
 @keyframes flow { to { stroke-dashoffset: -26; } }
 @keyframes blink { 50% { opacity: .25; } }
 @keyframes ping { 70% { box-shadow: 0 0 0 7px rgba(52, 201, 138, 0); } 100% { box-shadow: 0 0 0 0 rgba(52, 201, 138, 0); } }
+
+/* 노드 상세 → 순차 위자드 링크 (#95) */
+.wizlink { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: var(--run); text-decoration: none;
+  border: 1px solid rgba(79, 140, 255, .45); border-radius: 8px; padding: 4px 10px; }
+.wizlink:hover { background: rgba(79, 140, 255, .12); }

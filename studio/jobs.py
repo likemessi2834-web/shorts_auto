@@ -6,6 +6,7 @@
                재생성 (round+1, 최대 2) → 후보 준비 → ...
                  ↓ round 2에서 또 반려
                스타일 바꾸기 (neon에게 넘김) → new_brief() → 생성 중 (round 0)
+    선택 완료 → reopen() → 생성 중 (위자드 뒤로 가기로 다시 고르기, round 유지, T-20 #95)
 
 후보 파일: media/<job id>/<요소>/candidates/<후보 id>.<확장자> (현재 라운드만)
 선택 파일: media/<job id>/<요소>/selected.<확장자>
@@ -280,6 +281,21 @@ def new_brief(job_id: str, element: str, index: Optional[Path] = None) -> Dict[s
     el = _element(_job(data, job_id), job_id, element)
     _require(el, element, "새 브리프", RESTYLE)
     el["state"], el["round"] = GENERATING, 0
+    _commit(data, index)
+    return el
+
+
+def reopen(job_id: str, element: str, index: Optional[Path] = None) -> Dict[str, Any]:
+    """위자드 뒤로 가기로 고른 요소를 바꿀 때(T-20, #95): 선택 완료 → 생성 중(라운드 유지).
+    selected 기록은 빼고 이전 선택은 돌려준다(위자드가 바뀌었는지 비교해 뒤 단계 재확인 표시에 쓴다).
+    selected.* 파일은 새 선택이 promote될 때 바뀐다. 선제안 이력·반려 사유는 그대로 둔다."""
+    data = load_index(index)
+    el = _element(_job(data, job_id), job_id, element)
+    if el["state"] == GENERATING and "selected" not in el:
+        return el
+    _require(el, element, "다시 고르기", SELECTED)
+    el["state"] = GENERATING
+    el.pop("selected", None)
     _commit(data, index)
     return el
 

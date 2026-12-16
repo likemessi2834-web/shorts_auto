@@ -1,13 +1,14 @@
 """studio 로컬 FastAPI 서버 (T-18, #93): job·요소 전이, 타임라인 3지선다·Rollback, 위자드 위치, 캡처 업로드, SSE.
 
 실행: 저장소 루트에서 `python studio/server.py [--port 8765]` → http://127.0.0.1:8765/docs (OpenAPI)
-      흐름 대시보드(#126): http://127.0.0.1:8765/dashboard
+      흐름 대시보드(#126): http://127.0.0.1:8765/dashboard · 순차 위자드(#95): http://127.0.0.1:8765/studio/<job id>
       `--demo`: 임시 폴더에 예시 job 3개를 만들어 그것만 보여 준다(실제 media/는 건드리지 않음, 끝나면 지움).
 - 127.0.0.1에만 묶는다. 인증 없음(로컬 전용). Host 헤더는 127.0.0.1·localhost만 받는다(DNS 리바인딩 방지).
   CORS는 와일드카드 없이 로컬 UI 출처(ORIGINS)만 허용한다.
 - 로직은 jobs.py·timeline.py·wizard.py·captures.py에 있고, 여기서는 HTTP로 옮기기만 한다.
 - JobError → 404(없음) / 409(지금 상태와 충돌) / 422(잘못된 입력), 캡처·첨부 크기 초과 → 413.
 - 노드별 첨부·피드백·참고 자료 서랍(#128): api_notes.py. 감독 에이전트·감독 RSI(#129): api_supervisor.py (Claude 실패 → 502).
+- 순차 위자드(#95): api_wizard.py(단계 이동·고르기·생성 202/409/501), 생성 실행기는 wizard_run.py(wizard_runners로 교체).
 - 바꾸는 요청은 프로세스 안 잠금 하나로 차례대로 처리하고(index.json 읽고-고치고-쓰기 경합 방지),
   성공하면 events.Broadcaster로 알린다 → GET /events (SSE).
 - 테스트·다른 media 폴더: create_app(index=<임시 media/index.json>).
@@ -42,6 +43,9 @@ from api_inbox import router as inbox_router  # noqa: E402
 from api_notes import router as notes_router  # noqa: E402
 from api_supervisor import router as supervisor_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
+from api_wizard import WIZARD_DIR  # noqa: E402
+from api_wizard import router as wizard_router  # noqa: E402
+from wizard_run import Generator  # noqa: E402
 from job_store import JobError  # noqa: E402
 from notes import NotFound as NoteNotFound  # noqa: E402
 
@@ -104,7 +108,8 @@ def _job_out(job_id: str, job: Dict[str, Any]) -> Dict[str, Any]:
 def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
                origins: Optional[List[str]] = None, caller: Optional[Callable[..., dict]] = None,
                channel_paths: Optional[Dict[str, Path]] = None,
-               supervisor_caller: Optional[Callable[..., dict]] = None) -> FastAPI:
+               supervisor_caller: Optional[Callable[..., dict]] = None,
+               wizard_runners: Optional[Dict[str, Callable[..., Any]]] = None) -> FastAPI:
     app = FastAPI(title="shorts_auto studio", version="1.0.0",
                   description="로컬 제작 스튜디오 API (T-18). 127.0.0.1 전용.")
     app.state.index = Path(index) if index else None
@@ -128,7 +133,11 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.include_router(flow_router)
     app.include_router(notes_router)
     app.include_router(supervisor_router)
+    app.include_router(wizard_router)  # /studio/{job_id}는 /studio/selection(channels) 뒤에 붙여야 한다
     app.mount("/dashboard/assets", StaticFiles(directory=DASHBOARD_DIR), name="dashboard-assets")
+    app.mount("/studio/assets", StaticFiles(directory=WIZARD_DIR), name="wizard-assets")
+    # 위자드 생성 실행기(테스트·데모는 가짜 실행기, 진짜는 script/·render/ 함수)
+    app.state.wizard_gen = Generator(app.state.bus, app.state.lock, app.state.index, wizard_runners)
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus
     lock = app.state.lock
@@ -270,11 +279,15 @@ def main(argv: Optional[List[str]] = None) -> None:
     tmp = Path(tempfile.mkdtemp(prefix="studio-demo-"))
     try:
         index = demo.seed(tmp / "media")
-        print(f"[demo] 예시 job {len(jobs.load_index(index))}개 → {index.parent}")
-        print(f"[demo] http://{HOST}:{args.port}/dashboard")
         import demo_supervisor  # 데모의 감독 버튼은 가짜 호출자(Claude 안 부름)
+        import demo_wizard  # 데모의 위자드 생성 버튼은 가짜 실행기(Claude·TTS·FFmpeg 안 부름)
 
-        uvicorn.run(create_app(index=index, supervisor_caller=demo_supervisor.demo_caller), host=HOST, port=args.port)
+        mid = next(j for j in sorted(jobs.load_index(index)) if j.startswith("soldout-item-"))
+        demo_wizard.seed(index, mid)
+        print(f"[demo] 예시 job {len(jobs.load_index(index))}개 → {index.parent}")
+        print(f"[demo] http://{HOST}:{args.port}/dashboard · 위자드 http://{HOST}:{args.port}/studio/{mid}")
+        uvicorn.run(create_app(index=index, supervisor_caller=demo_supervisor.demo_caller,
+                               wizard_runners=demo_wizard.fake_runners()), host=HOST, port=args.port)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
