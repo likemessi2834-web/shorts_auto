@@ -59,6 +59,11 @@ RED_MIN_SAT, RED_MIN_VAL = 200, 200
 RED_MIN_PX = 30
 RED_MAX_SOLID = 0.6
 RED_MIN_SEC = 0.3
+# #118 오검출 억제: 글자는 한 줄(가로 띠)에 모인다 → 빨강 픽셀의 세로 표준편차가 이 범위(프레임 px, 320 기준)여야 한다.
+# 위쪽은 음식·옷·후미등처럼 세로로 넓게 퍼진 덩어리(>12), 아래쪽은 한 점(<0.5) 제외(06의 3px 높이 빨강 외곽선은 통과).
+# 빨강 무게중심이 좌우 가장자리 RED_EDGE_PX 안이면 자막이 아니라 화면 끝에 걸친 물체(04 가장자리 빨강)라 제외.
+RED_Y_STD = (0.5, 12.0)
+RED_EDGE_PX = 10
 RED_GAP_FRAMES = 2
 
 
@@ -232,7 +237,7 @@ def detect_zoom_replay(gray, duration):
 # ── 빨강 글자 후보 ───────────────────────────────────────────────────────
 
 def detect_red_text(rgb):
-    """자막대에 채도 높은 빨강이 얇은 획으로 있는 구간 → visual_notes 목록(후보만)."""
+    """자막대에 채도 높은 빨강이 얇은 획으로, 한 줄 띠 안에 모여 있는 구간 → visual_notes 목록(후보만)."""
     import cv2
     h = rgb.shape[1]
     r0, r1 = int(h * RED_BAND[0]), int(h * RED_BAND[1])
@@ -243,7 +248,12 @@ def detect_red_text(rgb):
         red = (((hsv[..., 0] <= RED_HUE_LOW) | (hsv[..., 0] >= RED_HUE_HIGH))
                & (hsv[..., 1] >= RED_MIN_SAT) & (hsv[..., 2] >= RED_MIN_VAL)).astype(np.uint8)
         n = int(red.sum())
-        flags.append(n >= RED_MIN_PX and cv2.erode(red, kernel).sum() / n <= RED_MAX_SOLID)
+        ok = n >= RED_MIN_PX and cv2.erode(red, kernel).sum() / n <= RED_MAX_SOLID
+        if ok:
+            ys = np.nonzero(red)[0]
+            xm = float(np.nonzero(red)[1].mean())
+            ok = RED_Y_STD[0] <= float(ys.std()) <= RED_Y_STD[1] and RED_EDGE_PX <= xm <= rgb.shape[2] - RED_EDGE_PX
+        flags.append(ok)
     return [{"start": _t(s), "end": _t(e + 1),
              "note": "빨강 글자 후보: 자막대에 채도 높은 빨강이 얇은 획으로 나타남(확정은 Gemini 초안)",
              "tags": ["red_text_candidate"]}

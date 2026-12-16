@@ -33,6 +33,7 @@ SFX_SWOOSH_SHIFT = 1.8         # 앞 1/3 대비 뒤 1/3 무게중심이 이 배�
 # 후속(#114): Music Drop은 '지속되던 BGM이 갑자기 끊김'만. 효과음뿐인 스템(08)의 소리 사이 무음은 제외.
 CUT_PRE_SEC = 0.5              # 끊기기 직전 이 시간 동안 계속 소리(silent_db 초과)가 이어져야 한다
 CUT_PRE_BLOCK_SEC = 0.1        # 위 지속 확인은 이 블록 중앙값으로(1프레임 스파이크 제외)
+CUT_PRE_MIN_FRAC = 0.8         # 블록 중 이 비율 이상이 소리가 있어야 한다(#118: 07처럼 BGM이 출렁이다 끊기면 직전에 한 블록쯤 얕게 빠진다). 끊기기 바로 앞 블록은 반드시 소리 있음
 # 지속음(ASMR 추정, #114): BGM 스템에서 중앙값보다 SUSTAIN_DIP_DB 이상 낮지만 무음은 아닌 소리가 SUSTAIN_MIN_SEC 이상 이어지고
 # 양옆(SUSTAIN_SIDE_SEC 안)에 BGM이 SUSTAIN_SIDE_DB 이상 더 크게 있는 구간(BGM이 빠지고 질감 있는 소리만 남은 틈). 시작·끝에 걸린 구간(페이드)은 제외.
 SUSTAIN_DIP_DB = 6.0
@@ -60,12 +61,13 @@ def _has_bgm(env):
 
 
 def _sustained_before(env, i, win, silent_db):
-    """i 직전 CUT_PRE_SEC 동안 짧은 블록 중앙값이 모두 silent_db를 넘는가."""
+    """i 직전 CUT_PRE_SEC 동안 짧은 블록 중앙값이 (거의) 모두 silent_db를 넘는가. 바로 앞 블록은 반드시 넘어야 한다."""
     blk = max(1, int(CUT_PRE_BLOCK_SEC / win))
     n = max(1, int(CUT_PRE_SEC / win) // blk)
     if i < n * blk:
         return False
-    return all(median(env[i - (k + 1) * blk:i - k * blk]) > silent_db for k in range(n))
+    loud = [median(env[i - (k + 1) * blk:i - k * blk]) > silent_db for k in range(n)]
+    return loud[0] and sum(loud) >= math.ceil(n * CUT_PRE_MIN_FRAC)
 
 
 def detect_sustained(env, win, silent_db=None):
