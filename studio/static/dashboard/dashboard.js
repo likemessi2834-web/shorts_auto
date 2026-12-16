@@ -1,13 +1,13 @@
-/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 첨부·피드백·서랍(#128)은 notes.js. */
+/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 첨부·피드백·서랍(#128)은 notes.js, 감독(#129)은 supervisor.js. */
 (function () {
   "use strict";
-  const G = window.Graph, Panel = window.Panel, Notes = window.Notes;
+  const G = window.Graph, Panel = window.Panel, Notes = window.Notes, Sup = window.Supervisor;
   const $ = (id) => document.getElementById(id);
   const OVERVIEW = "__overview__";
   const PANEL_W = 400;
-  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note"];
+  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note", "supervisor"];
 
-  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false, tab: "detail" };
+  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false, tab: "detail", sup: { rsi: null, reviews: [] } };
   const canvas = $("canvas"), world = $("world"), nodesEl = $("nodes"), svg = $("edges"), layer = $("edgeLayer");
   const panel = $("panel"), picker = $("picker"), empty = $("empty");
   const view = G.viewport(canvas, world);
@@ -48,6 +48,7 @@
       } else {
         state.data = null;
       }
+      state.sup = await Sup.load(state);
     } catch (e) {
       showEmpty(`불러오지 못함: ${e.message}`);
       return;
@@ -64,22 +65,36 @@
     const d = state.data;
     if (!d) { nodesEl.innerHTML = ""; layer.innerHTML = ""; showEmpty("job이 없습니다. 위자드에서 job을 만들면 여기에 흐름이 나타납니다."); return; }
     showEmpty(state.mode === "overview" && !d.total ? "최근 job이 없습니다." : "");
-    G.render(nodesEl, d, { mode: state.mode, selected: state.selected });
+    G.render(nodesEl, d, { mode: state.mode, selected: state.selected, badge: (n) => Sup.badge(n, state.mode) });
     G.drawEdges(svg, layer, nodesEl, d, { mode: state.mode });
+    Sup.drawNode(nodesEl, layer, state.sup);
     if (!state.fitted) { fit(); state.fitted = true; }
     if (state.selected) openPanel(state.selected, false);
   }
 
   function fit() { view.fit(nodesEl, panel.classList.contains("open") ? PANEL_W : 0); }
 
+  const labels = () => Object.fromEntries(((state.data && state.data.nodes) || []).map((n) => [n.id, n.label]));
+  function openSupervisor(user) {
+    state.selected = Sup.ID;
+    nodesEl.querySelectorAll(".node").forEach((el) => el.classList.toggle("sel", el.dataset.id === Sup.ID));
+    $("panelTabs").hidden = true;
+    const scroll = $("panelBody").scrollTop;
+    Panel.keepInputs($("panelBody"), () => Sup.panel($("panelHead"), $("panelBody"), { sup: state.sup, labels: labels() }));
+    if (!user) $("panelBody").scrollTop = scroll;
+    panel.classList.add("open");
+    if (user) Sup.loadExtra().then(() => { if (state.selected === Sup.ID) openSupervisor(false); });
+  }
+
   function openPanel(id, user) {
+    if (id === Sup.ID) return openSupervisor(user);
     const node = state.data && state.data.nodes.find((n) => n.id === id);
     if (!node) return;
     state.selected = id;
     nodesEl.querySelectorAll(".node").forEach((el) => el.classList.toggle("sel", el.dataset.id === id));
     const scroll = $("panelBody").scrollTop;
     Panel.show(panel, $("panelHead"), $("panelBody"), node,
-      { mode: state.mode, jobId: state.jobId, jobs: (state.data.jobs || []), tab: state.tab }, $("panelTabs"));
+      { mode: state.mode, jobId: state.jobId, jobs: (state.data.jobs || []), tab: state.tab, sup: state.sup }, $("panelTabs"));
     if (!user) $("panelBody").scrollTop = scroll;
     Notes.redrawDrawer();
   }
@@ -118,7 +133,7 @@
   // 노드 카드에 파일을 끌어 놓으면 그 노드에 첨부 (job 화면)
   nodesEl.addEventListener("dragover", (ev) => {
     const el = ev.target.closest(".node");
-    if (!el || state.mode !== "job" || ![...ev.dataTransfer.types].includes("Files")) return;
+    if (!el || el.dataset.id === Sup.ID || state.mode !== "job" || ![...ev.dataTransfer.types].includes("Files")) return;
     ev.preventDefault();
     nodesEl.querySelectorAll(".node.dropping").forEach((n) => n !== el && n.classList.remove("dropping"));
     el.classList.add("dropping");
@@ -126,7 +141,7 @@
   nodesEl.addEventListener("dragleave", (ev) => { const el = ev.target.closest(".node"); if (el && !el.contains(ev.relatedTarget)) el.classList.remove("dropping"); });
   nodesEl.addEventListener("drop", (ev) => {
     const el = ev.target.closest(".node");
-    if (!el || state.mode !== "job" || !ev.dataTransfer.files.length) return;
+    if (!el || el.dataset.id === Sup.ID || state.mode !== "job" || !ev.dataTransfer.files.length) return;
     ev.preventDefault();
     el.classList.remove("dropping");
     state.tab = "attach";
@@ -158,6 +173,10 @@
     },
     refresh: () => refresh(),
   });
+  Sup.init({
+    ctx: () => ({ ...Notes.ctxNow(), selected: state.selected }),
+    refresh: () => refresh(), toast: Notes.toast, redraw: () => state.selected && openPanel(state.selected, false),
+  });
 
   $("legend").innerHTML = ["대기", "진행", "완료", "오류", "준비 중"].map(G.pill).join("");
 
@@ -183,6 +202,7 @@
         try { ev = JSON.parse(msg.data); } catch (e) { return; }
         const newJob = ev.type === "job";
         if (ev.type === "note" && !ev.job_id) { Notes.reloadLibrary(); return schedule(false); }
+        if (ev.type === "supervisor") return schedule(false); // 동의율·제안은 job과 상관없이 바뀐다
         if (state.mode === "overview") return schedule(newJob);
         if (ev.job_id === state.jobId || ev.type === "inbox") return schedule(newJob);
         if (newJob) schedule(true);

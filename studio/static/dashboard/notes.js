@@ -245,5 +245,5 @@
   }
 
   const drawerOpen = () => $("drawer").classList.contains("open");
-  window.Notes = { init, uploadToNode: (files) => uploadTo("att", files, $("panel")), attachTab, feedbackTab, IC, openDrawer, drawerOpen, reloadLibrary: () => drawerOpen() && loadLibrary(), redrawDrawer: () => drawerOpen() && drawDrawer() };
+  window.Notes = { init, toast, ctxNow: () => opts.ctx(), uploadToNode: (files) => uploadTo("att", files, $("panel")), attachTab, feedbackTab, IC, openDrawer, drawerOpen, reloadLibrary: () => drawerOpen() && loadLibrary(), redrawDrawer: () => drawerOpen() && drawDrawer() };
 })();

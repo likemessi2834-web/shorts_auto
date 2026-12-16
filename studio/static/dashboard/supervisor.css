@@ -1,0 +1,42 @@
+/* 감독 에이전트 (#129): 노드 감독 배지·탭·감독 카드·점선·패널. dashboard.css 변수를 쓴다. */
+:root { --v-ok: #34c98a; --v-warn: #ffb44f; --v-bad: #ff5d5d; --v-none: #8a8f9c; }
+
+/* 노드 배지·색 */
+.badge.b-sup { border-color: rgba(138, 143, 156, .45); }
+.badge.b-sup.v-ok, .tag.v-ok { color: var(--v-ok); border-color: rgba(52, 201, 138, .55); background: #18291f; }
+.badge.b-sup.v-warn, .tag.v-warn { color: var(--v-warn); border-color: rgba(255, 180, 79, .55); background: #2b2418; }
+.badge.b-sup.v-bad, .tag.v-bad { color: var(--v-bad); border-color: rgba(255, 93, 93, .6); background: #2e1b1b; }
+.badge.b-sup.v-none, .tag.v-none { color: var(--v-none); background: var(--bar); }
+.tag.c-ok { color: var(--v-ok); background: rgba(52, 201, 138, .12); }
+.tag.c-bad { color: var(--v-bad); background: rgba(255, 93, 93, .12); }
+.tag.c-none { color: var(--v-none); background: rgba(138, 143, 156, .12); }
+.ptab .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: var(--v-none); }
+.ptab .dot.v-ok { background: var(--v-ok); } .ptab .dot.v-warn { background: var(--v-warn); } .ptab .dot.v-bad { background: var(--v-bad); }
+
+/* 그래프의 감독 카드와 점선 */
+.node.sup-node { width: 280px; border-style: dashed; border-color: #5b6170; background: #23252c; }
+.node.sup-node.sel { border-style: solid; border-color: var(--accent); }
+.edge.sup { stroke: #7c8293; stroke-width: 1.4; stroke-dasharray: 3 6; opacity: .45; }
+
+/* 감독 탭 */
+.sv-box { border-left: 3px solid var(--v-none); }
+.sv-box.v-ok { border-left-color: var(--v-ok); } .sv-box.v-warn { border-left-color: var(--v-warn); } .sv-box.v-bad { border-left-color: var(--v-bad); }
+.sv-list { margin: 6px 0 0; padding-left: 18px; line-height: 1.45; }
+.sv-issues { margin-top: 6px; display: grid; gap: 6px; }
+.sv-issue { background: #15161a; border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+.sv-issue b { font-weight: 600; }
+.sv-checked, .sv-cl { margin-top: 6px; }
+.sv-checked summary, .sv-cl summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+.sv-checked > div, .sv-cl > div { margin-top: 4px; }
+.sec-mini { margin-top: 6px; display: grid; gap: 3px; }
+.mini.ok { color: var(--v-ok); }
+.sv-box code, .sv-cl code, .sv-prop code { font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: #c9cbe0; }
+
+/* 감독 패널 (탭 줄은 숨김: .panel-tabs의 display:flex가 hidden 속성을 이기지 않게) */
+.panel-tabs[hidden] { display: none; }
+.sv-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.sv-table th, .sv-table td { text-align: right; padding: 5px 4px; border-bottom: 1px solid rgba(255, 255, 255, .06); }
+.sv-table th:first-child, .sv-table td:first-child { text-align: left; }
+.sv-table th { color: var(--faint); font-weight: 700; font-size: 11px; }
+.sv-table td.hot { color: var(--v-warn); font-weight: 700; }
+.sv-prop { border-left: 3px solid var(--soon); }

@@ -1,4 +1,4 @@
-/* 오른쪽 상세 패널: 노드 하나의 결과물·이력 (#126), 탭 상세|첨부|피드백 (#128). 전역 Panel. */
+/* 오른쪽 상세 패널: 노드 하나의 결과물·이력 (#126), 탭 상세|첨부|피드백 (#128)|감독 (#129). 전역 Panel. */
 (function () {
   "use strict";
   const { esc, pill, fmtTime, fmtDur, ICONS, COLORS, STATUS } = window.Graph;
@@ -103,7 +103,16 @@
     const t = (id, label, n, hot) => `<button class="ptab${ctx.tab === id ? " on" : ""}" data-tab="${id}">${label}` +
       `${n ? `<span class="cnt${hot ? " hot" : ""}">${n}</span>` : ""}</button>`;
     return t("detail", "상세") + t("attach", `${window.Notes.IC.clip}첨부`, c.attachments) +
-      t("feedback", `${window.Notes.IC.chat}피드백`, c.feedback_open, true);
+      t("feedback", `${window.Notes.IC.chat}피드백`, c.feedback_open, true) +
+      t("supervisor", supLabel(node), 0);
+  }
+
+  // 감독 탭 이름: 마지막 판정 색 점 (#129)
+  function supLabel(node) {
+    const last = ((node.notes && node.notes.feedback) || []).filter((f) => f.author === "supervisor")
+      .sort((a, b) => (b.created_at || "").localeCompare(a.created_at || ""))[0];
+    const cls = { "통과": "ok", "주의": "warn", "반려": "bad" }[last && last.verdict] || "none";
+    return `<i class="dot v-${cls}"></i>감독`;
   }
 
   // 다시 그려도 쓰던 입력값·포커스·열린 편집 상자는 남긴다
@@ -133,10 +142,11 @@
     keepInputs(body, () => {
       body.innerHTML = tab === "attach" ? window.Notes.attachTab(node, ctx)
         : tab === "feedback" ? window.Notes.feedbackTab(node, ctx)
+          : tab === "supervisor" ? window.Supervisor.tab(node, ctx)
           : overview ? overviewDetail(node, ctx.jobs) : jobDetail(node);
     });
     panel.classList.add("open");
   }
 
-  window.Panel = { show, hide: (panel) => panel.classList.remove("open") };
+  window.Panel = { show, keepInputs, hide: (panel) => panel.classList.remove("open") };
 })();

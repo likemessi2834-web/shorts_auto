@@ -24,6 +24,7 @@ import api_channels  # noqa: E402
 import api_flow  # noqa: E402
 import api_inbox  # noqa: E402
 import api_notes  # noqa: E402
+import api_supervisor  # noqa: E402
 import api_timeline  # noqa: E402
 import captures  # noqa: E402
 import events  # noqa: E402
@@ -319,7 +320,8 @@ class TestOpenApi(unittest.TestCase):
         spec = TestClient(app, base_url="http://127.0.0.1").get("/openapi.json").json()
         documented = {(m.upper(), p) for p, ops in spec["paths"].items() for m in ops}
         routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes,
-                                                  *api_flow.router.routes, *api_notes.router.routes]
+                                                  *api_flow.router.routes, *api_notes.router.routes,
+                                                  *api_supervisor.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
         expected = {
@@ -346,6 +348,10 @@ class TestOpenApi(unittest.TestCase):
             ("PUT", "/jobs/{job_id}/notes/feedback/{fb_id}"), ("GET", "/library"), ("POST", "/library/files"),
             ("POST", "/library/urls"), ("PUT", "/library/{lib_id}"), ("DELETE", "/library/{lib_id}"),
             ("GET", "/library/{lib_id}/file"),
+            ("POST", "/jobs/{job_id}/supervisor/{stage}/review"), ("GET", "/jobs/{job_id}/supervisor"),
+            ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/reactions"), ("GET", "/supervisor/checklist"),
+            ("GET", "/supervisor/rsi"), ("POST", "/supervisor/rsi/propose"), ("GET", "/supervisor/proposals"),
+            ("POST", "/supervisor/proposals/{pid}/approve"), ("POST", "/supervisor/proposals/{pid}/reject"),
         }
         self.assertEqual(documented, expected)
         timeline_ops = [ops for p, ops in spec["paths"].items() if "/timeline" in p]
