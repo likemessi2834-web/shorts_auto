@@ -178,6 +178,7 @@
       `지금 선택이 아직 맞는지 확인하세요(자동으로 다시 만들지 않음).</div><button class="btn sm" data-act="recheck">확인함, 그대로 둠</button></div>`;
     h += s.kind === "element" ? elementBody(s) : s.step === "소재" ? sourceBody(s) : s.step === "기획" ? planBody(s) : renderBody(s);
     if (s.kind === "element") h += histHtml(s);
+    if (s.step === "음성") h += `<div class="banner info"><div class="grow">쓸 목소리는 보이스 라이브러리에서 등록·미리듣기 할 수 있음.</div><a class="btn sm" href="/voices" target="_blank" rel="noopener">보이스 관리</a></div>`;
     $("stage").innerHTML = h;
     genBanner();
     const next = ov.steps[i + 1];
