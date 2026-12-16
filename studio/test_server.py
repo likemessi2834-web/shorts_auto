@@ -25,6 +25,7 @@ import api_feedback  # noqa: E402
 import api_flow  # noqa: E402
 import api_inbox  # noqa: E402
 import api_notes  # noqa: E402
+import api_review  # noqa: E402
 import api_supervisor  # noqa: E402
 import api_timeline  # noqa: E402
 import api_wizard  # noqa: E402
@@ -323,7 +324,7 @@ class TestOpenApi(unittest.TestCase):
         documented = {(m.upper(), p) for p, ops in spec["paths"].items() for m in ops}
         routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes,
                                                   *api_flow.router.routes, *api_notes.router.routes,
-                                                  *api_supervisor.router.routes, *api_wizard.router.routes,
+                                                  *api_supervisor.router.routes, *api_wizard.router.routes, *api_review.router.routes,
                                                   *api_feedback.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
@@ -365,6 +366,10 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/apply"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/confirm"),
             ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/reopen"), ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/hold"),
             ("GET", "/feedback"), ("GET", "/feedback/stats"), ("GET", "/feedback/groups"), ("POST", "/feedback/groups"),
+            ("GET", "/jobs/{job_id}/review"), ("GET", "/jobs/{job_id}/review/video"),
+            ("POST", "/jobs/{job_id}/review/approve"), ("POST", "/jobs/{job_id}/review/revoke"),
+            ("POST", "/jobs/{job_id}/review/reject"), ("POST", "/jobs/{job_id}/review/revise"),
+            ("POST", "/jobs/{job_id}/review/render"), ("GET", "/jobs/{job_id}/review/ab"), ("POST", "/jobs/{job_id}/review/ab"),
         }
         self.assertEqual(documented, expected)
         timeline_ops = [ops for p, ops in spec["paths"].items() if "/timeline" in p]

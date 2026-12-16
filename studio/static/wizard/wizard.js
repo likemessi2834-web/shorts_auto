@@ -154,9 +154,10 @@
 
   function renderBody(s) {
     return (s.files && s.files.length ? `<div class="card sel"><div class="card-h"><span class="ttl">렌더 ${s.files.length}개</span></div>${previews(s.files)}` +
-      `<p class="small muted">최종 승인(승인·수정·거부)은 9:16 프리뷰 화면(T-21)에서 한다. 지금은 대시보드의 '3지선다 승인' 노드에서 본다.</p></div>`
+      `<p class="small muted">9:16 프리뷰에서 영상을 보고 승인·수정·거부(3지선다)와 B버전 만들기를 합니다.</p></div>`
       : `<div class="banner info"><div class="grow">아직 렌더가 없음 — 음성 정렬 → 믹스 → 540x960 미리보기 렌더.</div></div>`) +
       `<div class="row">${genButton(s, s.files && s.files.length ? "다시 렌더" : "미리보기 렌더")}` +
+      `<a class="btn primary" href="/studio/${enc(JOB)}/review">검토하기 →</a>` +
       `<a class="btn ghost" href="/dashboard#job=${enc(JOB)}">대시보드에서 보기</a></div>`;
   }
 

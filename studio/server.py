@@ -9,6 +9,7 @@
 - JobError → 404(없음) / 409(지금 상태와 충돌) / 422(잘못된 입력), 캡처·첨부 크기 초과 → 413.
 - 노드별 첨부·피드백·참고 자료 서랍(#128): api_notes.py. 감독 에이전트·감독 RSI(#129): api_supervisor.py (Claude 실패 → 502).
 - 피드백 루프·피드백 센터(#132): api_feedback.py (/feedback/center 화면, Claude 실패 → 502).
+- 9:16 프리뷰·3지선다·A/B 배너(#137): api_review.py (/studio/<job>/review 화면, 로직 review.py, 바깥 실행기 review_run.py).
 - 순차 위자드(#95): api_wizard.py(단계 이동·고르기·생성 202/409/501), 생성 실행기는 wizard_run.py(wizard_runners로 교체).
 - 바꾸는 요청은 프로세스 안 잠금 하나로 차례대로 처리하고(index.json 읽고-고치고-쓰기 경합 방지),
   성공하면 events.Broadcaster로 알린다 → GET /events (SSE).
@@ -44,11 +45,15 @@ from api_flow import DASHBOARD_DIR  # noqa: E402
 from api_flow import router as flow_router  # noqa: E402
 from api_inbox import router as inbox_router  # noqa: E402
 from api_notes import router as notes_router  # noqa: E402
+from api_review import REVIEW_DIR  # noqa: E402
+from api_review import router as review_router  # noqa: E402
 from api_supervisor import router as supervisor_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
 from api_wizard import WIZARD_DIR  # noqa: E402
 from api_wizard import router as wizard_router  # noqa: E402
-from wizard_run import Generator  # noqa: E402
+from wizard_run import DEFAULT_RUNNERS, Generator  # noqa: E402
+import review as review_logic  # noqa: E402
+from review_run import Tasks  # noqa: E402
 from job_store import JobError  # noqa: E402
 from notes import NotFound as NoteNotFound  # noqa: E402
 
@@ -114,7 +119,8 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
                supervisor_caller: Optional[Callable[..., dict]] = None,
                wizard_runners: Optional[Dict[str, Callable[..., Any]]] = None,
                feedback_caller: Optional[Callable[..., dict]] = None,
-               feedback_patcher: Optional[Callable[..., dict]] = None) -> FastAPI:
+               feedback_patcher: Optional[Callable[..., dict]] = None,
+               review_hooks: Optional[Dict[str, Callable[..., Any]]] = None) -> FastAPI:
     app = FastAPI(title="shorts_auto studio", version="1.0.0",
                   description="로컬 제작 스튜디오 API (T-18). 127.0.0.1 전용.")
     app.state.index = Path(index) if index else None
@@ -125,6 +131,7 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.state.supervisor_caller = supervisor_caller  # 감독 검토·개선안용(None이면 기본 창구, 테스트는 가짜)
     app.state.feedback_caller = feedback_caller  # 피드백 루프 응답·묶음용(#132, None이면 기본 창구, 테스트는 가짜)
     app.state.feedback_patcher = feedback_patcher  # 피드백 '패치' 반영(None이면 render.patch.propose)
+    app.state.review_hooks = review_hooks  # 검토 화면 바깥 실행기(#137: instruct·patcher·ab_propose·ab_create·render_variant, 테스트·데모는 가짜)
     app.state.channel_paths = channel_paths  # 테스트용 {"channels": Path, "accounts": Path}
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS)
     app.add_middleware(CORSMiddleware, allow_origins=origins if origins is not None else ORIGINS,
@@ -141,12 +148,19 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.include_router(notes_router)
     app.include_router(supervisor_router)
     app.include_router(feedback_router)
+    app.include_router(review_router)  # /studio/{job_id}/review (#137)
     app.include_router(wizard_router)  # /studio/{job_id}는 /studio/selection(channels) 뒤에 붙여야 한다
     app.mount("/dashboard/assets", StaticFiles(directory=DASHBOARD_DIR), name="dashboard-assets")
     app.mount("/studio/assets", StaticFiles(directory=WIZARD_DIR), name="wizard-assets")
     app.mount("/feedback/assets", StaticFiles(directory=FEEDBACK_DIR), name="feedback-assets")
+    app.mount("/review/assets", StaticFiles(directory=REVIEW_DIR), name="review-assets")
     # 위자드 생성 실행기(테스트·데모는 가짜 실행기, 진짜는 script/·render/ 함수)
-    app.state.wizard_gen = Generator(app.state.bus, app.state.lock, app.state.index, wizard_runners)
+    runners = dict(wizard_runners or {})
+    render_inner = runners.get("render") or DEFAULT_RUNNERS["render"]
+    runners["render"] = lambda ctx: review_logic.with_preview_record(  # 렌더가 끝나면 '이 영상은 리비전 N 기준' 기록(#137)
+        ctx.job_id, ctx.index, None, lambda: render_inner(ctx))
+    app.state.wizard_gen = Generator(app.state.bus, app.state.lock, app.state.index, runners)
+    app.state.review_tasks = Tasks(app.state.bus, app.state.index)
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus
     lock = app.state.lock
@@ -289,18 +303,22 @@ def main(argv: Optional[List[str]] = None) -> None:
     try:
         index = demo.seed(tmp / "media")
         import demo_feedback  # 데모의 피드백 루프 버튼은 가짜 호출자·가짜 패치(Claude 안 부름)
+        import demo_review  # 데모의 검토 화면(#137): 가짜 렌더·해석기·B버전 만들기(FFmpeg로 작은 색 영상만)
         import demo_supervisor  # 데모의 감독 버튼은 가짜 호출자(Claude 안 부름)
         import demo_wizard  # 데모의 위자드 생성 버튼은 가짜 실행기(Claude·TTS·FFmpeg 안 부름)
 
         mid = next(j for j in sorted(jobs.load_index(index)) if j.startswith("soldout-item-"))
         demo_wizard.seed(index, mid)
         demo_feedback.seed(index)
+        rv = demo_review.seed(index)
         print(f"[demo] 예시 job {len(jobs.load_index(index))}개 → {index.parent}")
         print(f"[demo] http://{HOST}:{args.port}/dashboard · 위자드 http://{HOST}:{args.port}/studio/{mid}")
+        print(f"[demo] 검토 화면(3지선다) http://{HOST}:{args.port}/studio/{rv}/review")
         print(f"[demo] 피드백 센터 http://{HOST}:{args.port}/feedback/center")
         uvicorn.run(create_app(index=index, supervisor_caller=demo_supervisor.demo_caller,
-                               wizard_runners=demo_wizard.fake_runners(), feedback_caller=demo_feedback.demo_caller,
-                               feedback_patcher=demo_feedback.demo_patcher), host=HOST, port=args.port)
+                               wizard_runners={**demo_wizard.fake_runners(), "render": demo_review.fake_render()},
+                               feedback_caller=demo_feedback.demo_caller, feedback_patcher=demo_feedback.demo_patcher,
+                               review_hooks=demo_review.fake_hooks()), host=HOST, port=args.port)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

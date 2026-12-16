@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>검토 · 승인/수정/거부 · shorts_auto studio</title>
+  <link rel="stylesheet" href="/review/assets/review.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="back" id="wizLink" href="/dashboard">&larr; 위자드 렌더 단계</a>
+    <a class="back" id="dashLink" href="/dashboard">대시보드</a>
+    <div class="brand"><span class="brand-mark">R</span>검토 <small id="jobId"></small><span id="variantTag" class="vtag" hidden></span></div>
+    <div class="spacer"></div>
+    <a class="back" id="fbLink" href="/feedback/center">피드백 센터</a>
+    <div id="live" class="live" title="GET /events 실시간 연결"><i></i><span>연결 중</span></div>
+  </header>
+  <main class="wrap">
+    <section class="left">
+      <div id="gen" class="gen" hidden></div>
+      <div id="player" class="player-col"></div>
+    </section>
+    <section class="right" id="side" aria-live="polite"></section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/review/assets/review.js"></script>
+</body>
+</html>
