@@ -184,7 +184,7 @@ def gather(job_id: str, stage: str, index: Optional[Path] = None) -> Dict[str, A
         refs.append(a["id"])
     fbs = node["notes"]["feedback"]
     user_fb = [{"ref": f["id"], "status": f["status"], "text": f["text"], "applied_to": f.get("applied_to"),
-                "created_at": f.get("created_at")} for f in fbs if f.get("author") == "user" and f["status"] != feedback.APPLIED]
+                "created_at": f.get("created_at")} for f in fbs if f.get("author") == "user" and f["status"] != feedback.CLOSED]
     past = [{"ref": f["id"], "verdict": f.get("verdict"), "text": f["text"][:600], "created_at": f.get("created_at"),
              "user_reactions": [{"kind": r["kind"], "note": r.get("note", "")} for r in f.get("reactions", [])]}
             for f in fbs if f.get("author") == "supervisor"][-3:]

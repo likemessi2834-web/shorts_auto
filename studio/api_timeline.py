@@ -109,8 +109,18 @@ def approve(job_id: str, patch_id: str, request: Request, variant: Optional[str]
 @router.post("/patches/{patch_id}/revise")
 def revise(job_id: str, patch_id: str, body: ReviseIn, request: Request,
            variant: Optional[str] = None) -> Dict[str, Any]:
-    """수정: 재지시를 기록하고 base 리비전으로 되돌린다. 재지시 결과는 /patches로 다시 올린다."""
-    return _decision(job_id, request, variant, "revised", T.revise, patch_id, body.instruction)
+    """수정: 재지시를 기록하고 base 리비전으로 되돌린다. 재지시 결과는 /patches로 다시 올린다.
+    재지시는 연결된 피드백(source=timeline, 단계 approval)으로도 남는다 → 피드백 루프(#132), 응답에 feedback_id."""
+    import feedback_loop as FL
+    out = _decision(job_id, request, variant, "revised", T.revise, patch_id, body.instruction)
+    idx, bus, lock = _ctx(request, variant)
+    with lock:
+        fb = FL.link_feedback(job_id, "approval", body.instruction, "timeline",
+                              {"kind": "timeline", "patch_id": patch_id, "variant": variant}, idx)
+    if fb:
+        out["feedback_id"] = fb["id"]
+        bus.publish("feedback", job_id, action="linked", stage=fb["stage"], ids=[fb["id"]], status=fb["status"])
+    return out
 
 
 @router.post("/patches/{patch_id}/reject")

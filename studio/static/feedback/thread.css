@@ -1,0 +1,24 @@
+/* 피드백 루프 대화(thread) 공용 스타일 (#132). 대시보드·피드백 센터가 같이 쓴다. */
+.fbt { border-left: 3px solid #ffb44f; }
+.fbt.st-answered { border-left-color: #4f8cff; } .fbt.st-agreed { border-left-color: #a58bff; }
+.fbt.st-applying { border-left-color: #4f8cff; } .fbt.st-wait { border-left-color: #34c98a; }
+.fbt.st-closed { border-left-color: #555; opacity: .8; } .fbt.st-hold { border-left-color: #8a8f9c; opacity: .85; }
+.fbt-status { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 99px; background: rgba(255,255,255,.08); }
+.st-answered .fbt-status, .st-wait .fbt-status { background: rgba(255,180,79,.2); color: #ffb44f; }
+.fbt-src { font-size: 10.5px; color: #9a9ca8; border: 1px solid #3a3c45; border-radius: 99px; padding: 0 6px; }
+.fbt-thread { display: flex; flex-direction: column; gap: 6px; margin: 6px 0; }
+.fbt-turn { border-radius: 9px; padding: 6px 9px; font-size: 12.5px; background: rgba(255,255,255,.04); }
+.fbt-turn.claude { background: rgba(79,140,255,.08); border: 1px solid rgba(79,140,255,.25); }
+.fbt-turn.user { margin-left: 18px; background: rgba(255,109,90,.07); }
+.fbt-turn p { margin: 3px 0; white-space: pre-wrap; } .fbt-turn ul { margin: 3px 0 3px 16px; padding: 0; }
+.fbt-h { display: flex; gap: 6px; align-items: center; font-size: 11.5px; }
+.fbt-sub { font-size: 11px; color: #9a9ca8; margin-top: 4px; }
+.fbt-refs, .fbt-act { font-size: 11.5px; margin-top: 4px; } .fbt-refs code { font-size: 10.5px; }
+.fbt-st { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 6px; }
+.fbt-st.s-ok { background: rgba(52,201,138,.18); color: #34c98a; } .fbt-st.s-bad { background: rgba(255,93,93,.18); color: #ff8a80; }
+.fbt-st.s-warn { background: rgba(255,180,79,.18); color: #ffb44f; }
+.fbt-link { font-size: 11.5px; color: #8fb4ff; margin-right: 6px; }
+.fbt .row { display: flex; gap: 6px; align-items: center; margin-top: 6px; flex-wrap: wrap; }
+.mini.ok { background: rgba(52,201,138,.16); border-color: rgba(52,201,138,.5); }
+a.fbcenter-btn { color: inherit; text-decoration: none; }
+.fbcenter-btn b { background: #ffb44f; color: #222; border-radius: 99px; padding: 0 6px; font-size: 11px; margin-left: 4px; }

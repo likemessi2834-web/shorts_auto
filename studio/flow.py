@@ -19,7 +19,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import captures  # noqa: E402
 import feedback  # noqa: E402
 import jobs  # noqa: E402
-import notes  # noqa: E402
 import timeline as T  # noqa: E402
 import wizard  # noqa: E402
 from job_store import ROOT, JobError, load_index, media_root, read_json  # noqa: E402
@@ -347,20 +346,6 @@ def current_node(nodes: List[Dict[str, Any]]) -> Optional[str]:
     return done[-1]["id"] if done else None
 
 
-def attach_notes(job_id: str, index: Optional[Path], nodes: List[Dict[str, Any]]) -> None:
-    """노드마다 첨부·피드백(#128)과 배지 개수. 메모 파일이 깨져도 흐름 상태는 그대로 둔다."""
-    try:
-        atts, fbs, err = notes.list_attachments(job_id, None, index), feedback.list_feedback(job_id, index=index), None
-    except (JobError, OSError, ValueError) as e:
-        atts, fbs, err = [], [], f"메모 읽기 실패: {type(e).__name__}"
-    for n in nodes:
-        a = [x for x in atts if x.get("stage") == n["id"]]
-        f = [x for x in fbs if x.get("stage") == n["id"]]
-        u = [x for x in f if x.get("author") != "supervisor"]  # 감독 판정(#129)은 사용자 피드백 배지에 넣지 않는다
-        n["notes"] = {"attachments": a, "feedback": f, "error": err, "counts": {
-            "attachments": len(a), "feedback": len(u), "feedback_open": sum(x["status"] == feedback.OPEN for x in u)}}
-
-
 def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
     ctx = Ctx(job_id, index)
     nodes = []
@@ -370,7 +355,7 @@ def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
         except (JobError, OSError, ValueError, KeyError, TypeError) as e:
             node = _node(ERR, [], f"읽기 실패: {type(e).__name__}", error=str(e))
         nodes.append({"id": nid, "label": label, **node})
-    attach_notes(job_id, index, nodes)
+    feedback.attach_notes(job_id, index, nodes)  # 첨부·피드백 배지(#128·#132)
     return {"job_id": job_id, "channel": ctx.job["channel"], "date": job_id[-10:], "status": ctx.job["status"],
             "current": current_node(nodes), "nodes": nodes, "edges": EDGES}
 

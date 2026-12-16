@@ -5,7 +5,6 @@
   const { esc, fmtTime } = window.Graph;
   const $ = (id) => document.getElementById(id);
   const enc = encodeURIComponent;
-  const STATUSES = ["열림", "반영함", "보류"];
   const SVG = (d, s = 13) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   const IC = {
     clip: SVG('<path d="M21 12.5l-8.5 8.5a5 5 0 0 1-7-7L14 5.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4L15.5 8.6"/>'),
@@ -94,22 +93,16 @@
 
   // ---------- 피드백 탭 ----------
   function feedbackTab(node) {
+    // #132: 사용자 피드백은 피드백 루프 대화(FbThread: 응답 받기·반박·동의·반영·확인), 감독 판정은 감독 탭과 같은 요약
     const list = (node.notes && node.notes.feedback) || [];
-    const order = { "열림": 0, "보류": 1, "반영함": 2 };
-    const items = list.slice().sort((a, b) => (order[a.status] - order[b.status]) || (b.created_at || "").localeCompare(a.created_at || ""))
-      .map((f) => `<div class="box fb fb-${esc(f.status)}"><div class="box-h"><span>${f.author === "supervisor"
-        ? `<span class="tag t-rb">감독${f.verdict ? " · " + esc(f.verdict) : ""}</span>` : `<span class="tag t-대기">메모</span>`}
-        <span class="small muted">${esc(fmtTime(f.created_at))}</span></span>
-        <select class="in fbsel" data-act="fb-status" data-id="${esc(f.id)}">${STATUSES.map((s) =>
-          `<option${s === f.status ? " selected" : ""}>${s}</option>`).join("")}</select></div>
-        <p class="fb-text">${esc(f.text)}</p>
-        <div class="row"><input class="in grow" data-f="applied" value="${esc(f.applied_to || "")}" placeholder="반영한 곳 (패치·파일·링크)">
-        <button class="mini" data-act="fb-applied" data-id="${esc(f.id)}">저장</button></div>
-        ${f.history && f.history.length > 1 ? `<div class="small muted hist">${f.history.map((h) => `${esc(fmtTime(h.at))} ${esc(h.status)}`).join(" → ")}</div>` : ""}</div>`).join("");
-    const open = list.filter((f) => f.status === "열림").length;
-    return `<div class="sec"><h4>피드백 쓰기</h4><textarea class="in" rows="3" data-keep="fb-text" placeholder="이 단계에 대한 메모·수정 요청"></textarea>
+    const order = { "응답함": 0, "반영됨(확인 대기)": 1, "열림": 2, "합의": 3, "반영 중": 4, "보류": 5, "닫힘": 6 };
+    const jobId = opts.ctx().jobId;
+    const items = list.slice().sort((a, b) => ((order[a.status] ?? 9) - (order[b.status] ?? 9)) || (b.created_at || "").localeCompare(a.created_at || ""))
+      .map((f) => window.FbThread.box(f, { jobId })).join("");
+    const open = list.filter((f) => f.author !== "supervisor" && !["닫힘", "보류"].includes(f.status)).length;
+    return `<div class="sec"><h4>피드백 쓰기</h4><textarea class="in" rows="3" data-keep="fb-text" placeholder="이 단계에 대한 메모·수정 요청 (쓰고 나서 'Claude 응답 받기')"></textarea>
       <div class="row" style="justify-content:flex-end"><button class="mini pri" data-act="fb-add">${IC.chat}추가</button></div></div>
-      <div class="sec"><h4>피드백 ${list.length}개 · 열림 ${open}개</h4>${items || `<p class="muted">아직 없음</p>`}</div>`;
+      <div class="sec"><h4>피드백 ${list.length}개 · 진행 ${open}개 <a class="small" href="/feedback/center?job=${enc(jobId || "")}">피드백 센터에서 보기</a></h4>${items || `<p class="muted">아직 없음</p>`}</div>`;
   }
 
   // ---------- 서랍 ----------
@@ -192,7 +185,6 @@
       case "fb-add":
         if (await act(() => send("POST", `${jobBase}/${enc(c.stage)}/feedback`, { text: val(root, "fb-text") }), "피드백 추가")) clear(root, "fb-text");
         break;
-      case "fb-applied": await act(() => send("PUT", `${jobBase}/feedback/${enc(id)}`, { applied_to: field("applied") }), "저장"); break;
       case "lib-tag": lib.tag = lib.tag === b.dataset.tag ? "" : b.dataset.tag; loadLibrary(); break;
       case "lib-url":
         if (await act(() => send("POST", "/library/urls", { url: $("libUrl").value.trim(), tags: $("libTags").value.split(/[,\s]+/).filter(Boolean),
@@ -213,7 +205,6 @@
     root.addEventListener("change", (ev) => {
       const t = ev.target;
       if (t.dataset.pick) { uploadTo(t.dataset.pick, t.files, root); t.value = ""; }
-      if (t.dataset.act === "fb-status") act(() => send("PUT", `/jobs/${enc(opts.ctx().jobId)}/notes/feedback/${enc(t.dataset.id)}`, { status: t.value }), `상태: ${t.value}`);
     });
     root.addEventListener("dragover", (ev) => {
       if (![...ev.dataTransfer.types].includes("Files")) return;
@@ -236,6 +227,7 @@
     const panel = $("panel"), drawer = $("drawer");
     panel.dataset.dropDefault = "att"; drawer.dataset.dropDefault = "lib";
     wire(panel); wire(drawer);
+    window.FbThread.bind(panel, { refresh: () => opts.refresh(), toast, jobId: () => opts.ctx().jobId });
     $("drawerBtn").addEventListener("click", () => openDrawer());
     let qt = null;
     drawer.addEventListener("input", (ev) => {
