@@ -34,6 +34,7 @@ import json
 import re
 import shutil
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -80,12 +81,15 @@ class Runner:
     def call(self, name, *args, **kwargs):
         if not self.ready(name):
             return None
+        t0 = time.perf_counter()
         try:
             result = TOOLS[name].run(*args, **kwargs)
         except Exception as e:  # 도구 하나의 실패가 전체를 멈추지 않게 기록만 한다
-            self.tools[name] = {"status": "failed", "detail": f"{type(e).__name__}: {e}"}
+            self.tools[name] = {"status": "failed", "detail": f"{type(e).__name__}: {e}",
+                                "seconds": round(time.perf_counter() - t0, 1)}
             return None
-        self.tools[name] = {"status": "ran", "detail": TOOLS[name].available()[1]}
+        self.tools[name] = {"status": "ran", "detail": TOOLS[name].available()[1],
+                            "seconds": round(time.perf_counter() - t0, 1)}  # #118: 모듈별 소요 시간
         return result
 
 

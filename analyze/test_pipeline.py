@@ -197,6 +197,12 @@ class TestCues(Base):
         env = [-30.0] * 100 + [-70.0] * 40 + [-30.0] * 3 + [-70.0] * 8 + [-30.0] * 49
         self.assertEqual(len([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"]), 1)
 
+    def test_sound_cut_tolerates_brief_dip_before(self):  # #118: 07 9.6초 — 끊기기 0.5초 전 한 블록이 얕게 빠져도 BGM이 이어지던 것
+        env = [-30.0] * 100 + [-56.0] * 2 + [-45.0] * 2 + [-28.0] * 6 + [-70.0] * 10 + [-30.0] * 80
+        self.assertEqual([e["at"] for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"], [5.5])
+        env = [-30.0] * 100 + [-28.0] * 2 + [-56.0] * 2 + [-28.0] * 2 + [-56.0] * 2 + [-28.0] * 2 + [-70.0] * 10 + [-30.0] * 80  # 두 블록이 빠지면 아님
+        self.assertEqual([e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "sound_cut"], [])
+
     def test_sustained_texture_between_bgm(self):  # #114: BGM이 빠진 틈의 질감 소리(10번 7.5~9.95초)
         env = [-22.0] * 60 + [-40.0, -44.0, -38.0, -42.0, -39.0] * 8 + [-22.0] * 60
         pts = [e for e in cues.detect_sfx(env, 0.05) if e["kind"] == "point_sfx"]
@@ -369,6 +375,9 @@ class TestPipeline(Base):
         self.assertIn("point_sfx", {e["kind"] for e in a["sfx_timeline"]})
         self.assertEqual(a["variations"][0]["element"], "desaturate")
         self.assertEqual(set(report["tools"]), set(pipeline.TOOLS))
+        for name, t in report["tools"].items():  # #118: 실행한 도구는 소요 시간(초)이 남는다
+            if t["status"] == "ran":
+                self.assertGreaterEqual(t["seconds"], 0, name)
         self.assertTrue(all(t["status"] == "ran" for t in report["tools"].values()))
         self.assertEqual(a["pending"], PARTIAL)
 

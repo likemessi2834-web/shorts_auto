@@ -130,6 +130,15 @@ class RedTextTest(unittest.TestCase):
         self.assertEqual(screen.detect_red_text(self.frames(solid=True)), [])
         self.assertEqual(screen.detect_red_text(self.frames(span=(0, 0))), [])
 
+    def test_spread_vertical_and_edge_red_are_not(self):  # #118: 음식·후미등처럼 세로로 퍼진 빨강, 화면 끝에 걸친 빨강
+        spread = np.full((20, H, W, 3), 90, np.uint8)
+        for k in range(0, 100, 20):  # 세로로 넓게 흩어진 가는 빨강 선들
+            spread[:, 70 + k:72 + k, 70:76] = (255, 0, 0)
+        self.assertEqual(screen.detect_red_text(spread), [])
+        edge = np.full((20, H, W, 3), 90, np.uint8)
+        edge[:, 160:176, 2:6] = (255, 0, 0)  # x≈4, 가는 세로 획
+        self.assertEqual(screen.detect_red_text(edge), [])
+
 
 class RunAndPipelineTest(unittest.TestCase):
     def test_run_combines_detectors(self):
