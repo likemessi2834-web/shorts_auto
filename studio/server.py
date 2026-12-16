@@ -1,6 +1,8 @@
 """studio 로컬 FastAPI 서버 (T-18, #93): job·요소 전이, 타임라인 3지선다·Rollback, 위자드 위치, 캡처 업로드, SSE.
 
 실행: 저장소 루트에서 `python studio/server.py [--port 8765]` → http://127.0.0.1:8765/docs (OpenAPI)
+      흐름 대시보드(#126): http://127.0.0.1:8765/dashboard
+      `--demo`: 임시 폴더에 예시 job 3개를 만들어 그것만 보여 준다(실제 media/는 건드리지 않음, 끝나면 지움).
 - 127.0.0.1에만 묶는다. 인증 없음(로컬 전용). Host 헤더는 127.0.0.1·localhost만 받는다(DNS 리바인딩 방지).
   CORS는 와일드카드 없이 로컬 UI 출처(ORIGINS)만 허용한다.
 - 로직은 jobs.py·timeline.py·wizard.py·captures.py에 있고, 여기서는 HTTP로 옮기기만 한다.
@@ -13,7 +15,9 @@ from __future__ import annotations
 
 import argparse
 import re
+import shutil
 import sys
+import tempfile
 import threading
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional
@@ -21,6 +25,7 @@ from typing import Any, Callable, Dict, List, Optional
 from fastapi import FastAPI, File, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
@@ -30,6 +35,8 @@ import events  # noqa: E402
 import jobs  # noqa: E402
 import wizard  # noqa: E402
 from api_channels import router as channels_router  # noqa: E402
+from api_flow import DASHBOARD_DIR  # noqa: E402
+from api_flow import router as flow_router  # noqa: E402
 from api_inbox import router as inbox_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
 from job_store import JobError  # noqa: E402
@@ -110,6 +117,8 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.include_router(timeline_router)
     app.include_router(channels_router)
     app.include_router(inbox_router)
+    app.include_router(flow_router)
+    app.mount("/dashboard/assets", StaticFiles(directory=DASHBOARD_DIR), name="dashboard-assets")
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus
     lock = app.state.lock
@@ -241,8 +250,21 @@ def main(argv: Optional[List[str]] = None) -> None:
 
     ap = argparse.ArgumentParser(description="shorts_auto studio 로컬 서버 (127.0.0.1 전용)")
     ap.add_argument("--port", type=int, default=PORT)
+    ap.add_argument("--demo", action="store_true", help="임시 폴더의 예시 job으로 실행(실제 media/ 안 씀)")
     args = ap.parse_args(argv)
-    uvicorn.run(app, host=HOST, port=args.port)
+    if not args.demo:
+        uvicorn.run(app, host=HOST, port=args.port)
+        return
+    import demo
+
+    tmp = Path(tempfile.mkdtemp(prefix="studio-demo-"))
+    try:
+        index = demo.seed(tmp / "media")
+        print(f"[demo] 예시 job {len(jobs.load_index(index))}개 → {index.parent}")
+        print(f"[demo] http://{HOST}:{args.port}/dashboard")
+        uvicorn.run(create_app(index=index), host=HOST, port=args.port)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == "__main__":
