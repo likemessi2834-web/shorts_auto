@@ -73,11 +73,12 @@
     const thread = (f.thread || []).filter((t, i) => !(i === 0 && t.kind === "feedback"));
     const link = f.link || {};
     const linkTxt = link.kind === "wizard" ? `위자드 ${link.step} ${link.action === "swap" ? "교체" : "반려"}`
-      : link.kind === "timeline" ? `패치 ${link.patch_id} 수정 지시` : link.kind === "supervisor" ? `감독 판정 ${link.fb_id} 반대` : "";
+      : link.kind === "timeline" ? `패치 ${link.patch_id} ${link.action === "reject" ? "거부 사유" : "수정 지시"}` : link.kind === "supervisor" ? `감독 판정 ${link.fb_id} 반대` : "";
     return `<div class="box fbt st-${ST_CLS[f.status] || "open"}" data-fb-id="${esc(f.id)}" data-fb-job="${esc(f.job_id || o.jobId || "")}">` +
       `<div class="box-h"><span><span class="fbt-status">${esc(f.status)}</span> <span class="fbt-src">${esc(SRC[f.source] || f.source)}</span>` +
       `${o.showJob ? ` <code>${esc(f.job_id)}</code>` : ""} <span class="muted small">${esc(f.stage)} · ${esc(fmt(f.created_at))}</span></span>` +
-      `${linkTxt ? `<span class="small muted">${esc(linkTxt)}</span>` : ""}</div>` +
+      `${linkTxt ? `<span class="small muted">${esc(linkTxt)}</span>` : ""}` +
+      `${link.kind === "timeline" ? ` <a class="small" href="/studio/${encodeURIComponent(f.job_id || o.jobId || "")}/review${link.variant ? "?variant=" + encodeURIComponent(link.variant) : ""}">검토 화면 →</a>` : ""}</div>` +
       `<p class="fb-text">${esc(f.text)}</p>${thread.length ? `<div class="fbt-thread">${thread.map(turn).join("")}</div>` : ""}${controls(f)}</div>`;
   }
 

@@ -268,3 +268,16 @@ def final_approve(job_id: str, index: Optional[Path] = None, variant: Optional[s
     tl["approved_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     _save(job_id, tl, index, variant)
     return tl
+
+
+def restore_exact(job_id: str, before: Dict[str, Any], expected_now: Dict[str, Any],
+                  index: Optional[Path] = None, variant: Optional[str] = None) -> Dict[str, Any]:
+    """검토 화면의 Revoke(승인 취소, #137): 현재 timeline.json이 expected_now(승인 직후 판) 그대로일 때만
+    before(승인 직전 판)를 한 글자도 다르지 않게 되돌려 쓴다. 그 사이 다른 결정이 있었으면 JobError('이미 바뀜 … 불가').
+    스냅샷·패치 이력은 건드리지 않는다(승인은 둘 다 새로 만들지 않는다)."""
+    _check_job(job_id, index)
+    cur = get_timeline(job_id, index, variant)
+    if cur != expected_now:
+        raise JobError(f"{_label(job_id, variant)}: 승인 뒤 타임라인이 이미 바뀌어 승인 취소 불가")
+    _save(job_id, copy.deepcopy(before), index, variant)
+    return get_timeline(job_id, index, variant)

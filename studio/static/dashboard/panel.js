@@ -45,7 +45,7 @@
     return head + sec(`패치 이력 ${t.patches.length}건 (최근 순)`, patches) + sec("Rollback", rbs);
   }
 
-  function jobDetail(n) {
+  function jobDetail(n, jobId) {
     const d = n.detail || {};
     let h = "";
     if (d.error) h += sec("오류", `<p class="reason">${esc(d.error)}</p>`);
@@ -66,6 +66,7 @@
     if (d.alignment) h += sec("정렬", d.alignment.length ? files(d.alignment) : `<p class="muted">alignment.json 없음</p>`);
     if (d.timeline) h += timeline(d.timeline);
     if (d.variants) h += d.variants.map((v) => sec(`B버전 · ${v.variant}`, `<div class="box"><div class="box-h">${esc(v.variant)}${pill(v.status)}</div>` +
+      `<a class="wizlink" href="/studio/${encodeURIComponent(jobId)}/review?variant=${encodeURIComponent(v.variant)}">B 검토 화면 열기 →</a>` +
       (v.record ? kv([["변주", esc((v.record.variation || {}).description || (v.record.variation || {}).type || "")],
         ["A/B 상태", esc(v.record.status || "")], ["만든 시각", esc(fmtTime(v.record.created_at))]]) : "") +
       "</div>" + timeline(v.timeline) + files(v.files))).join("");
@@ -133,6 +134,12 @@
     return step ? `<a class="wizlink" href="/studio/${encodeURIComponent(jobId)}?step=${encodeURIComponent(step)}">위자드에서 열기 →</a>` : "";
   }
 
+  // 렌더·3지선다 노드 → 9:16 검토 화면 (#137)
+  function reviewLink(node, jobId) {
+    return node.id === "render" || node.id === "approval" || node.id === "ab"
+      ? `<a class="wizlink" href="/studio/${encodeURIComponent(jobId)}/review">검토 화면 열기 →</a>` : "";
+  }
+
   function show(panel, head, body, node, ctx, tabs) {
     const overview = ctx.mode === "overview";
     const meta = overview ? "" : `<div class="row small muted" style="margin-top:6px">${pill(node.status)}` +
@@ -142,7 +149,7 @@
     head.innerHTML = `<div class="icon" style="background:${COLORS[node.id]}">${ICONS[node.id] || ""}</div>` +
       `<div><div class="title">${esc(node.label)}</div><div class="small muted">${esc(overview ? "전체 보기" : ctx.jobId)}</div>${meta}` +
       `${!overview && node.summary ? `<div class="small" style="margin-top:6px">${esc(node.summary)}</div>` : ""}` +
-      `${overview ? "" : wizLink(node, ctx.jobId)}</div>` +
+      `${overview ? "" : wizLink(node, ctx.jobId) + reviewLink(node, ctx.jobId)}</div>` +
       `<button class="panel-close" title="닫기" data-close>×</button>`;
     tabs.innerHTML = tabsHtml(node, ctx);
     tabs.hidden = overview;
@@ -151,7 +158,7 @@
       body.innerHTML = tab === "attach" ? window.Notes.attachTab(node, ctx)
         : tab === "feedback" ? window.Notes.feedbackTab(node, ctx)
           : tab === "supervisor" ? window.Supervisor.tab(node, ctx)
-          : overview ? overviewDetail(node, ctx.jobs) : jobDetail(node);
+          : overview ? overviewDetail(node, ctx.jobs) : jobDetail(node, ctx.jobId);
     });
     panel.classList.add("open");
   }
