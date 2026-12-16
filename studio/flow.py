@@ -351,8 +351,9 @@ def attach_notes(job_id: str, index: Optional[Path], nodes: List[Dict[str, Any]]
     for n in nodes:
         a = [x for x in atts if x.get("stage") == n["id"]]
         f = [x for x in fbs if x.get("stage") == n["id"]]
+        u = [x for x in f if x.get("author") != "supervisor"]  # 감독 판정(#129)은 사용자 피드백 배지에 넣지 않는다
         n["notes"] = {"attachments": a, "feedback": f, "error": err, "counts": {
-            "attachments": len(a), "feedback": len(f), "feedback_open": sum(x["status"] == feedback.OPEN for x in f)}}
+            "attachments": len(a), "feedback": len(u), "feedback_open": sum(x["status"] == feedback.OPEN for x in u)}}
 
 
 def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:

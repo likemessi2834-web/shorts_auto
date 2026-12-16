@@ -9,6 +9,7 @@ seed(<임시 media 폴더>)는 그 폴더에만 쓴다(실제 저장소 media/�
 - discovery-shop-<D-1>: 렌더 + 3지선다(승인·거부·수정·Rollback 뒤 새 패치) + 최종 승인, 업로드 전
 - soldout-item-<D>:     연출 위자드 중간 — 자막 2개 선택, 효과음 후보 준비, BGM 재생성(반려 사유), 나머지 대기
 노드별 첨부·피드백(#128): 작은 png·txt·wav, URL, 서랍 자료 2개(png·URL)와 그 연결, 피드백(열림·반영함·보류).
+감독 판정·동의/반대·놓친 문제·개선안(#129): demo_supervisor.py (가짜 호출자, Claude 안 부름).
 """
 from __future__ import annotations
 
@@ -28,9 +29,12 @@ from typing import Any, Dict, Iterator, List, Optional, Tuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import captures  # noqa: E402
+import demo_supervisor  # noqa: E402
 import feedback  # noqa: E402
 import jobs  # noqa: E402
 import notes  # noqa: E402
+import supervisor_checklist  # noqa: E402
+import supervisor_rsi  # noqa: E402
 import timeline as T  # noqa: E402
 import wizard  # noqa: E402
 from job_store import DEFAULT_INDEX, SCHEMAS, write_json_atomic  # noqa: E402
@@ -61,7 +65,7 @@ def _fake_time(clock: Clock) -> Iterator[None]:
         def now(cls, tz=None):
             return clock.t.astimezone(tz) if tz else clock.t
 
-    saved = [(m, m.now) for m in (jobs, T, wizard, notes, feedback)]
+    saved = [(m, m.now) for m in (jobs, T, wizard, notes, feedback, supervisor_rsi, supervisor_checklist)]
     for m, _ in saved:
         m.now = clock.iso
     T.datetime = _DT
@@ -284,6 +288,7 @@ def seed(media_dir: Path, today: Optional[date] = None) -> Path:
         jobs.reject_all(j3, "BGM", "너무 잔잔함, 더 경쾌하게", index=index)
         wizard.set_step(j3, "효과음", index)
         seed_notes(index, j1, j2, j3, clock)
+        demo_supervisor.seed(index, j1, j2, j3, clock)
     return index
 
 

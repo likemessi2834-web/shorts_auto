@@ -7,7 +7,7 @@
   CORS는 와일드카드 없이 로컬 UI 출처(ORIGINS)만 허용한다.
 - 로직은 jobs.py·timeline.py·wizard.py·captures.py에 있고, 여기서는 HTTP로 옮기기만 한다.
 - JobError → 404(없음) / 409(지금 상태와 충돌) / 422(잘못된 입력), 캡처·첨부 크기 초과 → 413.
-- 노드별 첨부·피드백·참고 자료 서랍(#128): api_notes.py.
+- 노드별 첨부·피드백·참고 자료 서랍(#128): api_notes.py. 감독 에이전트·감독 RSI(#129): api_supervisor.py (Claude 실패 → 502).
 - 바꾸는 요청은 프로세스 안 잠금 하나로 차례대로 처리하고(index.json 읽고-고치고-쓰기 경합 방지),
   성공하면 events.Broadcaster로 알린다 → GET /events (SSE).
 - 테스트·다른 media 폴더: create_app(index=<임시 media/index.json>).
@@ -40,6 +40,7 @@ from api_flow import DASHBOARD_DIR  # noqa: E402
 from api_flow import router as flow_router  # noqa: E402
 from api_inbox import router as inbox_router  # noqa: E402
 from api_notes import router as notes_router  # noqa: E402
+from api_supervisor import router as supervisor_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
 from job_store import JobError  # noqa: E402
 from notes import NotFound as NoteNotFound  # noqa: E402
@@ -102,7 +103,8 @@ def _job_out(job_id: str, job: Dict[str, Any]) -> Dict[str, Any]:
 
 def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
                origins: Optional[List[str]] = None, caller: Optional[Callable[..., dict]] = None,
-               channel_paths: Optional[Dict[str, Path]] = None) -> FastAPI:
+               channel_paths: Optional[Dict[str, Path]] = None,
+               supervisor_caller: Optional[Callable[..., dict]] = None) -> FastAPI:
     app = FastAPI(title="shorts_auto studio", version="1.0.0",
                   description="로컬 제작 스튜디오 API (T-18). 127.0.0.1 전용.")
     app.state.index = Path(index) if index else None
@@ -110,6 +112,7 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.state.bus = events.Broadcaster()
     app.state.lock = threading.RLock()
     app.state.caller = caller  # 인박스 캡처 읽기용 Claude 호출자(None이면 기본 창구, 테스트는 가짜)
+    app.state.supervisor_caller = supervisor_caller  # 감독 검토·개선안용(None이면 기본 창구, 테스트는 가짜)
     app.state.channel_paths = channel_paths  # 테스트용 {"channels": Path, "accounts": Path}
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS)
     app.add_middleware(CORSMiddleware, allow_origins=origins if origins is not None else ORIGINS,
@@ -124,6 +127,7 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.include_router(inbox_router)
     app.include_router(flow_router)
     app.include_router(notes_router)
+    app.include_router(supervisor_router)
     app.mount("/dashboard/assets", StaticFiles(directory=DASHBOARD_DIR), name="dashboard-assets")
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus
@@ -268,7 +272,9 @@ def main(argv: Optional[List[str]] = None) -> None:
         index = demo.seed(tmp / "media")
         print(f"[demo] 예시 job {len(jobs.load_index(index))}개 → {index.parent}")
         print(f"[demo] http://{HOST}:{args.port}/dashboard")
-        uvicorn.run(create_app(index=index), host=HOST, port=args.port)
+        import demo_supervisor  # 데모의 감독 버튼은 가짜 호출자(Claude 안 부름)
+
+        uvicorn.run(create_app(index=index, supervisor_caller=demo_supervisor.demo_caller), host=HOST, port=args.port)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

@@ -125,11 +125,13 @@ def add_reaction(job_id: str, fb_id: str, kind: str, note: str = "", by: str = "
 
 
 def stage_counts(job_id: str, index: Optional[Path] = None) -> Dict[str, Dict[str, int]]:
-    """단계별 {attachments, feedback, feedback_open}. 대시보드 배지·overview 집계용(읽기 전용)."""
+    """단계별 {attachments, feedback, feedback_open}(사용자 피드백만). 대시보드 배지·overview 집계용(읽기 전용)."""
     out: Dict[str, Dict[str, int]] = {}
     for a in notes._load(notes.attachments_path(job_id, index))["items"]:
         out.setdefault(a.get("stage"), {"attachments": 0, "feedback": 0, "feedback_open": 0})["attachments"] += 1
     for f in notes._load(feedback_path(job_id, index))["items"]:
+        if f.get("author") == "supervisor":  # 감독 판정(#129)은 사용자 피드백 개수에서 뺀다
+            continue
         c = out.setdefault(f.get("stage"), {"attachments": 0, "feedback": 0, "feedback_open": 0})
         c["feedback"] += 1
         c["feedback_open"] += f.get("status") == OPEN
