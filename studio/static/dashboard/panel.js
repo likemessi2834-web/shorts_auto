@@ -1,4 +1,4 @@
-/* 오른쪽 상세 패널: 노드 하나의 결과물·이력 (#126). 전역 Panel. 읽기 전용. */
+/* 오른쪽 상세 패널: 노드 하나의 결과물·이력 (#126), 탭 상세|첨부|피드백 (#128). 전역 Panel. */
 (function () {
   "use strict";
   const { esc, pill, fmtTime, fmtDur, ICONS, COLORS, STATUS } = window.Graph;
@@ -88,12 +88,36 @@
     const here = jobs.filter((j) => j.current === n.id);
     const list = (arr) => arr.map((j) => `<div class="box"><div class="box-h"><span class="joblink" data-job="${esc(j.id)}">${esc(j.id)}</span>` +
       `${pill(j.statuses[n.id])}</div><div class="muted small">${esc(j.channel)} · ${esc(j.date)} · job ${esc(j.status)}</div></div>`).join("");
+    const fb = jobs.filter((j) => j.feedback_open).map((j) => [esc(j.id), `열린 피드백 ${j.feedback_open}`]);
     return sec("상태별 job 수", kv(rows) || `<p class="muted">job 없음</p>`) +
+      (n.feedback_open ? sec(`열린 피드백 ${n.feedback_open}개 (이 단계)`, `<p class="small muted">job을 열어 '피드백' 탭에서 확인</p>`) : "") +
+      sec("열린 피드백 (전체 job)", kv(fb) || `<p class="muted">없음</p>`) +
       sec(`여기 머무는 job ${here.length}개`, list(here) || `<p class="muted">없음</p>`) +
       sec("최근 job 전체", list(jobs));
   }
 
-  function show(panel, head, body, node, ctx) {
+  // 탭: 상세 | 첨부 | 피드백 (#128). job 화면에서만 첨부·피드백.
+  function tabsHtml(node, ctx) {
+    if (ctx.mode === "overview") return "";
+    const c = (node.notes && node.notes.counts) || {};
+    const t = (id, label, n, hot) => `<button class="ptab${ctx.tab === id ? " on" : ""}" data-tab="${id}">${label}` +
+      `${n ? `<span class="cnt${hot ? " hot" : ""}">${n}</span>` : ""}</button>`;
+    return t("detail", "상세") + t("attach", `${window.Notes.IC.clip}첨부`, c.attachments) +
+      t("feedback", `${window.Notes.IC.chat}피드백`, c.feedback_open, true);
+  }
+
+  // 다시 그려도 쓰던 입력값·포커스·열린 편집 상자는 남긴다
+  function keepInputs(body, render) {
+    const vals = {}, act = document.activeElement, focus = act && body.contains(act) && act.dataset.keep;
+    body.querySelectorAll("[data-keep]").forEach((el) => { vals[el.dataset.keep] = el.value; });
+    const opened = [...body.querySelectorAll("details.edit[open] [data-id]")].map((el) => el.dataset.id);
+    render();
+    body.querySelectorAll("[data-keep]").forEach((el) => { if (vals[el.dataset.keep]) el.value = vals[el.dataset.keep]; });
+    opened.forEach((id) => { const el = body.querySelector(`details.edit [data-id="${id}"]`); if (el) el.closest("details").open = true; });
+    if (focus) { const el = body.querySelector(`[data-keep="${focus}"]`); if (el) el.focus(); }
+  }
+
+  function show(panel, head, body, node, ctx, tabs) {
     const overview = ctx.mode === "overview";
     const meta = overview ? "" : `<div class="row small muted" style="margin-top:6px">${pill(node.status)}` +
       `${node.started_at ? `<span>시작 ${esc(fmtTime(node.started_at))}</span>` : ""}` +
@@ -103,7 +127,14 @@
       `<div><div class="title">${esc(node.label)}</div><div class="small muted">${esc(overview ? "전체 보기" : ctx.jobId)}</div>${meta}` +
       `${!overview && node.summary ? `<div class="small" style="margin-top:6px">${esc(node.summary)}</div>` : ""}</div>` +
       `<button class="panel-close" title="닫기" data-close>×</button>`;
-    body.innerHTML = overview ? overviewDetail(node, ctx.jobs) : jobDetail(node);
+    tabs.innerHTML = tabsHtml(node, ctx);
+    tabs.hidden = overview;
+    const tab = overview ? "detail" : ctx.tab;
+    keepInputs(body, () => {
+      body.innerHTML = tab === "attach" ? window.Notes.attachTab(node, ctx)
+        : tab === "feedback" ? window.Notes.feedbackTab(node, ctx)
+          : overview ? overviewDetail(node, ctx.jobs) : jobDetail(node);
+    });
     panel.classList.add("open");
   }
 

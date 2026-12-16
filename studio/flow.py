@@ -5,7 +5,7 @@
 
 상태(STATUSES): 대기 · 진행 · 완료 · 오류 · 준비 중(아직 구현 안 된 단계, 기록이 생기면 바뀐다).
 근거는 모두 이미 있는 저장소·파일이다: media/index.json(jobs), media/<job>/ 아래 plan.json·요소 폴더·timeline/·ab/·
-렌더/·믹스/·captures/·wizard.json, media/inbox.json. 시각은 기록 안의 시각(이력·패치·승인)과 파일 수정 시각에서 뽑는다.
+렌더/·믹스/·captures/·wizard.json, media/inbox.json, 노드별 첨부·피드백 notes/(#128). 시각은 기록 안의 시각(이력·패치·승인)과 파일 수정 시각에서 뽑는다.
 노드 하나를 읽다 실패하면(깨진 JSON 등) 그 노드만 '오류'로 두고 나머지는 계속 계산한다.
 """
 from __future__ import annotations
@@ -17,7 +17,9 @@ from typing import Any, Callable, Dict, Iterable, List, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import captures  # noqa: E402
+import feedback  # noqa: E402
 import jobs  # noqa: E402
+import notes  # noqa: E402
 import timeline as T  # noqa: E402
 import wizard  # noqa: E402
 from job_store import ROOT, JobError, load_index, media_root, read_json  # noqa: E402
@@ -340,6 +342,19 @@ def current_node(nodes: List[Dict[str, Any]]) -> Optional[str]:
     return done[-1]["id"] if done else None
 
 
+def attach_notes(job_id: str, index: Optional[Path], nodes: List[Dict[str, Any]]) -> None:
+    """노드마다 첨부·피드백(#128)과 배지 개수. 메모 파일이 깨져도 흐름 상태는 그대로 둔다."""
+    try:
+        atts, fbs, err = notes.list_attachments(job_id, None, index), feedback.list_feedback(job_id, index=index), None
+    except (JobError, OSError, ValueError) as e:
+        atts, fbs, err = [], [], f"메모 읽기 실패: {type(e).__name__}"
+    for n in nodes:
+        a = [x for x in atts if x.get("stage") == n["id"]]
+        f = [x for x in fbs if x.get("stage") == n["id"]]
+        n["notes"] = {"attachments": a, "feedback": f, "error": err, "counts": {
+            "attachments": len(a), "feedback": len(f), "feedback_open": sum(x["status"] == feedback.OPEN for x in f)}}
+
+
 def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
     ctx = Ctx(job_id, index)
     nodes = []
@@ -349,6 +364,7 @@ def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
         except (JobError, OSError, ValueError, KeyError, TypeError) as e:
             node = _node(ERR, [], f"읽기 실패: {type(e).__name__}", error=str(e))
         nodes.append({"id": nid, "label": label, **node})
+    attach_notes(job_id, index, nodes)
     return {"job_id": job_id, "channel": ctx.job["channel"], "date": job_id[-10:], "status": ctx.job["status"],
             "current": current_node(nodes), "nodes": nodes, "edges": EDGES}
 
@@ -357,17 +373,22 @@ def overview(index: Optional[Path] = None, limit: int = 20) -> Dict[str, Any]:
     """최근 job(날짜 내림차순 limit개)이 노드마다 어떤 상태로 몇 개 있는지, 지금 어느 노드에 머무는지."""
     ids = sorted(load_index(index), key=lambda j: (j[-10:], j), reverse=True)[:max(limit, 0)]
     counts = {nid: {s: 0 for s in STATUSES} for nid, _ in NODES}
+    fb_open = {nid: 0 for nid, _ in NODES}
     here: Dict[str, List[str]] = {nid: [] for nid, _ in NODES}
     out_jobs = []
     for j in ids:
         f = job_flow(j, index)
         for n in f["nodes"]:
             counts[n["id"]][n["status"]] += 1
+            fb_open[n["id"]] += n["notes"]["counts"]["feedback_open"]
         if f["current"]:
             here[f["current"]].append(j)
         cur = next((n for n in f["nodes"] if n["id"] == f["current"]), None)
         out_jobs.append({"id": j, "channel": f["channel"], "date": f["date"], "status": f["status"],
                          "current": f["current"], "current_status": cur["status"] if cur else None,
-                         "statuses": {n["id"]: n["status"] for n in f["nodes"]}})
-    nodes = [{"id": nid, "label": label, "counts": counts[nid], "here": here[nid]} for nid, label in NODES]
-    return {"total": len(out_jobs), "jobs": out_jobs, "nodes": nodes, "edges": EDGES}
+                         "statuses": {n["id"]: n["status"] for n in f["nodes"]},
+                         "feedback_open": sum(n["notes"]["counts"]["feedback_open"] for n in f["nodes"])})
+    nodes = [{"id": nid, "label": label, "counts": counts[nid], "here": here[nid], "feedback_open": fb_open[nid]}
+             for nid, label in NODES]
+    return {"total": len(out_jobs), "jobs": out_jobs, "nodes": nodes, "edges": EDGES,
+            "feedback_open": sum(fb_open.values())}

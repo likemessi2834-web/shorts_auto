@@ -86,6 +86,18 @@
     };
   }
 
+  // 첨부·열린 피드백 배지 (#128)
+  const B = (d) => `<svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const CLIP = B('<path d="M21 12.5l-8.5 8.5a5 5 0 0 1-7-7L14 5.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4L15.5 8.6"/>');
+  const CHAT = B('<path d="M4 5h16v11H9l-5 4z"/>');
+  function badges(n, overview) {
+    const c = overview ? { feedback_open: n.feedback_open } : (n.notes && n.notes.counts) || {};
+    let h = "";
+    if (c.attachments) h += `<span class="badge b-att" title="첨부 ${c.attachments}개">${CLIP}${c.attachments}</span>`;
+    if (c.feedback_open) h += `<span class="badge b-fb" title="열린 피드백 ${c.feedback_open}개">${CHAT}${c.feedback_open}</span>`;
+    return h ? `<div class="badges">${h}</div>` : "";
+  }
+
   function render(container, data, opts) {
     const overview = opts.mode === "overview";
     const total = overview ? data.total : 0;
@@ -101,7 +113,7 @@
         <div class="head"><div class="icon" style="background:${COLORS[n.id] || "#555"}">${ICONS[n.id] || ""}</div>
           <div><div class="step">STEP ${c.step}</div><div class="title">${esc(n.label)}</div></div></div>
         <div class="meta">${c.pill}<span class="time">${esc(c.time)}</span></div>
-        <div class="summary" title="${esc(c.summary)}">${esc(c.summary)}</div>${c.extra}</div>`;
+        <div class="summary" title="${esc(c.summary)}">${esc(c.summary)}</div>${c.extra}${badges(n, overview)}</div>`;
     }).join("");
   }
 

@@ -5,7 +5,7 @@
 - 프로세스 안에서만 돈다(서버 1개 가정). 지난 이벤트는 다시 보내지 않는다: 다시 연결하면 GET으로 상태를 읽는다.
 - 느린 구독자는 큐가 차면 가장 오래된 이벤트를 버린다(서버를 막지 않는다).
 
-이벤트 모양: {"id": <1부터 증가>, "type": "job"|"element"|"timeline"|"wizard"|"capture"|"selection"|"inbox",
+이벤트 모양: {"id": <1부터 증가>, "type": "job"|"element"|"timeline"|"wizard"|"capture"|"selection"|"inbox"|"note",
               "job_id": ..., "action": ..., (타입별 추가 필드), "at": <로컬 ISO 시각>}
 SSE 한 건: "id: <id>\\nevent: <type>\\ndata: <JSON>\\n\\n", 하트비트: ": ping\\n\\n"
 """
