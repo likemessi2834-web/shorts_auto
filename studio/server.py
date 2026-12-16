@@ -6,7 +6,8 @@
 - 127.0.0.1에만 묶는다. 인증 없음(로컬 전용). Host 헤더는 127.0.0.1·localhost만 받는다(DNS 리바인딩 방지).
   CORS는 와일드카드 없이 로컬 UI 출처(ORIGINS)만 허용한다.
 - 로직은 jobs.py·timeline.py·wizard.py·captures.py에 있고, 여기서는 HTTP로 옮기기만 한다.
-- JobError → 404(없음) / 409(지금 상태와 충돌) / 422(잘못된 입력), 캡처 크기 초과 → 413.
+- JobError → 404(없음) / 409(지금 상태와 충돌) / 422(잘못된 입력), 캡처·첨부 크기 초과 → 413.
+- 노드별 첨부·피드백·참고 자료 서랍(#128): api_notes.py.
 - 바꾸는 요청은 프로세스 안 잠금 하나로 차례대로 처리하고(index.json 읽고-고치고-쓰기 경합 방지),
   성공하면 events.Broadcaster로 알린다 → GET /events (SSE).
 - 테스트·다른 media 폴더: create_app(index=<임시 media/index.json>).
@@ -38,8 +39,10 @@ from api_channels import router as channels_router  # noqa: E402
 from api_flow import DASHBOARD_DIR  # noqa: E402
 from api_flow import router as flow_router  # noqa: E402
 from api_inbox import router as inbox_router  # noqa: E402
+from api_notes import router as notes_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
 from job_store import JobError  # noqa: E402
+from notes import NotFound as NoteNotFound  # noqa: E402
 
 HOST = "127.0.0.1"
 PORT = 8765
@@ -55,6 +58,8 @@ _CONFLICT = re.compile(r"대기 중인 패치|잘못된 전이|완료된 job|이
 def status_for(err: JobError) -> int:
     if isinstance(err, captures.CaptureTooLarge):
         return 413
+    if isinstance(err, NoteNotFound):
+        return 404
     msg = str(err)
     if _NOT_FOUND.search(msg):
         return 404
@@ -108,7 +113,7 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.state.channel_paths = channel_paths  # 테스트용 {"channels": Path, "accounts": Path}
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS)
     app.add_middleware(CORSMiddleware, allow_origins=origins if origins is not None else ORIGINS,
-                       allow_methods=["GET", "POST", "PUT"], allow_headers=["Content-Type"])
+                       allow_methods=["GET", "POST", "PUT", "DELETE"], allow_headers=["Content-Type"])
 
     @app.exception_handler(JobError)
     async def _job_error(request: Request, err: JobError) -> JSONResponse:
@@ -118,6 +123,7 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
     app.include_router(channels_router)
     app.include_router(inbox_router)
     app.include_router(flow_router)
+    app.include_router(notes_router)
     app.mount("/dashboard/assets", StaticFiles(directory=DASHBOARD_DIR), name="dashboard-assets")
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus

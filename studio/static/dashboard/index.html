@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>제작 흐름 · shorts_auto studio</title>
   <link rel="stylesheet" href="/dashboard/assets/dashboard.css">
+  <link rel="stylesheet" href="/dashboard/assets/notes.css">
 </head>
 <body>
   <header class="bar">
@@ -12,10 +13,13 @@
       <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"
         stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/>
         <circle cx="19" cy="18" r="2.5"/><path d="M7.5 12h3l5.5-6M10.5 12l5.5 6"/></svg></span>
-      제작 흐름 <small>읽기 전용</small>
+      제작 흐름 <small>첨부·피드백</small>
     </div>
     <select id="picker" class="picker" aria-label="job 선택"></select>
     <div class="spacer"></div>
+    <button class="tool" id="drawerBtn" title="여러 job에서 다시 쓰는 참고 자료(media/library/)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16v6H4zM4 14h16v6H4zM10 7h4M10 17h4"/></svg><span class="lbl">참고 자료 서랍</span></button>
     <div id="live" class="live" title="GET /events 실시간 연결"><i></i><span>연결 중</span></div>
     <div class="tools">
       <button class="tool" id="zoomOut" title="축소">−</button>
@@ -53,10 +57,19 @@
 
   <aside id="panel" class="panel" aria-live="polite">
     <div class="panel-head" id="panelHead"></div>
+    <div class="panel-tabs" id="panelTabs" hidden></div>
     <div class="panel-body" id="panelBody"></div>
   </aside>
 
+  <aside id="drawer" class="drawer" aria-label="참고 자료 서랍">
+    <div class="panel-head"><div><div class="title">참고 자료 서랍</div><div class="small muted" id="drawerTarget"></div></div>
+      <button class="panel-close" title="닫기" data-act="drawer-close">×</button></div>
+    <div class="panel-body" id="drawerBody"></div>
+  </aside>
+  <div id="toast" class="toast" role="status"></div>
+
   <script src="/dashboard/assets/graph.js"></script>
+  <script src="/dashboard/assets/notes.js"></script>
   <script src="/dashboard/assets/panel.js"></script>
   <script src="/dashboard/assets/dashboard.js"></script>
 </body>

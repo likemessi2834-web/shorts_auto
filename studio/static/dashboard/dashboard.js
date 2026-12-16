@@ -1,13 +1,13 @@
-/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 읽기 전용. */
+/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 첨부·피드백·서랍(#128)은 notes.js. */
 (function () {
   "use strict";
-  const G = window.Graph, Panel = window.Panel;
+  const G = window.Graph, Panel = window.Panel, Notes = window.Notes;
   const $ = (id) => document.getElementById(id);
   const OVERVIEW = "__overview__";
   const PANEL_W = 400;
-  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox"];
+  const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note"];
 
-  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false };
+  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false, tab: "detail" };
   const canvas = $("canvas"), world = $("world"), nodesEl = $("nodes"), svg = $("edges"), layer = $("edgeLayer");
   const panel = $("panel"), picker = $("picker"), empty = $("empty");
   const view = G.viewport(canvas, world);
@@ -78,14 +78,17 @@
     state.selected = id;
     nodesEl.querySelectorAll(".node").forEach((el) => el.classList.toggle("sel", el.dataset.id === id));
     const scroll = $("panelBody").scrollTop;
-    Panel.show(panel, $("panelHead"), $("panelBody"), node, { mode: state.mode, jobId: state.jobId, jobs: (state.data.jobs || []) });
+    Panel.show(panel, $("panelHead"), $("panelBody"), node,
+      { mode: state.mode, jobId: state.jobId, jobs: (state.data.jobs || []), tab: state.tab }, $("panelTabs"));
     if (!user) $("panelBody").scrollTop = scroll;
+    Notes.redrawDrawer();
   }
 
   function closePanel() {
     state.selected = null;
     Panel.hide(panel);
     nodesEl.querySelectorAll(".node.sel").forEach((el) => el.classList.remove("sel"));
+    Notes.redrawDrawer();
   }
 
   async function choose(value, push) {
@@ -108,19 +111,52 @@
     const link = ev.target.closest("[data-job]");
     if (link) choose(link.dataset.job, true);
   });
+  $("panelTabs").addEventListener("click", (ev) => {
+    const t = ev.target.closest("[data-tab]");
+    if (t && state.selected) { state.tab = t.dataset.tab; openPanel(state.selected, true); $("panelBody").scrollTop = 0; }
+  });
+  // 노드 카드에 파일을 끌어 놓으면 그 노드에 첨부 (job 화면)
+  nodesEl.addEventListener("dragover", (ev) => {
+    const el = ev.target.closest(".node");
+    if (!el || state.mode !== "job" || ![...ev.dataTransfer.types].includes("Files")) return;
+    ev.preventDefault();
+    nodesEl.querySelectorAll(".node.dropping").forEach((n) => n !== el && n.classList.remove("dropping"));
+    el.classList.add("dropping");
+  });
+  nodesEl.addEventListener("dragleave", (ev) => { const el = ev.target.closest(".node"); if (el && !el.contains(ev.relatedTarget)) el.classList.remove("dropping"); });
+  nodesEl.addEventListener("drop", (ev) => {
+    const el = ev.target.closest(".node");
+    if (!el || state.mode !== "job" || !ev.dataTransfer.files.length) return;
+    ev.preventDefault();
+    el.classList.remove("dropping");
+    state.tab = "attach";
+    openPanel(el.dataset.id, true);
+    Notes.uploadToNode(ev.dataTransfer.files);
+  });
+  // 빈 곳에 떨어뜨린 파일로 브라우저가 페이지를 떠나지 않게
+  window.addEventListener("dragover", (ev) => ev.preventDefault());
+  window.addEventListener("drop", (ev) => ev.preventDefault());
   picker.addEventListener("change", () => choose(picker.value, true));
   $("fit").addEventListener("click", fit);
   $("zoomIn").addEventListener("click", () => view.zoomBy(1.2));
   $("zoomOut").addEventListener("click", () => view.zoomBy(1 / 1.2));
   $("reload").addEventListener("click", async () => { await loadJobs(); await refresh(); });
   document.addEventListener("keydown", (ev) => {
-    if (ev.key === "Escape") closePanel();
+    if (ev.key === "Escape") { if (Notes.drawerOpen()) Notes.openDrawer(false); else closePanel(); }
     if (ev.key === "f" && ev.target === document.body) fit();
   });
   window.addEventListener("resize", () => { if (state.data) fit(); });
   window.addEventListener("hashchange", () => {
     const want = fromHash();
     if (want && want !== (state.mode === "overview" ? OVERVIEW : state.jobId)) choose(want, false);
+  });
+
+  Notes.init({
+    ctx: () => {
+      const job = state.mode === "job" && state.jobId, node = job && state.data && state.data.nodes.find((n) => n.id === state.selected);
+      return { jobId: job || null, stage: node ? node.id : null, label: node ? node.label : "" };
+    },
+    refresh: () => refresh(),
   });
 
   $("legend").innerHTML = ["대기", "진행", "완료", "오류", "준비 중"].map(G.pill).join("");
@@ -146,6 +182,7 @@
         let ev = {};
         try { ev = JSON.parse(msg.data); } catch (e) { return; }
         const newJob = ev.type === "job";
+        if (ev.type === "note" && !ev.job_id) { Notes.reloadLibrary(); return schedule(false); }
         if (state.mode === "overview") return schedule(newJob);
         if (ev.job_id === state.jobId || ev.type === "inbox") return schedule(newJob);
         if (newJob) schedule(true);

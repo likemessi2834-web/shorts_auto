@@ -8,21 +8,29 @@ seed(<임시 media 폴더>)는 그 폴더에만 쓴다(실제 저장소 media/�
 - pro-secret-item-<D-2>: 끝까지 — 승인, B버전(ranking_order) 승인, 업로드 완료, Studio 캡처 2장
 - discovery-shop-<D-1>: 렌더 + 3지선다(승인·거부·수정·Rollback 뒤 새 패치) + 최종 승인, 업로드 전
 - soldout-item-<D>:     연출 위자드 중간 — 자막 2개 선택, 효과음 후보 준비, BGM 재생성(반려 사유), 나머지 대기
+노드별 첨부·피드백(#128): 작은 png·txt·wav, URL, 서랍 자료 2개(png·URL)와 그 연결, 피드백(열림·반영함·보류).
 """
 from __future__ import annotations
 
 import contextlib
 import copy
+import io
 import json
+import math
 import os
+import struct
 import sys
+import wave
+import zlib
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
 from typing import Any, Dict, Iterator, List, Optional, Tuple
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import captures  # noqa: E402
+import feedback  # noqa: E402
 import jobs  # noqa: E402
+import notes  # noqa: E402
 import timeline as T  # noqa: E402
 import wizard  # noqa: E402
 from job_store import DEFAULT_INDEX, SCHEMAS, write_json_atomic  # noqa: E402
@@ -53,7 +61,7 @@ def _fake_time(clock: Clock) -> Iterator[None]:
         def now(cls, tz=None):
             return clock.t.astimezone(tz) if tz else clock.t
 
-    saved = [(m, m.now) for m in (jobs, T, wizard)]
+    saved = [(m, m.now) for m in (jobs, T, wizard, notes, feedback)]
     for m, _ in saved:
         m.now = clock.iso
     T.datetime = _DT
@@ -275,4 +283,48 @@ def seed(media_dir: Path, today: Optional[date] = None) -> Path:
         s.element("BGM", [("c1", "잔잔한 피아노"), ("c2", "로파이")], agent="c1")
         jobs.reject_all(j3, "BGM", "너무 잔잔함, 더 경쾌하게", index=index)
         wizard.set_step(j3, "효과음", index)
+        seed_notes(index, j1, j2, j3, clock)
     return index
+
+
+def tiny_png(rgb: Tuple[int, int, int], w: int = 96, h: int = 54) -> bytes:
+    """단색 + 가로줄 PNG(미리보기용)."""
+    rows = b"".join(bytes(1) + bytes((rgb if (y // 9) % 2 else (240, 240, 240)) * w) for y in range(h))
+    chunk = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d))  # noqa: E731
+    return PNG[:8] + chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 2, 0, 0, 0)) + \
+        chunk(b"IDAT", zlib.compress(rows)) + chunk(b"IEND", b"")
+
+
+def tiny_wav(freq: float = 660, sec: float = 0.4, rate: int = 8000) -> bytes:
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1), w.setsampwidth(2), w.setframerate(rate)
+        w.writeframes(b"".join(struct.pack("<h", int(8000 * math.sin(2 * math.pi * freq * i / rate)))
+                               for i in range(int(sec * rate))))
+    return buf.getvalue()
+
+
+def seed_notes(index: Path, j1: str, j2: str, j3: str, clock: Clock) -> None:
+    f = lambda data, name: (io.BytesIO(data), name)  # noqa: E731
+    lib = notes.library_add_files([f(tiny_png((255, 109, 90)), "thumb-reference.png")], ["썸네일", "레퍼런스"],
+                                  "빨간 강조 썸네일 — 조회수 상위 3편 공통", source="demo", index=index)[0]
+    notes.library_add_url("https://www.youtube.com/shorts/example", "경쟁 채널 랭킹형 예시", ["랭킹", "훅"],
+                          "1위 선공개 패턴", index=index)
+    clock.tick(5)
+    notes.add_files(j3, "direction", [f(tiny_png((79, 140, 255)), "subtitle-ref.png"),
+                                      f(tiny_wav(), "pop-sfx.wav")], ["자막"], "자막은 이 느낌(파랑 박스)", "demo", index)
+    hook_txt = "\n".join(["훅 후보 메모", "- 품절 전에 꼭 보세요", "- 재입고 알림 3초 컷", ""]).encode("utf-8")
+    notes.add_files(j3, "script", [f(hook_txt, "hook-notes.txt")], ["훅"], "", "demo", index)
+    notes.add_url(j3, "inbox", "https://example.com/restock-news", "재입고 기사", ["출처"], index=index)
+    notes.link_library(j3, "direction", lib["id"], "썸네일 색감 참고", index=index)
+    notes.link_library(j2, "render", lib["id"], index=index)
+    clock.tick(3)
+    fb = feedback.add_feedback(j3, "direction", "BGM이 너무 잔잔함 — 효과음과 박자 맞춰서", index=index)
+    feedback.add_feedback(j3, "direction", "자막 노랑 강조는 2초 이상 유지", index=index)
+    clock.tick(4)
+    feedback.update_feedback(j3, fb["id"], applied_to="BGM 재생성 사유로 반영", index=index)
+    old = feedback.add_feedback(j2, "approval", "결론 앞 쉼이 길다", index=index)
+    clock.tick(6)
+    feedback.update_feedback(j2, old["id"], status=feedback.APPLIED, applied_to="패치: 쉼을 0.5초로 줄여서", index=index)
+    hold = feedback.add_feedback(j1, "rsi", "A/B 결과 나오면 훅 길이와 비교", index=index)
+    feedback.update_feedback(j1, hold["id"], status=feedback.HOLD, index=index)
