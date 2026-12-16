@@ -31,6 +31,13 @@ EMB_MEL_BINS = 80
 # 판정
 TTS_P = 0.6                    # p ≥ 이 값 → tts
 LIVE_P = 0.4                   # p ≤ 이 값 → live, 사이는 unknown
+SPLIT_DIP_DB = 12.0            # 구간 안에서 음량이 발화 수준(90백분위)-이 값 아래로 내려간 프레임 = 쉼
+SPLIT_PAUSE_SEC = 0.2          # 쉼이 이 이상 이어지면 구간을 쪼갠다(ASR 단어 시각이 부정확해도 에너지로 경계를 잡는다)
+PIECE_MIN_SEC = 0.3            # 쪼갠 조각이 이보다 짧으면 이웃에 붙인다
+# 구간 자체 점수(p_own)와 군집 점수(p_cluster)를 섞는 비율: 구간이 짧을수록 군집 라벨에 묻히지 않게 자체 점수를 더 믿는다.
+# (길이 상한 초, 자체 점수 비중) 순서로 처음 맞는 값, 모두 넘으면 OWN_W_LONG.
+OWN_WEIGHTS = ((2.0, 0.85), (4.0, 0.6))
+OWN_W_LONG = 0.4
 VOICE_SPAN_JOIN_SEC = 1.0      # tts 구간 사이 이 값 미만이면 variations 한 구간으로 합친다
 # 음향 지표 (구간 안 단어 시각 기준)
 GAP_MIN_SEC = 0.12             # 이 이상 비는 틈에서만 잡음·꼬리를 잰다
@@ -117,6 +124,73 @@ def segment_words(words, join_gap=SEG_JOIN_GAP_SEC, min_sec=SEG_MIN_SEC, max_sec
     return segs
 
 
+def own_weight(sec):
+    """구간 길이 → 구간 자체 점수의 비중(짧을수록 크다)."""
+    for limit, w in OWN_WEIGHTS:
+        if sec < limit:
+            return w
+    return OWN_W_LONG
+
+
+def energy_split(words, segs, env, hop_s, dip_db=SPLIT_DIP_DB, pause_sec=SPLIT_PAUSE_SEC, min_piece=PIECE_MIN_SEC):
+    """ASR 구간을 보컬 스템 음량(env, dB 프레임)의 쉼에서 더 쪼갠다. 단어 시각이 틀려 한 단어가 수 초로 잡힌 경우
+    (예: 한국어 TTS + 독일어 원음이 한 구간)도 에너지 경계로 나뉜다. 쪼개진 조각은 spans(말한 시각)를 갖고,
+    단어는 겹침이 가장 큰 조각에 속한다. 쉼이 없는 구간은 그대로 둔다."""
+    import numpy as np
+    out = []
+    for si, seg in enumerate(segs):
+        a, b = seg["start"], seg["end"]
+        sel = _idx(env, hop_s, a, b)
+        if len(sel) < 3 or b - a < 2 * min_piece + pause_sec:
+            out.append(seg)
+            continue
+        e = env[sel]
+        quiet = e < float(np.percentile(e, 90)) - dip_db
+        runs, k = [], 0
+        while k < len(quiet):  # 연속 쉼 구간 [i, j)
+            if quiet[k]:
+                j = k
+                while j < len(quiet) and quiet[j]:
+                    j += 1
+                if (j - k) * hop_s >= pause_sec and k > 0 and j < len(quiet):  # 양끝 쉼은 구간 경계이므로 제외
+                    runs.append((k, j))
+                k = j
+            else:
+                k += 1
+        if not runs:
+            out.append(seg)
+            continue
+        edges, last = [], a
+        for i, j in runs:
+            edges.append((last, float(sel[i]) * hop_s))
+            last = float(sel[j]) * hop_s
+        edges.append((last, b))
+        pieces = []
+        for lo, hi in edges:
+            if pieces and hi - lo < min_piece:
+                pieces[-1] = (pieces[-1][0], hi)
+            elif hi - lo < min_piece and not pieces:
+                pieces.append((lo, hi))
+            else:
+                pieces.append((lo, hi))
+        if len(pieces) > 1 and pieces[0][1] - pieces[0][0] < min_piece:  # 맨 앞 조각이 짧으면 다음 조각에 붙임
+            pieces = [(pieces[0][0], pieces[1][1])] + pieces[2:]
+        if len(pieces) < 2:
+            out.append(seg)
+            continue
+        owner = {}
+        for wi in seg["idx"]:
+            w = words[wi]
+            ov = [max(0.0, min(w["end"], hi) - max(w["start"], lo)) for lo, hi in pieces]
+            mid = (w["start"] + w["end"]) / 2
+            owner[wi] = (max(range(len(pieces)), key=lambda q: ov[q]) if max(ov) > 0
+                         else min(range(len(pieces)), key=lambda q: abs((pieces[q][0] + pieces[q][1]) / 2 - mid)))
+        for q, (lo, hi) in enumerate(pieces):
+            out.append({"start": lo, "end": hi, "idx": [wi for wi in seg["idx"] if owner[wi] == q],
+                        "spans": [(lo, hi)], "parent": si})
+    return out
+
+
 # ---- 오디오 -----------------------------------------------------------------
 
 def _load(path):
@@ -193,7 +267,7 @@ def segment_features(data, sr, words, seg, next_start=None):
     import numpy as np
     mono = data.mean(axis=1)
     feats = {k: None for k in ANCHORS}
-    spans = [(words[i]["start"], words[i]["end"]) for i in seg["idx"]]
+    spans = list(seg.get("spans") or [(words[i]["start"], words[i]["end"]) for i in seg["idx"]])
     speech = np.concatenate([_slice(mono, sr, a, b) for a, b in spans]) if spans else np.zeros(0)
     if len(speech) < sr * 0.2:
         return feats
@@ -345,28 +419,55 @@ def assign(words, segs, seg_feats, clusters, duration, degraded=False):
         cluster_info[c] = {"p": round(p, 3), "label": label_of(p), "segments": members,
                            "seconds": round_s(total), "recurrence": recur, "votes": votes,
                            "features": {k: (None if v is None else round(v, 3)) for k, v in pooled.items()}}
-    # 이름 붙이기: 라벨별로 처음 나온 순서대로 번호. degraded(군집 없음)는 라벨당 하나로 모은다.
+    # 구간별 최종 판정: 군집 점수는 사전(prior)일 뿐, 짧은 구간일수록 구간 자체 점수를 더 따른다.
+    seg_final = {}
+    for c, members in groups.items():
+        for i in members:
+            w = own_weight(segs[i]["end"] - segs[i]["start"])
+            p = w * seg_scores[i][0] + (1 - w) * cluster_info[c]["p"]
+            lab = label_of(p)
+            if lab == "unknown" and cluster_info[c]["label"] != "unknown":
+                lab = cluster_info[c]["label"]  # 히스테리시스: 군집 라벨을 뒤집으려면 반대 문턱(TTS_P/LIVE_P)을 넘어야 한다
+            if lab == "tts" and not segs[i]["idx"]:
+                lab = "unknown"  # ASR 단어가 하나도 없는 에너지 조각(노래·효과음 잔향 등)은 TTS 내레이션으로 세지 않는다
+            seg_final[i] = {"p": round(p, 3), "label": lab, "own_weight": w}
+    # 이름 붙이기: (군집, 라벨) 쌍마다 라벨별로 처음 나온 순서대로 번호. degraded(군집 없음)는 라벨당 하나로 모은다.
     names, counter = {}, {}
-    for c in sorted(groups, key=lambda c: min(groups[c])):
-        lab = cluster_info[c]["label"]
+    for i in sorted(seg_final, key=lambda i: segs[i]["start"]):
+        key = (clusters[i], seg_final[i]["label"])
+        lab = seg_final[i]["label"]
+        if key in names:
+            continue
         if degraded and lab in counter:
-            names[c] = f"{lab}_1"
+            names[key] = f"{lab}_1"
         else:
             counter[lab] = counter.get(lab, 0) + 1
-            names[c] = f"{lab}_{counter[lab]}"
-        cluster_info[c]["speaker"] = names[c]
+            names[key] = f"{lab}_{counter[lab]}"
+    for c, info in cluster_info.items():  # 군집 대표 이름: 군집 라벨의 이름 (구간이 하나도 그 라벨이 아니면 새로 붙인다)
+        key = (c, info["label"])
+        if key not in names:
+            counter[info["label"]] = counter.get(info["label"], 0) + 1
+            names[key] = f"{info['label']}_{counter[info['label']]}"
+        info["speaker"] = names[key]
+    for i in seg_final:
+        seg_final[i]["speaker"] = names[(clusters[i], seg_final[i]["label"])]
     speaker = [None] * len(words)
-    for i, c in enumerate(clusters):
+    for i in seg_final:
         for wi in segs[i]["idx"]:
-            speaker[wi] = names[c]
-    variations = voice_variations(words, segs, clusters, cluster_info)
-    return speaker, cluster_info, seg_scores, variations
+            speaker[wi] = seg_final[i]["speaker"]
+    # 구간에 못 들어간 단어(길게 잡힌 단어의 일부 등)는 시각이 가장 겹치는 구간의 이름
+    for wi, w in enumerate(words):
+        if speaker[wi] is None and segs:
+            best = max(seg_final, key=lambda i: min(w["end"], segs[i]["end"]) - max(w["start"], segs[i]["start"]))
+            speaker[wi] = seg_final[best]["speaker"]
+    variations = voice_variations(segs, seg_final)
+    return speaker, cluster_info, seg_scores, variations, seg_final
 
 
-def voice_variations(words, segs, clusters, cluster_info):
+def voice_variations(segs, seg_final):
     spans = []
-    for i, c in enumerate(clusters):
-        info = cluster_info[c]
+    for i in sorted(seg_final, key=lambda i: segs[i]["start"]):
+        info = seg_final[i]
         if info["label"] != "tts":
             continue
         a, b = segs[i]["start"], segs[i]["end"]
@@ -389,8 +490,21 @@ def run(video, workdir, words=None, vocals_stem=None, duration=None, onnx_path=N
     data, sr = _load(vocals_stem)
     duration = duration or (len(data) / sr)
     segs = segment_words(words)
-    seg_feats = [segment_features(data, sr, words, s, segs[k + 1]["start"] if k + 1 < len(segs) else None)
-                 for k, s in enumerate(segs)]
+    env, hop_s = _envelope_db(data.mean(axis=1), sr)
+    parent_feats = [segment_features(data, sr, words, s, segs[k + 1]["start"] if k + 1 < len(segs) else None)
+                    for k, s in enumerate(segs)]
+    pieces = energy_split(words, segs, env, hop_s)
+    seg_feats = []
+    for k, s in enumerate(pieces):
+        if "parent" not in s:
+            seg_feats.append(parent_feats[segs.index(s)])
+            continue
+        f = segment_features(data, sr, words, s, pieces[k + 1]["start"] if k + 1 < len(pieces) else None)
+        # 쪼갠 경계의 쉼은 쪼개는 기준 자체라 '틈이 조용하다'는 증거가 될 수 없다(보컬 스템은 쉼을 무음으로 만든다):
+        # 틈 잡음·잔향 지표는 쪼개기 전 ASR 구간 값을 그대로 쓴다.
+        f["gap_db"], f["decay_sec"] = parent_feats[s["parent"]]["gap_db"], parent_feats[s["parent"]]["decay_sec"]
+        seg_feats.append(f)
+    segs = pieces
 
     onnx_path = onnx_path or spk_onnx_path()
     degraded, reason, embs = False, None, []
@@ -419,7 +533,7 @@ def run(video, workdir, words=None, vocals_stem=None, duration=None, onnx_path=N
             if clusters[i] is None:
                 near = min(ok, key=lambda j: abs(j - i)) if ok else None
                 clusters[i] = clusters[near] if near is not None else nxt
-    speaker, cinfo, sscores, variations = assign(words, segs, seg_feats, clusters, duration, degraded)
+    speaker, cinfo, sscores, variations, sfinal = assign(words, segs, seg_feats, clusters, duration, degraded)
     report = {
         "status": "degraded" if degraded else "ok",
         "note": ("화자 임베딩 없이 구간별 음향 지표만 사용: " + reason) if degraded else
@@ -429,7 +543,8 @@ def run(video, workdir, words=None, vocals_stem=None, duration=None, onnx_path=N
                      for c in sorted(cinfo, key=lambda c: min(cinfo[c]["segments"]))},
         "segment_scores": [
             {"start": round_s(s["start"]), "end": round_s(s["end"]), "cluster": clusters[i],
-             "p": round(sscores[i][0], 3), "features": {k: (None if v is None else round(v, 3))
+             "p": round(sscores[i][0], 3), "p_final": sfinal[i]["p"], "label": sfinal[i]["label"],
+             "speaker": sfinal[i]["speaker"], "features": {k: (None if v is None else round(v, 3))
                                                           for k, v in seg_feats[i].items()}}
             for i, s in enumerate(segs)],
     }

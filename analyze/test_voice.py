@@ -134,7 +134,7 @@ class ClusterAssignTest(unittest.TestCase):
                 {"start": 9.0, "end": 10.0, "idx": [4]}]
         tts = {"gap_db": -60.0, "decay_sec": 0.05, "hf_db": -60.0, "loud_std_db": 4.0, "lr_corr": 1.0, "f0_std_st": 2.0}
         live = {"gap_db": -3.0, "decay_sec": 0.4, "hf_db": -30.0, "loud_std_db": 8.0, "lr_corr": 0.3, "f0_std_st": 8.0}
-        speaker, cinfo, sscores, variations = voice.assign(w, segs, [tts, tts, live], [0, 0, 1], 12.0)
+        speaker, cinfo, sscores, variations, _ = voice.assign(w, segs, [tts, tts, live], [0, 0, 1], 12.0)
         self.assertEqual(speaker, ["tts_1"] * 4 + ["live_1"])
         self.assertEqual(cinfo[0]["label"], "tts")
         self.assertEqual(cinfo[1]["label"], "live")
@@ -148,8 +148,92 @@ class ClusterAssignTest(unittest.TestCase):
         w = words_of([(0.0, 1.0), (6.0, 7.0)])
         segs = [{"start": 0.0, "end": 1.0, "idx": [0]}, {"start": 6.0, "end": 7.0, "idx": [1]}]
         tts = {"gap_db": -60.0, "decay_sec": 0.05, "hf_db": -60.0, "loud_std_db": 4.0, "lr_corr": 1.0, "f0_std_st": 2.0}
-        _, _, _, variations = voice.assign(w, segs, [tts, tts], [0, 1], 8.0)
+        _, _, _, variations, _ = voice.assign(w, segs, [tts, tts], [0, 1], 8.0)
         self.assertEqual([(v["start"], v["end"]) for v in variations], [(0.0, 1.0), (6.0, 7.0)])
+
+
+TTS_F = {"gap_db": -60.0, "decay_sec": 0.05, "hf_db": -60.0, "loud_std_db": 4.0, "lr_corr": 1.0, "f0_std_st": 2.0}
+LIVE_F = {"gap_db": -3.0, "decay_sec": 0.4, "hf_db": -30.0, "loud_std_db": 8.0, "lr_corr": 0.3, "f0_std_st": 8.0}
+
+
+class EnergySplitTest(unittest.TestCase):
+    """ASR 단어 시각이 틀려도(한 단어가 수 초) 보컬 스템 음량의 쉼에서 구간이 쪼개진다."""
+
+    def env(self, bursts, total, hop=0.01):
+        e = np.full(int(total / hop), -60.0)
+        for a, b in bursts:
+            e[int(a / hop):int(b / hop)] = -10.0
+        return e, hop
+
+    def test_one_long_word_over_two_bursts_is_split_and_words_follow_overlap(self):
+        # 0~1.2초 한국어 + 1.2~2.0초 쉼 + 2.0~6.0초 다른 소리. ASR은 앞 단어 하나, 뒤 '단어' 하나(2.0~6.0)로만 잡았다.
+        e, hop = self.env([(0.0, 1.2), (2.0, 6.0)], 6.2)
+        w = words_of([(0.05, 1.1), (2.0, 6.0)])
+        segs = [{"start": 0.05, "end": 6.0, "idx": [0, 1]}]
+        out = voice.energy_split(w, segs, e, hop)
+        self.assertEqual(len(out), 2)
+        self.assertEqual([s["idx"] for s in out], [[0], [1]])
+        self.assertLess(out[0]["end"], 1.4)
+        self.assertGreater(out[1]["start"], 1.9)
+        self.assertTrue(all(s["parent"] == 0 and s["spans"] for s in out))
+
+    def test_no_pause_keeps_segment_and_short_dip_is_ignored(self):
+        e, hop = self.env([(0.0, 3.0)], 3.2)
+        e[150:160] = -30.0  # 0.1초 움푹(8%)은 쉼이 아니다(SPLIT_PAUSE_SEC=0.2 미만)
+        segs = [{"start": 0.0, "end": 3.0, "idx": [0]}]
+        out = voice.energy_split(words_of([(0.0, 3.0)]), segs, e, hop)
+        self.assertEqual(out, segs)
+
+    def test_leading_and_trailing_silence_do_not_split(self):
+        e, hop = self.env([(0.5, 2.5)], 3.0)
+        segs = [{"start": 0.0, "end": 3.0, "idx": [0]}]
+        self.assertEqual(voice.energy_split(words_of([(0.5, 2.5)]), segs, e, hop), segs)
+
+
+class PerSegmentDecisionTest(unittest.TestCase):
+    def run_assign(self, specs, clusters, feats):
+        words, segs = [], []
+        for a, b, has_word in specs:
+            idx = []
+            if has_word:
+                words.append({"text": "w", "start": a, "end": b})
+                idx = [len(words) - 1]
+            segs.append({"start": a, "end": b, "idx": idx})
+        return voice.assign(words, segs, feats, clusters, 40.0), segs
+
+    def test_own_weight_is_larger_for_short_segments(self):
+        self.assertGreater(voice.own_weight(1.0), voice.own_weight(3.0))
+        self.assertGreater(voice.own_weight(3.0), voice.own_weight(10.0))
+
+    def test_short_tts_glue_in_live_cluster_is_not_forced_to_cluster_label(self):
+        # 군집 0은 live(긴 구간 3개 + 짧은 구간 1개). 짧은 구간(1초)만 TTS 지표 → tts, 긴 live 구간은 그대로.
+        specs = [(0.0, 1.0, True), (2.0, 7.0, True), (9.0, 14.0, True), (16.0, 21.0, True)]
+        (speaker, cinfo, _, variations, final), _ = self.run_assign(
+            specs, [0, 0, 0, 0], [TTS_F, LIVE_F, LIVE_F, LIVE_F])
+        self.assertEqual(cinfo[0]["label"], "live")
+        self.assertEqual([final[i]["label"] for i in range(4)], ["tts", "live", "live", "live"])
+        self.assertEqual([v["start"] for v in variations], [0.0])
+        self.assertTrue(speaker[0].startswith("tts_") and speaker[1].startswith("live_"))
+
+    def test_long_segment_follows_its_cluster_when_own_evidence_is_weak(self):
+        # tts 군집의 긴 구간 하나가 중간 점수(0.4<p<0.6)여도 군집 라벨 유지(히스테리시스), 반대 문턱을 넘으면 뒤집힘.
+        mid = dict(TTS_F, gap_db=-24.0, decay_sec=0.3)
+        specs = [(0.0, 5.0, True), (6.0, 11.0, True), (12.0, 17.0, True)]
+        (_, cinfo, sscores, _, final), _ = self.run_assign(specs, [0, 0, 0], [TTS_F, TTS_F, mid])
+        self.assertEqual(cinfo[0]["label"], "tts")
+        self.assertTrue(voice.LIVE_P < sscores[2][0] < voice.TTS_P)
+        self.assertEqual(final[2]["label"], "tts")
+        (_, _, _, _, final_long), _ = self.run_assign(specs, [0, 0, 0], [TTS_F, TTS_F, LIVE_F])
+        self.assertEqual(final_long[2]["label"], "tts")   # 긴 구간은 군집을 따른다(자체 점수 비중 작음)
+        short = specs[:2] + [(12.0, 13.5, True)]
+        (_, _, _, _, final_short), _ = self.run_assign(short, [0, 0, 0], [TTS_F, TTS_F, LIVE_F])
+        self.assertEqual(final_short[2]["label"], "live")  # 짧은 구간은 자체 점수가 반대 문턱을 넘으면 뒤집힌다
+
+    def test_wordless_energy_piece_is_never_tts(self):
+        specs = [(0.0, 1.0, True), (2.0, 3.0, False)]
+        (_, _, _, variations, final), _ = self.run_assign(specs, [0, 1], [LIVE_F, TTS_F])
+        self.assertEqual(final[1]["label"], "unknown")
+        self.assertEqual(variations, [])
 
 
 class RunTest(unittest.TestCase):
