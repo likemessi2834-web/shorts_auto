@@ -266,7 +266,7 @@ def create(job_id: str, kind: str, call: Optional[Caller] = None, index: Optiona
     base = f"A 리비전 {tl_a['revision']} 기준"
     if tl_a["revision"]:
         base += ", A의 리비전 0 이후 편집은 옮기지 않고 T-10 기본 편집에서 시작"
-    tl_path = out_dir / "timeline" / "timeline.json"
+    tl_path = S.studio_timeline.timeline_dir(job_id, index, kind) / "timeline.json"
     record = {"source_job": job_id, "variant": "B",
               "variation": {"type": kind, "description": "; ".join([desc, base, *notes])},
               "timeline": tl_path.relative_to(S.media_root(index).parent).as_posix(), "status": "진행",
@@ -274,8 +274,7 @@ def create(job_id: str, kind: str, call: Optional[Caller] = None, index: Optiona
     S.jobs.validate("ab_test", record)
     S.write_json_atomic(out_dir / "script.json", script_b)
     S.write_json_atomic(out_dir / "script.tts.json", S.tts_lines(script_b["lines"]))
-    S.write_json_atomic(out_dir / "timeline" / "snapshots" / "0.json", tl_b)
-    S.write_json_atomic(tl_path, tl_b)
+    S.studio_timeline.init_timeline(job_id, tl_b, index, variant=kind)  # 판 0 + 스냅샷(#55: B도 studio 승인 흐름)
     S.write_json_atomic(out_dir / "ab_test.json", record)
     return {"record": record, "script": script_b, "timeline": tl_b, "dir": out_dir}
 
