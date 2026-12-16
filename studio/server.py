@@ -16,7 +16,7 @@ import re
 import sys
 import threading
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Callable, Dict, List, Optional
 
 from fastapi import FastAPI, File, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
@@ -29,6 +29,8 @@ import captures  # noqa: E402
 import events  # noqa: E402
 import jobs  # noqa: E402
 import wizard  # noqa: E402
+from api_channels import router as channels_router  # noqa: E402
+from api_inbox import router as inbox_router  # noqa: E402
 from api_timeline import router as timeline_router  # noqa: E402
 from job_store import JobError  # noqa: E402
 
@@ -87,13 +89,16 @@ def _job_out(job_id: str, job: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
-               origins: Optional[List[str]] = None) -> FastAPI:
+               origins: Optional[List[str]] = None, caller: Optional[Callable[..., dict]] = None,
+               channel_paths: Optional[Dict[str, Path]] = None) -> FastAPI:
     app = FastAPI(title="shorts_auto studio", version="1.0.0",
                   description="로컬 제작 스튜디오 API (T-18). 127.0.0.1 전용.")
     app.state.index = Path(index) if index else None
     app.state.heartbeat = heartbeat
     app.state.bus = events.Broadcaster()
     app.state.lock = threading.RLock()
+    app.state.caller = caller  # 인박스 캡처 읽기용 Claude 호출자(None이면 기본 창구, 테스트는 가짜)
+    app.state.channel_paths = channel_paths  # 테스트용 {"channels": Path, "accounts": Path}
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=ALLOWED_HOSTS)
     app.add_middleware(CORSMiddleware, allow_origins=origins if origins is not None else ORIGINS,
                        allow_methods=["GET", "POST", "PUT"], allow_headers=["Content-Type"])
@@ -103,6 +108,8 @@ def create_app(index: Optional[Path] = None, heartbeat: float = HEARTBEAT_SEC,
         return JSONResponse({"detail": str(err)}, status_code=status_for(err))
 
     app.include_router(timeline_router)
+    app.include_router(channels_router)
+    app.include_router(inbox_router)
     idx = app.state.index
     bus: events.Broadcaster = app.state.bus
     lock = app.state.lock
