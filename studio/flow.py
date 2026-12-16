@@ -147,6 +147,11 @@ def node_inbox(ctx: Ctx) -> Dict[str, Any]:
         stamps = [card.get("collected_at")] if card else []
         return _node(DONE, stamps, f"{how}: {mat.get('title', '')}", material=mat, card=card,
                      inbox_count=len(items), files=ctx.file(ctx.root / "inbox.json"))
+    src = read_json(ctx.dir / "source.json")  # 위자드 소재 단계가 고른 카드(#95), 플랜 전
+    if src:
+        card = next((i for i in items if i.get("id") == src.get("inbox_id")), None)
+        return _node(DONE, [src.get("picked_at")], f"인박스 카드: {src.get('title', '')} (플랜 전)", source=src,
+                     card=card, inbox_count=len(items), files=ctx.file(ctx.dir / "source.json"))
     return _node(WAIT, [], f"인박스 카드 {len(items)}개", inbox_count=len(items),
                  files=ctx.file(ctx.root / "inbox.json"))
 

@@ -126,6 +126,13 @@
     if (focus) { const el = body.querySelector(`[data-keep="${focus}"]`); if (el) el.focus(); }
   }
 
+  // 노드 → 순차 위자드 단계 (#95). 연출 노드는 위자드가 머문 연출 요소로.
+  const WIZ = { inbox: "소재", topic: "기획", script: "훅", tts: "음성", direction: "자막 스타일", render: "렌더" };
+  function wizLink(node, jobId) {
+    const step = node.id === "direction" ? ((node.detail || {}).wizard || {}).current || WIZ.direction : WIZ[node.id];
+    return step ? `<a class="wizlink" href="/studio/${encodeURIComponent(jobId)}?step=${encodeURIComponent(step)}">위자드에서 열기 →</a>` : "";
+  }
+
   function show(panel, head, body, node, ctx, tabs) {
     const overview = ctx.mode === "overview";
     const meta = overview ? "" : `<div class="row small muted" style="margin-top:6px">${pill(node.status)}` +
@@ -134,7 +141,8 @@
       `${node.duration_sec != null ? `<span>걸린 시간 ${esc(fmtDur(node.duration_sec))}</span>` : ""}</div>`;
     head.innerHTML = `<div class="icon" style="background:${COLORS[node.id]}">${ICONS[node.id] || ""}</div>` +
       `<div><div class="title">${esc(node.label)}</div><div class="small muted">${esc(overview ? "전체 보기" : ctx.jobId)}</div>${meta}` +
-      `${!overview && node.summary ? `<div class="small" style="margin-top:6px">${esc(node.summary)}</div>` : ""}</div>` +
+      `${!overview && node.summary ? `<div class="small" style="margin-top:6px">${esc(node.summary)}</div>` : ""}` +
+      `${overview ? "" : wizLink(node, ctx.jobId)}</div>` +
       `<button class="panel-close" title="닫기" data-close>×</button>`;
     tabs.innerHTML = tabsHtml(node, ctx);
     tabs.hidden = overview;

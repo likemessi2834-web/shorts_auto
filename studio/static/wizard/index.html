@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>순차 위자드 · shorts_auto studio</title>
+  <link rel="stylesheet" href="/studio/assets/wizard.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="back" id="dashLink" href="/dashboard" title="제작 흐름 대시보드로">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+        stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>제작 흐름 대시보드</a>
+    <div class="brand"><span class="brand-mark">W</span>순차 위자드 <small id="jobId"></small></div>
+    <div class="spacer"></div>
+    <div id="progressTop" class="pos"></div>
+    <div id="live" class="live" title="GET /events 실시간 연결"><i></i><span>연결 중</span></div>
+  </header>
+
+  <nav id="steps" class="steps" aria-label="단계"></nav>
+
+  <main class="main">
+    <div id="gen" class="gen" hidden></div>
+    <section id="stage" class="stage" aria-live="polite"></section>
+    <footer class="foot">
+      <button class="btn ghost" id="prevBtn">← 뒤로</button>
+      <span id="footInfo" class="muted small"></span>
+      <button class="btn ghost" id="nextBtn">다음 →</button>
+    </footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="/studio/assets/wizard.js"></script>
+</body>
+</html>

@@ -26,6 +26,7 @@ import api_inbox  # noqa: E402
 import api_notes  # noqa: E402
 import api_supervisor  # noqa: E402
 import api_timeline  # noqa: E402
+import api_wizard  # noqa: E402
 import captures  # noqa: E402
 import events  # noqa: E402
 import server  # noqa: E402
@@ -321,7 +322,7 @@ class TestOpenApi(unittest.TestCase):
         documented = {(m.upper(), p) for p, ops in spec["paths"].items() for m in ops}
         routes = {(m, r.path) for r in [*app.routes, *api_timeline.router.routes, *api_channels.router.routes, *api_inbox.router.routes,
                                                   *api_flow.router.routes, *api_notes.router.routes,
-                                                  *api_supervisor.router.routes]
+                                                  *api_supervisor.router.routes, *api_wizard.router.routes]
                   if getattr(r, "include_in_schema", False) for m in r.methods}
         self.assertEqual(documented, routes)
         expected = {
@@ -351,6 +352,11 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/supervisor/{stage}/review"), ("GET", "/jobs/{job_id}/supervisor"),
             ("POST", "/jobs/{job_id}/notes/feedback/{fb_id}/reactions"), ("GET", "/supervisor/checklist"),
             ("GET", "/supervisor/rsi"), ("POST", "/supervisor/rsi/propose"), ("GET", "/supervisor/proposals"),
+            ("GET", "/jobs/{job_id}/wizard/flow"), ("POST", "/jobs/{job_id}/wizard/go"),
+            ("POST", "/jobs/{job_id}/wizard/{step}/accept"), ("POST", "/jobs/{job_id}/wizard/{step}/choose"),
+            ("POST", "/jobs/{job_id}/wizard/{step}/reject"), ("POST", "/jobs/{job_id}/wizard/{step}/reopen"),
+            ("POST", "/jobs/{job_id}/wizard/{step}/recheck"), ("POST", "/jobs/{job_id}/wizard/{step}/generate"),
+            ("GET", "/jobs/{job_id}/wizard/file"), ("POST", "/inbox/{inbox_id}/to-job"),
             ("POST", "/supervisor/proposals/{pid}/approve"), ("POST", "/supervisor/proposals/{pid}/reject"),
         }
         self.assertEqual(documented, expected)
