@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>제작 흐름 · shorts_auto studio</title>
+  <title>제작 흐름 · 전 과정 지도 · shorts_auto studio</title>
   <link rel="stylesheet" href="/dashboard/assets/dashboard.css">
+  <link rel="stylesheet" href="/dashboard/assets/map.css">
   <link rel="stylesheet" href="/dashboard/assets/notes.css">
   <link rel="stylesheet" href="/dashboard/assets/supervisor.css">
   <link rel="stylesheet" href="/feedback/assets/thread.css">
@@ -15,7 +16,7 @@
       <span class="brand-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"
         stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/>
         <circle cx="19" cy="18" r="2.5"/><path d="M7.5 12h3l5.5-6M10.5 12l5.5 6"/></svg></span>
-      제작 흐름 <small>첨부·피드백·감독</small>
+      제작 흐름 <small>전 과정 지도 · 첨부·피드백·감독</small>
     </div>
     <select id="picker" class="picker" aria-label="job 선택"></select>
     <div class="spacer"></div>
@@ -30,38 +31,30 @@
         <path d="M4 5h16v11H9l-5 4z"/></svg><span class="lbl">피드백 센터</span><b id="fbNeeds" hidden>0</b></a>
     <div id="live" class="live" title="GET /events 실시간 연결"><i></i><span>연결 중</span></div>
     <div class="tools">
-      <button class="tool" id="zoomOut" title="축소">−</button>
-      <button class="tool" id="zoomIn" title="확대">+</button>
-      <button class="tool" id="fit" title="화면에 맞추기">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>화면 맞춤</button>
       <button class="tool" id="reload" title="다시 읽기">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button>
     </div>
   </header>
 
-  <main id="canvas" class="canvas">
-    <div id="world" class="world">
-      <svg id="edges" class="edges" width="1" height="1">
+  <main id="canvas" class="mapwrap">
+    <div class="legend" id="legend"></div>
+    <div id="world" class="mapworld">
+      <svg id="wires" class="wires" width="1" height="1">
         <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0L10 5L0 10z" fill="#4a4d58"/></marker>
-          <marker id="arrow-done" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <marker id="mk-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker>
+          <marker id="mk-done" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
             <path d="M0 0L10 5L0 10z" fill="#2f8f66"/></marker>
-          <marker id="arrow-active" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0L10 5L0 10z" fill="#4f8cff"/></marker>
-          <marker id="arrow-loop" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0L10 5L0 10z" fill="#a58bff"/></marker>
+          <marker id="mk-learn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker>
         </defs>
-        <g id="edgeLayer"></g>
+        <g id="wireLayer"></g>
       </svg>
-      <div id="nodes"></div>
+      <div id="mapRows"></div>
     </div>
   </main>
   <div id="empty" class="empty" hidden></div>
-
-  <div class="legend" id="legend"></div>
 
   <aside id="panel" class="panel" aria-live="polite">
     <div class="panel-head" id="panelHead"></div>
@@ -77,6 +70,7 @@
   <div id="toast" class="toast" role="status"></div>
 
   <script src="/dashboard/assets/graph.js"></script>
+  <script src="/dashboard/assets/map.js"></script>
   <script src="/feedback/assets/thread.js"></script>
   <script src="/dashboard/assets/notes.js"></script>
   <script src="/dashboard/assets/supervisor.js"></script>

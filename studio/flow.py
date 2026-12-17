@@ -360,8 +360,9 @@ def job_flow(job_id: str, index: Optional[Path] = None) -> Dict[str, Any]:
             "current": current_node(nodes), "nodes": nodes, "edges": EDGES}
 
 
-def overview(index: Optional[Path] = None, limit: int = 20) -> Dict[str, Any]:
-    """최근 job(날짜 내림차순 limit개)이 노드마다 어떤 상태로 몇 개 있는지, 지금 어느 노드에 머무는지."""
+def overview(index: Optional[Path] = None, limit: int = 20, keep: Optional[List[Dict[str, Any]]] = None) -> Dict[str, Any]:
+    """최근 job(날짜 내림차순 limit개)이 노드마다 어떤 상태로 몇 개 있는지, 지금 어느 노드에 머무는지.
+    keep(리스트)을 주면 job마다 계산한 job_flow 결과를 담는다(지도 개수 계산 #143이 다시 읽지 않게)."""
     ids = sorted(load_index(index), key=lambda j: (j[-10:], j), reverse=True)[:max(limit, 0)]
     counts = {nid: {s: 0 for s in STATUSES} for nid, _ in NODES}
     fb_open = {nid: 0 for nid, _ in NODES}
@@ -369,6 +370,8 @@ def overview(index: Optional[Path] = None, limit: int = 20) -> Dict[str, Any]:
     out_jobs = []
     for j in ids:
         f = job_flow(j, index)
+        if keep is not None:
+            keep.append(f)
         for n in f["nodes"]:
             counts[n["id"]][n["status"]] += 1
             fb_open[n["id"]] += n["notes"]["counts"]["feedback_open"]

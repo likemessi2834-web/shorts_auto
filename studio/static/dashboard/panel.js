@@ -146,10 +146,12 @@
       `${node.started_at ? `<span>시작 ${esc(fmtTime(node.started_at))}</span>` : ""}` +
       `${node.updated_at ? `<span>마지막 ${esc(fmtTime(node.updated_at))}</span>` : ""}` +
       `${node.duration_sec != null ? `<span>걸린 시간 ${esc(fmtDur(node.duration_sec))}</span>` : ""}</div>`;
-    head.innerHTML = `<div class="icon" style="background:${COLORS[node.id]}">${ICONS[node.id] || ""}</div>` +
+    // 지도 노드(#143)는 node.map·node.mapHtml(설명·태그·열기 링크)을 함께 받는다. 위자드·검토 링크는 mapHtml이 대신한다.
+    const links = node.map ? "" : wizLink(node, ctx.jobId) + reviewLink(node, ctx.jobId);
+    head.innerHTML = `<div class="icon" style="background:${COLORS[node.id] || "#555"}">${ICONS[node.id] || ""}</div>` +
       `<div><div class="title">${esc(node.label)}</div><div class="small muted">${esc(overview ? "전체 보기" : ctx.jobId)}</div>${meta}` +
       `${!overview && node.summary ? `<div class="small" style="margin-top:6px">${esc(node.summary)}</div>` : ""}` +
-      `${overview ? "" : wizLink(node, ctx.jobId) + reviewLink(node, ctx.jobId)}</div>` +
+      `${overview ? "" : links}${node.mapHtml || ""}</div>` +
       `<button class="panel-close" title="닫기" data-close>×</button>`;
     tabs.innerHTML = tabsHtml(node, ctx);
     tabs.hidden = overview;

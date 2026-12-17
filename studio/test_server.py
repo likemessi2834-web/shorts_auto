@@ -345,7 +345,7 @@ class TestOpenApi(unittest.TestCase):
             ("POST", "/jobs/{job_id}/timeline/rollback"), ("POST", "/jobs/{job_id}/timeline/final-approve"),
             ("GET", "/channels"), ("GET", "/channels/{name}/presets"), ("GET", "/studio/selection"),
             ("PUT", "/studio/selection"), ("GET", "/inbox"), ("GET", "/inbox/news"), ("POST", "/inbox/captures"),
-            ("POST", "/inbox/input"), ("GET", "/flow/jobs/{job_id}"), ("GET", "/flow/overview"),
+            ("POST", "/inbox/input"), ("GET", "/flow/jobs/{job_id}"), ("GET", "/flow/overview"), ("GET", "/flow/map"),
             ("GET", "/jobs/{job_id}/notes"), ("POST", "/jobs/{job_id}/notes/{stage}/files"),
             ("POST", "/jobs/{job_id}/notes/{stage}/urls"), ("POST", "/jobs/{job_id}/notes/{stage}/library-links"),
             ("PUT", "/jobs/{job_id}/notes/attachments/{att_id}"), ("DELETE", "/jobs/{job_id}/notes/attachments/{att_id}"),
