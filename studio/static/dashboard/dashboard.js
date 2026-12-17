@@ -1,17 +1,15 @@
-/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 첨부·피드백·서랍(#128)은 notes.js, 감독(#129)은 supervisor.js. */
+/* 제작 흐름 대시보드 본체 (#126): job 고르기·전체 보기, 데이터 읽기, SSE 실시간 갱신. 첨부·피드백·서랍(#128)은 notes.js, 감독(#129)은 supervisor.js.
+   화면은 전 과정 지도(#143, map.js): 지도 노드를 누르면 그 노드의 기록 단계(stage = 예전 11칸 노드)로 상세·첨부·피드백·감독 탭을 연다. */
 (function () {
   "use strict";
-  const G = window.Graph, Panel = window.Panel, Notes = window.Notes, Sup = window.Supervisor;
+  const G = window.Graph, Panel = window.Panel, Notes = window.Notes, Sup = window.Supervisor, FM = window.FlowMap;
   const $ = (id) => document.getElementById(id);
   const OVERVIEW = "__overview__";
-  const PANEL_W = 400;
   const SSE_TYPES = ["job", "element", "timeline", "wizard", "capture", "selection", "inbox", "note", "supervisor", "feedback"];
 
-  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, fitted: false, tab: "detail", sup: { rsi: null, reviews: [] } };
-  const canvas = $("canvas"), world = $("world"), nodesEl = $("nodes"), svg = $("edges"), layer = $("edgeLayer");
+  const state = { mode: "job", jobId: null, data: null, jobs: [], selected: null, tab: "detail", sup: { rsi: null, reviews: [] } };
+  const world = $("world"), rows = $("mapRows");
   const panel = $("panel"), picker = $("picker"), empty = $("empty");
-  const view = G.viewport(canvas, world);
-  view.apply();
 
   async function getJSON(url) {
     const r = await fetch(url, { headers: { Accept: "application/json" }, cache: "no-store" });
@@ -61,40 +59,70 @@
     empty.textContent = msg || "";
   }
 
-  function draw() {
-    const d = state.data;
-    if (!d) { nodesEl.innerHTML = ""; layer.innerHTML = ""; showEmpty("job이 없습니다. 위자드에서 job을 만들면 여기에 흐름이 나타납니다."); return; }
-    showEmpty(state.mode === "overview" && !d.total ? "최근 job이 없습니다." : "");
-    G.render(nodesEl, d, { mode: state.mode, selected: state.selected, badge: (n) => Sup.badge(n, state.mode) });
-    G.drawEdges(svg, layer, nodesEl, d, { mode: state.mode });
-    Sup.drawNode(nodesEl, layer, state.sup);
-    if (!state.fitted) { fit(); state.fitted = true; }
-    if (state.selected) openPanel(state.selected, false);
+  const mapNode = (id) => state.data && state.data.map && state.data.map.nodes.find((n) => n.id === id);
+  const legacy = (id) => state.data && state.data.nodes.find((n) => n.id === id);
+
+  // 지도 카드 배지: 기록 단계가 있는 노드만 첨부·열린 피드백·감독 (#128·#129)
+  function badge(m) {
+    if (state.mode !== "job" || !m.stage) return "";
+    const n = legacy(m.stage), c = (n && n.notes && n.notes.counts) || {};
+    let h = Sup.badge(n || {}, "job");
+    if (c.attachments) h += `<span class="badge b-att" title="첨부 ${c.attachments}개">${Notes.IC.clip}${c.attachments}</span>`;
+    if (c.feedback_open) h += `<span class="badge b-fb" title="열린 피드백 ${c.feedback_open}개">${Notes.IC.chat}${c.feedback_open}</span>`;
+    return `<div class="badges">${h}</div>`;
   }
 
-  function fit() { view.fit(nodesEl, panel.classList.contains("open") ? PANEL_W : 0); }
+  function draw() {
+    const d = state.data;
+    if (!d || !d.map) { rows.innerHTML = ""; $("wireLayer").innerHTML = ""; showEmpty(d ? "" : "job이 없습니다. 위자드에서 job을 만들면 여기에 흐름이 나타납니다."); return; }
+    showEmpty(state.mode === "overview" && !d.total ? "최근 job이 없습니다." : "");
+    FM.render(world, d, { mode: state.mode, selected: state.selected, badge });
+    if (state.selected) openPanel(state.selected, false);
+  }
+  const redrawWires = () => state.data && state.data.map && FM.drawWires(world, state.data.map, { mode: state.mode });
 
   const labels = () => Object.fromEntries(((state.data && state.data.nodes) || []).map((n) => [n.id, n.label]));
-  function openSupervisor(user) {
-    state.selected = Sup.ID;
-    nodesEl.querySelectorAll(".node").forEach((el) => el.classList.toggle("sel", el.dataset.id === Sup.ID));
+  function mark(id) { rows.querySelectorAll(".mn").forEach((el) => el.classList.toggle("sel", el.dataset.id === id)); }
+  function openSupervisor(user, from) {
+    state.selected = from || Sup.ID;
+    mark(state.selected);
     $("panelTabs").hidden = true;
     const scroll = $("panelBody").scrollTop;
     Panel.keepInputs($("panelBody"), () => Sup.panel($("panelHead"), $("panelBody"), { sup: state.sup, labels: labels() }));
     if (!user) $("panelBody").scrollTop = scroll;
     panel.classList.add("open");
-    if (user) Sup.loadExtra().then(() => { if (state.selected === Sup.ID) openSupervisor(false); });
+    if (user) Sup.loadExtra().then(() => { if (state.selected === (from || Sup.ID)) openSupervisor(false, from); });
   }
 
   function openPanel(id, user) {
     if (id === Sup.ID) return openSupervisor(user);
-    const node = state.data && state.data.nodes.find((n) => n.id === id);
-    if (!node) return;
+    let m = mapNode(id);
+    if (!m) return;
+    if (m.link === "panel:supervisor") return openSupervisor(user, id); // 자동 검사·감독 에이전트 → 감독 패널
     state.selected = id;
-    nodesEl.querySelectorAll(".node").forEach((el) => el.classList.toggle("sel", el.dataset.id === id));
+    mark(id);
     const scroll = $("panelBody").scrollTop;
-    Panel.show(panel, $("panelHead"), $("panelBody"), node,
-      { mode: state.mode, jobId: state.jobId, jobs: (state.data.jobs || []), tab: state.tab, sup: state.sup }, $("panelTabs"));
+    const base = legacy(m.stage);
+    if (m.id === "dir" && base && base.detail && base.detail.wizard && base.detail.wizard.current) {
+      m = { ...m, link: `/studio/{job}?step=${encodeURIComponent(base.detail.wizard.current)}` }; // 위자드가 머문 연출 요소로
+    }
+    const mapHtml = FM.infoHtml(m, state.mode === "job" ? state.jobId : null);
+    if (state.mode === "overview") {
+      const ov = (state.data.nodes || []).find((n) => n.id === m.stage);
+      const st = state.data.map.statuses || {};
+      const node = { id: m.id, label: m.label, counts: m.counts, here: m.here, feedback_open: ov ? ov.feedback_open : 0, map: m, mapHtml };
+      const cur = state.data.map.current || {};
+      const jobs = (state.data.jobs || []).map((j) => ({ ...j, statuses: st[j.id] || {}, current: cur[j.id] || null }));
+      Panel.show(panel, $("panelHead"), $("panelBody"), node, { mode: "overview", jobs, tab: "detail" }, $("panelTabs"));
+    } else if (base) {
+      const node = { ...base, label: m.label, status: m.status, summary: m.summary, map: m, mapHtml };
+      Panel.show(panel, $("panelHead"), $("panelBody"), node,
+        { mode: "job", jobId: state.jobId, jobs: [], tab: state.tab, sup: state.sup }, $("panelTabs"));
+    } else {
+      $("panelTabs").hidden = true;
+      FM.simplePanel($("panelHead"), $("panelBody"), m, { jobId: state.jobId });
+      panel.classList.add("open");
+    }
     if (!user) $("panelBody").scrollTop = scroll;
     Notes.redrawDrawer();
   }
@@ -102,7 +130,7 @@
   function closePanel() {
     state.selected = null;
     Panel.hide(panel);
-    nodesEl.querySelectorAll(".node.sel").forEach((el) => el.classList.remove("sel"));
+    mark(null);
     Notes.redrawDrawer();
   }
 
@@ -111,37 +139,43 @@
     else { state.mode = "job"; state.jobId = value; }
     picker.value = value || OVERVIEW;
     if (push) history.replaceState(null, "", value === OVERVIEW ? "#overview" : `#job=${encodeURIComponent(value)}`);
-    state.fitted = false;
     closePanel();
     await refresh();
   }
 
   // ---------- 이벤트 ----------
-  nodesEl.addEventListener("click", (ev) => {
-    const el = ev.target.closest(".node");
+  rows.addEventListener("click", (ev) => {
+    const el = ev.target.closest(".mn");
     if (el) openPanel(el.dataset.id, true);
   });
   panel.addEventListener("click", (ev) => {
     if (ev.target.closest("[data-close]")) closePanel();
     const link = ev.target.closest("[data-job]");
     if (link) choose(link.dataset.job, true);
+    const p = ev.target.closest("[data-mappanel]");
+    if (p && p.dataset.mappanel === "supervisor") openSupervisor(true);
+    if (p && p.dataset.mappanel === "drawer") Notes.openDrawer(true);
   });
   $("panelTabs").addEventListener("click", (ev) => {
     const t = ev.target.closest("[data-tab]");
     if (t && state.selected) { state.tab = t.dataset.tab; openPanel(state.selected, true); $("panelBody").scrollTop = 0; }
   });
-  // 노드 카드에 파일을 끌어 놓으면 그 노드에 첨부 (job 화면)
-  nodesEl.addEventListener("dragover", (ev) => {
-    const el = ev.target.closest(".node");
-    if (!el || el.dataset.id === Sup.ID || state.mode !== "job" || ![...ev.dataTransfer.types].includes("Files")) return;
+  // 기록 단계가 있는 지도 카드에 파일을 끌어 놓으면 그 단계에 첨부 (job 화면)
+  const dropTarget = (ev) => {
+    const el = ev.target.closest(".mn"), m = el && mapNode(el.dataset.id);
+    return el && m && m.stage && m.link !== "panel:supervisor" && state.mode === "job" ? el : null;
+  };
+  rows.addEventListener("dragover", (ev) => {
+    const el = dropTarget(ev);
+    if (!el || ![...ev.dataTransfer.types].includes("Files")) return;
     ev.preventDefault();
-    nodesEl.querySelectorAll(".node.dropping").forEach((n) => n !== el && n.classList.remove("dropping"));
+    rows.querySelectorAll(".mn.dropping").forEach((n) => n !== el && n.classList.remove("dropping"));
     el.classList.add("dropping");
   });
-  nodesEl.addEventListener("dragleave", (ev) => { const el = ev.target.closest(".node"); if (el && !el.contains(ev.relatedTarget)) el.classList.remove("dropping"); });
-  nodesEl.addEventListener("drop", (ev) => {
-    const el = ev.target.closest(".node");
-    if (!el || el.dataset.id === Sup.ID || state.mode !== "job" || !ev.dataTransfer.files.length) return;
+  rows.addEventListener("dragleave", (ev) => { const el = ev.target.closest(".mn"); if (el && !el.contains(ev.relatedTarget)) el.classList.remove("dropping"); });
+  rows.addEventListener("drop", (ev) => {
+    const el = dropTarget(ev);
+    if (!el || !ev.dataTransfer.files.length) return;
     ev.preventDefault();
     el.classList.remove("dropping");
     state.tab = "attach";
@@ -152,15 +186,13 @@
   window.addEventListener("dragover", (ev) => ev.preventDefault());
   window.addEventListener("drop", (ev) => ev.preventDefault());
   picker.addEventListener("change", () => choose(picker.value, true));
-  $("fit").addEventListener("click", fit);
-  $("zoomIn").addEventListener("click", () => view.zoomBy(1.2));
-  $("zoomOut").addEventListener("click", () => view.zoomBy(1 / 1.2));
   $("reload").addEventListener("click", async () => { await loadJobs(); await refresh(); });
   document.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape") { if (Notes.drawerOpen()) Notes.openDrawer(false); else closePanel(); }
-    if (ev.key === "f" && ev.target === document.body) fit();
   });
-  window.addEventListener("resize", () => { if (state.data) fit(); });
+  let rz = null;
+  window.addEventListener("resize", () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(redrawWires); });
+  if (window.ResizeObserver) new ResizeObserver(() => { cancelAnimationFrame(rz); rz = requestAnimationFrame(redrawWires); }).observe(rows);
   window.addEventListener("hashchange", () => {
     const want = fromHash();
     if (want && want !== (state.mode === "overview" ? OVERVIEW : state.jobId)) choose(want, false);
@@ -168,8 +200,8 @@
 
   Notes.init({
     ctx: () => {
-      const job = state.mode === "job" && state.jobId, node = job && state.data && state.data.nodes.find((n) => n.id === state.selected);
-      return { jobId: job || null, stage: node ? node.id : null, label: node ? node.label : "" };
+      const job = state.mode === "job" && state.jobId, m = job && mapNode(state.selected);
+      return { jobId: job || null, stage: m && m.stage ? m.stage : null, label: m ? m.label : "" };
     },
     refresh: () => refresh(),
   });
@@ -178,7 +210,7 @@
     refresh: () => refresh(), toast: Notes.toast, redraw: () => state.selected && openPanel(state.selected, false),
   });
 
-  $("legend").innerHTML = ["대기", "진행", "완료", "오류", "준비 중"].map(G.pill).join("");
+  FM.legend($("legend"));
 
   // ---------- SSE 실시간 ----------
   let timer = null, jobsDirty = false;
